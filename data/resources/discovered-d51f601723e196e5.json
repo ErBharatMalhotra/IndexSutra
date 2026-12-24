@@ -1,0 +1,16 @@
+{
+  "id": "discovered-d51f601723e196e5",
+  "type": "software",
+  "domain": "infrastructure",
+  "name": "deploy-your-own-saas",
+  "summary": "List of \"only yours\" cloud services for everyday needs :black_flag:",
+  "url": "https://github.com/atarity/deploy-your-own-saas",
+  "source": "https://github.com/atarity/deploy-your-own-saas",
+  "tags": [
+    "github",
+    "discovered",
+    "infrastructure"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

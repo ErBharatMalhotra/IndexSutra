@@ -1,0 +1,16 @@
+{
+  "id": "discovered-4cce589c2d105bfb",
+  "type": "tool",
+  "domain": "design",
+  "name": "leafer-ui",
+  "summary": "An easy-to-use Canvas engine for building interactive and editable graphics applications — an infinite canvas engine for the AI era.",
+  "url": "https://github.com/leaferjs/leafer-ui",
+  "source": "https://github.com/leaferjs/leafer-ui",
+  "tags": [
+    "github",
+    "discovered",
+    "design"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

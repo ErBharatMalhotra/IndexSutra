@@ -1,0 +1,16 @@
+{
+  "id": "discovered-82a7e0e328be561e",
+  "type": "agent",
+  "domain": "ai",
+  "name": "openbot",
+  "summary": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
+  "url": "https://github.com/openbot-hub/openbot",
+  "source": "https://github.com/openbot-hub/openbot",
+  "tags": [
+    "github",
+    "discovered",
+    "ai"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

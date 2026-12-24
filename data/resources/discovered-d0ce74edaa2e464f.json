@@ -1,0 +1,16 @@
+{
+  "id": "discovered-d0ce74edaa2e464f",
+  "type": "reference",
+  "domain": "history",
+  "name": "ph-submissions",
+  "summary": "The repository and website hosting the peer review process for new Programming Historian lessons",
+  "url": "https://github.com/programminghistorian/ph-submissions",
+  "source": "https://github.com/programminghistorian/ph-submissions",
+  "tags": [
+    "github",
+    "discovered",
+    "history"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

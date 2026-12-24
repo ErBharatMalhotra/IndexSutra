@@ -1,0 +1,16 @@
+{
+  "id": "discovered-9b34835e5421a57b",
+  "type": "project",
+  "domain": "food",
+  "name": "recipes",
+  "summary": "Application for managing recipes, planning meals, building shopping lists and much much more!",
+  "url": "https://github.com/tandoorrecipes/recipes",
+  "source": "https://github.com/tandoorrecipes/recipes",
+  "tags": [
+    "github",
+    "discovered",
+    "food"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

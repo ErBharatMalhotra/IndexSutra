@@ -1,0 +1,16 @@
+{
+  "id": "discovered-482c1631f35cd2f6",
+  "type": "software",
+  "domain": "productivity",
+  "name": "OpenTodo",
+  "summary": "Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in.",
+  "url": "https://github.com/opentodoapp/opentodo",
+  "source": "https://github.com/opentodoapp/opentodo",
+  "tags": [
+    "github",
+    "discovered",
+    "productivity"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

@@ -1,0 +1,16 @@
+{
+  "id": "discovered-6f1cb31980db2c5e",
+  "type": "software",
+  "domain": "security",
+  "name": "Trail-Sense",
+  "summary": "An offline multi-tool Android app for hiking, backpacking, camping, wilderness survival, foraging, and hunting.",
+  "url": "https://github.com/kylecorry31/trail-sense",
+  "source": "https://github.com/kylecorry31/trail-sense",
+  "tags": [
+    "github",
+    "discovered",
+    "security"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

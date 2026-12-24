@@ -1,0 +1,16 @@
+{
+  "id": "discovered-658da1f58a598f47",
+  "type": "dataset",
+  "domain": "energy",
+  "name": "PyPSA",
+  "summary": "PyPSA: Python for Power System Analysis",
+  "url": "https://github.com/pypsa/pypsa",
+  "source": "https://github.com/pypsa/pypsa",
+  "tags": [
+    "github",
+    "discovered",
+    "energy"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}
