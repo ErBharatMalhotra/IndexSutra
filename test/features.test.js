@@ -27,7 +27,8 @@ test('discovery drafts have stable IDs and reject external URLs', () => {
 test('pricing evidence distinguishes product, list access and software licenses', async () => {
   const entries = await loadCatalog();
   assert.ok(searchCatalog(entries,{pricing:'freemium'}).some(e => e.pricingEvidence?.scope === 'product'));
-  assert.ok(entries.some(e => e.pricingEvidence?.scope === 'repository-license'));
+  assert.ok(entries.some(e => e.repositoryLicense?.license));
+  assert.ok(entries.every(e => e.pricingEvidence?.scope !== 'repository-license'));
   assert.ok(entries.some(e => e.pricingEvidence?.scope === 'list-access'));
   assert.equal(entries.find(e => e.id === 'gemini-api').pricing, 'freemium');
 });

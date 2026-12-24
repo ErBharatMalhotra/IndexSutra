@@ -95,11 +95,9 @@ export async function loadCatalog() {
   catch (error) { if (error.code !== 'ENOENT') throw error; }
   for (const entry of entries) {
     const license = licenses[entry.id];
-    if ((!entry.pricing || entry.pricing === 'unknown') && license?.url === entry.url &&
-        typeof license.license === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(license.checkedAt)) {
-      entry.pricing = 'free';
-      entry.pricingEvidence = { scope:'repository-license', url:license.source,
-        license:license.license, checkedAt:license.checkedAt };
+    if (license?.url === entry.url && typeof license.license === 'string' &&
+        /^\d{4}-\d{2}-\d{2}$/.test(license.checkedAt)) {
+      entry.repositoryLicense = { url:license.source, license:license.license, checkedAt:license.checkedAt };
     }
   }
   let reviews = {};

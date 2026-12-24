@@ -25,7 +25,7 @@ Open http://localhost:3000. Set `PORT` to use a different port. The development 
 - Static JSON exports, a local filtered search API and a read-only MCP server
 - Validation, tests, CI and an optional GitHub Pages deployment workflow
 
-The catalog contains approximately 3,900 entries. It includes curated-list references, 2,670 API references and individually added resources, including links to FMHY sections. Imported entries retain their upstream source and revision. They have not all been independently reviewed. Pricing remains unknown until a product, list-access or repository-license review provides evidence. A listing does not certify safety or quality.
+The catalog contains approximately 3,900 entries. It includes curated-list references, 2,670 API references and individually added resources, including links to FMHY sections. Imported entries retain their upstream source and revision. They have not all been independently reviewed. Pricing remains unknown until a product or list-access review provides evidence. Repository licenses are shown separately. A listing does not certify safety or quality.
 
 ## Commands
 

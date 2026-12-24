@@ -49,7 +49,7 @@ function card(e) {
   return '<article class="card" style="--tbg:' + bg + ';--tfg:' + fg + '">' +
     '<div class="card-top">' + icon(e.type) + '<div><h3><a class="card-title" href="#resource/' + e.id + '">' + escapeHtml(e.name) + '</a></h3><div class="type-label">' + LABELS[e.type] + '</div></div></div>' +
     '<p>' + escapeHtml(e.summary) + '</p><div class="tags">' + e.tags.map(t => '<button class="tag" data-tag="' + escapeHtml(t) + '">' + escapeHtml(t) + '</button>').join('') + '</div>' +
-    '<div class="card-bottom"><span>' + (e.pricingEvidence?.scope === 'list-access' ? 'Free to read' : e.pricingEvidence?.scope === 'repository-license' ? 'Open-source license' : e.reviewedAt ? 'Reviewed ' + escapeHtml(e.reviewedAt) : 'Source listed') + '</span><a class="text-button" href="#resource/' + e.id + '">View details →</a></div></article>';
+    '<div class="card-bottom"><span>' + (e.pricingEvidence?.scope === 'list-access' ? 'Free to read' : e.reviewedAt ? 'Reviewed ' + escapeHtml(e.reviewedAt) : 'Source listed') + '</span><a class="text-button" href="#resource/' + e.id + '">View details →</a></div></article>';
 }
 function matches(e) {
   const text = [e.name,e.summary,e.type,domainOf(e),...e.tags].join(' ').toLowerCase();
@@ -184,7 +184,7 @@ function openResource(id) {
     '<p>' + escapeHtml(e.summary) + '</p><div class="tags">' + e.tags.map(t => '<button class="tag" data-tag="' + escapeHtml(t) + '">' + escapeHtml(t) + '</button>').join('') + '</div>' +
     (e.access ? '<p class="detail-meta">Upstream reports authentication: ' + escapeHtml(e.access.auth) + ' · CORS: ' + escapeHtml(e.access.cors) + '. Confirm with the provider.</p>' : '') +
     (e.pricingEvidence?.scope === 'list-access' ? '<p class="detail-meta">Free to read the list · checked ' + escapeHtml(e.pricingEvidence.checkedAt) + '. Linked resources may have separate prices. <a href="' + safeUrl(e.pricingEvidence.url) + '" target="_blank" rel="noopener noreferrer">Access source ↗</a></p>' : '') +
-    (e.pricingEvidence?.scope === 'repository-license' ? '<p class="detail-meta">Repository license: ' + escapeHtml(e.pricingEvidence.license) + ' · checked ' + escapeHtml(e.pricingEvidence.checkedAt) + '. Hosted services may cost extra. <a href="' + safeUrl(e.pricingEvidence.url) + '" target="_blank" rel="noopener noreferrer">GitHub metadata ↗</a></p>' : '') +
+    (e.repositoryLicense ? '<p class="detail-meta">Repository license: ' + escapeHtml(e.repositoryLicense.license) + ' · checked ' + escapeHtml(e.repositoryLicense.checkedAt) + '. Hosted services may cost extra. <a href="' + safeUrl(e.repositoryLicense.url) + '" target="_blank" rel="noopener noreferrer">GitHub metadata ↗</a></p>' : '') +
     (e.pricingEvidence?.scope === 'product' ? '<p class="detail-meta">' + escapeHtml(e.pricingEvidence.note) + ' · checked ' + escapeHtml(e.pricingEvidence.checkedAt) + ' <a href="' + safeUrl(e.pricingEvidence.url) + '" target="_blank" rel="noopener noreferrer">Pricing source ↗</a></p>' : '') +
     '<p class="detail-meta">Pricing: ' + escapeHtml(e.pricing || 'unknown') + ' · ' + (e.reviewedAt ? 'Reviewed ' + escapeHtml(e.reviewedAt) : 'Review date not recorded') + '</p>' +
     '<a class="detail-link" target="_blank" rel="noopener noreferrer" href="' + safeUrl(e.url) + '">Visit resource ↗</a>' +
