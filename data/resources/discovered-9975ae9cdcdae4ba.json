@@ -1,0 +1,16 @@
+{
+  "id": "discovered-9975ae9cdcdae4ba",
+  "type": "project",
+  "domain": "gaming",
+  "name": "raylib",
+  "summary": "A simple and easy-to-use library to enjoy videogames programming",
+  "url": "https://github.com/raysan5/raylib",
+  "source": "https://github.com/raysan5/raylib",
+  "tags": [
+    "github",
+    "discovered",
+    "gaming"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

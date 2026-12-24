@@ -1,0 +1,16 @@
+{
+  "id": "discovered-94098e94007dfdc8",
+  "type": "project",
+  "domain": "engineering",
+  "name": "FreeCAD",
+  "summary": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
+  "url": "https://github.com/freecad/freecad",
+  "source": "https://github.com/freecad/freecad",
+  "tags": [
+    "github",
+    "discovered",
+    "engineering"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

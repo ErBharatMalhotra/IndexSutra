@@ -1,0 +1,16 @@
+{
+  "id": "discovered-023e607e2cec3e23",
+  "type": "software",
+  "domain": "media",
+  "name": "FrameShift",
+  "summary": "Offline media processing utility powered by FFmpeg, local AI, and fast right-click workflows.",
+  "url": "https://github.com/gaurox/frameshift",
+  "source": "https://github.com/gaurox/frameshift",
+  "tags": [
+    "github",
+    "discovered",
+    "media"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

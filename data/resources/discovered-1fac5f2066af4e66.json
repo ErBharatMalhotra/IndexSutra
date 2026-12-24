@@ -1,0 +1,16 @@
+{
+  "id": "discovered-1fac5f2066af4e66",
+  "type": "model",
+  "domain": "ai",
+  "name": "machine-learning-for-trading",
+  "summary": "Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution.",
+  "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
+  "source": "https://github.com/stefan-jansen/machine-learning-for-trading",
+  "tags": [
+    "github",
+    "discovered",
+    "ai"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

@@ -1,0 +1,16 @@
+{
+  "id": "discovered-41efa1e94234fe33",
+  "type": "software",
+  "domain": "productivity",
+  "name": "zsh-vi-mode",
+  "summary": "💻 A better and friendly vi(vim) mode plugin for ZSH.",
+  "url": "https://github.com/jeffreytse/zsh-vi-mode",
+  "source": "https://github.com/jeffreytse/zsh-vi-mode",
+  "tags": [
+    "github",
+    "discovered",
+    "productivity"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

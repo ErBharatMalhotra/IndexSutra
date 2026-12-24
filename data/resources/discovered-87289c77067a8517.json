@@ -1,0 +1,16 @@
+{
+  "id": "discovered-87289c77067a8517",
+  "type": "software",
+  "domain": "infrastructure",
+  "name": "virtax",
+  "summary": "Fast microVMs with orchestration, storage and networking under one API.",
+  "url": "https://github.com/boxd-sh/virtax",
+  "source": "https://github.com/boxd-sh/virtax",
+  "tags": [
+    "github",
+    "discovered",
+    "infrastructure"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

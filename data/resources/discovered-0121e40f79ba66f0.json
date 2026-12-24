@@ -1,0 +1,16 @@
+{
+  "id": "discovered-0121e40f79ba66f0",
+  "type": "software",
+  "domain": "security",
+  "name": "ente",
+  "summary": "💚 End-to-end encrypted cloud for everything.",
+  "url": "https://github.com/ente/ente",
+  "source": "https://github.com/ente/ente",
+  "tags": [
+    "github",
+    "discovered",
+    "security"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

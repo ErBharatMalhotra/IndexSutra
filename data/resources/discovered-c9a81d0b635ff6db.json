@@ -1,0 +1,16 @@
+{
+  "id": "discovered-c9a81d0b635ff6db",
+  "type": "software",
+  "domain": "development",
+  "name": "paseo",
+  "summary": "Orchestrate multiple coding agents from desktop and mobile",
+  "url": "https://github.com/getpaseo/paseo",
+  "source": "https://github.com/getpaseo/paseo",
+  "tags": [
+    "github",
+    "discovered",
+    "development"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

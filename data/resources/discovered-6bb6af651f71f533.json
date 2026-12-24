@@ -1,0 +1,16 @@
+{
+  "id": "discovered-6bb6af651f71f533",
+  "type": "course",
+  "domain": "education",
+  "name": "Echo-Loop",
+  "summary": "Echo Loop 是最专业的英语精听 App，通过精听、跟读、盲听、复述和间隔复习，自动驱动你把每一段音频练懂、练熟、练到会说。",
+  "url": "https://github.com/echo-loop/echo-loop",
+  "source": "https://github.com/echo-loop/echo-loop",
+  "tags": [
+    "github",
+    "discovered",
+    "education"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

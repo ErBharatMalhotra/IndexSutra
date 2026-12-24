@@ -1,0 +1,16 @@
+{
+  "id": "discovered-67171ff2b2c225f0",
+  "type": "software",
+  "domain": "finance",
+  "name": "hyperswitch",
+  "summary": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue ",
+  "url": "https://github.com/juspay/hyperswitch",
+  "source": "https://github.com/juspay/hyperswitch",
+  "tags": [
+    "github",
+    "discovered",
+    "finance"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

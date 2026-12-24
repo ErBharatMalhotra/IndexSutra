@@ -69544,11 +69544,6 @@
     "status": 200,
     "checkedAt": "2026-12-24"
   },
-  "wikidata-q11620185": {
-    "url": "https://www.town.kyonan.chiba.jp/site/hishikawamoronobukinenkan",
-    "status": 301,
-    "checkedAt": "2026-12-24"
-  },
   "wikidata-q1094302": {
     "url": "https://philharmoniedeparis.fr/fr/musee-de-la-musique",
     "status": 200,
@@ -102672,6 +102667,556 @@
   "wikidata-q180402": {
     "url": "https://nps.gov/yose",
     "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-ef4dc83a51ff8f5f8068": {
+    "url": "https://geoservicos.ibge.gov.br/geoserver/ows?service=WFS&version=1.1.0&request=GetFeature&typeName=CCAR:BC100_RN_2026_enc_trecho_energia_l&outputFormat=application/json&srsName=EPSG:4326",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-bb475cae7965dc3e1239": {
+    "url": "https://services9.arcgis.com/r89cNWDiPAS7i8iA/arcgis/rest/services/lineas_distribucion/FeatureServer/0",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-15bf9eeb1e2dadafaeab": {
+    "url": "https://services.arcgis.com/9UCPp09qdr1X76Xh/arcgis/rest/services/400kV_OHTL/FeatureServer/0",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-db8e8a7f6ef411c05218": {
+    "url": "https://www.arcgis.com/home/item.html?id=49645196fdf24bb99fbdb3e7e12112e2",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-660f612803680d3602e3": {
+    "url": "https://services1.arcgis.com/tKMirJrirprCZbnf/arcgis/rest/services/CARTE_ELECTRIQUE/FeatureServer/2",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-5b76dc13fb3d8039a432": {
+    "url": "https://services-eu1.arcgis.com/NI02NIeG9YiFr8hP/arcgis/rest/services/Ishkashim_Line/FeatureServer/0",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-c8e9f38789b8a98ba674": {
+    "url": "https://services7.arcgis.com/S9LAFnsxHsSpUJFQ/arcgis/rest/services/Benghazi_water_electricity/FeatureServer/1",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-09b06b0c041f656afbf4": {
+    "url": "https://geo.upme.gov.co/server/rest/services/Capas_EnergiaElectrica_LATAM/sistema_transmision_latam_lineas/MapServer/0",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-69b276d7434b57f51f52": {
+    "url": "https://geoservicos.ibge.gov.br/geoserver/ows?service=WFS&version=1.1.0&request=GetFeature&typeName=CCAR:BC25_RJ_2026_enc_trecho_energia_l&outputFormat=application/json&srsName=EPSG:4326",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-a07a9da8d6e4b547809d": {
+    "url": "https://www.arcgis.com/home/item.html?id=6bfa6b393af64bc38533b8827ea4cdf9",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-bd25bd12f1ff0bb7d8bf": {
+    "url": "https://data.go.id/dataset/dataset/jaringan-sarana-energi-kabupaten-dharmasraya",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-96c7d5d1ab3eb16c373f": {
+    "url": "https://www.geoportaligm.gob.ec/50k/ows?service=WFS&version=1.1.0&request=GetFeature&typeName=actualizada:subestacion_electrica_p&outputFormat=application/json&srsName=EPSG:4326",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-d325183776fb6a1f25d8": {
+    "url": "https://services3.arcgis.com/5Gdbxgyani9QGxyU/arcgis/rest/services/LINEAS1/FeatureServer/0",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-bf565293cfc9b4e1d97f": {
+    "url": "https://geoapps.icimod.org/icimodarcgis/rest/services/Nepal/Pure/MapServer/6",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-b06ede5ab0ad4e3d0402": {
+    "url": "https://kspservices.big.go.id/satupeta/rest/services/PUBLIK/SARANA_PRASARANA/MapServer/10",
+    "status": 500,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-fed2714b8845801dd500": {
+    "url": "https://services7.arcgis.com/S9LAFnsxHsSpUJFQ/arcgis/rest/services/Benghazi_water_electricity/FeatureServer/0",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-1d6d6edce64761f6a2fb": {
+    "url": "https://services1.arcgis.com/tKMirJrirprCZbnf/arcgis/rest/services/CARTE_ELECTRIQUE/FeatureServer/1",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-328e2df840d099ea6567": {
+    "url": "https://services9.arcgis.com/r89cNWDiPAS7i8iA/arcgis/rest/services/lineas_transmision/FeatureServer/0",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-860bde23c95a349cb037": {
+    "url": "https://geoportal.mhe.gob.bo/layers/geonode%3ASubestaciones_SIN_MAR_20260",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-887b25d8f2b4efebc18a": {
+    "url": "https://services-eu1.arcgis.com/NI02NIeG9YiFr8hP/arcgis/rest/services/Planned_Qozideh_110kV_WFL1/FeatureServer/3",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-807ddf957d32b5bd23e0": {
+    "url": "https://wms.ign.gob.ar/geoserver/ows?service=WFS&version=1.1.0&request=GetFeature&typeName=ign:lineas_de_energia_AT030&outputFormat=application/json&srsName=EPSG:4326",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-2e861b2545df8151c596": {
+    "url": "https://services.arcgis.com/70woC3KVTUhRhc5l/arcgis/rest/services/SWAsia_GIS_gdb_%281%29/FeatureServer/0/query?where=Country%20%3D%20%27Indonesia%27&outFields=%2A&outSR=4326&f=geojson",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-a74808fb81fa42f12a15": {
+    "url": "https://www.geoportaligm.gob.ec/50k/ows?service=WFS&version=1.1.0&request=GetFeature&typeName=igm:linea_transmision_electrica_l&outputFormat=application/json&srsName=EPSG:4326",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-54a42b58dad2fc7d205a": {
+    "url": "https://geo.upme.gov.co/server/rest/services/Capas_EnergiaElectrica/convocatorias_lineas_transmision/MapServer/1",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11377188": {
+    "url": "https://www.tima-imabari.jp/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-98f10a3abd8f67296074": {
+    "url": "https://data.go.id/dataset/dataset/peta-sistem-jaringan-energi-provinsi-jawa-timur",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-4623db69b0b3bf3b52ba": {
+    "url": "https://wms.ign.gob.ar/geoserver/ows?service=WFS&version=1.1.0&request=GetFeature&typeName=ign:puntos_de_energia_AD010&outputFormat=application/json&srsName=EPSG:4326",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-109bb4b6bb06322ce574": {
+    "url": "https://geoservicos.ibge.gov.br/geoserver/ows?service=WFS&version=1.1.0&request=GetFeature&typeName=CCAR:BC25_RJ_2026_enc_torre_energia_p&outputFormat=application/json&srsName=EPSG:4326",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-62c1995397c8f5ab2ca5": {
+    "url": "https://www.arcgis.com/home/item.html?id=712c7aab655d4b43b56ed04669b2dd23",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-dfec0b7851e9ba5580d4": {
+    "url": "https://services3.arcgis.com/FFbsDavSuoAXfNla/arcgis/rest/services/SistemaElectricoAO_gdb/FeatureServer/0",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-16763f11b7f35bd5fbdf": {
+    "url": "https://services9.arcgis.com/ChhC1RgIpsJ7aDyI/arcgis/rest/services/Medium_Voltage_line/FeatureServer/0",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-c758b2021b8e23c6b6e9": {
+    "url": "https://services3.arcgis.com/FFbsDavSuoAXfNla/arcgis/rest/services/SistemaElectricoAO_gdb/FeatureServer/1",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-c6629d27c1711ed1944c": {
+    "url": "https://services.arcgis.com/70woC3KVTUhRhc5l/arcgis/rest/services/Latin_America_Mineral_Industries_and_Infrastructure/FeatureServer/7/query?where=COUNTRY%20%3D%20%27Guatemala%27&outFields=%2A&outSR=4326&f=geojson",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-cb62cfbc0e33863f4301": {
+    "url": "https://www.geoportaligm.gob.ec/50k/ows?service=WFS&version=1.1.0&request=GetFeature&typeName=actualizada:linea_transmision_electrica_l&outputFormat=application/json&srsName=EPSG:4326",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-0c6a9054cc1728dc89fa": {
+    "url": "https://data.go.id/dataset/dataset/gardu_induk_pt",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-653bc119114bcb098c40": {
+    "url": "https://wms.ign.gob.ar/geoserver/ows?service=WFS&version=1.1.0&request=GetFeature&typeName=ign:puntos_de_energia_AD030&outputFormat=application/json&srsName=EPSG:4326",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-d41044b94eb4055a9b87": {
+    "url": "https://geodata.rw/server/rest/services/basemap/Electric_Substation/FeatureServer/1",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-3ece6a227ba54ae66463": {
+    "url": "https://geoservicos.ibge.gov.br/geoserver/ows?service=WFS&version=1.1.0&request=GetFeature&typeName=CCAR:BC250_2025_enc_trecho_energia_l&outputFormat=application/json&srsName=EPSG:4326",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-9fcfe07ad7d1b851bafb": {
+    "url": "https://www.arcgis.com/home/item.html?id=d3f7a416f20b4b19ae4b0ee8528ffea0",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-5f6bc511fa23b81b6ef7": {
+    "url": "https://geodata.rw/server/rest/services/basemap/Electric_power_station/FeatureServer/1",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-61c9e308da5022d1b853": {
+    "url": "https://services3.arcgis.com/nNrgvysckvWGLAkA/arcgis/rest/services/Electricity_network_map_Q2_FY25_26_WFL1/FeatureServer/6",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-6e8dcdfe564b1b014119": {
+    "url": "https://services9.arcgis.com/ChhC1RgIpsJ7aDyI/arcgis/rest/services/Planned_HV/FeatureServer/2",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-e3ff9c8b99f2a231b301": {
+    "url": "https://services.arcgis.com/70woC3KVTUhRhc5l/arcgis/rest/services/SWAsia_GIS_gdb_%281%29/FeatureServer/0/query?where=Country%20%3D%20%27Nepal%27&outFields=%2A&outSR=4326&f=geojson",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-e2db439085cc86171aec": {
+    "url": "https://geodata.rw/server/rest/services/basemap/Powerline/FeatureServer/1",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-afe6fb6375c93378fc94": {
+    "url": "https://data.go.id/dataset/dataset/peta-sarana-listrik-gardu-induk-kota-palembang",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-5627252d44db465be4e1": {
+    "url": "https://geoservicos.ibge.gov.br/geoserver/ows?service=WFS&version=1.1.0&request=GetFeature&typeName=CCAR:BC250_2025_enc_subest_transm_distrib_energia_eletrica_p&outputFormat=application/json&srsName=EPSG:4326",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-0cad58b730f23bf1d6f4": {
+    "url": "https://www.arcgis.com/home/item.html?id=8b414b56e76e42b493abe6aadd12d0f9",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-73b3403240e8988cb12b": {
+    "url": "https://services9.arcgis.com/ChhC1RgIpsJ7aDyI/arcgis/rest/services/Planned_HV/FeatureServer/1",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-f09900717582e56c9ffd": {
+    "url": "https://services3.arcgis.com/nNrgvysckvWGLAkA/arcgis/rest/services/Electricity_network_map_Q2_FY25_26_WFL1/FeatureServer/1",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-9136607463e53b23ba54": {
+    "url": "https://services.arcgis.com/70woC3KVTUhRhc5l/arcgis/rest/services/SWAsia_GIS_gdb_%281%29/FeatureServer/10/query?where=Country%20%3D%20%27Nepal%27&outFields=%2A&outSR=4326&f=geojson",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-a9472d2cadba156c0fdd": {
+    "url": "https://www.arcgis.com/home/item.html?id=2cd862553448417a977d16ca1f23f09c",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-e365a611fb1e9072db01": {
+    "url": "https://services3.arcgis.com/nNrgvysckvWGLAkA/arcgis/rest/services/Electricity_network_map_Q2_FY25_26_WFL1/FeatureServer/3",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-1d9c126f0147f30bd799": {
+    "url": "https://services.arcgis.com/70woC3KVTUhRhc5l/arcgis/rest/services/SWAsia_GIS_gdb_%281%29/FeatureServer/10/query?where=Country%20%3D%20%27Indonesia%27%20AND%20InfSource1%20LIKE%20%27ESDM%25%27&outFields=%2A&outSR=4326&f=geojson",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-9d99ff4cc3c5fd2cd6ce": {
+    "url": "https://www.arcgis.com/home/item.html?id=05cb2e73a888459dbc790ba0473df96c",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-1d0d66ae302d6a01faaf": {
+    "url": "https://services3.arcgis.com/nNrgvysckvWGLAkA/arcgis/rest/services/Electricity_network_map_Q2_FY25_26_WFL1/FeatureServer/4",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-a33c536be4e059c4a3eb": {
+    "url": "https://data.go.id/dataset/dataset/sutt_ln",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-d153f5a071c7335a46b1": {
+    "url": "https://www.arcgis.com/home/item.html?id=75588fa1ebe940e89b763bf491ce2015",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-2f787948c8d41c78a236": {
+    "url": "https://services3.arcgis.com/nNrgvysckvWGLAkA/arcgis/rest/services/Electricity_network_map_Q2_FY25_26_WFL1/FeatureServer/5",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-29a6a462ea9ab2502499": {
+    "url": "https://www.arcgis.com/home/item.html?id=01a8e05740ef4d90b687de8ada5be740",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-ef65aa137d0f56b45744": {
+    "url": "https://services3.arcgis.com/nNrgvysckvWGLAkA/arcgis/rest/services/Electricity_network_map_Q2_FY25_26_WFL1/FeatureServer/0",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-2e7ceb341ba43d672dee": {
+    "url": "https://www.arcgis.com/home/item.html?id=1e798ed4390b49f89954efefa999ed46",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-5945007547aae2f036b5": {
+    "url": "https://services3.arcgis.com/nNrgvysckvWGLAkA/arcgis/rest/services/Electricity_network_map_Q3_FY25_26_WFL1/FeatureServer/5",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-5c89c36cd9b3ebe84c28": {
+    "url": "https://www.arcgis.com/home/item.html?id=ededf090d0e74e0fb782cf36a9b57041",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-bd245d5f747e2e54ca3a": {
+    "url": "https://services3.arcgis.com/nNrgvysckvWGLAkA/arcgis/rest/services/Electricity_network_map_Q3_FY25_26_WFL1/FeatureServer/10",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-9cfa72758b8e97e199b4": {
+    "url": "https://www.arcgis.com/home/item.html?id=f4d40754f4504d15b97c320c102fe92a",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-0f22c970a35eb434e789": {
+    "url": "https://services3.arcgis.com/nNrgvysckvWGLAkA/arcgis/rest/services/Electricity_network_map_Q3_FY25_26_WFL1/FeatureServer/8",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-735b2b20e7b8e969dcb0": {
+    "url": "https://www.arcgis.com/home/item.html?id=abfd5008a9d2428fbf17992aa4b18487",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-8701ed4565efd8f334d2": {
+    "url": "https://www.arcgis.com/home/item.html?id=24229f77b4ef45f2a4db67d0a776f59d",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-8efc1fa44af6ec480225": {
+    "url": "https://www.arcgis.com/home/item.html?id=d1da5abe44b24e559a8fb5ccf064e583",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-cc7d71815d19a79cad7c": {
+    "url": "https://www.arcgis.com/home/item.html?id=34b77efcf15843218206fe1c85068a1f",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-d622304a1235f8e00cb6": {
+    "url": "https://www.arcgis.com/home/item.html?id=468aac7772054168859c253c24ea949d",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-fb2da8cd3ea0bccd1987": {
+    "url": "https://www.arcgis.com/home/item.html?id=6a5cd181893d48748b322a77b5b9bcc8",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-14d669e851fcecc7c7a1": {
+    "url": "https://www.arcgis.com/home/item.html?id=c5951326f788441eacae95d5df366704",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-d3e8b22803b2aa57755d": {
+    "url": "https://www.arcgis.com/home/item.html?id=42ccbdbf5ba140fbb4f0b9da425df3d5",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-f5fe99f300eef2949083": {
+    "url": "https://www.arcgis.com/home/item.html?id=772d2e7ff39e41dcb573869463998f57",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-2b7974b27f1ac7647db3": {
+    "url": "https://www.arcgis.com/home/item.html?id=23ad692c33534e54882e7d08f9bc289b",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-8b8de78cb5e8b069ee25": {
+    "url": "https://www.arcgis.com/home/item.html?id=9671fa787dee48f4a108eacbc1c9fd05",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-9e9f82a4afb1f9036ac8": {
+    "url": "https://www.arcgis.com/home/item.html?id=95cc05871d6e4a49a98bac75820a763d",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-785ae55a32a4d85af7f9": {
+    "url": "https://www.arcgis.com/home/item.html?id=9727b7b6cb544f30af13d106c27ba655",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-945f57c06e4bb6c76418": {
+    "url": "https://www.arcgis.com/home/item.html?id=44be20c558524b0d8b2e51d6d05e2949",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-e74e7317693e9c7a8cfc": {
+    "url": "https://www.arcgis.com/home/item.html?id=ba8c6b25092d4d49a6bd2af200f77cfc",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-49da630f636f4411d9c2": {
+    "url": "https://www.arcgis.com/home/item.html?id=7f4e2688e0c746348bd5c56aa49ede91",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-35ff1aa870b23b022fed": {
+    "url": "https://www.arcgis.com/home/item.html?id=e3b0b07b1c5749c1834d0149d8231614",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-de4501884b5efdaa7ac4": {
+    "url": "https://www.arcgis.com/home/item.html?id=0b895be6c3a4405e88ce77577beff9f1",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-246d8d4535022436755d": {
+    "url": "https://www.arcgis.com/home/item.html?id=5ba583d713394d8b8fbc61a32bae61d6",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-35ee20d4e7728af81caf": {
+    "url": "https://www.arcgis.com/home/item.html?id=1a43c62f780b426398693c97c8bb9461",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-92153e8c62aa8615aacd": {
+    "url": "https://www.arcgis.com/home/item.html?id=36c87eeb0a40430e95056fff90384ed0",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-bc90ca45a4c067ced0f1": {
+    "url": "https://www.arcgis.com/home/item.html?id=47372b6894b84125a7b5ef01f13b8828",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-c6087cd4f434fc457214": {
+    "url": "https://www.arcgis.com/home/item.html?id=8790d84d15a44b899a53f072d407de14",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-38cc66699dbc92b890f8": {
+    "url": "https://www.arcgis.com/home/item.html?id=c2fb26b9a7214fbb8697246d8818bdf2",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-3d9835ccf76f95ad30a6": {
+    "url": "https://www.arcgis.com/home/item.html?id=7a89f326256841a5bea359435476eb4a",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-b24fd8307ff6efda03a7": {
+    "url": "https://www.arcgis.com/home/item.html?id=6024bc492fc6421699f60fed42a8a04c",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-c83997882ef270f4ad32": {
+    "url": "https://www.arcgis.com/home/item.html?id=25cc497170fd450e9b00cd68a093e32d",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-cb6fe304a8473eed99d5": {
+    "url": "https://www.arcgis.com/home/item.html?id=d258c7f3ae6f47c89c4e10f508287c9b",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-2c61bd1b1bf7eb1b2d0d": {
+    "url": "https://www.arcgis.com/home/item.html?id=d9c5e2fda78c417ca39d3a1e559a2c6d",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-5b921b4d51330bb5ab4c": {
+    "url": "https://www.arcgis.com/home/item.html?id=a32a3af3e6124ec3bd40ddd3a38fe4f1",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-f812928f75bc3187a5c1": {
+    "url": "https://www.arcgis.com/home/item.html?id=bb7002ce20ba4ad5959ffdb38014c436",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-7acfa6d26870dd94533a": {
+    "url": "https://www.arcgis.com/home/item.html?id=810024aac5264bf0a33bef528aa5e843",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-c5d2fb3a10a9a17e75bb": {
+    "url": "https://www.arcgis.com/home/item.html?id=6779be2f07c14136aa76b052363fa991",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-06b0278a499c7801c48f": {
+    "url": "https://www.arcgis.com/home/item.html?id=3910be38cd8e482585b7e4c5dfbca42d",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-8458459b15eff9c6b4fd": {
+    "url": "https://www.arcgis.com/home/item.html?id=0490720a8f804b2b90490aaf7d3eb853",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-492ad7b81b83f7ff9dad": {
+    "url": "https://www.arcgis.com/home/item.html?id=709d3564a95f427ea71255c45bf64cfe",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-2b2669f70acde3cec0ad": {
+    "url": "https://www.arcgis.com/home/item.html?id=4f9c19693041457684c446a188b2aa69",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-c2fcc21050987ec5108f": {
+    "url": "https://www.arcgis.com/home/item.html?id=ba4f149388ba4384b0bd63de175d0c32",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-50c34e0d75b10fc388e1": {
+    "url": "https://www.arcgis.com/home/item.html?id=6e9d02224619469397c1b87624bc4d91",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-1f3f0f3e1373ac8a5a37": {
+    "url": "https://www.arcgis.com/home/item.html?id=a9f940d515fe440cbe735e27e5e2494f",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-6250e53272a46f3f2d06": {
+    "url": "https://www.arcgis.com/home/item.html?id=ae0c04eaaf4d4802a7e342e506752f7f",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-77465b3b68b26310de14": {
+    "url": "https://www.arcgis.com/home/item.html?id=1124327b19af4d648dd929bf77c90830",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-7d3f68bb2e811e3ef4ea": {
+    "url": "https://www.arcgis.com/home/item.html?id=9a38bfaea1dc4369926c21986044a1f8",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-c9e8598c77c080a3a4fe": {
+    "url": "https://www.arcgis.com/home/item.html?id=e64104fc07d0436aabc86ccd1f7bffbf",
+    "status": 200,
     "checkedAt": "2026-12-24"
   }
 }
