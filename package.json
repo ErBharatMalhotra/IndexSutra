@@ -3,8 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "An open, community-maintained index of AI resources.",
-  "engines": { "node": ">=20" },
+  "description": "An open, community-maintained index of resources across domains.",
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "dev": "node scripts/dev.js",
     "build": "node scripts/build.js",
@@ -20,12 +22,19 @@
     "audit:lists": "node scripts/audit-public-lists.js",
     "audit:licenses": "node scripts/audit-licenses.js",
     "review": "node scripts/review.js",
-    "pricing": "node scripts/pricing-review.js",
-    "audit:lists": "node scripts/audit-public-lists.js",
-    "audit:licenses": "node scripts/audit-licenses.js",
-    "review": "node scripts/review.js",
     "refresh:fmhy": "node scripts/refresh-fmhy.js",
     "check:list-access": "node scripts/check-list-access.js",
-    "check:links": "node scripts/check-links.js"
+    "check:links": "node scripts/check-links.js",
+    "import:curated": "node scripts/import-curated.js",
+    "audit:curated": "node scripts/audit-curated-github.js",
+    "import:selfhosted": "node scripts/import-selfhosted.js",
+    "audit:links": "node scripts/audit-public-links.js",
+    "import:wikidata": "node scripts/import-wikidata.js",
+    "stats": "node scripts/coverage.js",
+    "import:research": "node scripts/import-research.js",
+    "confirm:missing": "node scripts/confirm-missing-links.js"
+  },
+  "devDependencies": {
+    "yaml": "^2.9.1"
   }
 }

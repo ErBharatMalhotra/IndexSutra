@@ -1,0 +1,28 @@
+# Coverage and evidence
+
+IndexSutra indexes resources across all configured topics together. The taxonomy lives in `src/catalog.js`. Topic totals are available through `npm run stats` and the built `api/v1/coverage.json`. A resource is one canonical URL, not a unique organization or an independently certified product.
+
+## Sources
+
+- `data/indexes/awesome.json` and `awelist.json` are CC0 list references. `public-apis.json` is MIT-licensed API metadata.
+- `data/indexes/curated-resources.json` contains links from the sources in `data/source-candidates.json`. Each record identifies a pinned source revision and license. The manifest records source counts and notices in `third-party/curated/`. Unsupported formats and links are not silently converted into verified resources.
+- `data/indexes/selfhosted.json` adapts [Awesome Selfhosted Data](https://github.com/awesome-selfhosted/awesome-selfhosted-data) under CC BY-SA 3.0. Its authors and license are in `third-party/selfhosted-AUTHORS.txt` and `third-party/selfhosted-LICENSE.txt`. The adapted dataset is distributed under CC BY-SA 3.0. Changes include HTTPS selection, normalization, classification and deduplication.
+- `data/indexes/wikidata.json` uses [Wikidata structured data](https://www.wikidata.org/wiki/Wikidata:Licensing), available under CC0. It selects English labels, official website statements and optional English descriptions for configured classes. Each entry links its Wikidata item. Queries are capped at 500 rows per class, not a complete census. Wikidata snapshots record query dates.
+- `data/indexes/official-resources.json` contains manually selected public reference sites. They remain subject to link and pricing checks.
+- `data/indexes/papers-*.json` contains Crossref journal-article metadata selected by topic and title match. Titles, DOI and journal/year are bibliographic facts. Abstracts and article text are not imported. Records do not certify peer review, open access or scientific validity. The initial query is capped at 500 results per topic. See [Crossref metadata licensing](https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-metadata-license-information/).
+
+## Evidence
+
+GitHub checks establish that the repository was public at the recorded date and whether it was archived. They do not establish that a linked subdirectory exists, that code is safe, or that a hosted service is free. Unavailable repositories are excluded from the published catalog when checked.
+
+HTTPS link checks use a HEAD request, validate public IPv4 addresses, pin the connection address and do not follow redirects. Only a 2xx response is counted as reachable. Redirects, network failures and access restrictions remain visible as their recorded statuses. A 2xx response does not establish content quality. Checks are refreshed after 30 days; the scheduled workflow checks up to 1,000 new or stale links per run. Crossref records are checked against the metadata API at import and do not repeatedly probe the shared DOI resolver.
+
+HEAD 404 and 410 responses are checked again with a limited GET request. Entries with a second 404 or 410 are excluded from the published catalog. Later scheduled checks can restore them if the link changes its response.
+
+Pricing evidence is separate from list access and repository licenses. Unknown prices remain unknown. The site orders results by recorded source evidence, which is not a security or quality certification.
+
+## Refresh and review
+
+Run `npm ci` before importing. Use `npm run import:curated`, `npm run import:selfhosted`, then `npm run import:wikidata -- --refresh`. Run `npm run audit:curated -- --refresh` and `npm run audit:links` to refresh evidence. For an initial full GitHub check, omit `--refresh`. For all eligible HTTPS links, use `npm run audit:links -- --all`. GitHub checks require an authenticated `gh` CLI or `GITHUB_TOKEN`.
+
+The scheduled workflow creates a draft PR. Check source terms, source changes, duplicate URLs and evidence before merging. Repository search candidates are balanced across domains and remain unreviewed until approved. Publication requires a merge. Counts can change when upstream records change or become unavailable.

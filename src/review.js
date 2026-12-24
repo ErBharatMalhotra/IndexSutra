@@ -12,7 +12,7 @@ export function candidateResource(c) {
   const resource = { id: candidateId(c.url), type: c.suggestedType, domain: c.suggestedDomain,
     name: String(c.name || '').trim().slice(0,80),
     summary: String(c.summary || '').trim().slice(0,240) || 'GitHub repository discovered through topic search.',
-    url: canonicalUrl(c.url), source: canonicalUrl(c.url), tags: ['github','discovered'],
+    url: canonicalUrl(c.url), source: canonicalUrl(c.url), tags: ['github','discovered',c.suggestedDomain || 'general'],
     pricing:'unknown', reviewedAt:null };
   const errors = validateResource(resource);
   if (errors.length) throw Error(errors.join(', '));

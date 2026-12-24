@@ -4,7 +4,7 @@ import { candidateResource, readJson, writeProposal, saveDecision } from '../src
 const args = process.argv.slice(2), command = args[0] || 'list';
 const data = await readJson(join(root,'.cache','candidates.json'), { candidates:[] });
 const decisions = await readJson(join(root,'data','review-decisions.json'), {});
-const existing = new Set((await loadCatalog()).map(e => canonicalUrl(e.url)));
+const existing = new Set((await loadCatalog({includeUnavailable:true})).map(e => canonicalUrl(e.url)));
 const candidates = [];
 for (const c of data.candidates || []) {
   try {
@@ -16,9 +16,19 @@ if (command === 'list') {
   for (const c of candidates) console.log(c.id, c.suggestedDomain, c.suggestedType, c.name, c.url);
   console.log(candidates.length + ' pending');
 } else if (command === 'propose') {
-  const limit = Math.min(25, Math.max(1, Number(args[1]) || 10));
-  let count = 0;
+  const limit = Math.min(100, Math.max(1, Number(args[1]) || 10));
+  const groups = new Map();
   for (const c of candidates) {
+    const domain = c.suggestedDomain || 'general';
+    if (!groups.has(domain)) groups.set(domain, []);
+    groups.get(domain).push(c);
+  }
+  for (const group of groups.values()) group.sort((a,b) => (b.stars || 0) - (a.stars || 0));
+  const balanced = [];
+  while ([...groups.values()].some(g => g.length))
+    for (const group of groups.values()) if (group.length) balanced.push(group.shift());
+  let count = 0;
+  for (const c of balanced) {
     if (count >= limit) break;
     if (existing.has(c.resource.url)) continue;
     await writeProposal(c.resource);

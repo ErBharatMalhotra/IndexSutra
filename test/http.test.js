@@ -10,8 +10,10 @@ test('canonical URLs deduplicate GitHub repository variants', () => {
 });
 
 test('built site and read-only HTTP API serve the same catalog', async () => {
-  const build = spawnSync(process.execPath, ['scripts/build.js'], { cwd: root, encoding: 'utf8' });
-  assert.equal(build.status, 0, build.stderr);
+  if (process.env.INDEXSUTRA_TEST_EXISTING_BUILD !== '1') {
+    const build = spawnSync(process.execPath, ['scripts/build.js'], { cwd: root, encoding: 'utf8' });
+    assert.equal(build.status, 0, build.stderr);
+  }
   const server = spawn(process.execPath, ['scripts/serve.js'], {
     cwd: root, env: { ...process.env, PORT: '0', HOST: '127.0.0.1' }, stdio: ['ignore', 'pipe', 'pipe']
   });
@@ -33,6 +35,15 @@ test('built site and read-only HTTP API serve the same catalog', async () => {
     assert.ok(topic.resources.length > 0 && topic.resources.every(r => r.domain === 'security' && r.type === 'api'));
     assert.equal((await get('/api/v1/domains')).status, 200);
     assert.equal((await get('/api/v1/domains/security.json')).status, 200);
+    const search = await (await get('/data/search.json')).json();
+    assert.equal(search.length, all.count);
+    assert.equal(search[0].source, undefined);
+    assert.equal((await get('/api/v1/coverage.json')).status, 200);
+    assert.equal((await get('/resources/' + all.resources[0].id + '.html')).status, 200);
+    assert.equal((await get('/topics/index.html')).status, 200);
+    const checked = await (await get('/api/v1/resources?quality=public-repo&limit=2')).json();
+    assert.ok(checked.total > 0 && checked.resources.every(r => r.repositoryHealth.status === 'public'));
+    assert.equal((await get('/api/v1/resources?quality=invalid')).status, 400);
     assert.equal((await get('/api/v1/resources/missing')).status, 404);
     assert.equal((await fetch(base + '/api/v1/resources', { method: 'POST' })).status, 405);
     assert.equal((await get('/badges/listed/' + all.resources[0].id + '.svg')).status, 200);

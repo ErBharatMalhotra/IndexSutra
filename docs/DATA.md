@@ -20,7 +20,7 @@ A machine-readable description is available in [resource.schema.json](resource.s
 
 Required fields are `id`, `type`, `name`, `summary`, `url`, `source` and `tags`. URLs must use HTTPS. Tags use lowercase letters, digits and hyphens.
 
-Supported types are `tool`, `agent`, `mcp`, `skill`, `api`, `model`, `dataset`, `framework`, `plugin`, `prompt`, `workflow`, `project`, `list`, `website`, `course`, `book`, `reference`, `community`, `software` and `service`.
+Supported types are `tool`, `agent`, `mcp`, `skill`, `api`, `model`, `dataset`, `framework`, `plugin`, `prompt`, `workflow`, `project`, `list`, `website`, `course`, `book`, `paper`, `reference`, `community`, `software` and `service`.
 
 Optional `domain` selects a topic from the schema. Entries without a domain default to `ai`. Optional `via` points to the upstream index. Optional `access` holds upstream-reported `auth` and `cors` strings for API references. These values require independent verification.
 

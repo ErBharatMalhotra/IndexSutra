@@ -1,0 +1,48 @@
+import { DOMAINS, domainOf, LABELS } from './catalog.js';
+export const html = value => String(value ?? '').replace(/[&<>"']/g,c => ({
+  '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+}[c]));
+function layout(title, description, body, prefix, canonical = '') {
+  return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">' +
+    '<title>'+html(title)+' | IndexSutra</title><meta name="description" content="'+html(description)+'">' +
+    (canonical ? '<link rel="canonical" href="'+html(canonical)+'">' : '') +
+    '<link rel="stylesheet" href="'+prefix+'style.css"></head><body><header class="topbar"><div class="topbar-inner shell">' +
+    '<a class="brand" href="'+prefix+'"><img src="'+prefix+'mark.svg" alt="" width="39" height="39"><span>IndexSutra<small>OPEN RESOURCE INDEX</small></span></a>' +
+    '<nav><a href="'+prefix+'topics/index.html">Topics</a><a href="'+prefix+'#explore">Explore</a></nav></div></header>' +
+    '<main class="shell">'+body+'</main></body></html>';
+}
+export function resourcePage(entry, related, base = '') {
+  const domain = domainOf(entry), path = 'resources/'+entry.id+'.html', prefix = '../';
+  const body = '<section class="panel"><p><a href="../topics/'+domain+'-1.html">'+html(DOMAINS[domain])+'</a></p>' +
+    '<div class="overline">'+html(LABELS[entry.type])+'</div><h1>'+html(entry.name)+'</h1><p>'+html(entry.summary)+'</p>' +
+    '<p>Pricing / access: '+html(entry.pricing || 'unknown')+'</p>' +
+    (entry.repositoryHealth ? '<p>GitHub repository checked '+html(entry.repositoryHealth.checkedAt)+
+      (entry.repositoryHealth.archived ? ' · Archived' : ' · Public, not archived')+'.</p>' : '') +
+    (entry.linkHealth ? '<p>Link HEAD check '+html(entry.linkHealth.status)+' · '+html(entry.linkHealth.checkedAt)+'.</p>' : '') +
+    (entry.curatedSource ? '<p>Source: '+html(entry.curatedSource.repo)+' · '+html(entry.curatedSource.license || '')+
+      (entry.selfhostedSource ? ' · <a href="../third-party/selfhosted-AUTHORS.txt">Authors</a> · <a href="../third-party/selfhosted-LICENSE.txt">License</a> · Metadata adapted.' :
+        /^[\w.-]+\/[\w.-]+$/.test(entry.curatedSource.repo) ? ' · <a href="../third-party/curated/'+html(entry.curatedSource.repo.replace('/','--'))+'-LICENSE.txt">License notice</a>' : '')+'</p>' : '') +
+    '<p><a class="detail-link" rel="noopener noreferrer" href="'+html(entry.url)+'">Visit resource ↗</a> ' +
+    '<a class="detail-link" rel="noopener noreferrer" href="'+html(entry.source)+'">Source ↗</a></p></section>' +
+    '<section class="panel"><h2>Related resources</h2><ul>'+related.map(e =>
+      '<li><a href="'+html(e.id)+'.html">'+html(e.name)+'</a></li>').join('')+'</ul></section>';
+  return layout(entry.name,entry.summary,body,prefix,base ? base+path : '');
+}
+export function topicPage(domain, entries, page, pages, base = '') {
+  const body = '<section class="panel"><p><a href="index.html">All topics</a></p><h1>'+html(DOMAINS[domain])+'</h1>' +
+    '<p>Page '+page+' of '+pages+'</p><ul>'+entries.map(e =>
+      '<li><a href="../resources/'+e.id+'.html">'+html(e.name)+'</a> · '+html(LABELS[e.type])+'</li>').join('')+'</ul>' +
+    '<nav>'+ (page>1 ? '<a href="'+domain+'-'+(page-1)+'.html">Previous</a> ' : '') +
+    (page<pages ? '<a href="'+domain+'-'+(page+1)+'.html">Next</a>' : '')+'</nav></section>';
+  return layout(DOMAINS[domain]+' — '+page, 'Browse '+DOMAINS[domain]+' resources.',body,'../',
+    base ? base+'topics/'+domain+'-'+page+'.html' : '');
+}
+export function topicsIndex(counts, base = '') {
+  const body = '<section class="panel"><h1>Browse all topics</h1><ul>'+Object.entries(DOMAINS).map(([key,label]) =>
+    '<li><a href="'+key+'-1.html">'+html(label)+'</a> · '+counts[key]+' resources</li>').join('')+'</ul></section>';
+  return layout('Browse all topics','Browse IndexSutra resources by topic.',body,'../',base ? base+'topics/index.html' : '');
+}
+export function sitemap(paths, base) {
+  return '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
+    paths.map(p => '<url><loc>'+html(base+p)+'</loc></url>').join('')+'</urlset>';
+}

@@ -1,0 +1,617 @@
+[
+  {
+    "id": "official-who-global-health-observatory",
+    "type": "website",
+    "domain": "health",
+    "name": "WHO Global Health Observatory",
+    "summary": "Global health statistics and indicators from WHO.",
+    "url": "https://www.who.int/data/gho",
+    "source": "https://www.who.int/data/gho",
+    "tags": [
+      "health",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-clinicaltrials-gov",
+    "type": "website",
+    "domain": "health",
+    "name": "ClinicalTrials.gov",
+    "summary": "Search clinical study records and results.",
+    "url": "https://clinicaltrials.gov/",
+    "source": "https://clinicaltrials.gov/",
+    "tags": [
+      "health",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-openfda",
+    "type": "api",
+    "domain": "health",
+    "name": "openFDA",
+    "summary": "FDA public data API documentation.",
+    "url": "https://open.fda.gov/apis",
+    "source": "https://open.fda.gov/apis",
+    "tags": [
+      "health",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-medlineplus",
+    "type": "website",
+    "domain": "health",
+    "name": "MedlinePlus",
+    "summary": "Consumer health information from the US National Library of Medicine.",
+    "url": "https://medlineplus.gov/",
+    "source": "https://medlineplus.gov/",
+    "tags": [
+      "health",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-sec-edgar",
+    "type": "website",
+    "domain": "finance",
+    "name": "SEC EDGAR",
+    "summary": "Search US public company filings.",
+    "url": "https://www.sec.gov/edgar/search",
+    "source": "https://www.sec.gov/edgar/search",
+    "tags": [
+      "finance",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-imf-data",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "IMF Data",
+    "summary": "Macroeconomic data from the International Monetary Fund.",
+    "url": "https://data.imf.org/",
+    "source": "https://data.imf.org/",
+    "tags": [
+      "finance",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-cornell-legal-information-institute",
+    "type": "reference",
+    "domain": "law",
+    "name": "Cornell Legal Information Institute",
+    "summary": "US law and legal reference materials.",
+    "url": "https://www.law.cornell.edu/",
+    "source": "https://www.law.cornell.edu/",
+    "tags": [
+      "law",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-eur-lex",
+    "type": "website",
+    "domain": "law",
+    "name": "EUR-Lex",
+    "summary": "European Union law and related documents.",
+    "url": "https://eur-lex.europa.eu/",
+    "source": "https://eur-lex.europa.eu/",
+    "tags": [
+      "law",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-uk-legislation",
+    "type": "website",
+    "domain": "law",
+    "name": "UK Legislation",
+    "summary": "Official UK legislation collection.",
+    "url": "https://www.legislation.gov.uk/",
+    "source": "https://www.legislation.gov.uk/",
+    "tags": [
+      "law",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-india-code",
+    "type": "website",
+    "domain": "law",
+    "name": "India Code",
+    "summary": "Indian legislation and related legal materials.",
+    "url": "https://www.indiacode.nic.in/",
+    "source": "https://www.indiacode.nic.in/",
+    "tags": [
+      "law",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-nasa-earthdata",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "NASA Earthdata",
+    "summary": "Earth observation data and resources.",
+    "url": "https://earthdata.nasa.gov/",
+    "source": "https://earthdata.nasa.gov/",
+    "tags": [
+      "environment",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-copernicus-climate-change-service",
+    "type": "website",
+    "domain": "environment",
+    "name": "Copernicus Climate Change Service",
+    "summary": "Climate information and services from Copernicus.",
+    "url": "https://climate.copernicus.eu/",
+    "source": "https://climate.copernicus.eu/",
+    "tags": [
+      "environment",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-unep-resources",
+    "type": "reference",
+    "domain": "environment",
+    "name": "UNEP Resources",
+    "summary": "Environmental publications and reports.",
+    "url": "https://www.unep.org/resources",
+    "source": "https://www.unep.org/resources",
+    "tags": [
+      "environment",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-wikivoyage",
+    "type": "website",
+    "domain": "travel",
+    "name": "Wikivoyage",
+    "summary": "Collaborative travel guides.",
+    "url": "https://en.wikivoyage.org/",
+    "source": "https://en.wikivoyage.org/",
+    "tags": [
+      "travel",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-incredible-india",
+    "type": "website",
+    "domain": "travel",
+    "name": "Incredible India",
+    "summary": "Official India tourism information.",
+    "url": "https://www.incredibleindia.gov.in/",
+    "source": "https://www.incredibleindia.gov.in/",
+    "tags": [
+      "travel",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-unesco-world-heritage-list",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "UNESCO World Heritage List",
+    "summary": "World Heritage properties and supporting information.",
+    "url": "https://whc.unesco.org/en/list",
+    "source": "https://whc.unesco.org/en/list",
+    "tags": [
+      "travel",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-openfootball-data",
+    "type": "dataset",
+    "domain": "sports",
+    "name": "OpenFootball data",
+    "summary": "Football results and fixtures in JSON format.",
+    "url": "https://github.com/openfootball/football.json",
+    "source": "https://github.com/openfootball/football.json",
+    "tags": [
+      "sports",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-sports-reference",
+    "type": "website",
+    "domain": "sports",
+    "name": "Sports Reference",
+    "summary": "Sports statistics and reference sites.",
+    "url": "https://www.sports-reference.com/",
+    "source": "https://www.sports-reference.com/",
+    "tags": [
+      "sports",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-olympedia",
+    "type": "website",
+    "domain": "sports",
+    "name": "Olympedia",
+    "summary": "Olympic history and athlete reference records.",
+    "url": "https://www.olympedia.org/",
+    "source": "https://www.olympedia.org/",
+    "tags": [
+      "sports",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-retrosheet",
+    "type": "dataset",
+    "domain": "sports",
+    "name": "Retrosheet",
+    "summary": "Baseball game records and research data.",
+    "url": "https://www.retrosheet.org/",
+    "source": "https://www.retrosheet.org/",
+    "tags": [
+      "sports",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-smithsonian-open-access",
+    "type": "website",
+    "domain": "arts",
+    "name": "Smithsonian Open Access",
+    "summary": "Explore Smithsonian open-access collection materials.",
+    "url": "https://www.si.edu/openaccess",
+    "source": "https://www.si.edu/openaccess",
+    "tags": [
+      "arts",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-europeana",
+    "type": "website",
+    "domain": "arts",
+    "name": "Europeana",
+    "summary": "Explore European cultural heritage collections.",
+    "url": "https://www.europeana.eu/",
+    "source": "https://www.europeana.eu/",
+    "tags": [
+      "arts",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-library-of-congress-collections",
+    "type": "website",
+    "domain": "history",
+    "name": "Library of Congress Collections",
+    "summary": "Digitized historical collections from the Library of Congress.",
+    "url": "https://www.loc.gov/collections",
+    "source": "https://www.loc.gov/collections",
+    "tags": [
+      "history",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-us-national-archives-research",
+    "type": "reference",
+    "domain": "history",
+    "name": "US National Archives Research",
+    "summary": "Research guidance and archival records.",
+    "url": "https://www.archives.gov/research",
+    "source": "https://www.archives.gov/research",
+    "tags": [
+      "history",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-british-library-collection-guides",
+    "type": "reference",
+    "domain": "history",
+    "name": "British Library Collection Guides",
+    "summary": "Guides to British Library collections.",
+    "url": "https://www.bl.uk/collection-guides",
+    "source": "https://www.bl.uk/collection-guides",
+    "tags": [
+      "history",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-usda-nass",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "USDA NASS",
+    "summary": "US agricultural statistics and reports.",
+    "url": "https://www.nass.usda.gov/",
+    "source": "https://www.nass.usda.gov/",
+    "tags": [
+      "agriculture",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-cgiar",
+    "type": "website",
+    "domain": "agriculture",
+    "name": "CGIAR",
+    "summary": "Agricultural research programmes and publications.",
+    "url": "https://www.cgiar.org/",
+    "source": "https://www.cgiar.org/",
+    "tags": [
+      "agriculture",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-european-data-portal",
+    "type": "dataset",
+    "domain": "government",
+    "name": "European Data Portal",
+    "summary": "European public-sector data catalog.",
+    "url": "https://data.europa.eu/",
+    "source": "https://data.europa.eu/",
+    "tags": [
+      "government",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-open-government-data-india",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Open Government Data India",
+    "summary": "Indian government open data platform.",
+    "url": "https://www.data.gov.in/",
+    "source": "https://www.data.gov.in/",
+    "tags": [
+      "government",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-uk-government-data",
+    "type": "dataset",
+    "domain": "government",
+    "name": "UK Government Data",
+    "summary": "UK public-sector data catalog.",
+    "url": "https://www.data.gov.uk/",
+    "source": "https://www.data.gov.uk/",
+    "tags": [
+      "government",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-glottolog",
+    "type": "reference",
+    "domain": "languages",
+    "name": "Glottolog",
+    "summary": "Catalog of languages and language families.",
+    "url": "https://glottolog.org/",
+    "source": "https://glottolog.org/",
+    "tags": [
+      "languages",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-clarin",
+    "type": "website",
+    "domain": "languages",
+    "name": "CLARIN",
+    "summary": "Language resources and research infrastructure.",
+    "url": "https://www.clarin.eu/",
+    "source": "https://www.clarin.eu/",
+    "tags": [
+      "languages",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-tatoeba",
+    "type": "dataset",
+    "domain": "languages",
+    "name": "Tatoeba",
+    "summary": "Multilingual example sentences and translations.",
+    "url": "https://tatoeba.org/",
+    "source": "https://tatoeba.org/",
+    "tags": [
+      "languages",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-engineering-toolbox",
+    "type": "reference",
+    "domain": "engineering",
+    "name": "Engineering Toolbox",
+    "summary": "Engineering reference tables and calculators.",
+    "url": "https://www.engineeringtoolbox.com/",
+    "source": "https://www.engineeringtoolbox.com/",
+    "tags": [
+      "engineering",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-matweb",
+    "type": "reference",
+    "domain": "engineering",
+    "name": "MatWeb",
+    "summary": "Materials property data and references.",
+    "url": "https://www.matweb.com/",
+    "source": "https://www.matweb.com/",
+    "tags": [
+      "engineering",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-nasa-systems-engineering-handbook",
+    "type": "reference",
+    "domain": "engineering",
+    "name": "NASA Systems Engineering Handbook",
+    "summary": "NASA guidance on systems engineering.",
+    "url": "https://www.nasa.gov/reference/systems-engineering-handbook",
+    "source": "https://www.nasa.gov/reference/systems-engineering-handbook",
+    "tags": [
+      "engineering",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-us-energy-information-administration",
+    "type": "dataset",
+    "domain": "energy",
+    "name": "US Energy Information Administration",
+    "summary": "Energy statistics and analysis.",
+    "url": "https://www.eia.gov/",
+    "source": "https://www.eia.gov/",
+    "tags": [
+      "energy",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-iea-data-and-statistics",
+    "type": "dataset",
+    "domain": "energy",
+    "name": "IEA Data and Statistics",
+    "summary": "International energy data and statistics.",
+    "url": "https://www.iea.org/data-and-statistics",
+    "source": "https://www.iea.org/data-and-statistics",
+    "tags": [
+      "energy",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-irena-data",
+    "type": "dataset",
+    "domain": "energy",
+    "name": "IRENA Data",
+    "summary": "Renewable energy statistics.",
+    "url": "https://www.irena.org/Data",
+    "source": "https://www.irena.org/Data",
+    "tags": [
+      "energy",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-gtfs",
+    "type": "reference",
+    "domain": "transport",
+    "name": "GTFS",
+    "summary": "Transit data format specifications and guidance.",
+    "url": "https://gtfs.org/",
+    "source": "https://gtfs.org/",
+    "tags": [
+      "transport",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  },
+  {
+    "id": "official-us-dot-data",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "US DOT Data",
+    "summary": "US Department of Transportation data resources.",
+    "url": "https://www.transportation.gov/data",
+    "source": "https://www.transportation.gov/data",
+    "tags": [
+      "transport",
+      "official-reference"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null
+  }
+]

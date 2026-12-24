@@ -14,6 +14,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - run: npm ci
       - name: Check for an existing proposal
         id: pending
         env:
@@ -29,8 +30,15 @@ jobs:
           npm run import:awesome
           npm run import:awelist
           npm run import:public-apis
+          npm run import:curated
+          npm run import:selfhosted
+          npm run import:wikidata -- --refresh
+          npm run import:research -- --refresh
+          npm run audit:curated -- --refresh
+          npm run audit:links -- --limit=1000 --concurrency=32
+          npm run confirm:missing
           npm run discover
-          npm run review -- propose 10
+          npm run review -- propose 32
           npm run validate
           npm test
       - name: Open draft pull request
@@ -40,7 +48,7 @@ jobs:
           COMMIT_NAME: ${{ vars.CATALOG_COMMIT_NAME }}
           COMMIT_EMAIL: ${{ vars.CATALOG_COMMIT_EMAIL }}
         run: |
-          git add data/indexes data/resources third-party
+          git add data/indexes data/resources data/curated-manifest.json data/selfhosted-manifest.json data/wikidata-snapshots.json data/research-manifest.json data/github-quality.json data/public-link-checks.json data/confirmed-missing.json third-party
           if git diff --cached --quiet; then exit 0; fi
           test -n "$COMMIT_NAME" && test -n "$COMMIT_EMAIL"
           branch="automation/catalog-$GITHUB_RUN_ID"

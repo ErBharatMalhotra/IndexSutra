@@ -1,13 +1,14 @@
 import { readdir, readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
+import { githubRepository, evidenceRank } from './quality.js';
 
 export const root = fileURLToPath(new URL('../', import.meta.url));
-export const TYPES = ['tool', 'agent', 'mcp', 'skill', 'api', 'model', 'dataset', 'framework', 'plugin', 'prompt', 'workflow', 'project', 'list', 'website', 'course', 'book', 'reference', 'community', 'software', 'service'];
+export const TYPES = ['tool', 'agent', 'mcp', 'skill', 'api', 'model', 'dataset', 'framework', 'plugin', 'prompt', 'workflow', 'project', 'list', 'website', 'course', 'book', 'paper', 'reference', 'community', 'software', 'service'];
 export const LABELS = {
   tool: 'AI Tools', agent: 'Agents', mcp: 'MCP Servers', skill: 'Skills',
   api: 'APIs', model: 'Models', dataset: 'Datasets', framework: 'Frameworks',
-  plugin: 'Plugins', prompt: 'Prompts', workflow: 'Workflows', project: 'GitHub Projects', list: 'Curated Lists', website: 'Websites', course: 'Courses', book: 'Books', reference: 'References', community: 'Communities', software: 'Software', service: 'Services'
+  plugin: 'Plugins', prompt: 'Prompts', workflow: 'Workflows', project: 'GitHub Projects', list: 'Curated Lists', website: 'Websites', course: 'Courses', book: 'Books', paper:'Research Papers', reference: 'References', community: 'Communities', software: 'Software', service: 'Services'
 };
 export const DOMAINS = {
   ai: 'AI & ML', development: 'Development', security: 'Security & Privacy',
@@ -15,7 +16,11 @@ export const DOMAINS = {
   gaming: 'Gaming', reading: 'Books & Reading', productivity: 'Productivity',
   data: 'Data & Databases', science: 'Science & Research', business: 'Business',
   infrastructure: 'Cloud & Infrastructure', mobile: 'Mobile & Hardware',
-  lifestyle: 'Lifestyle', general: 'General'
+  lifestyle: 'Lifestyle', general: 'General', health:'Health & Medicine', finance:'Finance',
+  law:'Law & Legal', environment:'Environment & Climate', travel:'Travel & Tourism',
+  food:'Food & Cooking', sports:'Sports', arts:'Arts & Culture', history:'History',
+  agriculture:'Agriculture', government:'Government & Civic', languages:'Languages',
+  engineering:'Engineering', energy:'Energy', transport:'Transport'
 };
 export const domainOf = resource => resource.domain || 'ai';
 export function canonicalUrl(value) {
@@ -54,7 +59,7 @@ export function validateResource(r) {
   if (r.reviewedAt != null && (typeof r.reviewedAt !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(r.reviewedAt) || Number.isNaN(Date.parse(r.reviewedAt)))) errors.push('Invalid reviewedAt');
   return errors;
 }
-export async function loadCatalog() {
+export async function loadCatalog({excludeIndexes = [], includeUnavailable = false} = {}) {
   const dir = join(root, 'data', 'resources');
   const files = (await readdir(dir)).filter(f => f.endsWith('.json')).sort();
   const entries = [];
@@ -67,7 +72,7 @@ export async function loadCatalog() {
   }
   const indexDir = join(root, 'data', 'indexes');
   let indexes = [];
-  try { indexes = (await readdir(indexDir)).filter(f => f.endsWith('.json')).sort(); }
+  try { indexes = (await readdir(indexDir)).filter(f => f.endsWith('.json') && !excludeIndexes.includes(f)).sort(); }
   catch (error) { if (error.code !== 'ENOENT') throw error; }
   for (const file of indexes) {
     const index = JSON.parse(await readFile(join(indexDir, file), 'utf8'));
@@ -120,16 +125,37 @@ export async function loadCatalog() {
     if (ids.has(e.id) || urls.has(url)) throw Error('Duplicate id or URL: ' + e.id);
     ids.add(e.id); urls.add(url);
   }
-  return entries.sort((a, b) => a.name.localeCompare(b.name));
+  let quality = {};
+  try { quality = JSON.parse(await readFile(join(root,'data','github-quality.json'),'utf8')); }
+  catch (error) { if (error.code !== 'ENOENT') throw error; }
+  let linkChecks = {};
+  try { linkChecks = JSON.parse(await readFile(join(root,'data','public-link-checks.json'),'utf8')); }
+  catch (error) { if (error.code !== 'ENOENT') throw error; }
+  let missingChecks = {};
+  try { missingChecks = JSON.parse(await readFile(join(root,'data','confirmed-missing.json'),'utf8')); }
+  catch (error) { if (error.code !== 'ENOENT') throw error; }
+  return entries.filter(entry => {
+    const link = linkChecks[entry.id];
+    if (link?.url === entry.url) entry.linkHealth = {status:link.status,checkedAt:link.checkedAt,scope:'head'};
+    const missing = missingChecks[entry.id];
+    if (!includeUnavailable && link?.url === entry.url && [404,410].includes(link.status) &&
+        missing?.url === entry.url && [404,410].includes(missing.status)) return false;
+    const repo = githubRepository(entry.url), check = repo && quality[repo];
+    if (check) entry.repositoryHealth = { ...check, scope:'repository' };
+    return includeUnavailable || check?.status !== 'unavailable';
+  }).sort((a, b) => evidenceRank(b)-evidenceRank(a) || a.name.localeCompare(b.name));
 }
 export function searchCatalog(entries, params = {}) {
   const words = String(params.q || '').toLowerCase().trim().split(/\s+/).filter(Boolean);
   return entries.filter(e => {
-    const haystack = [e.name, e.summary, e.type, domainOf(e), ...(e.tags || [])].join(' ').toLowerCase();
+    const haystack = [e.name, e.summary, e.type, domainOf(e), e.curatedSource?.section, ...(e.tags || [])].join(' ').toLowerCase();
     return (!params.type || e.type === params.type) &&
       (!params.domain || domainOf(e) === params.domain) &&
       (!params.tag || e.tags.includes(String(params.tag).toLowerCase())) &&
       (!params.pricing || e.pricing === params.pricing) &&
+      (!params.quality || (params.quality === 'reachable-link' && e.linkHealth?.status >= 200 && e.linkHealth.status < 300) ||
+        (params.quality === 'public-repo' && e.repositoryHealth?.status === 'public') ||
+        (params.quality === 'active-repo' && e.repositoryHealth?.status === 'public' && !e.repositoryHealth.archived)) &&
       words.every(w => haystack.includes(w));
   });
 }

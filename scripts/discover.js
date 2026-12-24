@@ -3,30 +3,34 @@ import { join } from 'node:path';
 import { root, loadCatalog, canonicalUrl } from '../src/catalog.js';
 
 // Discovery produces suggestions only. Nothing is added to the public catalog.
-const topics = [
-  ['mcp-server', 'mcp'], ['agent-skills', 'skill'], ['ai-agents', 'agent'],
-  ['llm', 'tool'], ['llm-framework', 'framework'], ['llm-dataset', 'dataset'],
-  ['generative-ai', 'project'], ['public-apis', 'api'], ['llm-api', 'api'],
-  ['llm-model', 'model'], ['ai-prompts', 'prompt'], ['ai-workflow', 'workflow']
+// Every domain is searched on every run. Candidates remain subject to review.
+const searches = [
+  ['mcp-server','mcp','ai'], ['agent-skills','skill','ai'], ['ai-agents','agent','ai'],
+  ['llm','tool','ai'], ['machine-learning','model','ai'],
+  ['developer-tools','software','development'], ['public-apis','api','development'],
+  ['privacy','software','security'], ['cybersecurity','project','security'],
+  ['education','course','education'], ['design-tools','tool','design'],
+  ['game-development','project','gaming'], ['books','reference','reading'],
+  ['productivity','software','productivity'], ['databases','software','data'],
+  ['open-data','dataset','data'], ['science','project','science'],
+  ['business-tools','software','business'], ['self-hosted','software','infrastructure'],
+  ['mobile-apps','software','mobile'], ['media-tools','software','media'],
+  ['healthcare','reference','health'], ['finance','software','finance'], ['legal','reference','law'],
+  ['climate','dataset','environment'], ['travel','reference','travel'], ['recipes','project','food'],
+  ['sports','dataset','sports'], ['digital-humanities','reference','arts'], ['digital-history','reference','history'],
+  ['agriculture','dataset','agriculture'], ['open-government','dataset','government'],
+  ['language-learning','project','languages'], ['engineering','project','engineering'],
+  ['renewable-energy','dataset','energy'], ['transportation','dataset','transport'],
+  ['open-source','project','general'],
+  ['awesome-lists','list','general']
 ];
-const rotating = [
-  [['privacy','software','security'], ['cybersecurity','project','security'], ['awesome-list','list','general']],
-  [['education','course','education'], ['game-development','project','gaming'], ['design-tools','software','design']],
-  [['self-hosted','software','infrastructure'], ['databases','project','data'], ['productivity','software','productivity']],
-  [['open-science','project','science'], ['mobile-apps','software','mobile'], ['media-tools','software','media']],
-  [['business-tools','software','business'], ['web-development','project','development'], ['awesome-lists','list','general']],
-  [['open-data','dataset','data'], ['ebooks','book','reading'], ['open-source','project','general']],
-  [['linux','software','development'], ['learning-resources','list','education'], ['digital-privacy','list','security']]
-];
-const day = Math.floor(Date.now() / 86400000);
-const searches = [...topics.map(([topic, type]) => [topic, type, topic === 'public-apis' ? 'development' : 'ai']), ...rotating[day % rotating.length]];
-const existing = new Set((await loadCatalog()).map(e => canonicalUrl(e.url)));
+const existing = new Set((await loadCatalog({includeUnavailable:true})).map(e => canonicalUrl(e.url)));
 const candidates = new Map(), errors = [];
 const headers = { Accept: 'application/vnd.github+json', 'User-Agent': 'IndexSutra-discovery', 'X-GitHub-Api-Version': '2022-11-28' };
 if (process.env.GITHUB_TOKEN) headers.Authorization = 'Bearer ' + process.env.GITHUB_TOKEN;
 for (const [topic, type, domain] of searches) {
   const url = new URL('https://api.github.com/search/repositories');
-  url.searchParams.set('q', 'topic:' + topic + ' archived:false fork:false');
+  url.searchParams.set('q', 'topic:' + topic + ' archived:false fork:false stars:>=3');
   url.searchParams.set('sort', 'updated');
   url.searchParams.set('per_page', '20');
   try {

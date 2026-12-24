@@ -1,0 +1,7 @@
+{
+  "source": "https://github.com/awesome-selfhosted/awesome-selfhosted-data.git",
+  "revision": "5be1aecf67a6fcd5e2017ecd167a02babd362333",
+  "license": "CC-BY-SA-3.0",
+  "count": 1202,
+  "changes": "Selected HTTPS links, normalized metadata, assigned domains and deduplicated. Adapted data is distributed under CC BY-SA 3.0."
+}

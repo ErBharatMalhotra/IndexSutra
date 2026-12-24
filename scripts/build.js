@@ -1,6 +1,8 @@
 import { cp, mkdir, rm, writeFile } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { root, TYPES, LABELS, DOMAINS, domainOf, loadCatalog, badgeSvg } from '../src/catalog.js';
+import { resourcePage, topicPage, topicsIndex, sitemap, html } from '../src/static-pages.js';
+import { coverage } from '../src/coverage.js';
 const entries = await loadCatalog();
 const { readFile } = await import('node:fs/promises');
 const contributors = JSON.parse(await readFile(join(root,'data','contributors.json'),'utf8'));
@@ -15,7 +17,15 @@ async function write(path, content) {
   await writeFile(target, content);
 }
 const json = value => JSON.stringify(value, null, 2) + '\n';
-await write('data/catalog.json', json(entries));
+await write('data/catalog.json', JSON.stringify(entries));
+await write('data/search.json',JSON.stringify(entries.map(e => ({
+  id:e.id,name:e.name,summary:e.summary,type:e.type,domain:domainOf(e),tags:e.tags,
+  pricing:e.pricing,reviewedAt:e.reviewedAt,contributor:e.contributor,
+  pricingEvidence:e.pricingEvidence ? {scope:e.pricingEvidence.scope} : undefined,
+  repositoryHealth:e.repositoryHealth ? {status:e.repositoryHealth.status,archived:e.repositoryHealth.archived} : undefined,
+  linkHealth:e.linkHealth ? {status:e.linkHealth.status} : undefined,
+  curatedSource:e.curatedSource ? {section:e.curatedSource.section} : undefined
+}))));
 await write('data/contributors.json', json(contributors));
 await write('api/v1/contributors.json', json(contributors.map(c => ({ ...c,
   contributions:entries.filter(e => e.contributor?.toLowerCase() === c.handle.toLowerCase()).length }))));
@@ -32,7 +42,8 @@ const browse = Object.keys(DOMAINS).map(domain => {
 await write('data/browse.json', json(browse));
 await write('data/taxonomy.json', json({ types: TYPES.map(type => ({ type, label: LABELS[type] })),
   domains: Object.entries(DOMAINS).map(([domain, label]) => ({ domain, label, count: entries.filter(e => domainOf(e) === domain).length })) }));
-await write('api/v1/resources.json', json({ version: 1, count: entries.length, resources: entries }));
+await write('api/v1/resources.json', JSON.stringify({ version: 1, count: entries.length, resources: entries }));
+await write('api/v1/coverage.json',json(coverage(entries)));
 await write('api/v1/types.json', json(TYPES.map(type => ({ type, label: LABELS[type], count: entries.filter(e => e.type === type).length }))));
 for (const domain of Object.keys(DOMAINS)) {
   const resources = entries.filter(e => domainOf(e) === domain);
@@ -42,9 +53,50 @@ for (const type of TYPES) {
   const resources = entries.filter(e => e.type === type);
   await write('api/v1/types/' + type + '.json', json({ count: resources.length, resources }));
 }
-for (const entry of entries) {
-  await write('api/v1/resources/' + entry.id + '.json', json(entry));
-  await write('badges/listed/' + entry.id + '.svg', badgeSvg());
+let base = process.env.INDEXSUTRA_SITE_URL || '';
+if (base) {
+  const url = new URL(base);
+  if (url.protocol !== 'https:' || url.search || url.hash || url.username || url.password) throw Error('Invalid site URL');
+  base = url.href.replace(/\/*$/, '/');
+}
+const groups = Object.fromEntries(Object.keys(DOMAINS).map(d => [d,[]]));
+for (const entry of entries) groups[domainOf(entry)].push(entry);
+const related = new Map();
+for (const members of Object.values(groups)) members.forEach((e,i) =>
+  related.set(e.id,Array.from({length:Math.min(5,members.length-1)},(_,n) => members[(i+n+1)%members.length])));
+const paths = ['', 'topics/index.html'];
+for (let i=0; i<entries.length; i+=80) {
+  await Promise.all(entries.slice(i,i+80).flatMap(entry => {
+    paths.push('resources/'+entry.id+'.html');
+    return [
+      write('api/v1/resources/' + entry.id + '.json', json(entry)),
+      write('badges/listed/' + entry.id + '.svg', badgeSvg()),
+      write('resources/'+entry.id+'.html',resourcePage(entry,related.get(entry.id),base))
+    ];
+  }));
+}
+for (const [domain,members] of Object.entries(groups)) {
+  const size = 200, pages = Math.max(1,Math.ceil(members.length/size));
+  for (let page=1; page<=pages; page++) {
+    const path = 'topics/'+domain+'-'+page+'.html';
+    paths.push(path);
+    await write(path,topicPage(domain,members.slice((page-1)*size,page*size),page,pages,base));
+  }
+}
+await write('topics/index.html',topicsIndex(Object.fromEntries(Object.entries(groups).map(([k,v]) => [k,v.length])),base));
+if (base) {
+  if (paths.length <= 45000) await write('sitemap.xml',sitemap(paths,base));
+  else {
+    const maps = [];
+    for (let i=0; i<paths.length; i+=45000) {
+      const name = 'sitemap-'+maps.length+'.xml';
+      maps.push(name);
+      await write(name,sitemap(paths.slice(i,i+45000),base));
+    }
+    await write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+
+      maps.map(m => '<sitemap><loc>'+html(base+m)+'</loc></sitemap>').join('')+'</sitemapindex>');
+  }
+  await write('robots.txt','User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n');
 }
 for (const handle of new Set([...entries.map(e => e.contributor), ...contributors.map(c => c.handle)].filter(h => typeof h === 'string' && /^[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,37}[a-zA-Z0-9])?$/.test(h)))) {
   await write('badges/contributor/' + handle.toLowerCase() + '.svg', badgeSvg('IndexSutra Contributor'));

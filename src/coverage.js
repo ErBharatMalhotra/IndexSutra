@@ -1,0 +1,28 @@
+import { DOMAINS, domainOf } from './catalog.js';
+export function coverage(entries) {
+  const empty = () => ({resources:0,curated:0,wikidata:0,researchPapers:0,repositoryEntries:0,publicRepositories:0,notArchivedRepositories:0,
+    reachableLinks:0,linkChecked:0,productPricingReviewed:0});
+  const total = empty(), domains = Object.fromEntries(Object.keys(DOMAINS).map(d => [d,empty()]));
+  const repos = new Map();
+  for (const entry of entries) {
+    for (const counts of [total,domains[domainOf(entry)]]) {
+      counts.resources++;
+      if (entry.curatedSource) counts.curated++;
+      if (entry.wikidataSource) counts.wikidata++;
+      if (entry.crossrefSource) counts.researchPapers++;
+      if (entry.repositoryHealth?.status === 'public') {
+        counts.repositoryEntries++;
+        if (!repos.has(counts)) repos.set(counts,{public:new Set(),active:new Set()});
+        const sets = repos.get(counts), key = (entry.repositoryHealth.canonical || entry.url).toLowerCase();
+        sets.public.add(key);
+        if (!entry.repositoryHealth.archived) sets.active.add(key);
+        counts.publicRepositories = sets.public.size;
+        counts.notArchivedRepositories = sets.active.size;
+      }
+      if (entry.linkHealth) counts.linkChecked++;
+      if (entry.linkHealth?.status >= 200 && entry.linkHealth.status < 300) counts.reachableLinks++;
+      if (entry.pricingEvidence?.scope === 'product') counts.productPricingReviewed++;
+    }
+  }
+  return {version:1,total,domains};
+}

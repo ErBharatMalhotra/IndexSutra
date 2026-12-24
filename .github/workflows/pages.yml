@@ -21,7 +21,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npm test && npm run build
+      - run: npm ci
+      - run: npm run build && INDEXSUTRA_TEST_EXISTING_BUILD=1 npm test
+        env:
+          INDEXSUTRA_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

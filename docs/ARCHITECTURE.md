@@ -1,32 +1,21 @@
 # Architecture
 
-## Data flow
+## Catalog
 
-```text
-GitHub search -> candidate artifact -> human review -> resource JSON -> validation
-                                                        |
-                                                        v
-                                           static build + JSON exports
-                                                        |
-                                           website / local API / MCP
-```
+Individual submissions live in `data/resources/`. Source adapters generate attributed snapshots in `data/indexes/`. The catalog loader validates fields and canonical URL uniqueness, attaches scoped evidence and excludes confirmed missing links and unavailable GitHub repositories. Imported source metadata remains available for future rechecks.
 
-The repository is the source of truth. Individual records live in `data/resources/` and attributed snapshots in `data/indexes/`. The website loads a generated catalog and searches it in the browser. The build emits static JSON, individual resource files and SVG badges. The Node HTTP server serves the build and exposes a filtered read API.
+The website fetches a compact search index and loads full resource details on demand. Static builds also generate individual HTML pages, paginated topic pages, JSON exports, badges and sitemaps. The Node server exposes a filtered read-only HTTP API. The stdio MCP server reads the same catalog.
 
-The MCP server uses stdio and reads the repository catalog. It does not run third-party tools or install packages.
+## Updates
 
-## Discovery
+Scheduled jobs refresh licensed source snapshots, rotate Wikidata classes and Crossref topics, check GitHub repositories and public HTTPS links, and discover GitHub candidates across domains. The workflow opens a draft pull request for review. A merge triggers validation and Pages deployment.
 
-The discovery script searches selected public GitHub topics, skips canonical matching catalog URLs and writes suggestions to a local cache. GitHub Actions schedules it daily and uploads the result as an artifact. Topic coverage is incomplete, search results are rate-limited, and scheduled runs may be delayed.
-
-Daily link checks rotate through seven deterministic shards and contact only allowlisted source hosts using HEAD without following redirects. Scheduled runs restore the previous report baseline from the Actions cache when available and upload a new report. Header changes are hints for review.
-
-No discovered repository is automatically approved. A human must inspect the source, deduplicate alternate URLs and create a catalog record.
+Source adapters have different evidence scopes. GitHub visibility is repository-level. HTTP status is a link response at a date. Crossref metadata identifies a publication. Wikidata website claims are sourced statements. None of these checks certifies content safety or quality.
 
 ## Trust boundaries
 
-- Resource descriptions and external links are untrusted input.
-- Validation checks structure, not the truth or safety of a project.
-- The frontend escapes displayed text and permits only HTTPS external links.
-- CI workflows use read-only repository permissions except the explicitly triggered Pages deployment.
-- No user accounts, payment processing or hosted model inference are required.
+- External names, descriptions and URLs are untrusted and escaped when rendered.
+- The public link checker rejects private addresses, pins the resolved public address and does not follow redirects.
+- Source licenses and notices are retained. Unclear licenses are not imported by the curated adapter.
+- Submission and discovery proposals require human review before merging.
+- The application does not execute indexed projects or require paid model inference.

@@ -1,0 +1,188 @@
+{
+  "ai": {
+    "query": "artificial intelligence",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 478
+  },
+  "development": {
+    "query": "software engineering",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 499
+  },
+  "security": {
+    "query": "cybersecurity",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 495
+  },
+  "education": {
+    "query": "education learning",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 499
+  },
+  "design": {
+    "query": "design research",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 499
+  },
+  "media": {
+    "query": "media communication",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 499
+  },
+  "gaming": {
+    "query": "video games",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 491
+  },
+  "reading": {
+    "query": "literacy reading",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 498
+  },
+  "productivity": {
+    "query": "workplace productivity",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 499
+  },
+  "data": {
+    "query": "database systems",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 498
+  },
+  "science": {
+    "query": "scientific research methodology",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 487
+  },
+  "business": {
+    "query": "business management",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 498
+  },
+  "infrastructure": {
+    "query": "cloud computing infrastructure",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 499
+  },
+  "mobile": {
+    "query": "mobile computing",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 486
+  },
+  "lifestyle": {
+    "query": "lifestyle wellbeing",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 495
+  },
+  "general": {
+    "query": "interdisciplinary research",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 493
+  },
+  "health": {
+    "query": "clinical medicine",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 499
+  },
+  "finance": {
+    "query": "financial economics",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 438
+  },
+  "law": {
+    "query": "legal studies law",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 498
+  },
+  "environment": {
+    "query": "climate change",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 498
+  },
+  "travel": {
+    "query": "tourism travel",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 498
+  },
+  "food": {
+    "query": "food science nutrition",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 499
+  },
+  "sports": {
+    "query": "sports science",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 494
+  },
+  "arts": {
+    "query": "art history museums",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 258
+  },
+  "history": {
+    "query": "historical research",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 485
+  },
+  "agriculture": {
+    "query": "agricultural science",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 499
+  },
+  "government": {
+    "query": "public administration",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 490
+  },
+  "languages": {
+    "query": "language linguistics",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 497
+  },
+  "engineering": {
+    "query": "engineering research",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 457
+  },
+  "energy": {
+    "query": "renewable energy",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 500
+  },
+  "transport": {
+    "query": "transportation systems",
+    "checkedAt": "2026-12-24",
+    "rows": 500,
+    "indexed": 500
+  }
+}

@@ -1,0 +1,5420 @@
+[
+  {
+    "id": "paper-e313b5dd49643e1029f9",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art History, Art Museums, and Power: A Critical Art History Curriculum",
+    "summary": "Journal article in Art History Pedagogy & Practice (2020).",
+    "url": "https://doi.org/10.14713/ahpp.v5i1.2176",
+    "source": "https://api.crossref.org/works/10.14713%2Fahpp.v5i1.2176",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.14713/ahpp.v5i1.2176",
+      "journal": "Art History Pedagogy & Practice",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-bba07ebb303c54f6df6e",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Managing Digital Image Licensing Services in Art History Museums",
+    "summary": "Journal article in The Journal of Arts Management, Law, and Society (2020).",
+    "url": "https://doi.org/10.1080/10632921.2020.1815615",
+    "source": "https://api.crossref.org/works/10.1080%2F10632921.2020.1815615",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/10632921.2020.1815615",
+      "journal": "The Journal of Arts Management, Law, and Society",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-bd5b37558e46a7389757",
+    "type": "paper",
+    "domain": "arts",
+    "name": "AI and Curation: Digitization, Museums and Digital Art History",
+    "summary": "Journal article in Visual Resources (2024).",
+    "url": "https://doi.org/10.1080/01973762.2026.2617741",
+    "source": "https://api.crossref.org/works/10.1080%2F01973762.2026.2617741",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/01973762.2026.2617741",
+      "journal": "Visual Resources",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-9f20e0dadc23ee95a910",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art Museums and Audibility",
+    "summary": "Journal article in Performance Research (2019).",
+    "url": "https://doi.org/10.1080/13528165.2019.1717875",
+    "source": "https://api.crossref.org/works/10.1080%2F13528165.2019.1717875",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/13528165.2019.1717875",
+      "journal": "Performance Research",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-f959daf20545a218cdd3",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Corporate Art Museums in Japan",
+    "summary": "Journal article in Museum, Materials and Discussions. Journal of Museum Studies (2026).",
+    "url": "https://doi.org/10.60923/issn.3034-9699/24556",
+    "source": "https://api.crossref.org/works/10.60923%2Fissn.3034-9699%2F24556",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.60923/issn.3034-9699/24556",
+      "journal": "Museum, Materials and Discussions. Journal of Museum Studies",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-3207eea8d8cbf96bf8ed",
+    "type": "paper",
+    "domain": "arts",
+    "name": "A Forgotten History: Children’s Space in US Art Museums throughout the Twentieth Century",
+    "summary": "Journal article in The International Journal of the Inclusive Museum (2019).",
+    "url": "https://doi.org/10.18848/1835-2014/cgp/v12i02/47-60",
+    "source": "https://api.crossref.org/works/10.18848%2F1835-2014%2Fcgp%2Fv12i02%2F47-60",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.18848/1835-2014/cgp/v12i02/47-60",
+      "journal": "The International Journal of the Inclusive Museum",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-c29e0208315d576f7829",
+    "type": "paper",
+    "domain": "arts",
+    "name": "The Canon as Provocation: Partnering with Museums for the Future of Art History",
+    "summary": "Journal article in Art History Pedagogy & Practice (2019).",
+    "url": "https://doi.org/10.14713/ahpp.v4i1.2172",
+    "source": "https://api.crossref.org/works/10.14713%2Fahpp.v4i1.2172",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.14713/ahpp.v4i1.2172",
+      "journal": "Art History Pedagogy & Practice",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-8f2585fbc0b585e418d9",
+    "type": "paper",
+    "domain": "arts",
+    "name": "The Project ‘Art for Learning Art’ in Contemporary Art Museums",
+    "summary": "Journal article in International Journal of Art & Design Education (2019).",
+    "url": "https://doi.org/10.1111/jade.12245",
+    "source": "https://api.crossref.org/works/10.1111%2Fjade.12245",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1111/jade.12245",
+      "journal": "International Journal of Art & Design Education",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-272af797bfffbb92748b",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Training audio describers for art museums",
+    "summary": "Journal article in Linguistica Antverpiensia, New Series – Themes in Translation Studies (2020).",
+    "url": "https://doi.org/10.52034/lanstts.v18i0.509",
+    "source": "https://api.crossref.org/works/10.52034%2Flanstts.v18i0.509",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.52034/lanstts.v18i0.509",
+      "journal": "Linguistica Antverpiensia, New Series – Themes in Translation Studies",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-2fc941c8d5c049b60812",
+    "type": "paper",
+    "domain": "arts",
+    "name": "A Study of Anecdotal Student Response to Virtual Art Museums in Online History Courses",
+    "summary": "Journal article in The Northwest eLearning Journal (2021).",
+    "url": "https://doi.org/10.5399/osu/nwelearn.1.1.5599",
+    "source": "https://api.crossref.org/works/10.5399%2Fosu%2Fnwelearn.1.1.5599",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.5399/osu/nwelearn.1.1.5599",
+      "journal": "The Northwest eLearning Journal",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-d4800fa17de8d399740c",
+    "type": "paper",
+    "domain": "arts",
+    "name": "High Art Down Net: Art Museums on Social Media",
+    "summary": "Journal article in The International Journal of the Inclusive Museum (2023).",
+    "url": "https://doi.org/10.18848/1835-2014/cgp/v16i01/31-52",
+    "source": "https://api.crossref.org/works/10.18848%2F1835-2014%2Fcgp%2Fv16i01%2F31-52",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.18848/1835-2014/cgp/v16i01/31-52",
+      "journal": "The International Journal of the Inclusive Museum",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-343138b5e8d38b25331a",
+    "type": "paper",
+    "domain": "arts",
+    "name": "“History is a Gallery of Pictures”: Art Museums and Preservice Teachers’ Social Studies Pedagogy",
+    "summary": "Journal article in The Journal of Social Studies Research (2026).",
+    "url": "https://doi.org/10.1177/0885985x261469820",
+    "source": "https://api.crossref.org/works/10.1177%2F0885985x261469820",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1177/0885985x261469820",
+      "journal": "The Journal of Social Studies Research",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-72e5c79a97d0660d607b",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Audio descriptive guides in art museums",
+    "summary": "Journal article in Translation and Interpreting Studies (2018).",
+    "url": "https://doi.org/10.1075/tis.00013.sol",
+    "source": "https://api.crossref.org/works/10.1075%2Ftis.00013.sol",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1075/tis.00013.sol",
+      "journal": "Translation and Interpreting Studies",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-134153dbb2079268143a",
+    "type": "paper",
+    "domain": "arts",
+    "name": "U.S. Art Museums and Exhibition Diplomacy",
+    "summary": "Journal article in Diplomatic History (2023).",
+    "url": "https://doi.org/10.1093/dh/dhad002",
+    "source": "https://api.crossref.org/works/10.1093%2Fdh%2Fdhad002",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1093/dh/dhad002",
+      "journal": "Diplomatic History",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-898bb204205b1c483279",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art Museums for and by Sex Workers: The Potential of Sex Workers’ Art Museums in China",
+    "summary": "Journal article in The International Journal of the Inclusive Museum (2023).",
+    "url": "https://doi.org/10.18848/1835-2014/cgp/v16i02/19-38",
+    "source": "https://api.crossref.org/works/10.18848%2F1835-2014%2Fcgp%2Fv16i02%2F19-38",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.18848/1835-2014/cgp/v16i02/19-38",
+      "journal": "The International Journal of the Inclusive Museum",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-bcc4ac282371a44a71a1",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Achievements and Tasks of Regional Art Research in Public Art Museums -Focusing on the Exhibition History of the Gwangju Museum of Art -",
+    "summary": "Journal article in The Journal of Honam Studies (2025).",
+    "url": "https://doi.org/10.37996/hs.78.14",
+    "source": "https://api.crossref.org/works/10.37996%2Fhs.78.14",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.37996/hs.78.14",
+      "journal": "The Journal of Honam Studies",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-8ae5cdb5e098f17c5576",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Kuwaiti Art teachers' Knowledge and Practice of Art Museums Education",
+    "summary": "Journal article in مجلة کلية التربية فى العلوم التربوية (2025).",
+    "url": "https://doi.org/10.21608/jfees.2025.489511",
+    "source": "https://api.crossref.org/works/10.21608%2Fjfees.2025.489511",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.21608/jfees.2025.489511",
+      "journal": "مجلة کلية التربية فى العلوم التربوية",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-23184577ec84727d5693",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Museums as Public Spheres: Privatization of Contemporary Art Museums After the 1980s",
+    "summary": "Journal article in The Journal of Art Theory & Practice (2023).",
+    "url": "https://doi.org/10.15597/jksmi.25083538.2023.35.125",
+    "source": "https://api.crossref.org/works/10.15597%2Fjksmi.25083538.2023.35.125",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.15597/jksmi.25083538.2023.35.125",
+      "journal": "The Journal of Art Theory & Practice",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-fee3d1af358abefa6474",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Integration of Handheld Guides in Museums: The Case of Lithuania’s Art Museums",
+    "summary": "Journal article in Art History & Criticism (2019).",
+    "url": "https://doi.org/10.2478/mik-2019-0005",
+    "source": "https://api.crossref.org/works/10.2478%2Fmik-2019-0005",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.2478/mik-2019-0005",
+      "journal": "Art History & Criticism",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-146c0bd41dcd75ab40dc",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Managing Private Art Museums as Cultural Philanthropy",
+    "summary": "Journal article in Korean Arts Association of Arts Management (2025).",
+    "url": "https://doi.org/10.52564/jamp.2025.75.65",
+    "source": "https://api.crossref.org/works/10.52564%2Fjamp.2025.75.65",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.52564/jamp.2025.75.65",
+      "journal": "Korean Arts Association of Arts Management",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-698cafc51f15b9328b5c",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art museums as institutions for human flourishing",
+    "summary": "Journal article in The Journal of Positive Psychology (2021).",
+    "url": "https://doi.org/10.1080/17439760.2021.2016911",
+    "source": "https://api.crossref.org/works/10.1080%2F17439760.2021.2016911",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/17439760.2021.2016911",
+      "journal": "The Journal of Positive Psychology",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-96203b53986fcc18c67f",
+    "type": "paper",
+    "domain": "arts",
+    "name": "DIGITAL INTERACTIVE EXPERIENCES IN CONTEMPORARY ART MUSEUMS",
+    "summary": "Journal article in TURKISH ONLINE JOURNAL OF DESIGN ART AND COMMUNICATION (2020).",
+    "url": "https://doi.org/10.7456/11004100/007",
+    "source": "https://api.crossref.org/works/10.7456%2F11004100%2F007",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.7456/11004100/007",
+      "journal": "TURKISH ONLINE JOURNAL OF DESIGN ART AND COMMUNICATION",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-a49ff23911a2478a883e",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Exploring omnivores and univores in art museums",
+    "summary": "Journal article in Journal of Hospitality and Tourism Management (2023).",
+    "url": "https://doi.org/10.1016/j.jhtm.2023.03.010",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.jhtm.2023.03.010",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1016/j.jhtm.2023.03.010",
+      "journal": "Journal of Hospitality and Tourism Management",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-11fbb314ccdaa1f37a9d",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art museums of Latin America: structuring representation",
+    "summary": "Journal article in Museum History Journal (2020).",
+    "url": "https://doi.org/10.1080/19369816.2020.1805262",
+    "source": "https://api.crossref.org/works/10.1080%2F19369816.2020.1805262",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/19369816.2020.1805262",
+      "journal": "Museum History Journal",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-980142b4e982caf39fb0",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Chinese art museums: organisational models and roles in promoting contemporary art",
+    "summary": "Journal article in International Communication of Chinese Culture (2018).",
+    "url": "https://doi.org/10.1007/s40636-018-0113-x",
+    "source": "https://api.crossref.org/works/10.1007%2Fs40636-018-0113-x",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1007/s40636-018-0113-x",
+      "journal": "International Communication of Chinese Culture",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-4fc2c73bce507d4f4d5b",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Analysis on Social Media Marketing Contents of Museums - Focused on Modern Art Museums -",
+    "summary": "Journal article in Journal of Korea Design Forum (2019).",
+    "url": "https://doi.org/10.21326/ksdt.2019.24.4.001",
+    "source": "https://api.crossref.org/works/10.21326%2Fksdt.2019.24.4.001",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.21326/ksdt.2019.24.4.001",
+      "journal": "Journal of Korea Design Forum",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-04e7207ed120969b3ef8",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art and art museums in the United States. A historiographic review",
+    "summary": "Journal article in Fuentes Humanísticas (2023).",
+    "url": "https://doi.org/10.24275/ujtf8272",
+    "source": "https://api.crossref.org/works/10.24275%2Fujtf8272",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.24275/ujtf8272",
+      "journal": "Fuentes Humanísticas",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-bc3041e9bd0a1545c9d6",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Opening Spaces for Listening in Art Museums through Community-Based Art",
+    "summary": "Journal article in Arts, Culture & Development (2024).",
+    "url": "https://doi.org/10.59236/artsculturedev.v1i1.12",
+    "source": "https://api.crossref.org/works/10.59236%2Fartsculturedev.v1i1.12",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.59236/artsculturedev.v1i1.12",
+      "journal": "Arts, Culture & Development",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-6fa5e4883e042ff3f31d",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Flourishing Aims of Art Museums: A Survey of Art Museum Professionals",
+    "summary": "Journal article in Empirical Studies of the Arts (2022).",
+    "url": "https://doi.org/10.1177/02762374221118528",
+    "source": "https://api.crossref.org/works/10.1177%2F02762374221118528",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1177/02762374221118528",
+      "journal": "Empirical Studies of the Arts",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-9e17e2dda9fdd0fb8ab0",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Digital Art Museums, SDG 10, and the Applied Philosophy of Art",
+    "summary": "Journal article in The International Journal of the Inclusive Museum (2026).",
+    "url": "https://doi.org/10.18848/1835-2014/cgp/a506",
+    "source": "https://api.crossref.org/works/10.18848%2F1835-2014%2Fcgp%2Fa506",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.18848/1835-2014/cgp/a506",
+      "journal": "The International Journal of the Inclusive Museum",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-a094d26ce66d5a6a2fe2",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art museum without art history?",
+    "summary": "Journal article in Elementy. Sztuka i Dizajn (2024).",
+    "url": "https://doi.org/10.52652/e.6.24.2",
+    "source": "https://api.crossref.org/works/10.52652%2Fe.6.24.2",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.52652/e.6.24.2",
+      "journal": "Elementy. Sztuka i Dizajn",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-17ea440e260c19019235",
+    "type": "paper",
+    "domain": "arts",
+    "name": "African Art and Art History",
+    "summary": "Journal article in Art Journal (2022).",
+    "url": "https://doi.org/10.1080/00043249.2022.2074753",
+    "source": "https://api.crossref.org/works/10.1080%2F00043249.2022.2074753",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/00043249.2022.2074753",
+      "journal": "Art Journal",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-9e1272ff129978807e9e",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Toward Post-Critical Museologies in U.S. Art Museums",
+    "summary": "Journal article in Studies in Art Education (2018).",
+    "url": "https://doi.org/10.1080/00393541.2018.1509264",
+    "source": "https://api.crossref.org/works/10.1080%2F00393541.2018.1509264",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/00393541.2018.1509264",
+      "journal": "Studies in Art Education",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-353c4b52b98c34cdb9ee",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Online Marketing Communication of Polish National Art Museums in Comparison to Selected European Museums",
+    "summary": "Journal article in Marketing of Scientific and Research Organizations (2020).",
+    "url": "https://doi.org/10.2478/minib-2020-0021",
+    "source": "https://api.crossref.org/works/10.2478%2Fminib-2020-0021",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.2478/minib-2020-0021",
+      "journal": "Marketing of Scientific and Research Organizations",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-2405428840336d4c30f7",
+    "type": "paper",
+    "domain": "arts",
+    "name": "DIGITAL TWIN OF FOLK ART MUSEUMS FOR EDUCATION",
+    "summary": "Journal article in ShodhKosh: Journal of Visual and Performing Arts (2025).",
+    "url": "https://doi.org/10.29121/shodhkosh.v6.i2s.2025.6723",
+    "source": "https://api.crossref.org/works/10.29121%2Fshodhkosh.v6.i2s.2025.6723",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.29121/shodhkosh.v6.i2s.2025.6723",
+      "journal": "ShodhKosh: Journal of Visual and Performing Arts",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-2b9225bfb522e511f390",
+    "type": "paper",
+    "domain": "arts",
+    "name": "White sanctuaries: race and place in art museums",
+    "summary": "Journal article in International Journal of Sociology and Social Policy (2019).",
+    "url": "https://doi.org/10.1108/ijssp-11-2018-0186",
+    "source": "https://api.crossref.org/works/10.1108%2Fijssp-11-2018-0186",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1108/ijssp-11-2018-0186",
+      "journal": "International Journal of Sociology and Social Policy",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-988b7efe707196e39a56",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Blindness in Art Museums: A Portuguese Case Study",
+    "summary": "Journal article in Journal of Museum Education (2020).",
+    "url": "https://doi.org/10.1080/10598650.2020.1765659",
+    "source": "https://api.crossref.org/works/10.1080%2F10598650.2020.1765659",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/10598650.2020.1765659",
+      "journal": "Journal of Museum Education",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-0730d1f983ff56184c01",
+    "type": "paper",
+    "domain": "arts",
+    "name": "AI Implementation in Art Museums Through Sensory Design",
+    "summary": "Journal article in KnE Social Sciences (2024).",
+    "url": "https://doi.org/10.18502/kss.v9i32.17443",
+    "source": "https://api.crossref.org/works/10.18502%2Fkss.v9i32.17443",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.18502/kss.v9i32.17443",
+      "journal": "KnE Social Sciences",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-8a025fc2ed62eb773226",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Ethics of Exhibition Space Lighting in Art Museums",
+    "summary": "Journal article in Light & Engineering (2023).",
+    "url": "https://doi.org/10.33383/2022-053",
+    "source": "https://api.crossref.org/works/10.33383%2F2022-053",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.33383/2022-053",
+      "journal": "Light & Engineering",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-64f395f7fb0fc672a601",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Research on the Function of Art Education for Children in Art Museums",
+    "summary": "Journal article in American Journal of Art and Design (2025).",
+    "url": "https://doi.org/10.11648/j.ajad.20251002.13",
+    "source": "https://api.crossref.org/works/10.11648%2Fj.ajad.20251002.13",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.11648/j.ajad.20251002.13",
+      "journal": "American Journal of Art and Design",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-562d9cf6a3f1e49c2c97",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Diasporic Art of the Asia Pacific in Modern and Contemporary Art Museums",
+    "summary": "Journal article in Asian Diasporic Visual Cultures and the Americas (2020).",
+    "url": "https://doi.org/10.1163/23523085-00601020",
+    "source": "https://api.crossref.org/works/10.1163%2F23523085-00601020",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1163/23523085-00601020",
+      "journal": "Asian Diasporic Visual Cultures and the Americas",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-7318baba360d4adba80c",
+    "type": "paper",
+    "domain": "arts",
+    "name": "The use of websites in art museums: a scoping review",
+    "summary": "Journal article in Communication & Society (2026).",
+    "url": "https://doi.org/10.15581/003.39.1.005",
+    "source": "https://api.crossref.org/works/10.15581%2F003.39.1.005",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.15581/003.39.1.005",
+      "journal": "Communication & Society",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-ce0bc220950f1668283a",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Theodore E. Stebbins Jr., Curator of American Art, Emeritus, Harvard Art Museums",
+    "summary": "Journal article in Panorama (2022).",
+    "url": "https://doi.org/10.24926/24716839.1522",
+    "source": "https://api.crossref.org/works/10.24926%2F24716839.1522",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.24926/24716839.1522",
+      "journal": "Panorama",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-c95d7efb3f3ab7fc09aa",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Reconsidering Enslaved People in Ancient Greek Art at the Harvard Art Museums",
+    "summary": "Journal article in Journal of Museum Education (2024).",
+    "url": "https://doi.org/10.1080/10598650.2024.2395106",
+    "source": "https://api.crossref.org/works/10.1080%2F10598650.2024.2395106",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/10598650.2024.2395106",
+      "journal": "Journal of Museum Education",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-3a1c1611cf0540f71110",
+    "type": "paper",
+    "domain": "arts",
+    "name": "How Child-Friendly Are Art Museums? A Landscape Review of Programs and Initiatives in the 100 Most Visited Art Museums",
+    "summary": "Journal article in Journal of Museum Education (2026).",
+    "url": "https://doi.org/10.1080/10598650.2025.2612403",
+    "source": "https://api.crossref.org/works/10.1080%2F10598650.2025.2612403",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/10598650.2025.2612403",
+      "journal": "Journal of Museum Education",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-915ee6027b66e774b71d",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Perry Nodelman, Representations of Art and Art Museums in Children’s Picture Books",
+    "summary": "Journal article in Strenae (2025).",
+    "url": "https://doi.org/10.4000/15juq",
+    "source": "https://api.crossref.org/works/10.4000%2F15juq",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.4000/15juq",
+      "journal": "Strenae",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-bf27b3e96c35a553f70f",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Forensic Art History?",
+    "summary": "Journal article in African Arts (2021).",
+    "url": "https://doi.org/10.1162/afar_a_00559",
+    "source": "https://api.crossref.org/works/10.1162%2Fafar_a_00559",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1162/afar_a_00559",
+      "journal": "African Arts",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-7bf59d0fa38ad3d39d42",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Decolonizing Art History",
+    "summary": "Journal article in Art History (2020).",
+    "url": "https://doi.org/10.1111/1467-8365.12490",
+    "source": "https://api.crossref.org/works/10.1111%2F1467-8365.12490",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1111/1467-8365.12490",
+      "journal": "Art History",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-7ae4105e56dc601c0c8e",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Interactive Art History",
+    "summary": "Journal article in The Art Bulletin (2020).",
+    "url": "https://doi.org/10.1080/00043079.2020.1670604",
+    "source": "https://api.crossref.org/works/10.1080%2F00043079.2020.1670604",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/00043079.2020.1670604",
+      "journal": "The Art Bulletin",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-2f89b315ad0095b2771b",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Rethinking Art History",
+    "summary": "Journal article in Tahiti (2024).",
+    "url": "https://doi.org/10.23995/tht.151949",
+    "source": "https://api.crossref.org/works/10.23995%2Ftht.151949",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.23995/tht.151949",
+      "journal": "Tahiti",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-1145b61923c91586b11c",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Ecocritical Art History",
+    "summary": "Journal article in Art History (2020).",
+    "url": "https://doi.org/10.1111/1467-8365.12510",
+    "source": "https://api.crossref.org/works/10.1111%2F1467-8365.12510",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1111/1467-8365.12510",
+      "journal": "Art History",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-04f3f4d69089027ac51e",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Embodied Art History",
+    "summary": "Journal article in Art History Pedagogy & Practice (2026).",
+    "url": "https://doi.org/10.14713/ahpp.v9i2.2234",
+    "source": "https://api.crossref.org/works/10.14713%2Fahpp.v9i2.2234",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.14713/ahpp.v9i2.2234",
+      "journal": "Art History Pedagogy & Practice",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-63399bc1388b79e043e5",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Destigmatizing Art History",
+    "summary": "Journal article in Art Journal (2022).",
+    "url": "https://doi.org/10.1080/00043249.2022.2148973",
+    "source": "https://api.crossref.org/works/10.1080%2F00043249.2022.2148973",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/00043249.2022.2148973",
+      "journal": "Art Journal",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-c5ab9a7689e01b7239f6",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Complicating Art History",
+    "summary": "Journal article in Art History (2019).",
+    "url": "https://doi.org/10.1111/1467-8365.12431",
+    "source": "https://api.crossref.org/works/10.1111%2F1467-8365.12431",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1111/1467-8365.12431",
+      "journal": "Art History",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-aec79d1c060387983abc",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Digital Art History",
+    "summary": "Journal article in Visual Resources (2019).",
+    "url": "https://doi.org/10.1080/01973762.2019.1556887",
+    "source": "https://api.crossref.org/works/10.1080%2F01973762.2019.1556887",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/01973762.2019.1556887",
+      "journal": "Visual Resources",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-3fa0cc3b22aa0ee6fb28",
+    "type": "paper",
+    "domain": "arts",
+    "name": "AP Art History and Chinese Art",
+    "summary": "Journal article in Education About Asia (2019).",
+    "url": "https://doi.org/10.65959/eaa.1580",
+    "source": "https://api.crossref.org/works/10.65959%2Feaa.1580",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.65959/eaa.1580",
+      "journal": "Education About Asia",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-bc25d6139fd1bb1615b8",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Social Media, Selfie Culture and Art Museums: Shifting Behavior in Art Museum Visitors",
+    "summary": "Journal article in KnE Social Sciences (2020).",
+    "url": "https://doi.org/10.18502/kss.v4i12.7601",
+    "source": "https://api.crossref.org/works/10.18502%2Fkss.v4i12.7601",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.18502/kss.v4i12.7601",
+      "journal": "KnE Social Sciences",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-8870376f440a95234f14",
+    "type": "paper",
+    "domain": "arts",
+    "name": "AN EVALUATION ON THE MEANING AND EXPRESSION OF ART HISTORY IN THE CONTEXT OF VISUAL LITERACY IN MUSEUMS",
+    "summary": "Journal article in Uluslararası Sosyal Bilimler ve Sanat Araştırmaları (2025).",
+    "url": "https://doi.org/10.32955/neuissar2024311039",
+    "source": "https://api.crossref.org/works/10.32955%2Fneuissar2024311039",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.32955/neuissar2024311039",
+      "journal": "Uluslararası Sosyal Bilimler ve Sanat Araştırmaları",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-7d9c012143b4e7a269e6",
+    "type": "paper",
+    "domain": "arts",
+    "name": "A Study on the Legal Character of Museums and Art Museums under the Promotion Law for Museum and Art Museums of Korea: Focusing on Non-for-Profit Character",
+    "summary": "Journal article in Korean Arts Association of Arts Management (2023).",
+    "url": "https://doi.org/10.52564/jamp.2023.65.211",
+    "source": "https://api.crossref.org/works/10.52564%2Fjamp.2023.65.211",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.52564/jamp.2023.65.211",
+      "journal": "Korean Arts Association of Arts Management",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-5cde4fdc0475c9db7ed1",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Museums, Money, and Markets: Crisis and Attention-based Imitation in US Art Museums 2007-2011",
+    "summary": "Journal article in Academy of Management Proceedings (2019).",
+    "url": "https://doi.org/10.5465/ambpp.2019.16724abstract",
+    "source": "https://api.crossref.org/works/10.5465%2Fambpp.2019.16724abstract",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.5465/ambpp.2019.16724abstract",
+      "journal": "Academy of Management Proceedings",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-c917cd373950ab76e717",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Establishment of art museums of China: experience for Ukraine",
+    "summary": "Journal article in Almanac \"Culture and Contemporaneity\" (2021).",
+    "url": "https://doi.org/10.32461/2226-0285.2.2021.249254",
+    "source": "https://api.crossref.org/works/10.32461%2F2226-0285.2.2021.249254",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.32461/2226-0285.2.2021.249254",
+      "journal": "Almanac \"Culture and Contemporaneity\"",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-0e82404cb4fee4992096",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Digital Technologies in Folk Art Museums: Virtual Tours Management",
+    "summary": "Journal article in Folklore: Electronic Journal of Folklore (2026).",
+    "url": "https://doi.org/10.7592/fejf2026.98.he",
+    "source": "https://api.crossref.org/works/10.7592%2Ffejf2026.98.he",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.7592/fejf2026.98.he",
+      "journal": "Folklore: Electronic Journal of Folklore",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-b13bec275b027c638fea",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Organizational identities of U.S. art museums and audience reactions",
+    "summary": "Journal article in Poetics (2019).",
+    "url": "https://doi.org/10.1016/j.poetic.2018.10.002",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.poetic.2018.10.002",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1016/j.poetic.2018.10.002",
+      "journal": "Poetics",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-1699897e0cb37a9329d0",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Fostering Archive Awareness at Art Museums in South Africa",
+    "summary": "Journal article in de arte (2020).",
+    "url": "https://doi.org/10.1080/00043389.2020.1857948",
+    "source": "https://api.crossref.org/works/10.1080%2F00043389.2020.1857948",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/00043389.2020.1857948",
+      "journal": "de arte",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-c1e650eae1b697751aa4",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Disciplining Wonder: Children in American Art Museums, 1890s–1970s",
+    "summary": "Journal article in Stedelijk Studies Journal #15 Audiences (2026).",
+    "url": "https://doi.org/10.54533/stedstud.vol015.art02",
+    "source": "https://api.crossref.org/works/10.54533%2Fstedstud.vol015.art02",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.54533/stedstud.vol015.art02",
+      "journal": "Stedelijk Studies Journal #15 Audiences",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-4c058ffeee5e4a460124",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art Museums and the Middle East: A Contested Territory",
+    "summary": "Journal article in International Journal of Islamic Architecture (2020).",
+    "url": "https://doi.org/10.1386/ijia_00012_1",
+    "source": "https://api.crossref.org/works/10.1386%2Fijia_00012_1",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1386/ijia_00012_1",
+      "journal": "International Journal of Islamic Architecture",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-a37461bad15459553f9b",
+    "type": "paper",
+    "domain": "arts",
+    "name": "ESTABLISHMENT OF ART MUSEUMS OF CHINA: EXPERIENCE FOR UKRAINE",
+    "summary": "Journal article in The Ethnology Notebooks (2021).",
+    "url": "https://doi.org/10.15407/nz2021.05.1267",
+    "source": "https://api.crossref.org/works/10.15407%2Fnz2021.05.1267",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.15407/nz2021.05.1267",
+      "journal": "The Ethnology Notebooks",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-2d031fdf48e795bca41b",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Fostering inclusion in art museums through mobile digital content",
+    "summary": "Journal article in Muzeológia a kultúrne dedičstvo (2021).",
+    "url": "https://doi.org/10.46284/mkd.2021.9.4.1",
+    "source": "https://api.crossref.org/works/10.46284%2Fmkd.2021.9.4.1",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.46284/mkd.2021.9.4.1",
+      "journal": "Muzeológia a kultúrne dedičstvo",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-67c404b808a9525d6051",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Not (Sufficiently) Developed Educational Potential of Bulgarian Art Museums",
+    "summary": "Journal article in Strategies for Policy in Science and Education-Strategii na Obrazovatelnata i Nauchnata Politika (2022).",
+    "url": "https://doi.org/10.53656/str2022-2-4-not",
+    "source": "https://api.crossref.org/works/10.53656%2Fstr2022-2-4-not",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.53656/str2022-2-4-not",
+      "journal": "Strategies for Policy in Science and Education-Strategii na Obrazovatelnata i Nauchnata Politika",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-efb3855371f30cf7bbcd",
+    "type": "paper",
+    "domain": "arts",
+    "name": "The Possibilities and Legal Issues of NFT Art Museums",
+    "summary": "Journal article in Jeonbuk Law Review (2022).",
+    "url": "https://doi.org/10.56544/jblr.2022.05.68.109",
+    "source": "https://api.crossref.org/works/10.56544%2Fjblr.2022.05.68.109",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.56544/jblr.2022.05.68.109",
+      "journal": "Jeonbuk Law Review",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-11f6f5c3fed6499c0d9e",
+    "type": "paper",
+    "domain": "arts",
+    "name": "A study on the characteristics of art museums and visitors as represented in picturebooks featuring museums",
+    "summary": "Journal article in The Journal of Korea Open Association for Early Childhood Education (2026).",
+    "url": "https://doi.org/10.20437/koaece31-5-16",
+    "source": "https://api.crossref.org/works/10.20437%2Fkoaece31-5-16",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.20437/koaece31-5-16",
+      "journal": "The Journal of Korea Open Association for Early Childhood Education",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-ed2056dfa84a5d6ff9f7",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Propositions of syllogisms of art history (revision of art history discourse)",
+    "summary": "Journal article in CONTEMPORARY ART (2021).",
+    "url": "https://doi.org/10.31500/2309-8813.17.2021.248438",
+    "source": "https://api.crossref.org/works/10.31500%2F2309-8813.17.2021.248438",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.31500/2309-8813.17.2021.248438",
+      "journal": "CONTEMPORARY ART",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-413d4c62e2ea16a96b98",
+    "type": "paper",
+    "domain": "arts",
+    "name": "External Digital Activity of Museums During the Covid-19 Pandemic: The Case of Lithuanian Art Museums",
+    "summary": "Journal article in Art History & Criticism (2025).",
+    "url": "https://doi.org/10.2478/mik-2025-0010",
+    "source": "https://api.crossref.org/works/10.2478%2Fmik-2025-0010",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.2478/mik-2025-0010",
+      "journal": "Art History & Criticism",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-6229b405c63f9f06b039",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Meta-Art History: Introduction to a Narratological Study of Art History",
+    "summary": "Journal article in Signs and Media (2021).",
+    "url": "https://doi.org/10.1163/25900323-12340008",
+    "source": "https://api.crossref.org/works/10.1163%2F25900323-12340008",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1163/25900323-12340008",
+      "journal": "Signs and Media",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-2644736608145554f928",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Research on the \"Lightweight\" Construction of Museums and Art Museums in Third - and Fourth Tier Cities",
+    "summary": "Journal article in Frontiers in Art Research (2025).",
+    "url": "https://doi.org/10.25236/far.2025.070609",
+    "source": "https://api.crossref.org/works/10.25236%2Ffar.2025.070609",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.25236/far.2025.070609",
+      "journal": "Frontiers in Art Research",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-e2d3486b4d5eca76cf3e",
+    "type": "paper",
+    "domain": "arts",
+    "name": "An Analysis of the Development and Marketing Strategy of Art Merchandise in Art Museums",
+    "summary": "Journal article in Highlights in Art and Design (2023).",
+    "url": "https://doi.org/10.54097/hiaad.v2i1.5323",
+    "source": "https://api.crossref.org/works/10.54097%2Fhiaad.v2i1.5323",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.54097/hiaad.v2i1.5323",
+      "journal": "Highlights in Art and Design",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-bae65b93fa8cdfce9b05",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Designing exhibitions of Chinese art in Soviet Art Museums: from collectible to problematic method",
+    "summary": "Journal article in Культура и искусство (2024).",
+    "url": "https://doi.org/10.7256/2454-0625.2024.6.70750",
+    "source": "https://api.crossref.org/works/10.7256%2F2454-0625.2024.6.70750",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.7256/2454-0625.2024.6.70750",
+      "journal": "Культура и искусство",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-0b022ddf8bbe98a568c8",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art-Historical Fiction or Fictional Art History?",
+    "summary": "Journal article in Archives of Asian Art (2022).",
+    "url": "https://doi.org/10.1215/00666637-9953432",
+    "source": "https://api.crossref.org/works/10.1215%2F00666637-9953432",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1215/00666637-9953432",
+      "journal": "Archives of Asian Art",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-d85f6d1c1b309c769c6a",
+    "type": "paper",
+    "domain": "arts",
+    "name": "A Study on Utilizing Media Art for Creating Immersive Spaces in Digital Art Museums",
+    "summary": "Journal article in Journal of Digital Art Engineering and Multimedia (2024).",
+    "url": "https://doi.org/10.29056/jdaem.2024.06.12",
+    "source": "https://api.crossref.org/works/10.29056%2Fjdaem.2024.06.12",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.29056/jdaem.2024.06.12",
+      "journal": "Journal of Digital Art Engineering and Multimedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-5d063a93bad9946e4eca",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Representations of Art and Art Museums in Children’s Picture Books by Perry Nodelman (review)",
+    "summary": "Journal article in International Research in Children's Literature (2026).",
+    "url": "https://doi.org/10.1353/irc.2026.a995559",
+    "source": "https://api.crossref.org/works/10.1353%2Firc.2026.a995559",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1353/irc.2026.a995559",
+      "journal": "International Research in Children's Literature",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-610ce9720c9436b96e5f",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art in the Time of Frugality: Scarcity, Cooperation, and Change in American Art Museums",
+    "summary": "Journal article in Sociological Forum (2020).",
+    "url": "https://doi.org/10.1111/socf.12670",
+    "source": "https://api.crossref.org/works/10.1111%2Fsocf.12670",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1111/socf.12670",
+      "journal": "Sociological Forum",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-c844a2d7136ec0b49b71",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Learning “through the Prism of Art”: Engaging Gen Z Students with University Art Museums",
+    "summary": "Journal article in The International Journal of Learning in Higher Education (2022).",
+    "url": "https://doi.org/10.18848/2327-7955/cgp/v29i01/185-197",
+    "source": "https://api.crossref.org/works/10.18848%2F2327-7955%2Fcgp%2Fv29i01%2F185-197",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.18848/2327-7955/cgp/v29i01/185-197",
+      "journal": "The International Journal of Learning in Higher Education",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-89462d9cf2e1e35acc8d",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Palekh and art history",
+    "summary": "Journal article in NOOSPHERIC STUDIES (2022).",
+    "url": "https://doi.org/10.46724/noos.2022.4.50-54",
+    "source": "https://api.crossref.org/works/10.46724%2Fnoos.2022.4.50-54",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.46724/noos.2022.4.50-54",
+      "journal": "NOOSPHERIC STUDIES",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-5f9393470b714c5d5ae6",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Sarah Purser and the development of Ireland’s public art museums",
+    "summary": "Journal article in Women's History Review (2026).",
+    "url": "https://doi.org/10.1080/09612025.2026.2705119",
+    "source": "https://api.crossref.org/works/10.1080%2F09612025.2026.2705119",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/09612025.2026.2705119",
+      "journal": "Women's History Review",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-0f2d5fa0f5e1ee6123c3",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Are contemporary art museums non-profit institutions? Axioms, paradoxes, and contradictions on the economic role of museums",
+    "summary": "Journal article in Museum Management and Curatorship (2023).",
+    "url": "https://doi.org/10.1080/09647775.2023.2289120",
+    "source": "https://api.crossref.org/works/10.1080%2F09647775.2023.2289120",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/09647775.2023.2289120",
+      "journal": "Museum Management and Curatorship",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-459a9ef232c60ad53267",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Practicing Art History: Introduction",
+    "summary": "Journal article in Nineteenth-Century Art Worldwide (2021).",
+    "url": "https://doi.org/10.29411/ncaw.2021.20.3.6",
+    "source": "https://api.crossref.org/works/10.29411%2Fncaw.2021.20.3.6",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.29411/ncaw.2021.20.3.6",
+      "journal": "Nineteenth-Century Art Worldwide",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-047f64fc72b22f144e88",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art History Gone Amuck",
+    "summary": "Journal article in Academic Questions (2020).",
+    "url": "https://doi.org/10.1007/s12129-020-09902-w",
+    "source": "https://api.crossref.org/works/10.1007%2Fs12129-020-09902-w",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1007/s12129-020-09902-w",
+      "journal": "Academic Questions",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-d153760f599888c1bf2b",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Unsettling Canadian Art History",
+    "summary": "Journal article in Canadian Journal of Native Studies (2026).",
+    "url": "https://doi.org/10.63315/362szt93",
+    "source": "https://api.crossref.org/works/10.63315%2F362szt93",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.63315/362szt93",
+      "journal": "Canadian Journal of Native Studies",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-cb0ee04caebc21e997ee",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Decolonizing Ukrainian Art History",
+    "summary": "Journal article in Nationalities Papers (2024).",
+    "url": "https://doi.org/10.1017/nps.2024.58",
+    "source": "https://api.crossref.org/works/10.1017%2Fnps.2024.58",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1017/nps.2024.58",
+      "journal": "Nationalities Papers",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-143063aa093fe557bbd7",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Forward-Looking Art History",
+    "summary": "Journal article in The Art Bulletin (2021).",
+    "url": "https://doi.org/10.1080/00043079.2021.1850147",
+    "source": "https://api.crossref.org/works/10.1080%2F00043079.2021.1850147",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/00043079.2021.1850147",
+      "journal": "The Art Bulletin",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-644c6e8b171a432b0591",
+    "type": "paper",
+    "domain": "arts",
+    "name": "CONTEMPORARY ART MUSEUMS AND GALLERIES IN MOSCOW LEISURE SERVICES MARKET",
+    "summary": "Journal article in RSUH/RGGU Bulletin. Series Philosophy. Social Studies. Art Studies (2018).",
+    "url": "https://doi.org/10.28995/2073-6401-2018-1-96-104",
+    "source": "https://api.crossref.org/works/10.28995%2F2073-6401-2018-1-96-104",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.28995/2073-6401-2018-1-96-104",
+      "journal": "RSUH/RGGU Bulletin. Series Philosophy. Social Studies. Art Studies",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-792602da00cee97899d7",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Understanding Greek art history",
+    "summary": "Journal article in Art East Central (2021).",
+    "url": "https://doi.org/10.5817/aec2021-1-6",
+    "source": "https://api.crossref.org/works/10.5817%2Faec2021-1-6",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.5817/aec2021-1-6",
+      "journal": "Art East Central",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-30954bffc0911cd9bd6f",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Experience as Art History",
+    "summary": "Journal article in Art Journal (2024).",
+    "url": "https://doi.org/10.1080/00043249.2024.2403934",
+    "source": "https://api.crossref.org/works/10.1080%2F00043249.2024.2403934",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/00043249.2024.2403934",
+      "journal": "Art Journal",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-928d055b7ef7c695fe5c",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Transformative experiences at art museums to support flourishing in medicine",
+    "summary": "Journal article in Medical Education Online (2023).",
+    "url": "https://doi.org/10.1080/10872981.2023.2202914",
+    "source": "https://api.crossref.org/works/10.1080%2F10872981.2023.2202914",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/10872981.2023.2202914",
+      "journal": "Medical Education Online",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-33290d4f78575f02f0a7",
+    "type": "paper",
+    "domain": "arts",
+    "name": "The possibilities of art museums in preparing choreographers in China",
+    "summary": "Journal article in The Issues of Museology (2019).",
+    "url": "https://doi.org/10.21638/11701/spbu27.2019.207",
+    "source": "https://api.crossref.org/works/10.21638%2F11701%2Fspbu27.2019.207",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.21638/11701/spbu27.2019.207",
+      "journal": "The Issues of Museology",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-b91d389462cd756b7b15",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Sociocultural functions of art museums of Russia, 1960-1980’s",
+    "summary": "Journal article in Vestnik of Saint Petersburg State University of Culture (2018).",
+    "url": "https://doi.org/10.30725/2619-0303-2018-2-124-129",
+    "source": "https://api.crossref.org/works/10.30725%2F2619-0303-2018-2-124-129",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.30725/2619-0303-2018-2-124-129",
+      "journal": "Vestnik of Saint Petersburg State University of Culture",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-4df7309e71d542cc1d9c",
+    "type": "paper",
+    "domain": "arts",
+    "name": "The fragility of cultural philanthropy: why private art museums close",
+    "summary": "Journal article in International Journal of Cultural Policy (2024).",
+    "url": "https://doi.org/10.1080/10286632.2024.2365281",
+    "source": "https://api.crossref.org/works/10.1080%2F10286632.2024.2365281",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/10286632.2024.2365281",
+      "journal": "International Journal of Cultural Policy",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-16e9e147cf2dbe332791",
+    "type": "paper",
+    "domain": "arts",
+    "name": "How Art Museums Can Foster the Flourishing of Future Physicians",
+    "summary": "Journal article in Perspectives on Medical Education (2025).",
+    "url": "https://doi.org/10.5334/pme.1905",
+    "source": "https://api.crossref.org/works/10.5334%2Fpme.1905",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.5334/pme.1905",
+      "journal": "Perspectives on Medical Education",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-99ba1ce64232e67b3baf",
+    "type": "paper",
+    "domain": "arts",
+    "name": "The global rise of private art museums a literature review",
+    "summary": "Journal article in Poetics (2022).",
+    "url": "https://doi.org/10.1016/j.poetic.2022.101712",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.poetic.2022.101712",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1016/j.poetic.2022.101712",
+      "journal": "Poetics",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-c7a78965b8a5d9f8cf74",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Genotypes and spatial configurations of public art museums in Japan",
+    "summary": "Journal article in Journal of Asian Architecture and Building Engineering (2025).",
+    "url": "https://doi.org/10.1080/13467581.2025.2526197",
+    "source": "https://api.crossref.org/works/10.1080%2F13467581.2025.2526197",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/13467581.2025.2526197",
+      "journal": "Journal of Asian Architecture and Building Engineering",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-076852684412f499e706",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art History Therapy: The Role of Art History in the Psychotherapy Process",
+    "summary": "Journal article in Journal of Contemporary Psychotherapy (2023).",
+    "url": "https://doi.org/10.1007/s10879-023-09600-y",
+    "source": "https://api.crossref.org/works/10.1007%2Fs10879-023-09600-y",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1007/s10879-023-09600-y",
+      "journal": "Journal of Contemporary Psychotherapy",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-34f37839883ec91c6313",
+    "type": "paper",
+    "domain": "arts",
+    "name": "A STUDY ON IMAGES OF ART MUSEUMS ON SOCIAL MEDIA",
+    "summary": "Journal article in Journal of Architecture and Planning (Transactions of AIJ) (2018).",
+    "url": "https://doi.org/10.3130/aija.83.2271",
+    "source": "https://api.crossref.org/works/10.3130%2Faija.83.2271",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.3130/aija.83.2271",
+      "journal": "Journal of Architecture and Planning (Transactions of AIJ)",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-8962126fe5173e7a2dbd",
+    "type": "paper",
+    "domain": "arts",
+    "name": "The Fun Palace: How an Unrealized Project Influenced Art Museums",
+    "summary": "Journal article in Arts (2025).",
+    "url": "https://doi.org/10.3390/arts15010004",
+    "source": "https://api.crossref.org/works/10.3390%2Farts15010004",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.3390/arts15010004",
+      "journal": "Arts",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-83195cbb5a7bba9e586a",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Metaphor as Creativity in Audio Descriptive Tours for Art Museums",
+    "summary": "Journal article in Journal of Audiovisual Translation (2020).",
+    "url": "https://doi.org/10.47476/jat.v3i2.2020.128",
+    "source": "https://api.crossref.org/works/10.47476%2Fjat.v3i2.2020.128",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.47476/jat.v3i2.2020.128",
+      "journal": "Journal of Audiovisual Translation",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-326a23c5a1af7fb8e24b",
+    "type": "paper",
+    "domain": "arts",
+    "name": "‘Lineage of Eccentrics’: Popularization of Art History, or Rewriting Japanese Art History",
+    "summary": "Journal article in Korean Journal of Japanese Dtudies (2019).",
+    "url": "https://doi.org/10.29154/ilbi.2019.20.042",
+    "source": "https://api.crossref.org/works/10.29154%2Filbi.2019.20.042",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.29154/ilbi.2019.20.042",
+      "journal": "Korean Journal of Japanese Dtudies",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-51c80850c8f76e854987",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art Museums as Translanguaging Spaces: ESL Students, Multimodality, and Identities",
+    "summary": "Journal article in TESOL Journal (2021).",
+    "url": "https://doi.org/10.1002/tesj.643",
+    "source": "https://api.crossref.org/works/10.1002%2Ftesj.643",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1002/tesj.643",
+      "journal": "TESOL Journal",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-43155d2bc0396241c6c4",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Impact of Art Museums on the Aesthetic Education of Schoolchildren",
+    "summary": "Journal article in Porta Universorum (2026).",
+    "url": "https://doi.org/10.69760/portuni.26030006",
+    "source": "https://api.crossref.org/works/10.69760%2Fportuni.26030006",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.69760/portuni.26030006",
+      "journal": "Porta Universorum",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-f39ff7f2136e9b482828",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Interconnected impact: using CHAT to understand art museums as systems",
+    "summary": "Journal article in Museum Management and Curatorship (2018).",
+    "url": "https://doi.org/10.1080/09647775.2018.1440359",
+    "source": "https://api.crossref.org/works/10.1080%2F09647775.2018.1440359",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/09647775.2018.1440359",
+      "journal": "Museum Management and Curatorship",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-db25f13b19f8c5e984f2",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Awe & Memories of Learning in Science and Art Museums",
+    "summary": "Journal article in Visitor Studies (2021).",
+    "url": "https://doi.org/10.1080/10645578.2021.1907152",
+    "source": "https://api.crossref.org/works/10.1080%2F10645578.2021.1907152",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/10645578.2021.1907152",
+      "journal": "Visitor Studies",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-44476bf8894e93da2ed7",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Digital Art in Art Museums in the New Era-Take Queensland Museum of Modern Art as an Example",
+    "summary": "Journal article in International Journal of Current Science Research and Review (2023).",
+    "url": "https://doi.org/10.47191/ijcsrr/v6-i4-19",
+    "source": "https://api.crossref.org/works/10.47191%2Fijcsrr%2Fv6-i4-19",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.47191/ijcsrr/v6-i4-19",
+      "journal": "International Journal of Current Science Research and Review",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-0d0d5e8a76e627f8e528",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Should We Be Laughing More in Art Museums and Hospitals?",
+    "summary": "Journal article in AMA Journal of Ethics (2020).",
+    "url": "https://doi.org/10.1001/amajethics.2020.624",
+    "source": "https://api.crossref.org/works/10.1001%2Famajethics.2020.624",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1001/amajethics.2020.624",
+      "journal": "AMA Journal of Ethics",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-3d63bad10a38cf8fc83f",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Book Review: Simon Hayhoe «Blind Visitor Experiences at Art Museums»",
+    "summary": "Journal article in Journal of Modern Foreign Psychology (2024).",
+    "url": "https://doi.org/10.17759/jmfp.2023120403",
+    "source": "https://api.crossref.org/works/10.17759%2Fjmfp.2023120403",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.17759/jmfp.2023120403",
+      "journal": "Journal of Modern Foreign Psychology",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-381966b720832204ae3c",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Women artists in university art museums in Brazil: identifying initiatives",
+    "summary": "Journal article in Cadernos de Sociomuseologia (2023).",
+    "url": "https://doi.org/10.36572/csm.2023.vol.66.07",
+    "source": "https://api.crossref.org/works/10.36572%2Fcsm.2023.vol.66.07",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.36572/csm.2023.vol.66.07",
+      "journal": "Cadernos de Sociomuseologia",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-50f475f7c351f6037c9a",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Rebranding of Ukrainian Art Museums: Design as a Cultural Strategy",
+    "summary": "Journal article in Demiurge: Ideas, Technologies, Perspectives of Design (2021).",
+    "url": "https://doi.org/10.31866/2617-7951.4.2.2021.246829",
+    "source": "https://api.crossref.org/works/10.31866%2F2617-7951.4.2.2021.246829",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.31866/2617-7951.4.2.2021.246829",
+      "journal": "Demiurge: Ideas, Technologies, Perspectives of Design",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-064553dcef51fe4cf74b",
+    "type": "paper",
+    "domain": "arts",
+    "name": "“Not just for coal miners”: Unionization in U.S. art museums",
+    "summary": "Journal article in Curator: The Museum Journal (2023).",
+    "url": "https://doi.org/10.1111/cura.12574",
+    "source": "https://api.crossref.org/works/10.1111%2Fcura.12574",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1111/cura.12574",
+      "journal": "Curator: The Museum Journal",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-9ab471a5a7eeb5cc644c",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Improving lighting efficiency in existing art museums: a case study",
+    "summary": "Journal article in Facilities (2020).",
+    "url": "https://doi.org/10.1108/f-10-2019-0108",
+    "source": "https://api.crossref.org/works/10.1108%2Ff-10-2019-0108",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1108/f-10-2019-0108",
+      "journal": "Facilities",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-b03e396a6bdd3994235f",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Signals, Strategies, Statements: How Art Museums Shape the Art Market for Paintings of Heritage Significance",
+    "summary": "Journal article in International Journal of Arts Management (2026).",
+    "url": "https://doi.org/10.59876/b-pcmh-9q48",
+    "source": "https://api.crossref.org/works/10.59876%2Fb-pcmh-9q48",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.59876/b-pcmh-9q48",
+      "journal": "International Journal of Arts Management",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-65ddb9a94d5d935912cc",
+    "type": "paper",
+    "domain": "arts",
+    "name": "The Academy, the Market and the Art Museums in the Repositioning of Australian Aboriginal Art",
+    "summary": "Journal article in RACAR : Revue d'art canadienne (2020).",
+    "url": "https://doi.org/10.7202/1069783ar",
+    "source": "https://api.crossref.org/works/10.7202%2F1069783ar",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.7202/1069783ar",
+      "journal": "RACAR : Revue d'art canadienne",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-1266d63e428ac4a51d24",
+    "type": "paper",
+    "domain": "arts",
+    "name": "The Historical Evolution of Fine Art Museums and Art Galleries: Curatorial Practices and Sustainability Approaches",
+    "summary": "Journal article in International Journal For Multidisciplinary Research (2026).",
+    "url": "https://doi.org/10.36948/ijfmr.2026.v08i04.84011",
+    "source": "https://api.crossref.org/works/10.36948%2Fijfmr.2026.v08i04.84011",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.36948/ijfmr.2026.v08i04.84011",
+      "journal": "International Journal For Multidisciplinary Research",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-708beba3bfe3e22e6345",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Representations of Art and Art Museums in Children’s Picture Books by Perry Nodelman",
+    "summary": "Journal article in International Research in Children's Literature (2026).",
+    "url": "https://doi.org/10.3366/ircl.2026.0662",
+    "source": "https://api.crossref.org/works/10.3366%2Fircl.2026.0662",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.3366/ircl.2026.0662",
+      "journal": "International Research in Children's Literature",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-9cb22a5ee944b6fa0f05",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art tourism: divergent strategies in art museums and destination marketing organisations in North-Western Europe",
+    "summary": "Journal article in Scandinavian Journal of Hospitality and Tourism (2026).",
+    "url": "https://doi.org/10.1080/15022250.2026.2739823",
+    "source": "https://api.crossref.org/works/10.1080%2F15022250.2026.2739823",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/15022250.2026.2739823",
+      "journal": "Scandinavian Journal of Hospitality and Tourism",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-6e547cdb1a4afa5525f6",
+    "type": "paper",
+    "domain": "arts",
+    "name": "A New Art History of Australian Aboriginal Art",
+    "summary": "Journal article in INTERNATIONAL JOURNAL OF ART AND ART HISTORY (2020).",
+    "url": "https://doi.org/10.15640/ijaah.v8n1a4",
+    "source": "https://api.crossref.org/works/10.15640%2Fijaah.v8n1a4",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.15640/ijaah.v8n1a4",
+      "journal": "INTERNATIONAL JOURNAL OF ART AND ART HISTORY",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-f1454ad52b729300272c",
+    "type": "paper",
+    "domain": "arts",
+    "name": "The Nordic Art Journal: Writing New Art History",
+    "summary": "Journal article in FNG Research – the open-access web magazine of the Finnish National Gallery (2018).",
+    "url": "https://doi.org/10.66907/fngresearch.185236",
+    "source": "https://api.crossref.org/works/10.66907%2Ffngresearch.185236",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.66907/fngresearch.185236",
+      "journal": "FNG Research – the open-access web magazine of the Finnish National Gallery",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-898be3afce01b09ff281",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art criticism and art history in modern conditions",
+    "summary": "Journal article in National Academy of Managerial Staff of Culture and Arts Herald (2019).",
+    "url": "https://doi.org/10.32461/2226-3209.1.2019.167037",
+    "source": "https://api.crossref.org/works/10.32461%2F2226-3209.1.2019.167037",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.32461/2226-3209.1.2019.167037",
+      "journal": "National Academy of Managerial Staff of Culture and Arts Herald",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-801ee161e02398cce9aa",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Decolonize this art history: Imagining a decolonial art history programme at Kalamazoo College",
+    "summary": "Journal article in London Review of Education (2021).",
+    "url": "https://doi.org/10.14324/lre.19.1.22",
+    "source": "https://api.crossref.org/works/10.14324%2Flre.19.1.22",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.14324/lre.19.1.22",
+      "journal": "London Review of Education",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-8d2d789ce75a9238a1ba",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Developing Audio Description Scripts for Visually Impaired Visitors in Art Museums",
+    "summary": "Journal article in Museum (2025).",
+    "url": "https://doi.org/10.3724/2096-1715.2025.09.06.030",
+    "source": "https://api.crossref.org/works/10.3724%2F2096-1715.2025.09.06.030",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.3724/2096-1715.2025.09.06.030",
+      "journal": "Museum",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-3d61c5e59ebed8a77a60",
+    "type": "paper",
+    "domain": "arts",
+    "name": "An analysis of negative reviews in top art museums’ Facebook sites",
+    "summary": "Journal article in Museum Management and Curatorship (2018).",
+    "url": "https://doi.org/10.1080/09647775.2018.1550622",
+    "source": "https://api.crossref.org/works/10.1080%2F09647775.2018.1550622",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/09647775.2018.1550622",
+      "journal": "Museum Management and Curatorship",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-d60aa072aa46328d8ee9",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Christopher S. Wood: A History of Art History",
+    "summary": "Journal article in Periskop – Forum for kunsthistorisk debat (2022).",
+    "url": "https://doi.org/10.7146/periskop.v2022i27.133739",
+    "source": "https://api.crossref.org/works/10.7146%2Fperiskop.v2022i27.133739",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.7146/periskop.v2022i27.133739",
+      "journal": "Periskop – Forum for kunsthistorisk debat",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-c457339b2e96b32539fe",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Wood, Christopher S. A History of Art History",
+    "summary": "Journal article in Renaissance and Reformation (2020).",
+    "url": "https://doi.org/10.33137/rr.v43i1.34144",
+    "source": "https://api.crossref.org/works/10.33137%2Frr.v43i1.34144",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.33137/rr.v43i1.34144",
+      "journal": "Renaissance and Reformation",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-c5d5b7a10340686b58fa",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Measuring the Rothko experience in school visitors to modern art museums",
+    "summary": "Journal article in The Journal of Educational Research (2022).",
+    "url": "https://doi.org/10.1080/00220671.2022.2074950",
+    "source": "https://api.crossref.org/works/10.1080%2F00220671.2022.2074950",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/00220671.2022.2074950",
+      "journal": "The Journal of Educational Research",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-cbe7f0603b8b6a8cadcc",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Psychophysiological and behavioral responses to descriptive labels in modern art museums",
+    "summary": "Journal article in PLOS ONE (2023).",
+    "url": "https://doi.org/10.1371/journal.pone.0284149",
+    "source": "https://api.crossref.org/works/10.1371%2Fjournal.pone.0284149",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1371/journal.pone.0284149",
+      "journal": "PLOS ONE",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-11089f86c78cb496a72e",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Singapore Art History as a History of Mobilities",
+    "summary": "Journal article in Konsthistorisk tidskrift/Journal of Art History (2022).",
+    "url": "https://doi.org/10.1080/00233609.2022.2145351",
+    "source": "https://api.crossref.org/works/10.1080%2F00233609.2022.2145351",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/00233609.2022.2145351",
+      "journal": "Konsthistorisk tidskrift/Journal of Art History",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-df064febdbc243f897c3",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Visits to figurative art museums may lower blood pressure and stress",
+    "summary": "Journal article in Arts & Health (2018).",
+    "url": "https://doi.org/10.1080/17533015.2018.1443953",
+    "source": "https://api.crossref.org/works/10.1080%2F17533015.2018.1443953",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/17533015.2018.1443953",
+      "journal": "Arts & Health",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-f629660d15719a281c14",
+    "type": "paper",
+    "domain": "arts",
+    "name": "The Possible Role of Art Museums in Regard to Educational Reform",
+    "summary": "Journal article in Intercultural Relations (2019).",
+    "url": "https://doi.org/10.12797/rm.02.2018.04.06",
+    "source": "https://api.crossref.org/works/10.12797%2Frm.02.2018.04.06",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.12797/rm.02.2018.04.06",
+      "journal": "Intercultural Relations",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-7e2cafefb11590febfeb",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Creating Interfaith Dialogue in Art Museums: A Community and Museum Collaboration",
+    "summary": "Journal article in Journal of Museum Education (2022).",
+    "url": "https://doi.org/10.1080/10598650.2022.2044610",
+    "source": "https://api.crossref.org/works/10.1080%2F10598650.2022.2044610",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/10598650.2022.2044610",
+      "journal": "Journal of Museum Education",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-531c6313d8416af17a79",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Collecting the “Other Americas”: Ancient Americas Collections in American Art Museums",
+    "summary": "Journal article in Hispanic American Historical Review (2026).",
+    "url": "https://doi.org/10.1215/00182168-12641321",
+    "source": "https://api.crossref.org/works/10.1215%2F00182168-12641321",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1215/00182168-12641321",
+      "journal": "Hispanic American Historical Review",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-d6cdc6e8d6f73a1d79be",
+    "type": "paper",
+    "domain": "arts",
+    "name": "One mobile app – seven art museums. A case study of Kunstporten",
+    "summary": "Journal article in Nordisk Museologi (2020).",
+    "url": "https://doi.org/10.5617/nm.8443",
+    "source": "https://api.crossref.org/works/10.5617%2Fnm.8443",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.5617/nm.8443",
+      "journal": "Nordisk Museologi",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-9e6f58e82c99015ff0a7",
+    "type": "paper",
+    "domain": "arts",
+    "name": "The Evaluation and Practices of Social Inclusion in Chilean Art Museums",
+    "summary": "Journal article in The International Journal of the Inclusive Museum (2024).",
+    "url": "https://doi.org/10.18848/1835-2014/cgp/v18i01/19-42",
+    "source": "https://api.crossref.org/works/10.18848%2F1835-2014%2Fcgp%2Fv18i01%2F19-42",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.18848/1835-2014/cgp/v18i01/19-42",
+      "journal": "The International Journal of the Inclusive Museum",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-5171d69215df50c9ce14",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Psychological Anxiety Intervention for Young Audiences: Effectiveness Evaluation of Art Museums",
+    "summary": "Journal article in International Journal of Mental Health Promotion (2024).",
+    "url": "https://doi.org/10.32604/ijmhp.2023.045203",
+    "source": "https://api.crossref.org/works/10.32604%2Fijmhp.2023.045203",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.32604/ijmhp.2023.045203",
+      "journal": "International Journal of Mental Health Promotion",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-3b0bd8ac1ca3069e35f8",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Social Media Communication in Spanish Art Museums: Insights From a Survey",
+    "summary": "Journal article in Curator: The Museum Journal (2026).",
+    "url": "https://doi.org/10.1111/cura.70072",
+    "source": "https://api.crossref.org/works/10.1111%2Fcura.70072",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1111/cura.70072",
+      "journal": "Curator: The Museum Journal",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-761f0caf4e9c6982c779",
+    "type": "paper",
+    "domain": "arts",
+    "name": "The German Federal Republic (Bundesrepublik Deutschland) Art Museums` practices for children",
+    "summary": "Journal article in National Academy of Managerial Staff of Culture and Arts Herald (2018).",
+    "url": "https://doi.org/10.32461/2226-3209.4.2018.152942",
+    "source": "https://api.crossref.org/works/10.32461%2F2226-3209.4.2018.152942",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.32461/2226-3209.4.2018.152942",
+      "journal": "National Academy of Managerial Staff of Culture and Arts Herald",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-8962448b14ff760ca92c",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Open Data Practices of Art Museums in Wikidata: A Compliance Assessment",
+    "summary": "Journal article in Journal of Open Humanities Data (2025).",
+    "url": "https://doi.org/10.5334/johd.438",
+    "source": "https://api.crossref.org/works/10.5334%2Fjohd.438",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.5334/johd.438",
+      "journal": "Journal of Open Humanities Data",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-47f208acf42e03247025",
+    "type": "paper",
+    "domain": "arts",
+    "name": "The Research of the Innovation and Reform Methods on Art Museums",
+    "summary": "Journal article in Economics & Management Review (2023).",
+    "url": "https://doi.org/10.37420/j.emr.2023.04",
+    "source": "https://api.crossref.org/works/10.37420%2Fj.emr.2023.04",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.37420/j.emr.2023.04",
+      "journal": "Economics & Management Review",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-578cf93f8a781a92fe30",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Traditional or Contemporary Art? A Study of Educational Approaches to Children in Two Chinese Art Museums",
+    "summary": "Journal article in Journal of Museum Education (2023).",
+    "url": "https://doi.org/10.1080/10598650.2023.2172660",
+    "source": "https://api.crossref.org/works/10.1080%2F10598650.2023.2172660",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/10598650.2023.2172660",
+      "journal": "Journal of Museum Education",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-f78bf8f5ad98cd4cc5ac",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Introduction: Faroese Art History Today",
+    "summary": "Journal article in Periskop – Forum for kunsthistorisk debat (2024).",
+    "url": "https://doi.org/10.7146/periskop.v2024i32.150334",
+    "source": "https://api.crossref.org/works/10.7146%2Fperiskop.v2024i32.150334",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.7146/periskop.v2024i32.150334",
+      "journal": "Periskop – Forum for kunsthistorisk debat",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-4ec660af80f7f0d3fab2",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art History at the Limits",
+    "summary": "Journal article in The Art Bulletin (2025).",
+    "url": "https://doi.org/10.1080/00043079.2025.2505389",
+    "source": "https://api.crossref.org/works/10.1080%2F00043079.2025.2505389",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/00043079.2025.2505389",
+      "journal": "The Art Bulletin",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-85330fa82824808278a5",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Queer Ecologies of Art History",
+    "summary": "Journal article in Art History (2024).",
+    "url": "https://doi.org/10.1093/arthis/ulae053",
+    "source": "https://api.crossref.org/works/10.1093%2Farthis%2Fulae053",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1093/arthis/ulae053",
+      "journal": "Art History",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-26d0da5b4c72ac72a2df",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art History in the Wake",
+    "summary": "Journal article in American Art (2026).",
+    "url": "https://doi.org/10.1086/743576",
+    "source": "https://api.crossref.org/works/10.1086%2F743576",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1086/743576",
+      "journal": "American Art",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-99ebf31015a3af26097c",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art History at the Barricades",
+    "summary": "Journal article in Art History (2019).",
+    "url": "https://doi.org/10.1111/1467-8365.12440",
+    "source": "https://api.crossref.org/works/10.1111%2F1467-8365.12440",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1111/1467-8365.12440",
+      "journal": "Art History",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-a48c19f0c179ec958ee1",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Business models transformed by digitalization in contemporary art museums and galleries",
+    "summary": "Journal article in Journal of Graphic Engineering and Design (2022).",
+    "url": "https://doi.org/10.24867/jged-2022-1-013",
+    "source": "https://api.crossref.org/works/10.24867%2Fjged-2022-1-013",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.24867/jged-2022-1-013",
+      "journal": "Journal of Graphic Engineering and Design",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-8016ca81329bbac0943a",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Authentic Assessment in Art History",
+    "summary": "Journal article in Art History Pedagogy & Practice (2026).",
+    "url": "https://doi.org/10.14713/ahpp.v9i1.2233",
+    "source": "https://api.crossref.org/works/10.14713%2Fahpp.v9i1.2233",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.14713/ahpp.v9i1.2233",
+      "journal": "Art History Pedagogy & Practice",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-50abfd9c77f9a97dcca8",
+    "type": "paper",
+    "domain": "arts",
+    "name": "The image of the national art museums among young audiences interested and not interested in art",
+    "summary": "Journal article in Marketing i Rynek (2022).",
+    "url": "https://doi.org/10.33226/1231-7853.2022.12.4",
+    "source": "https://api.crossref.org/works/10.33226%2F1231-7853.2022.12.4",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.33226/1231-7853.2022.12.4",
+      "journal": "Marketing i Rynek",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-53e069ea0636fbd4b967",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Writing Art History After Occupy",
+    "summary": "Journal article in October (2025).",
+    "url": "https://doi.org/10.1162/octo.a.7",
+    "source": "https://api.crossref.org/works/10.1162%2Focto.a.7",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1162/octo.a.7",
+      "journal": "October",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-8b448ed5357281f3c21d",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art History as Black Study",
+    "summary": "Journal article in Art History (2021).",
+    "url": "https://doi.org/10.1111/1467-8365.12612",
+    "source": "https://api.crossref.org/works/10.1111%2F1467-8365.12612",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1111/1467-8365.12612",
+      "journal": "Art History",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-def126966eb278c4f1bc",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Decolonizing art history in Austria",
+    "summary": "Journal article in Historical Thinking, Culture, and Education (2026).",
+    "url": "https://doi.org/10.12685/htce.1602",
+    "source": "https://api.crossref.org/works/10.12685%2Fhtce.1602",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.12685/htce.1602",
+      "journal": "Historical Thinking, Culture, and Education",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-5e4248040a24968f5b94",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art History and the Local",
+    "summary": "Journal article in Panorama (2022).",
+    "url": "https://doi.org/10.24926/24716839.13157",
+    "source": "https://api.crossref.org/works/10.24926%2F24716839.13157",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.24926/24716839.13157",
+      "journal": "Panorama",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-496f0e60ad21d990171f",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art History and Other Stories",
+    "summary": "Journal article in ARS (São Paulo) (2020).",
+    "url": "https://doi.org/10.11606/issn.2178-0447.ars.2020.162471",
+    "source": "https://api.crossref.org/works/10.11606%2Fissn.2178-0447.ars.2020.162471",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.11606/issn.2178-0447.ars.2020.162471",
+      "journal": "ARS (São Paulo)",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-51534c924b8e8033e61d",
+    "type": "paper",
+    "domain": "arts",
+    "name": "An Art History to Emerge",
+    "summary": "Journal article in Art Journal (2021).",
+    "url": "https://doi.org/10.1080/00043249.2021.2004052",
+    "source": "https://api.crossref.org/works/10.1080%2F00043249.2021.2004052",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/00043249.2021.2004052",
+      "journal": "Art Journal",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-8644a7abfdf4577326e3",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art History and Racial Capitalism",
+    "summary": "Journal article in Art History (2022).",
+    "url": "https://doi.org/10.1111/1467-8365.12676",
+    "source": "https://api.crossref.org/works/10.1111%2F1467-8365.12676",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1111/1467-8365.12676",
+      "journal": "Art History",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-f55e6ad85e9f55d000f0",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art History and Binary Thinking",
+    "summary": "Journal article in Art History (2026).",
+    "url": "https://doi.org/10.1093/arthis/ulag012",
+    "source": "https://api.crossref.org/works/10.1093%2Farthis%2Fulag012",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1093/arthis/ulag012",
+      "journal": "Art History",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-37b8bd1702774c13cc45",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Toward an inclusive art history",
+    "summary": "Journal article in World Art (2020).",
+    "url": "https://doi.org/10.1080/21500894.2020.1838943",
+    "source": "https://api.crossref.org/works/10.1080%2F21500894.2020.1838943",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/21500894.2020.1838943",
+      "journal": "World Art",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-79ae272282484040ae76",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Language and Chinese Art History",
+    "summary": "Journal article in Australian and New Zealand Journal of Art (2021).",
+    "url": "https://doi.org/10.1080/14434318.2021.1934774",
+    "source": "https://api.crossref.org/works/10.1080%2F14434318.2021.1934774",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/14434318.2021.1934774",
+      "journal": "Australian and New Zealand Journal of Art",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-9ca5a314b15b385154a1",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Technical Art History as Method",
+    "summary": "Journal article in The Art Bulletin (2019).",
+    "url": "https://doi.org/10.1080/00043079.2019.1602446",
+    "source": "https://api.crossref.org/works/10.1080%2F00043079.2019.1602446",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/00043079.2019.1602446",
+      "journal": "The Art Bulletin",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-5554057610938922c703",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Affiliations of Postcolonial Art History",
+    "summary": "Journal article in Oxford Art Journal (2020).",
+    "url": "https://doi.org/10.1093/oxartj/kcaa016",
+    "source": "https://api.crossref.org/works/10.1093%2Foxartj%2Fkcaa016",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1093/oxartj/kcaa016",
+      "journal": "Oxford Art Journal",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-a5e25a103f5b5b4d5ca3",
+    "type": "paper",
+    "domain": "arts",
+    "name": "The Zombification of Art History",
+    "summary": "Journal article in Journal of Science and Technology of the Arts (2019).",
+    "url": "https://doi.org/10.7559/citarj.v11i2.663",
+    "source": "https://api.crossref.org/works/10.7559%2Fcitarj.v11i2.663",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.7559/citarj.v11i2.663",
+      "journal": "Journal of Science and Technology of the Arts",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-87c959ce78a1a73c2d4d",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Digital art history in 2021",
+    "summary": "Journal article in History Compass (2021).",
+    "url": "https://doi.org/10.1111/hic3.12678",
+    "source": "https://api.crossref.org/works/10.1111%2Fhic3.12678",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1111/hic3.12678",
+      "journal": "History Compass",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-3caa15002c92067b23f4",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Why Scenography and Art History?",
+    "summary": "Journal article in Konsthistorisk tidskrift/Journal of Art History (2021).",
+    "url": "https://doi.org/10.1080/00233609.2021.1923566",
+    "source": "https://api.crossref.org/works/10.1080%2F00233609.2021.1923566",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/00233609.2021.1923566",
+      "journal": "Konsthistorisk tidskrift/Journal of Art History",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-54a178923f3e77dafb2d",
+    "type": "paper",
+    "domain": "arts",
+    "name": "The economics of art history",
+    "summary": "Journal article in Journal of Cultural Economics (2023).",
+    "url": "https://doi.org/10.1007/s10824-023-09485-8",
+    "source": "https://api.crossref.org/works/10.1007%2Fs10824-023-09485-8",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1007/s10824-023-09485-8",
+      "journal": "Journal of Cultural Economics",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-d7ce9c036b49d7986ed1",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Two Histories of Art History",
+    "summary": "Journal article in Art History (2021).",
+    "url": "https://doi.org/10.1111/1467-8365.12564",
+    "source": "https://api.crossref.org/works/10.1111%2F1467-8365.12564",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1111/1467-8365.12564",
+      "journal": "Art History",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-260783cbbf7acbb3c62e",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Introduction: Translation as Art History",
+    "summary": "Journal article in Ars Orientalis (2018).",
+    "url": "https://doi.org/10.3998/ars.13441566.0048.001",
+    "source": "https://api.crossref.org/works/10.3998%2Fars.13441566.0048.001",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.3998/ars.13441566.0048.001",
+      "journal": "Ars Orientalis",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-a6b61e47bab7c1fbbef9",
+    "type": "paper",
+    "domain": "arts",
+    "name": "On concepts and art history",
+    "summary": "Journal article in Res: Anthropology and Aesthetics (2026).",
+    "url": "https://doi.org/10.1086/739886",
+    "source": "https://api.crossref.org/works/10.1086%2F739886",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1086/739886",
+      "journal": "Res: Anthropology and Aesthetics",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-bf842d7a6cca03c9e80e",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Is American Art History Conservative?",
+    "summary": "Journal article in Panorama (2022).",
+    "url": "https://doi.org/10.24926/24716839.1542",
+    "source": "https://api.crossref.org/works/10.24926%2F24716839.1542",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.24926/24716839.1542",
+      "journal": "Panorama",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-467b4892a7d11d09d3db",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Me and Art History – The Contribution of Art History Studies to Students’ Identity Work",
+    "summary": "Journal article in International Journal of Learning, Teaching and Educational Research (2019).",
+    "url": "https://doi.org/10.26803/ijlter.18.3.3",
+    "source": "https://api.crossref.org/works/10.26803%2Fijlter.18.3.3",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.26803/ijlter.18.3.3",
+      "journal": "International Journal of Learning, Teaching and Educational Research",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-8b7d72949799cc571d44",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Romanian Art History During the 1950s as a Form of Social History of Art",
+    "summary": "Journal article in Art History & Criticism (2023).",
+    "url": "https://doi.org/10.2478/mik-2023-0007",
+    "source": "https://api.crossref.org/works/10.2478%2Fmik-2023-0007",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.2478/mik-2023-0007",
+      "journal": "Art History & Criticism",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-6493a7f6fede9c533b25",
+    "type": "paper",
+    "domain": "arts",
+    "name": "The Presence of Greek Art History Studies in Korea: Between Archaeology and Art History",
+    "summary": "Journal article in Journal of the Association of Western Art History (2025).",
+    "url": "https://doi.org/10.16901/jawah.2025.02.62.103",
+    "source": "https://api.crossref.org/works/10.16901%2Fjawah.2025.02.62.103",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.16901/jawah.2025.02.62.103",
+      "journal": "Journal of the Association of Western Art History",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-f2c88a483c352672fbba",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Methodology of studying art: sociology, culturology, and art history",
+    "summary": "Journal article in Философия и культура (2021).",
+    "url": "https://doi.org/10.7256/2454-0757.2021.4.36112",
+    "source": "https://api.crossref.org/works/10.7256%2F2454-0757.2021.4.36112",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.7256/2454-0757.2021.4.36112",
+      "journal": "Философия и культура",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-e37e51a86cbed61ef296",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Jewish Art and Yiddish Art History: Leo Koenig's Renesans",
+    "summary": "Journal article in Shofar: An Interdisciplinary Journal of Jewish Studies (2022).",
+    "url": "https://doi.org/10.1353/sho.2022.0001",
+    "source": "https://api.crossref.org/works/10.1353%2Fsho.2022.0001",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1353/sho.2022.0001",
+      "journal": "Shofar: An Interdisciplinary Journal of Jewish Studies",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-2ea73383330922382045",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Mapping Art History: Enhancing the Teaching of German Art History with Student-Created Maps",
+    "summary": "Journal article in Art Documentation: Journal of the Art Libraries Society of North America (2019).",
+    "url": "https://doi.org/10.1086/703509",
+    "source": "https://api.crossref.org/works/10.1086%2F703509",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1086/703509",
+      "journal": "Art Documentation: Journal of the Art Libraries Society of North America",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-c44f4cdf6bbc0cebdc3c",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Rethinking Australia’s Art History: The Challenge of Aboriginal Art",
+    "summary": "Journal article in Australian and New Zealand Journal of Art (2021).",
+    "url": "https://doi.org/10.1080/14434318.2021.1934785",
+    "source": "https://api.crossref.org/works/10.1080%2F14434318.2021.1934785",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/14434318.2021.1934785",
+      "journal": "Australian and New Zealand Journal of Art",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-ba0c8fbc94849aa4e902",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Reading Contemporary Art: Comparative Art History Education through Themes",
+    "summary": "Journal article in Eurasian Journal of Educational Research (2021).",
+    "url": "https://doi.org/10.14689/ejer.2021.92.12",
+    "source": "https://api.crossref.org/works/10.14689%2Fejer.2021.92.12",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.14689/ejer.2021.92.12",
+      "journal": "Eurasian Journal of Educational Research",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-04429d8984ecda1c6f3f",
+    "type": "paper",
+    "domain": "arts",
+    "name": "THE PSYCHOLOGY OF ART AS AN ART HISTORY DISCIPLINE",
+    "summary": "Journal article in Articult (2022).",
+    "url": "https://doi.org/10.28995/2227-6165-2022-4-80-101",
+    "source": "https://api.crossref.org/works/10.28995%2F2227-6165-2022-4-80-101",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.28995/2227-6165-2022-4-80-101",
+      "journal": "Articult",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-2d9c69ba1006b3da809a",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Enhancing Art Education Through Virtual Reality: The Impact of Virtual Art Museums on Junior High School Students",
+    "summary": "Journal article in Research and Advances in Education (2024).",
+    "url": "https://doi.org/10.56397/rae.2024.09.05",
+    "source": "https://api.crossref.org/works/10.56397%2Frae.2024.09.05",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.56397/rae.2024.09.05",
+      "journal": "Research and Advances in Education",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-3f7acbb3f915a12e491d",
+    "type": "paper",
+    "domain": "arts",
+    "name": "How Digitized Art May Invite or Inhibit Online Visitor Participation (and Why It Matters for Art Museums)",
+    "summary": "Journal article in The International Journal of the Inclusive Museum (2018).",
+    "url": "https://doi.org/10.18848/1835-2014/cgp/v11i03/51-72",
+    "source": "https://api.crossref.org/works/10.18848%2F1835-2014%2Fcgp%2Fv11i03%2F51-72",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.18848/1835-2014/cgp/v11i03/51-72",
+      "journal": "The International Journal of the Inclusive Museum",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-5f09a9af91a5c02de7ff",
+    "type": "paper",
+    "domain": "arts",
+    "name": "A Co-constructive Pedagogy for Early Childhood Art Education in the Art Museums of Aotearoa New Zealand",
+    "summary": "Journal article in Museum Worlds (2025).",
+    "url": "https://doi.org/10.3167/armw.2025.130120",
+    "source": "https://api.crossref.org/works/10.3167%2Farmw.2025.130120",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.3167/armw.2025.130120",
+      "journal": "Museum Worlds",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-f9da651beade1d79ee5c",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Horizonless: Blurring the Boundaries Between Architecture, Art, and Landscape in the Naoshima and Teshima Island Art Museums",
+    "summary": "Journal article in Fabrications (2025).",
+    "url": "https://doi.org/10.1080/10331867.2026.2660254",
+    "source": "https://api.crossref.org/works/10.1080%2F10331867.2026.2660254",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/10331867.2026.2660254",
+      "journal": "Fabrications",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-bd77c9b8058f398d1cbf",
+    "type": "paper",
+    "domain": "arts",
+    "name": "A Case Study on Environmental Art Education for Elementary School Students connected with Art Museums Environmental Exhibition",
+    "summary": "Journal article in Journal of Basic Design & Art (2019).",
+    "url": "https://doi.org/10.47294/ksbda.20.2.31",
+    "source": "https://api.crossref.org/works/10.47294%2Fksbda.20.2.31",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.47294/ksbda.20.2.31",
+      "journal": "Journal of Basic Design & Art",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-7fa3652a7572c146993c",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Reimagining Engagement: A Case Study of Interactive Educational Programs in Art Museums",
+    "summary": "Journal article in Highlights in Art and Design (2024).",
+    "url": "https://doi.org/10.54097/efh98835",
+    "source": "https://api.crossref.org/works/10.54097%2Fefh98835",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.54097/efh98835",
+      "journal": "Highlights in Art and Design",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-3faefe622d091615f753",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Identification of effective criteria to improve lighting quality in existing art museums",
+    "summary": "Journal article in Journal of Facilities Management (2020).",
+    "url": "https://doi.org/10.1108/jfm-10-2019-0057",
+    "source": "https://api.crossref.org/works/10.1108%2Fjfm-10-2019-0057",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1108/jfm-10-2019-0057",
+      "journal": "Journal of Facilities Management",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-cf1e1efc82a64c14829e",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Research on Interactive Exhibition Design in Art Museums Based on Audience Participation",
+    "summary": "Journal article in Journal of Humanities, Arts and Social Science (2024).",
+    "url": "https://doi.org/10.26855/jhass.2024.04.028",
+    "source": "https://api.crossref.org/works/10.26855%2Fjhass.2024.04.028",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.26855/jhass.2024.04.028",
+      "journal": "Journal of Humanities, Arts and Social Science",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-a952726a45ea75707ddb",
+    "type": "paper",
+    "domain": "arts",
+    "name": "On History and Art History (and Women, of course)",
+    "summary": "Journal article in Eighteenth-Century Studies (2019).",
+    "url": "https://doi.org/10.1353/ecs.2019.0001",
+    "source": "https://api.crossref.org/works/10.1353%2Fecs.2019.0001",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1353/ecs.2019.0001",
+      "journal": "Eighteenth-Century Studies",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-cdbb288417b7e1f515fa",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Who is on Show? Globalization of Private Contemporary Art Museums in China",
+    "summary": "Journal article in Cultural Sociology (2024).",
+    "url": "https://doi.org/10.1177/17499755241246030",
+    "source": "https://api.crossref.org/works/10.1177%2F17499755241246030",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1177/17499755241246030",
+      "journal": "Cultural Sociology",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-17b960edf55662c60d2d",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Exploring the Potential of Artificial Intelligence and Computing Technologies in Art Museums",
+    "summary": "Journal article in ITM Web of Conferences (2023).",
+    "url": "https://doi.org/10.1051/itmconf/20235301004",
+    "source": "https://api.crossref.org/works/10.1051%2Fitmconf%2F20235301004",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1051/itmconf/20235301004",
+      "journal": "ITM Web of Conferences",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-e7ae328369b869099e9a",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Why Do People Visit Art Museums? Examining Visitor Motivations and Visit Outcomes",
+    "summary": "Journal article in Empirical Studies of the Arts (2021).",
+    "url": "https://doi.org/10.1177/02762374211011740",
+    "source": "https://api.crossref.org/works/10.1177%2F02762374211011740",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1177/02762374211011740",
+      "journal": "Empirical Studies of the Arts",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-d8e02576cbb454b3d273",
+    "type": "paper",
+    "domain": "arts",
+    "name": "A study on Space Graphic Interface(SGI) in exhibitions of art museums",
+    "summary": "Journal article in Journal of Basic Design & Art (2018).",
+    "url": "https://doi.org/10.47294/ksbda.19.4.38",
+    "source": "https://api.crossref.org/works/10.47294%2Fksbda.19.4.38",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.47294/ksbda.19.4.38",
+      "journal": "Journal of Basic Design & Art",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-8104fe509f0df1585392",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Mobile eye tracking in art museums: From visitor research to museum practice",
+    "summary": "Journal article in Current Opinion in Psychology (2026).",
+    "url": "https://doi.org/10.1016/j.copsyc.2026.102360",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.copsyc.2026.102360",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1016/j.copsyc.2026.102360",
+      "journal": "Current Opinion in Psychology",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-b921143e2208b3cdfd49",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Differences in sustainability approaches from the mission statements of museums – the case of CEE and other European contemporary art museums",
+    "summary": "Journal article in Journal of Contemporary Central and Eastern Europe (2023).",
+    "url": "https://doi.org/10.1080/25739638.2023.2258610",
+    "source": "https://api.crossref.org/works/10.1080%2F25739638.2023.2258610",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/25739638.2023.2258610",
+      "journal": "Journal of Contemporary Central and Eastern Europe",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-9ef0691bc4a45acd630c",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Egypt in/and Africa Exhibitions, Questions and Complexities in American Art Museums",
+    "summary": "Journal article in African Arts (2024).",
+    "url": "https://doi.org/10.1162/afar_a_00749",
+    "source": "https://api.crossref.org/works/10.1162%2Fafar_a_00749",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1162/afar_a_00749",
+      "journal": "African Arts",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-7e2ec69d9e4920cc5e86",
+    "type": "paper",
+    "domain": "arts",
+    "name": "How MLA Collaboration is Changing Exhibition Spaces of Art Museums in Japan...",
+    "summary": "Journal article in Joho Chishiki Gakkaishi (2020).",
+    "url": "https://doi.org/10.2964/jsik_2020_005",
+    "source": "https://api.crossref.org/works/10.2964%2Fjsik_2020_005",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.2964/jsik_2020_005",
+      "journal": "Joho Chishiki Gakkaishi",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-f15da2bf8843f1d7a3af",
+    "type": "paper",
+    "domain": "arts",
+    "name": "How can art museums develop new business opportunities? Exploring young visitors’ experience",
+    "summary": "Journal article in Young Consumers (2020).",
+    "url": "https://doi.org/10.1108/yc-09-2019-1049",
+    "source": "https://api.crossref.org/works/10.1108%2Fyc-09-2019-1049",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1108/yc-09-2019-1049",
+      "journal": "Young Consumers",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-3756c2fe4f6deaf9ef5e",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Positioning Video Making in Art Museums at the Intersection of Multiple Contexts",
+    "summary": "Journal article in Studies in Art Education (2024).",
+    "url": "https://doi.org/10.1080/00393541.2024.2390784",
+    "source": "https://api.crossref.org/works/10.1080%2F00393541.2024.2390784",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/00393541.2024.2390784",
+      "journal": "Studies in Art Education",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-a109c95ecad6a1196544",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Cultural Disconnection During the Pandemic: Access, Art Museums, and the Digital Divide",
+    "summary": "Journal article in Journal of Cultural Research in Art Education (2021).",
+    "url": "https://doi.org/10.2458/jcrae.4799",
+    "source": "https://api.crossref.org/works/10.2458%2Fjcrae.4799",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.2458/jcrae.4799",
+      "journal": "Journal of Cultural Research in Art Education",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-db0b258d4f76eb9b4ca7",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Digital Art History for the Masses? The Role of the Public Digital Art History Lab",
+    "summary": "Journal article in Život umjetnosti (2019).",
+    "url": "https://doi.org/10.31664/zu.2019.105.09",
+    "source": "https://api.crossref.org/works/10.31664%2Fzu.2019.105.09",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.31664/zu.2019.105.09",
+      "journal": "Život umjetnosti",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-da6b1220287a44bca0a3",
+    "type": "paper",
+    "domain": "arts",
+    "name": "The Value, Practice and Future Prospects of Social Education in Art Museums",
+    "summary": "Journal article in Academic Conferences Series (2025).",
+    "url": "https://doi.org/10.62381/acs.meha2025.04",
+    "source": "https://api.crossref.org/works/10.62381%2Facs.meha2025.04",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.62381/acs.meha2025.04",
+      "journal": "Academic Conferences Series",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-47693d5f4448f08b142d",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art Museums and Exclusionary Visions of Nationhood: The Possibilities for Docent Training",
+    "summary": "Journal article in Journal of Museum Education (2021).",
+    "url": "https://doi.org/10.1080/10598650.2021.1955198",
+    "source": "https://api.crossref.org/works/10.1080%2F10598650.2021.1955198",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/10598650.2021.1955198",
+      "journal": "Journal of Museum Education",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-ade3f0d1702af65ded95",
+    "type": "paper",
+    "domain": "arts",
+    "name": "SAGE-VR: state-aware semantic tile streaming for networked virtual art museums",
+    "summary": "Journal article in Scientific Reports (2026).",
+    "url": "https://doi.org/10.1038/s41598-026-79965-2",
+    "source": "https://api.crossref.org/works/10.1038%2Fs41598-026-79965-2",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1038/s41598-026-79965-2",
+      "journal": "Scientific Reports",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-c8c9bde88fd08325dcb4",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Exploration of Art Museums Using an Open Narrative Technique and Evolution Process",
+    "summary": "Journal article in Asia-pacific Journal of Convergent Research Interchange (2023).",
+    "url": "https://doi.org/10.47116/apjcri.2023.01.18",
+    "source": "https://api.crossref.org/works/10.47116%2Fapjcri.2023.01.18",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.47116/apjcri.2023.01.18",
+      "journal": "Asia-pacific Journal of Convergent Research Interchange",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-0676855abecb9b5e817a",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Organizational Isomorphism during Crisis: Market Practices and U.S. Art Museums, 2006–2011",
+    "summary": "Journal article in Socius: Sociological Research for a Dynamic World (2024).",
+    "url": "https://doi.org/10.1177/23780231241258607",
+    "source": "https://api.crossref.org/works/10.1177%2F23780231241258607",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1177/23780231241258607",
+      "journal": "Socius: Sociological Research for a Dynamic World",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-7ae73f71565c6a732341",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Ornament and European Modernism: From Art Practice to Art History",
+    "summary": "Journal article in Journal of Design History (2020).",
+    "url": "https://doi.org/10.1093/jdh/epaa024",
+    "source": "https://api.crossref.org/works/10.1093%2Fjdh%2Fepaa024",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1093/jdh/epaa024",
+      "journal": "Journal of Design History",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-8b7cf0c484862d444f64",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Integrating Pre-Colonial Indigenous Australian Art into Global Art History",
+    "summary": "Journal article in Journal of Anthropological and Archaeological Sciences (2025).",
+    "url": "https://doi.org/10.32474/jaas.2025.10.000350",
+    "source": "https://api.crossref.org/works/10.32474%2Fjaas.2025.10.000350",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.32474/jaas.2025.10.000350",
+      "journal": "Journal of Anthropological and Archaeological Sciences",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-092ca298b9a208bed010",
+    "type": "paper",
+    "domain": "arts",
+    "name": "UnAustralian Art: Ten Essays on Transnational Art History",
+    "summary": "Journal article in Australian and New Zealand Journal of Art (2024).",
+    "url": "https://doi.org/10.1080/14434318.2024.2357821",
+    "source": "https://api.crossref.org/works/10.1080%2F14434318.2024.2357821",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/14434318.2024.2357821",
+      "journal": "Australian and New Zealand Journal of Art",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-c2d31bd3e450d4ad8a4d",
+    "type": "paper",
+    "domain": "arts",
+    "name": "MASTERY OF ART HISTORY METHODOLOGY AS A PROFESSIONAL COMPETENCE OF A TEACHER OF ART HISTORY AT A CHILDREN'S ART SCHOOL",
+    "summary": "Journal article in Культурный код (2022).",
+    "url": "https://doi.org/10.36945/2658-3852-2022-3-69-86",
+    "source": "https://api.crossref.org/works/10.36945%2F2658-3852-2022-3-69-86",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.36945/2658-3852-2022-3-69-86",
+      "journal": "Культурный код",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-aa63f9ea37a44df2165a",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Exploration of Aesthetic Education Practice Activities in Art Museums—A Case Study of Hanmeilin Art Museum in Hangzhou",
+    "summary": "Journal article in Creative Education Studies (2022).",
+    "url": "https://doi.org/10.12677/ces.2022.107270",
+    "source": "https://api.crossref.org/works/10.12677%2Fces.2022.107270",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.12677/ces.2022.107270",
+      "journal": "Creative Education Studies",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-4fd954678872b1a00335",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Philosophical reception in modern art history",
+    "summary": "Journal article in Философия и культура (2021).",
+    "url": "https://doi.org/10.7256/2454-0757.2021.11.37070",
+    "source": "https://api.crossref.org/works/10.7256%2F2454-0757.2021.11.37070",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.7256/2454-0757.2021.11.37070",
+      "journal": "Философия и культура",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-b9e7dd49380796ddcc72",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art History at the Water’s Edge",
+    "summary": "Journal article in Oxford Art Journal (2020).",
+    "url": "https://doi.org/10.1093/oxartj/kcaa024",
+    "source": "https://api.crossref.org/works/10.1093%2Foxartj%2Fkcaa024",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1093/oxartj/kcaa024",
+      "journal": "Oxford Art Journal",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-3065f06696619adfc3e2",
+    "type": "paper",
+    "domain": "arts",
+    "name": "On Art History as Environmental Knowledge",
+    "summary": "Journal article in Art History (2025).",
+    "url": "https://doi.org/10.1093/arthis/ulaf008",
+    "source": "https://api.crossref.org/works/10.1093%2Farthis%2Fulaf008",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1093/arthis/ulaf008",
+      "journal": "Art History",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-7c059ffd45234c56199e",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Digital Art History as Critical AI",
+    "summary": "Journal article in The Art Bulletin (2024).",
+    "url": "https://doi.org/10.1080/00043079.2024.2296270",
+    "source": "https://api.crossref.org/works/10.1080%2F00043079.2024.2296270",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/00043079.2024.2296270",
+      "journal": "The Art Bulletin",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-3bba8972c659cf428e32",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art History and/as Speculative Fiction",
+    "summary": "Journal article in Art History Pedagogy & Practice (2026).",
+    "url": "https://doi.org/10.14713/ahpp.v9i2.2231",
+    "source": "https://api.crossref.org/works/10.14713%2Fahpp.v9i2.2231",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.14713/ahpp.v9i2.2231",
+      "journal": "Art History Pedagogy & Practice",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-bf4f7796ccebfa390ae9",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art history research in scientific discourse",
+    "summary": "Journal article in Eduweb (2023).",
+    "url": "https://doi.org/10.46502/issn.1856-7576/2023.17.01.16",
+    "source": "https://api.crossref.org/works/10.46502%2Fissn.1856-7576%2F2023.17.01.16",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.46502/issn.1856-7576/2023.17.01.16",
+      "journal": "Eduweb",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-f9d90bec5ea1d5a0bd31",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Caring for Art History in Vienna",
+    "summary": "Journal article in Art Journal (2021).",
+    "url": "https://doi.org/10.1080/00043249.2021.1872336",
+    "source": "https://api.crossref.org/works/10.1080%2F00043249.2021.1872336",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/00043249.2021.1872336",
+      "journal": "Art Journal",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-2054515946c20e8256fd",
+    "type": "paper",
+    "domain": "arts",
+    "name": "The Art History as a Mythmaking",
+    "summary": "Journal article in Art Research of Ukraine (2018).",
+    "url": "https://doi.org/10.31500/2309-8155.18.2018.152373",
+    "source": "https://api.crossref.org/works/10.31500%2F2309-8155.18.2018.152373",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.31500/2309-8155.18.2018.152373",
+      "journal": "Art Research of Ukraine",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-4fc49dea5f8500c04662",
+    "type": "paper",
+    "domain": "arts",
+    "name": "On Connoisseurship, Art History, Infrastructure Conditionality",
+    "summary": "Journal article in Text and Image: Essential Problems in Art History (2022).",
+    "url": "https://doi.org/10.17721/2519-4801.2022.2.03",
+    "source": "https://api.crossref.org/works/10.17721%2F2519-4801.2022.2.03",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.17721/2519-4801.2022.2.03",
+      "journal": "Text and Image: Essential Problems in Art History",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-497041a03bd89ba4e333",
+    "type": "paper",
+    "domain": "arts",
+    "name": "The California Missions in Art History",
+    "summary": "Journal article in Latin American and Latinx Visual Culture (2020).",
+    "url": "https://doi.org/10.1525/lavc.2020.2.3.60",
+    "source": "https://api.crossref.org/works/10.1525%2Flavc.2020.2.3.60",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1525/lavc.2020.2.3.60",
+      "journal": "Latin American and Latinx Visual Culture",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-ed48425bbb01ad29745a",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Reflections on Teaching American Art History",
+    "summary": "Journal article in Panorama (2022).",
+    "url": "https://doi.org/10.24926/24716839.1539",
+    "source": "https://api.crossref.org/works/10.24926%2F24716839.1539",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.24926/24716839.1539",
+      "journal": "Panorama",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-ff7847351d4e5d027cbb",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Introduction: Art History after Computer Vision",
+    "summary": "Journal article in The Art Bulletin (2024).",
+    "url": "https://doi.org/10.1080/00043079.2024.2296269",
+    "source": "https://api.crossref.org/works/10.1080%2F00043079.2024.2296269",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/00043079.2024.2296269",
+      "journal": "The Art Bulletin",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-cb7143179238e2a01c7e",
+    "type": "paper",
+    "domain": "arts",
+    "name": "How AI is expanding art history",
+    "summary": "Journal article in Nature (2023).",
+    "url": "https://doi.org/10.1038/d41586-023-03604-3",
+    "source": "https://api.crossref.org/works/10.1038%2Fd41586-023-03604-3",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1038/d41586-023-03604-3",
+      "journal": "Nature",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-d5b4ef7a92dd080af3aa",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Kress Foundation art history, conservation grants",
+    "summary": "Journal article in Corporate Philanthropy Report (2023).",
+    "url": "https://doi.org/10.1002/cprt.31657",
+    "source": "https://api.crossref.org/works/10.1002%2Fcprt.31657",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1002/cprt.31657",
+      "journal": "Corporate Philanthropy Report",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-e6d98f086f83172e08f2",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Replicas!: Len Lye's Live Art History",
+    "summary": "Journal article in British Art Studies (2026).",
+    "url": "https://doi.org/10.17658/issn.2058-5462/issue-30/ifraser",
+    "source": "https://api.crossref.org/works/10.17658%2Fissn.2058-5462%2Fissue-30%2Fifraser",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.17658/issn.2058-5462/issue-30/ifraser",
+      "journal": "British Art Studies",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-81dbea33256762f6922f",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Introduction: Art's Histories Without Art History",
+    "summary": "Journal article in ARTMargins (2022).",
+    "url": "https://doi.org/10.1162/artm_a_00329",
+    "source": "https://api.crossref.org/works/10.1162%2Fartm_a_00329",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1162/artm_a_00329",
+      "journal": "ARTMargins",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-eb439d05bc44f3ff75b3",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art history dynamics of theater scenography",
+    "summary": "Journal article in National Academy of Managerial Staff of Culture and Arts Herald (2021).",
+    "url": "https://doi.org/10.32461/2226-3209.2.2021.240004",
+    "source": "https://api.crossref.org/works/10.32461%2F2226-3209.2.2021.240004",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.32461/2226-3209.2.2021.240004",
+      "journal": "National Academy of Managerial Staff of Culture and Arts Herald",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-9ffd5cbb76f36b32670d",
+    "type": "paper",
+    "domain": "arts",
+    "name": "On a kind of Art History",
+    "summary": "Journal article in Art Studies Journal (2026).",
+    "url": "https://doi.org/10.51678/2073-316x-2026-1-220-225",
+    "source": "https://api.crossref.org/works/10.51678%2F2073-316x-2026-1-220-225",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.51678/2073-316x-2026-1-220-225",
+      "journal": "Art Studies Journal",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-d66d8b32efcd531c38cf",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Semantic diffuseness in Art History terminology",
+    "summary": "Journal article in Professional Discourse & Communication (2020).",
+    "url": "https://doi.org/10.24833/2687-0126-2020-2-4-43-62",
+    "source": "https://api.crossref.org/works/10.24833%2F2687-0126-2020-2-4-43-62",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.24833/2687-0126-2020-2-4-43-62",
+      "journal": "Professional Discourse & Communication",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-edce5c252d0de8901359",
+    "type": "paper",
+    "domain": "arts",
+    "name": "There Is a Digital Art History",
+    "summary": "Journal article in Visual Resources (2022).",
+    "url": "https://doi.org/10.1080/01973762.2024.2362466",
+    "source": "https://api.crossref.org/works/10.1080%2F01973762.2024.2362466",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/01973762.2024.2362466",
+      "journal": "Visual Resources",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-3007185e431e84e7505a",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Data-Driven Maps of Art History",
+    "summary": "Journal article in International Journal of Art, Culture, Design, and Technology (2019).",
+    "url": "https://doi.org/10.4018/ijacdt.2019010101",
+    "source": "https://api.crossref.org/works/10.4018%2Fijacdt.2019010101",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.4018/ijacdt.2019010101",
+      "journal": "International Journal of Art, Culture, Design, and Technology",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-ca46e9c2a6a4f310f454",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Postwar Revisited: A Global Art History",
+    "summary": "Journal article in Critique d’art (2025).",
+    "url": "https://doi.org/10.4000/15cu6",
+    "source": "https://api.crossref.org/works/10.4000%2F15cu6",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.4000/15cu6",
+      "journal": "Critique d’art",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-a8baddcafa3b67a0c2a4",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art History, Boundary Crossing, Making Worlds",
+    "summary": "Journal article in I Tatti Studies in the Italian Renaissance (2019).",
+    "url": "https://doi.org/10.1086/705736",
+    "source": "https://api.crossref.org/works/10.1086%2F705736",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1086/705736",
+      "journal": "I Tatti Studies in the Italian Renaissance",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-cc4afe889f9ce8e7cd7b",
+    "type": "paper",
+    "domain": "arts",
+    "name": "When Art History Meets Artificial Intelligence",
+    "summary": "Journal article in Art History (2024).",
+    "url": "https://doi.org/10.1093/arthis/ulae011",
+    "source": "https://api.crossref.org/works/10.1093%2Farthis%2Fulae011",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1093/arthis/ulae011",
+      "journal": "Art History",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-1eef62bfe71255d90e64",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art History with or without Borders",
+    "summary": "Journal article in The Art Bulletin (2020).",
+    "url": "https://doi.org/10.1080/00043079.2020.1801048",
+    "source": "https://api.crossref.org/works/10.1080%2F00043079.2020.1801048",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/00043079.2020.1801048",
+      "journal": "The Art Bulletin",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-326a77e5b45ca7d4992d",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Medieval European Art History in Japan",
+    "summary": "Journal article in Imago temporis: medium Aevum (2023).",
+    "url": "https://doi.org/10.21001/itma.2023.16.03",
+    "source": "https://api.crossref.org/works/10.21001%2Fitma.2023.16.03",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.21001/itma.2023.16.03",
+      "journal": "Imago temporis: medium Aevum",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-eca070f398a020bdc4a4",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Conservative Traditions in Polish Art History",
+    "summary": "Journal article in Tahiti (2024).",
+    "url": "https://doi.org/10.23995/tht.148813",
+    "source": "https://api.crossref.org/works/10.23995%2Ftht.148813",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.23995/tht.148813",
+      "journal": "Tahiti",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-1cdb07a2c431c000158a",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Erin Morton: \"Unsettling Canadian Art History.\"",
+    "summary": "Journal article in ARTiculate (2024).",
+    "url": "https://doi.org/10.18357/art522037",
+    "source": "https://api.crossref.org/works/10.18357%2Fart522037",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.18357/art522037",
+      "journal": "ARTiculate",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-e1977754cb1557fb309a",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art History as a Thick Discipline",
+    "summary": "Journal article in Art Inqiuiry (2022).",
+    "url": "https://doi.org/10.26485/ai/2022/24/4",
+    "source": "https://api.crossref.org/works/10.26485%2Fai%2F2022%2F24%2F4",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.26485/ai/2022/24/4",
+      "journal": "Art Inqiuiry",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-b7110fcd86da9674fd32",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art History Through a New Lens",
+    "summary": "Journal article in Art History Pedagogy & Practice (2026).",
+    "url": "https://doi.org/10.14713/ahpp.v9i2.2214",
+    "source": "https://api.crossref.org/works/10.14713%2Fahpp.v9i2.2214",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.14713/ahpp.v9i2.2214",
+      "journal": "Art History Pedagogy & Practice",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-c7b2ca535119b60add2e",
+    "type": "paper",
+    "domain": "arts",
+    "name": "After Art History? Artworks as Data",
+    "summary": "Journal article in The Art Bulletin (2024).",
+    "url": "https://doi.org/10.1080/00043079.2024.2296277",
+    "source": "https://api.crossref.org/works/10.1080%2F00043079.2024.2296277",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/00043079.2024.2296277",
+      "journal": "The Art Bulletin",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-e680f84ed3a358657c3e",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Tomáš Pospiszyl, An Associative Art History",
+    "summary": "Journal article in Critique d’art (2018).",
+    "url": "https://doi.org/10.4000/critiquedart.36788",
+    "source": "https://api.crossref.org/works/10.4000%2Fcritiquedart.36788",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.4000/critiquedart.36788",
+      "journal": "Critique d’art",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-63f3acec375056ec18b6",
+    "type": "paper",
+    "domain": "arts",
+    "name": "A Case Study on the Revitalization of Private Art Museums by SNS Marketing - Focused on Ami Art Museum -",
+    "summary": "Journal article in Journal of Cultural Product & Design (2024).",
+    "url": "https://doi.org/10.18555/kicpd.2024.78.022",
+    "source": "https://api.crossref.org/works/10.18555%2Fkicpd.2024.78.022",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.18555/kicpd.2024.78.022",
+      "journal": "Journal of Cultural Product & Design",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-4eab1453a649867e5abc",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art History and the Biological View",
+    "summary": "Journal article in Art History (2018).",
+    "url": "https://doi.org/10.1111/1467-8365.12364",
+    "source": "https://api.crossref.org/works/10.1111%2F1467-8365.12364",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1111/1467-8365.12364",
+      "journal": "Art History",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-fa5f6cf9a686a5f049b9",
+    "type": "paper",
+    "domain": "arts",
+    "name": "A Digital Recreation of the Lenox Library Picture Gallery: A Contribution to the Early History of Public Art Museums in the United States",
+    "summary": "Journal article in Nineteenth-Century Art Worldwide (2018).",
+    "url": "https://doi.org/10.29411/ncaw.2018.17.2.22",
+    "source": "https://api.crossref.org/works/10.29411%2Fncaw.2018.17.2.22",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.29411/ncaw.2018.17.2.22",
+      "journal": "Nineteenth-Century Art Worldwide",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-12ce387e94c89e6706f9",
+    "type": "paper",
+    "domain": "arts",
+    "name": "A study on the development of tourism competitiveness indicators of local cultural spaces : Focusing on local public museums and art museums",
+    "summary": "Journal article in Korean Corporation Management Review (2023).",
+    "url": "https://doi.org/10.21052/kcmr.2023.30.6.207",
+    "source": "https://api.crossref.org/works/10.21052%2Fkcmr.2023.30.6.207",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.21052/kcmr.2023.30.6.207",
+      "journal": "Korean Corporation Management Review",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-8c894adbf6ae283f87ac",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Digital Art History as the Social History of Art: Towards the Disciplinary Relevance of Digital Methods",
+    "summary": "Journal article in Visual Resources (2019).",
+    "url": "https://doi.org/10.1080/01973762.2019.1553651",
+    "source": "https://api.crossref.org/works/10.1080%2F01973762.2019.1553651",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/01973762.2019.1553651",
+      "journal": "Visual Resources",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-9c974f7f0b16726d729b",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Art History, Natural History and the Aesthetic Interpretation of Nature",
+    "summary": "Journal article in Environmental Values (2020).",
+    "url": "https://doi.org/10.3197/096327120x15868540131288",
+    "source": "https://api.crossref.org/works/10.3197%2F096327120x15868540131288",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.3197/096327120x15868540131288",
+      "journal": "Environmental Values",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-a829193ead5b1aa37038",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Modern Mobile Apps for Visitor Guidance: The Perspective of World’s Leading Art Museums",
+    "summary": "Journal article in Procedia Computer Science (2025).",
+    "url": "https://doi.org/10.1016/j.procs.2025.09.627",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.procs.2025.09.627",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1016/j.procs.2025.09.627",
+      "journal": "Procedia Computer Science",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-bd5567275ee5795d98d5",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Can art museums help environmental education? An interdisciplinary vision to promote meaningful learning",
+    "summary": "Journal article in Revista de Educación Ambiental y Sostenibilidad (2020).",
+    "url": "https://doi.org/10.25267/rev_educ_ambient_sostenibilidad.2020.v2.i2.2303",
+    "source": "https://api.crossref.org/works/10.25267%2Frev_educ_ambient_sostenibilidad.2020.v2.i2.2303",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.25267/rev_educ_ambient_sostenibilidad.2020.v2.i2.2303",
+      "journal": "Revista de Educación Ambiental y Sostenibilidad",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-2d3fe6f82d824f0cd832",
+    "type": "paper",
+    "domain": "arts",
+    "name": "A Study on Membership for the Development of Individual Supporters in Art Museums",
+    "summary": "Journal article in Korean Arts Association of Arts Management (2020).",
+    "url": "https://doi.org/10.52564/jamp.2020.56.89",
+    "source": "https://api.crossref.org/works/10.52564%2Fjamp.2020.56.89",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.52564/jamp.2020.56.89",
+      "journal": "Korean Arts Association of Arts Management",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-f6e19b56f4b2a8a453f5",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Everyone’s collections at Art Museums: groundbreaking digital business strategy as cornerstone for synergies",
+    "summary": "Journal article in Sinergie Italian Journal of Management (2018).",
+    "url": "https://doi.org/10.7433/s99.2016.07",
+    "source": "https://api.crossref.org/works/10.7433%2Fs99.2016.07",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.7433/s99.2016.07",
+      "journal": "Sinergie Italian Journal of Management",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-5c6b38886559823b6733",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Collaborations with art museums: a course-based undergraduate research experience for analytical chemistry",
+    "summary": "Journal article in Analytical and Bioanalytical Chemistry (2024).",
+    "url": "https://doi.org/10.1007/s00216-024-05667-1",
+    "source": "https://api.crossref.org/works/10.1007%2Fs00216-024-05667-1",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1007/s00216-024-05667-1",
+      "journal": "Analytical and Bioanalytical Chemistry",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-540e99c225d7e7721bfd",
+    "type": "paper",
+    "domain": "arts",
+    "name": "The Virtual Frontier: Exploring the Future of Art Museums through Virtual Reality Technology",
+    "summary": "Journal article in Journal of the Korean Operations Research and Management Science Society (2024).",
+    "url": "https://doi.org/10.7737/jkorms.2024.49.3.033",
+    "source": "https://api.crossref.org/works/10.7737%2Fjkorms.2024.49.3.033",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.7737/jkorms.2024.49.3.033",
+      "journal": "Journal of the Korean Operations Research and Management Science Society",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-33eab3ef6e41f36eee07",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Driven by Curiosity: Creating Opportunities for Exploration on Guided Tours in Art Museums",
+    "summary": "Journal article in Art Education (2020).",
+    "url": "https://doi.org/10.1080/00043125.2019.1695482",
+    "source": "https://api.crossref.org/works/10.1080%2F00043125.2019.1695482",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/00043125.2019.1695482",
+      "journal": "Art Education",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-648500b79385005f83a7",
+    "type": "paper",
+    "domain": "arts",
+    "name": "Making Art Explicit: Knowledge, Reason and Art History in the Art and Design Curriculum",
+    "summary": "Journal article in International Journal of Art & Design Education (2023).",
+    "url": "https://doi.org/10.1111/jade.12477",
+    "source": "https://api.crossref.org/works/10.1111%2Fjade.12477",
+    "tags": [
+      "arts",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1111/jade.12477",
+      "journal": "International Journal of Art & Design Education",
+      "year": 2023
+    }
+  }
+]

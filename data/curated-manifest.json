@@ -1,0 +1,482 @@
+[
+  {
+    "repo": "kyrolabs/awesome-langchain",
+    "domain": "ai",
+    "revision": "227b5a27abe1e49ebfa75d5488c16dadb573fe2a",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/kyrolabs--awesome-langchain-LICENSE.txt",
+    "found": 223,
+    "added": 219,
+    "status": "indexed"
+  },
+  {
+    "repo": "punkpeye/awesome-mcp-servers",
+    "domain": "ai",
+    "revision": "27d0c81b97dd7de56024be6db7a698ba8188715a",
+    "license": "MIT",
+    "notice": "third-party/curated/punkpeye--awesome-mcp-servers-LICENSE.txt",
+    "found": 5061,
+    "added": 5056,
+    "status": "indexed"
+  },
+  {
+    "repo": "dair-ai/ML-YouTube-Courses",
+    "domain": "education",
+    "revision": "fd1797e6b400cee546a8d2c5a122e813f0c4d4ed",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/dair-ai--ML-YouTube-Courses-LICENSE.txt",
+    "found": 56,
+    "added": 56,
+    "status": "indexed"
+  },
+  {
+    "repo": "sindresorhus/awesome-nodejs",
+    "domain": "development",
+    "revision": "b8e1c0c3879544e32dca7d381d8275ceff267e46",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/sindresorhus--awesome-nodejs-LICENSE.txt",
+    "found": 585,
+    "added": 581,
+    "status": "indexed"
+  },
+  {
+    "repo": "avelino/awesome-go",
+    "domain": "development",
+    "revision": "58b2e3d754dbbc23b58ee29f879df215be11bdcb",
+    "license": "MIT",
+    "notice": "third-party/curated/avelino--awesome-go-LICENSE.txt",
+    "found": 3237,
+    "added": 3220,
+    "status": "indexed"
+  },
+  {
+    "repo": "vuejs/awesome-vue",
+    "domain": "development",
+    "revision": "cb2c2314e5e25e2c24aeac3083e052499bb959d6",
+    "license": "MIT",
+    "notice": "third-party/curated/vuejs--awesome-vue-LICENSE.txt",
+    "found": 1052,
+    "added": 1043,
+    "status": "indexed"
+  },
+  {
+    "repo": "awesomedata/awesome-public-datasets",
+    "domain": "data",
+    "revision": "34782aa961da42cd7fae5b94b81a52516113f9ea",
+    "license": "MIT",
+    "notice": "third-party/curated/awesomedata--awesome-public-datasets-LICENSE.txt",
+    "found": 1004,
+    "added": 984,
+    "status": "indexed"
+  },
+  {
+    "repo": "bradtraversy/design-resources-for-developers",
+    "domain": "design",
+    "revision": "035bac33121d13f51983c2997ba7369abdce082c",
+    "license": "MIT",
+    "notice": "third-party/curated/bradtraversy--design-resources-for-developers-LICENSE.txt",
+    "found": 1183,
+    "added": 1162,
+    "status": "indexed"
+  },
+  {
+    "repo": "ellisonleao/magictools",
+    "domain": "gaming",
+    "revision": "9f5f0b4fd6553a2c89d892050b942fb5f65782a0",
+    "license": "MIT",
+    "notice": "third-party/curated/ellisonleao--magictools-LICENSE.txt",
+    "found": 524,
+    "added": 512,
+    "status": "indexed"
+  },
+  {
+    "repo": "ossu/computer-science",
+    "domain": "education",
+    "revision": "17275e47f3279992637d35383e6ac103f153d56e",
+    "license": "MIT",
+    "notice": "third-party/curated/ossu--computer-science-LICENSE.txt",
+    "found": 9,
+    "added": 9,
+    "status": "indexed"
+  },
+  {
+    "repo": "trimstray/the-book-of-secret-knowledge",
+    "domain": "infrastructure",
+    "revision": "7d37069a361d3fd9f214480755f7969744e866fa",
+    "license": "MIT",
+    "notice": "third-party/curated/trimstray--the-book-of-secret-knowledge-LICENSE.txt",
+    "found": 7,
+    "added": 7,
+    "status": "indexed"
+  },
+  {
+    "repo": "jyguyomarch/awesome-productivity",
+    "domain": "productivity",
+    "revision": "1d9833c2ac28c562e714ba38336a854be5cc3780",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/jyguyomarch--awesome-productivity-LICENSE.txt",
+    "found": 80,
+    "added": 73,
+    "status": "indexed"
+  },
+  {
+    "repo": "kakoni/awesome-healthcare",
+    "domain": "health",
+    "revision": "e139239c1a8fe14f4b0d2a3d39599a834b8f0ee0",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/kakoni--awesome-healthcare-LICENSE.txt",
+    "found": 230,
+    "added": 228,
+    "status": "indexed"
+  },
+  {
+    "repo": "dreamingechoes/awesome-mental-health",
+    "domain": "health",
+    "revision": "ea3f653ade8ab55f1a597e2a08387db57ae43c21",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/dreamingechoes--awesome-mental-health-LICENSE.txt",
+    "found": 117,
+    "added": 117,
+    "status": "indexed"
+  },
+  {
+    "repo": "thenaturalist/awesome-business-intelligence",
+    "domain": "business",
+    "revision": "ff35bce37c85279098d69c89c12a98bccaffc416",
+    "license": "MIT",
+    "notice": "third-party/curated/thenaturalist--awesome-business-intelligence-LICENSE.txt",
+    "found": 214,
+    "added": 208,
+    "status": "indexed"
+  },
+  {
+    "repo": "ahmadnassri/awesome-startup-resources",
+    "domain": "business",
+    "revision": "37a9ea79b1a097894154bfa8a1175fa7dc7c9f5e",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/ahmadnassri--awesome-startup-resources-LICENSE.txt",
+    "found": 26,
+    "added": 26,
+    "status": "indexed"
+  },
+  {
+    "repo": "georgezouq/awesome-ai-in-finance",
+    "domain": "finance",
+    "revision": "c9b56fb7cebe60d9757470c7fba71376d6b45755",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/georgezouq--awesome-ai-in-finance-LICENSE.txt",
+    "found": 277,
+    "added": 261,
+    "status": "indexed"
+  },
+  {
+    "repo": "neutraltone/awesome-stock-resources",
+    "domain": "design",
+    "revision": "3600069a00c1ca8947a60eab2a8a13e82ef962e1",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/neutraltone--awesome-stock-resources-LICENSE.txt",
+    "found": 190,
+    "added": 133,
+    "status": "indexed"
+  },
+  {
+    "repo": "goabstract/Awesome-Design-Tools",
+    "domain": "design",
+    "revision": "dc60e63c248c44acb42f09fb0c985b77b5fe4bf5",
+    "license": "MIT",
+    "notice": "third-party/curated/goabstract--Awesome-Design-Tools-LICENSE.txt",
+    "found": 553,
+    "added": 427,
+    "status": "indexed"
+  },
+  {
+    "repo": "madd86/awesome-system-design",
+    "domain": "development",
+    "revision": "e58c60fc5e9b13a8234a40a824695b4f35bb0534",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/madd86--awesome-system-design-LICENSE.txt",
+    "found": 108,
+    "added": 103,
+    "status": "indexed"
+  },
+  {
+    "repo": "JStumpp/awesome-android",
+    "domain": "mobile",
+    "revision": "8e0d2d94020d4e432dc32590d2a6c865b3dfb7dc",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/JStumpp--awesome-android-LICENSE.txt",
+    "found": 165,
+    "added": 160,
+    "status": "indexed"
+  },
+  {
+    "repo": "vsouza/awesome-ios",
+    "domain": "mobile",
+    "revision": "630ca87d5f93373c8098d42c8dc780e79eb44d12",
+    "license": "MIT",
+    "notice": "third-party/curated/vsouza--awesome-ios-LICENSE.txt",
+    "found": 1806,
+    "added": 1790,
+    "status": "indexed"
+  },
+  {
+    "repo": "eyalev/awesome-reading-lists",
+    "domain": "reading",
+    "revision": "9cac1260f3abb42a93f780fbde91f635ce989c0c",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/eyalev--awesome-reading-lists-LICENSE.txt",
+    "found": 29,
+    "added": 27,
+    "status": "indexed"
+  },
+  {
+    "repo": "zslucky/awesome-AI-books",
+    "domain": "reading",
+    "revision": "501dd5c553b17c818501b453d3b85acc733e1750",
+    "license": "MIT",
+    "notice": "third-party/curated/zslucky--awesome-AI-books-LICENSE.txt",
+    "found": 66,
+    "added": 64,
+    "status": "indexed"
+  },
+  {
+    "repo": "krzemienski/awesome-video",
+    "domain": "media",
+    "revision": "392e8fefaea9badf60bb5c7e29b878d673248552",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/krzemienski--awesome-video-LICENSE.txt",
+    "found": 2247,
+    "added": 2210,
+    "status": "indexed"
+  },
+  {
+    "repo": "zoejane/awesome-music-programming",
+    "domain": "media",
+    "revision": "8a1c293794268fe09e48d63241cb9d06fa5dad83",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/zoejane--awesome-music-programming-LICENSE.txt",
+    "found": 43,
+    "added": 41,
+    "status": "indexed"
+  },
+  {
+    "repo": "FronkonGames/Awesome-Gamedev",
+    "domain": "gaming",
+    "revision": "fc0f586ffe178305f9de183900ea21019e4ad5f8",
+    "license": "MIT",
+    "notice": "third-party/curated/FronkonGames--Awesome-Gamedev-LICENSE.txt",
+    "found": 232,
+    "added": 232,
+    "status": "indexed"
+  },
+  {
+    "repo": "dawdle-deer/awesome-learn-gamedev",
+    "domain": "gaming",
+    "revision": "ee3a4ff01221e33aaa90c7e08b1a8b40262a7306",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/dawdle-deer--awesome-learn-gamedev-LICENSE.txt",
+    "found": 19,
+    "added": 14,
+    "status": "indexed"
+  },
+  {
+    "repo": "academic/awesome-datascience",
+    "domain": "data",
+    "revision": "c658b78ebe3425a7d19ebf7315aa126183253702",
+    "license": "MIT",
+    "notice": "third-party/curated/academic--awesome-datascience-LICENSE.txt",
+    "found": 689,
+    "added": 646,
+    "status": "indexed"
+  },
+  {
+    "repo": "pangeo-data/awesome-open-climate-science",
+    "domain": "environment",
+    "revision": "00dee8c327ad53cff5ddf5112d3e3121de43bc5a",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/pangeo-data--awesome-open-climate-science-LICENSE.txt",
+    "found": 57,
+    "added": 56,
+    "status": "indexed"
+  },
+  {
+    "repo": "gesiscss/awesome-computational-social-science",
+    "domain": "science",
+    "revision": "bf85366fba1b07c12bc9f89e5ec19d2335df70fd",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/gesiscss--awesome-computational-social-science-LICENSE.txt",
+    "found": 322,
+    "added": 308,
+    "status": "indexed"
+  },
+  {
+    "repo": "pluja/awesome-privacy",
+    "domain": "security",
+    "revision": "500b62d651e41484da6b933fcc9406fd8c4e25e6",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/pluja--awesome-privacy-LICENSE.txt",
+    "found": 586,
+    "added": 540,
+    "status": "indexed"
+  },
+  {
+    "repo": "lissy93/awesome-privacy",
+    "domain": "security",
+    "revision": "dd86cdf7099851bfc3922c8a7688ecfeec9665f9",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/lissy93--awesome-privacy-LICENSE.txt",
+    "found": 30,
+    "added": 26,
+    "status": "indexed"
+  },
+  {
+    "repo": "lauragift21/awesome-learning-resources",
+    "domain": "education",
+    "revision": "0e9afa0c8b67df6f8ffa0a8d46847476a56ccd1b",
+    "license": "MIT",
+    "notice": "third-party/curated/lauragift21--awesome-learning-resources-LICENSE.txt",
+    "found": 486,
+    "added": 453,
+    "status": "indexed"
+  },
+  {
+    "repo": "tonyzedginidze/awesome-opensource-ai",
+    "domain": "ai",
+    "revision": "ebd951764f1c06d91310e93ca0b9203b8e6444dd",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/tonyzedginidze--awesome-opensource-ai-LICENSE.txt",
+    "found": 1245,
+    "added": 1112,
+    "status": "indexed"
+  },
+  {
+    "repo": "manekinekko/awesome-devcontainers",
+    "domain": "infrastructure",
+    "revision": "278e921951dfe7d5e9e9b03faaacffada279096b",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/manekinekko--awesome-devcontainers-LICENSE.txt",
+    "found": 71,
+    "added": 70,
+    "status": "indexed"
+  },
+  {
+    "repo": "cooklang/awesome-cooklang-recipes",
+    "domain": "food",
+    "revision": "9da49f5c74cbc345ff5e7c3a2b5978c6e1cce6f2",
+    "license": "MIT",
+    "notice": "third-party/curated/cooklang--awesome-cooklang-recipes-LICENSE.txt",
+    "found": 41,
+    "added": 41,
+    "status": "indexed"
+  },
+  {
+    "repo": "unseen1980/awesome-travel",
+    "domain": "travel",
+    "revision": "557d9cb2eec80c95573135b956a4513290e46351",
+    "license": "MIT",
+    "notice": "third-party/curated/unseen1980--awesome-travel-LICENSE.txt",
+    "found": 106,
+    "added": 85,
+    "status": "indexed"
+  },
+  {
+    "repo": "nschloe/awesome-scientific-computing",
+    "domain": "science",
+    "revision": "5b7af1bf55324ce0a2205dc9c1822363fabafa10",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/nschloe--awesome-scientific-computing-LICENSE.txt",
+    "found": 87,
+    "added": 83,
+    "status": "indexed"
+  },
+  {
+    "repo": "mthcht/awesome-lists",
+    "domain": "general",
+    "revision": "f22b67cace7d1b29d2b3267825f40270b7174a39",
+    "license": "MIT",
+    "notice": "third-party/curated/mthcht--awesome-lists-LICENSE.txt",
+    "found": 660,
+    "added": 654,
+    "status": "indexed"
+  },
+  {
+    "repo": "YSGStudyHards/Awesome-Tools",
+    "domain": "general",
+    "revision": "70aa1e70ea066da2fd107e88b230148b92ed6300",
+    "license": "MIT",
+    "notice": "third-party/curated/YSGStudyHards--Awesome-Tools-LICENSE.txt",
+    "found": 1,
+    "added": 1,
+    "status": "indexed"
+  },
+  {
+    "repo": "ankane/awesome-legal",
+    "domain": "law",
+    "revision": "4c84204a401ae1da8ce1574ce93daeb16f26ce87",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/ankane--awesome-legal-LICENSE.txt",
+    "found": 31,
+    "added": 30,
+    "status": "indexed"
+  },
+  {
+    "repo": "wywyWang/Awesome-Sports-Analytics",
+    "domain": "sports",
+    "revision": "60570c68380dfe7b78105933837dc819f4fd02cc",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/wywyWang--Awesome-Sports-Analytics-LICENSE.txt",
+    "found": 32,
+    "added": 32,
+    "status": "indexed"
+  },
+  {
+    "repo": "goru001/awesome-agriculture",
+    "domain": "agriculture",
+    "revision": "1ca872d7849d3cf7ee43bd95260e5d201b55fa57",
+    "license": "MIT",
+    "notice": "third-party/curated/goru001--awesome-agriculture-LICENSE.txt",
+    "found": 2,
+    "added": 2,
+    "status": "indexed"
+  },
+  {
+    "repo": "Vuizur/awesome-language-learning",
+    "domain": "languages",
+    "revision": "e6e9d4b182a3b7b6cdd258caceb969abfc0238ec",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/Vuizur--awesome-language-learning-LICENSE.txt",
+    "found": 60,
+    "added": 54,
+    "status": "indexed"
+  },
+  {
+    "repo": "open-energy-transition/Awesome-Electrical-Grid-Mapping",
+    "domain": "energy",
+    "revision": "84bedbe3bfc372eb5ea63d0772969ff74d9ca193",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/open-energy-transition--Awesome-Electrical-Grid-Mapping-LICENSE.txt",
+    "found": 860,
+    "added": 859,
+    "status": "indexed"
+  },
+  {
+    "repo": "pomodoren/awesome-open-transport",
+    "domain": "transport",
+    "revision": "280434e99c26f903697f1b344fab28571a4f1c3e",
+    "license": "MIT",
+    "notice": "third-party/curated/pomodoren--awesome-open-transport-LICENSE.txt",
+    "found": 102,
+    "added": 91,
+    "status": "indexed"
+  },
+  {
+    "repo": "gitter-badger/awesome-government",
+    "domain": "government",
+    "revision": "71b9c7e564aa377d7798aaf7ad8fb80315a878a8",
+    "license": "CC0-1.0",
+    "notice": "third-party/curated/gitter-badger--awesome-government-LICENSE.txt",
+    "found": 25,
+    "added": 23,
+    "status": "indexed"
+  }
+]
