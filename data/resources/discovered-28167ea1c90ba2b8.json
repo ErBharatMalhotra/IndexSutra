@@ -1,0 +1,16 @@
+{
+  "id": "discovered-28167ea1c90ba2b8",
+  "type": "dataset",
+  "domain": "government",
+  "name": "government.github.com",
+  "summary": "Gather, curate, and feature stories of public servants and civic hackers using GitHub as part of their open government innovations",
+  "url": "https://github.com/github/government.github.com",
+  "source": "https://github.com/github/government.github.com",
+  "tags": [
+    "github",
+    "discovered",
+    "government"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

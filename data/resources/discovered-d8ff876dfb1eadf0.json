@@ -1,0 +1,16 @@
+{
+  "id": "discovered-d8ff876dfb1eadf0",
+  "type": "skill",
+  "domain": "ai",
+  "name": "open-design",
+  "summary": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate ",
+  "url": "https://github.com/nexu-io/open-design",
+  "source": "https://github.com/nexu-io/open-design",
+  "tags": [
+    "github",
+    "discovered",
+    "ai"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

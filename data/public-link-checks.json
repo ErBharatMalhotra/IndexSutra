@@ -3564,11 +3564,6 @@
     "status": 301,
     "checkedAt": "2026-12-24"
   },
-  "selfhosted-8b2831dbe2c8f68455d9": {
-    "url": "https://www.opentripplanner.org/",
-    "status": 200,
-    "checkedAt": "2026-12-24"
-  },
   "curated-594269f4fbe30ee008d2": {
     "url": "https://www.vogella.com/tutorials/android.html",
     "status": 200,
@@ -7396,11 +7391,6 @@
   },
   "curated-454a97043eec2b0edc3f": {
     "url": "https://www.indiemag.fr/",
-    "status": 200,
-    "checkedAt": "2026-12-24"
-  },
-  "selfhosted-b4253cd167df673e2710": {
-    "url": "https://play0ad.com/",
     "status": 200,
     "checkedAt": "2026-12-24"
   },
@@ -32919,11 +32909,6 @@
     "status": 200,
     "checkedAt": "2026-12-24"
   },
-  "selfhosted-d54173b2df4d62736848": {
-    "url": "https://veloren.net/",
-    "status": 200,
-    "checkedAt": "2026-12-24"
-  },
   "curated-cdd6d072d8887935b661": {
     "url": "https://darknetdiaries.com/",
     "status": 200,
@@ -58437,6 +58422,5006 @@
   "curated-7302f9272e54492d1a88": {
     "url": "https://www.youtube.com/audiolibrary",
     "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-9902a141575a3a13428e": {
+    "url": "https://www.researchgate.net/publication/392748044_Assessing_the_Resilience_of_Malawi's_Power_Grid_to_the_2022_Tropical_Cyclone_Ana_Using_a_Combination_of_the_AFLEPT_Metric_Framework_and_Resilience_Capacities",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11256649": {
+    "url": "https://www.aiwff.com/",
+    "status": 302,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1036616": {
+    "url": "https://ctk.de/",
+    "status": 307,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q5499390": {
+    "url": "https://law.ufl.edu/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q118868837": {
+    "url": "https://www.salarussafa.es/",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11856211": {
+    "url": "https://docpointfestival.fi/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-2a4d074c1acd0fc89061": {
+    "url": "https://www.escom.mw/transmission-appendix-1",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-7dd8041061ba5c274afd": {
+    "url": "https://gheatoolkit.energycom.gov.gh/Maps",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124387330": {
+    "url": "https://cfjjb.com/",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q134908876": {
+    "url": "https://www.greendalehistoricalsociety.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10475844": {
+    "url": "https://www.domstol.se/domstolsverket",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124055513": {
+    "url": "https://flim.potala.cz/en/landing",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10889598": {
+    "url": "https://eng.ypu.edu.tw/",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-9c63f182ca3be7f9abad": {
+    "url": "https://www.nigelec.ne/web/projet-cne-1157-afd",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124695562": {
+    "url": "https://shoreviewhistoricalsociety.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106832126": {
+    "url": "https://uogp.ac.id/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106556554": {
+    "url": "https://www.geshemkringoh.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124297296": {
+    "url": "https://www.drammapopolare.it/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q111208273": {
+    "url": "https://courtmetrange.eu/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q105829256": {
+    "url": "https://kmb.raa.se/cocoon/bild/public_search.html",
+    "status": 400,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q105029509": {
+    "url": "https://history.denverlibrary.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107233435": {
+    "url": "https://iscrm.uw.edu/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101040572": {
+    "url": "https://www.ige3.unige.ch/",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11614836": {
+    "url": "https://ashiya-museum.jp/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124297335": {
+    "url": "https://www.ascolistoria900.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q116525489": {
+    "url": "https://beatoninstitute.com/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109450874": {
+    "url": "https://www.sarmountain.org.mk/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1032081": {
+    "url": "https://www.ccaa.ca/landing/index",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q117195724": {
+    "url": "https://www.thisistheheat.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108293822": {
+    "url": "https://www.angelini-fondazione.it/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q102427225": {
+    "url": "https://www.suzuyo.co.jp/suzuyo/verkehr",
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q136840126": {
+    "url": "https://cb.ef-gov.org/",
+    "status": 302,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101243451": {
+    "url": "https://www.northernindiana.va.gov/locations/FortWayne.asp",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q141328916": {
+    "url": "https://www.texasranger.org/",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107612490": {
+    "url": "https://hodogaya.jcho.go.jp/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107340103": {
+    "url": "https://biciklistickisavezcg.me/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10863088": {
+    "url": "https://emamreza.larums.ac.ir/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109913833": {
+    "url": "https://univetbantara.ac.id/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-9281468f191a30101ea1": {
+    "url": "https://www.vaasansahkoverkko.fi/tietoa-meista/kapasiteettikartat",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q104696828": {
+    "url": "https://www.town.tamamura.lg.jp/category/bunya/kanko_rekishi/rekishishiryokan",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583185": {
+    "url": "https://www.jffla.org/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109254598": {
+    "url": "https://www.auscycling.org.au/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q111430610": {
+    "url": "https://taragaonmuseum.com/",
+    "status": 405,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-a8cdccd87930baf910a5": {
+    "url": "https://creativecommons.org/policies",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583713": {
+    "url": "https://www.frff.org/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q6686668": {
+    "url": "https://ul.edu.lr/new/louis-arthur-grimes-school-of-law",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q104848902": {
+    "url": "https://gmbports.org/",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q113991174": {
+    "url": "https://istanbulbaskentuniversitesi.com/",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11315898": {
+    "url": "https://www.towelmuseum.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1485023": {
+    "url": "https://www.uschess.org/",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583693": {
+    "url": "https://everettfilmfestival.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q15122158": {
+    "url": "https://www.hohenschwangau.de/museum-der-bayerischen-koenige",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q127439891": {
+    "url": "https://www.avocamuseum.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q117353283": {
+    "url": "https://www.tc.columbia.edu/arts-and-humanities/art-and-art-education/the-macy-art-gallery",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q102175316": {
+    "url": "https://owokoniranhospital.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10677814": {
+    "url": "https://vnk.fi/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125339675": {
+    "url": "https://hnsa.org.au/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125808447": {
+    "url": "https://tivon-lib.co.il/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-2cab7eeb866659ee5ae3": {
+    "url": "https://www.firstenergycorp.com/help/electric-vehicles/nj-ev/new-jersey-ev/load-capacity-map.html",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583311": {
+    "url": "https://www.langstonseattle.org/lhaaff",
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109435751": {
+    "url": "https://politap.ac.id/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q134595933": {
+    "url": "https://www.leedshistoricalsociety.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112939172": {
+    "url": "https://mauth.gov.ng/department/accident-emergency.html",
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q102046230": {
+    "url": "https://rusins.snu.ac.kr/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1526955": {
+    "url": "https://www.lagerhalle-osnabrueck.de/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124789040": {
+    "url": "https://www.hvwv.nl/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-50c91fbabb1cc2912e34": {
+    "url": "https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer?utm_source=chatgpt.com",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q111915118": {
+    "url": "https://smpkhos.go.th/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11449473": {
+    "url": "https://uji-citypark.jp/botanical",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110905055": {
+    "url": "https://archivio.women.it/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110129948": {
+    "url": "https://jheains.ns.gov.my/",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124416824": {
+    "url": "https://www.caus.cz/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q100267076": {
+    "url": "https://cbr.ug/",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-73de555afdeacfc07235": {
+    "url": "https://www.yonden.co.jp/nw/line_access/data.html",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11459856": {
+    "url": "https://www.city.oyama.tochigi.jp/site/kurumayamuseum",
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124297061": {
+    "url": "https://www.dastu.polimi.it/",
+    "status": 302,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q105004564": {
+    "url": "https://webopac.csbno.net/library/Cesate",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583239": {
+    "url": "https://muscatinefilmfest.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q16629594": {
+    "url": "https://www.obras.cdmx.gob.mx/",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124695602": {
+    "url": "https://www.crossriverheritage.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q122947593": {
+    "url": "https://katsinastate.gov.ng/education",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q12393757": {
+    "url": "https://museos.xunta.gal/es/museos/museo-arqueologico-e-historico-coruna",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q115820269": {
+    "url": "https://www2.gov.bc.ca/gov/content/governments/organizational-structure/ministries-organizations/ministries/public-safety-solicitor-general",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110597558": {
+    "url": "https://www.mmbm.ch/",
+    "status": 302,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q118173366": {
+    "url": "https://www.civilwarmuseumdelafield.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q26001162": {
+    "url": "https://oiti.gr/?q=en%2Fhome",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q76386378": {
+    "url": "https://fovarositorvenyszek.birosag.hu/jarasbirosagok/pesti-kozponti-keruleti-birosag",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101264701": {
+    "url": "https://www.anglistik.hhu.de/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q4353880": {
+    "url": "https://visbybotan.se/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583250": {
+    "url": "https://www.nyshorts.net/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109514201": {
+    "url": "https://www.ibet.pt/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q118868880": {
+    "url": "https://espaixerea.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q132496998": {
+    "url": "https://www.studiolo.it/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11362538": {
+    "url": "https://seramuseum.weebly.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1112536": {
+    "url": "https://www.hek.ch/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q4700365": {
+    "url": "https://www.city.itabashi.tokyo.jp/bousai/kouen/kouen/akatsuka",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q7416583": {
+    "url": "https://law.asu.edu/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101265605": {
+    "url": "https://www.unimedizin-mainz.de/medhist/index.html",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107095847": {
+    "url": "https://www.nanaojyou.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109911535": {
+    "url": "https://www.unanda.ac.id/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-3dde63968b9e3f804893": {
+    "url": "https://www.elenia.fi/en/electricity-consumption-and-production/green-transition/map-of-available-capacity",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q116027046": {
+    "url": "https://mived.gob.do/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108761407": {
+    "url": "https://www.fondation-giacometti.fr/en/institute",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q133955717": {
+    "url": "https://www.bj-mori.com/main.html",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-a1829811f634d9915047": {
+    "url": "https://jupyter.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q52373039": {
+    "url": "https://www.childprotection.sa.gov.au/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101261478": {
+    "url": "https://www.gw.uni-jena.de/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q2659854": {
+    "url": "https://minenergo.gov.ru/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q111988725": {
+    "url": "https://www.ceyssonbenetiere.com/fr/home",
+    "status": 308,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-4e3cbfa9edacecd5a5fe": {
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352484716300877",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q6442701": {
+    "url": "https://kbgmaui.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106146643": {
+    "url": "https://isita.northwestern.edu/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107138328": {
+    "url": "https://www.szpitalpoludniowy.com/",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-3b33f3a2387478c648a2": {
+    "url": "https://www.snel-cdkz.com/public/carte.php",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q5971809": {
+    "url": "https://ilslaw.edu/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q118467099": {
+    "url": "https://rsapaq.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q104856724": {
+    "url": "https://opm.gov.jm/opm_agency/jamaica-information-service-jis",
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-f168850321d6f40fa725": {
+    "url": "https://cea.nic.in/transmission-reports?lang=en",
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108906506": {
+    "url": "https://zinemakumeak.com/eu",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q102180353": {
+    "url": "https://www.bibliotheekwb.nl/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q122749358": {
+    "url": "https://www.centreobertarquitectura.com/",
+    "status": 302,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q142373558": {
+    "url": "https://energy.oyostate.gov.ng/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101380820": {
+    "url": "https://www.pw.ovgu.de/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110046180": {
+    "url": "https://domomladinepancevo.rs/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101267694": {
+    "url": "https://www.musikwissenschaft.uni-wuerzburg.de/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-5e8b7b6eeef30a0973ac": {
+    "url": "https://www.reg.rw/what-we-do/transmission",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1202223": {
+    "url": "https://billard-union.net/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1205300": {
+    "url": "https://dsv.de/home",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1055628": {
+    "url": "https://www.momak.go.jp/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-39518503286f3c681d85": {
+    "url": "https://live.osgeo.org/en/index.html",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11200876": {
+    "url": "https://www.gasmuseum.jp/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106982458": {
+    "url": "https://www.imbb.az/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125342046": {
+    "url": "https://www.roadtransporthall.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583338": {
+    "url": "https://www.studiocityfest.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q62414611": {
+    "url": "https://parkweb.vic.gov.au/explore/parks/point-nepean-national-park",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110633616": {
+    "url": "https://thcdc.hakka.gov.tw/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q127488749": {
+    "url": "https://www.clintoncountyhistory.com/",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-7525513e3949a3eb32b8": {
+    "url": "https://wb6energyprospect.com/maps.php?mapa=6",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q13473506": {
+    "url": "https://www.rechtspraak.nl/Organisatie-en-contact/Organisatie/College-van-Beroep-voor-het-bedrijfsleven",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q111833084": {
+    "url": "https://www.mgslodz.pl/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q600250": {
+    "url": "https://nt.gov.au/parks/find-a-park/garig-gunak-barlu-national-park",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110954676": {
+    "url": "https://www.gov.ls/ministry-of-local-government-and-chieftainship",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-dd2b22448f8f0609abcf": {
+    "url": "https://www.ndic.nd.gov/agencies/transmission-authority",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11566553": {
+    "url": "https://www.pref.kagawa.lg.jp/kmuseum/setorekishi",
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q118381512": {
+    "url": "https://calgras.cat/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q382227": {
+    "url": "https://www.parcogargano.it/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q67063466": {
+    "url": "https://tourism.ps/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q117026716": {
+    "url": "https://dev.ralphdwinter.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q111961853": {
+    "url": "https://texaf-bilembo.com/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q102347732": {
+    "url": "https://uoz.edu.ly/en",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1526214": {
+    "url": "https://noergelbuff.de/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q123273813": {
+    "url": "https://dakuculturalcentre.ca/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-c1110ef64042946a5af3": {
+    "url": "https://engineering.fb.com/2019/01/25/connectivity/electrical-grid-mapping",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q140134827": {
+    "url": "https://jeunesse.gouv.sn/",
+    "status": 302,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1204961": {
+    "url": "https://www.djjv.de/",
+    "status": 307,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109479090": {
+    "url": "https://www.ttff.ca/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106824334": {
+    "url": "https://mpongwe.com/mpongwe-mission-hospital-new",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-b2c7e2a5137821a744ef": {
+    "url": "https://www.bsptcl.in/PowerMap.aspx",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q4754109": {
+    "url": "https://andersongardens.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1013517": {
+    "url": "https://www.burg-posterstein.de/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q5123481": {
+    "url": "https://www.cityu.edu.hk/slw",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q121266167": {
+    "url": "https://www.tyovaenperinne.fi/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q142571317": {
+    "url": "https://www.ooedv.at/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q141189481": {
+    "url": "https://mincom.gov.bi/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q16327951": {
+    "url": "https://epsxiou.gr/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11507010": {
+    "url": "https://www.riflesports.jp/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q8247497": {
+    "url": "https://www.mediatheque.mc/",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10855166": {
+    "url": "https://www.artarchiv.cz/en",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q15277119": {
+    "url": "https://www.sbn.it/en-US/web/alphabetica",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-0017ea60d5aa1d5f85b5": {
+    "url": "https://alectrautilities.com/oeb-centralized-capacity-information-map",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q142361765": {
+    "url": "https://info.adamawastate.gov.ng/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125543771": {
+    "url": "https://olympiafestival.gr/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q111803544": {
+    "url": "https://www.fscire.it/heritage/biblioteca-dossetti",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106624820": {
+    "url": "https://secondaryarchive.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-d1a5c426d99e5c0cfe5b": {
+    "url": "https://www.hops.hr/en/system-scheme",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q142435208": {
+    "url": "https://www.caixacultural.gov.br/Paginas/Curitiba.aspx",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1051345": {
+    "url": "https://togudv.ru/en",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q4294276": {
+    "url": "https://minvr.gov.ru/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107639516": {
+    "url": "https://www.senate.go.th/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q111076576": {
+    "url": "https://portales.inacap.cl/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-99e6140261b001436d83": {
+    "url": "https://www.atc10yearplan.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107477962": {
+    "url": "https://unilesa.edu.ng/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583686": {
+    "url": "https://crwp.net/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q118868869": {
+    "url": "https://ivc.gva.es/es/escena/programacion-escena/espailg",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10286343": {
+    "url": "https://fipecafi.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q12165374": {
+    "url": "https://archeryua.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11054570": {
+    "url": "https://nij.ojp.gov/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1632893": {
+    "url": "https://www.icehockeyindia.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124695654": {
+    "url": "https://www.mcleodhistory.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106538328": {
+    "url": "https://museemarthedonas.be/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q118342559": {
+    "url": "https://www.artspacetlv.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q111369420": {
+    "url": "https://www.zphospital.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106554164": {
+    "url": "https://www.medecmedailles.be/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-4f951e68bbba0711b469": {
+    "url": "https://moee-ye.com/site-ar/%d8%a7%d9%84%d9%85%d8%ae%d8%b7%d8%b7%d8%a7%d8%aa",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q30609173": {
+    "url": "https://www.infrastruktura.gov.al/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10712572": {
+    "url": "https://vandalorum.se/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q12490738": {
+    "url": "https://www.kemenag.go.id/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11525339": {
+    "url": "https://www.suidorekishi.jp/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108046255": {
+    "url": "https://www.wien.gv.at/stadtentwicklung/stadtvermessung",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1797646": {
+    "url": "https://www.bce.ec/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q16409860": {
+    "url": "https://maadlusliit.ee/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q118583100": {
+    "url": "https://ondostateministryofinformation.wordpress.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-635a1b32e21be87e40dd": {
+    "url": "https://mapre.es.ucsb.edu/project/searez",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107179382": {
+    "url": "https://ecorp.sos.ga.gov/BusinessSearch",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q113509386": {
+    "url": "https://sti.is/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106258867": {
+    "url": "https://sekadh.saglik.gov.tr/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q113379815": {
+    "url": "https://www.leatherheadhistory.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q56683118": {
+    "url": "https://www.vgtc.be/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q7895494": {
+    "url": "https://www.law.hku.hk/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q12254806": {
+    "url": "https://euskaletxea.cat/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107518141": {
+    "url": "https://www.mosquitobuzz.net/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107140367": {
+    "url": "https://www.jelmamuseum.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q7896011": {
+    "url": "https://law.ou.edu/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q136220642": {
+    "url": "https://hannahhoffman.la/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108566129": {
+    "url": "https://univgandhiguinee.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106108498": {
+    "url": "https://musees.isere.fr/musee/musee-de-saint-antoine-labbaye",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q654341": {
+    "url": "https://www.jardinbotaniquevalrahmehmenton.fr/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112176127": {
+    "url": "https://embracer.com/about/gamesarchive",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q140066992": {
+    "url": "https://agriculture.gouv.sn/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1646832": {
+    "url": "https://www.atletika.cz/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q114554806": {
+    "url": "https://www.pbs.org/filmfestival",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1359892": {
+    "url": "https://www.t-i-forum.co.jp/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106557190": {
+    "url": "https://heemkringdehaan.be/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q118488626": {
+    "url": "https://www.nonamezhujiajiao.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125406080": {
+    "url": "https://policewahistory.org.au/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108794310": {
+    "url": "https://www.nowyszpital.pl/nowy-szpital-w-swiebodzinie",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q2645392": {
+    "url": "https://www.wildflower.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109357387": {
+    "url": "https://gifu-wrg.jp/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q7127309": {
+    "url": "https://www.pma.ps/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106557001": {
+    "url": "https://www.olbrechtsgenootschap.eu/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q133861967": {
+    "url": "https://www.velkymlyn.cz/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q127513301": {
+    "url": "https://rekishi.miyabunkyo.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109108893": {
+    "url": "https://incineratorgallery.com.au/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101261266": {
+    "url": "https://www.theologie.fau.de/institute-neu/institut-fuer-neues-testament-neu",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11586039": {
+    "url": "https://nanao-af.jp/glass",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101961224": {
+    "url": "https://luth.gov.ng/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q2299534": {
+    "url": "https://centralbank.gov.so/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q113516720": {
+    "url": "https://www.countyhospitalltd.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q118133109": {
+    "url": "https://cpc.webhostusp.sti.usp.br/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q114727383": {
+    "url": "https://karmakarma.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q105266773": {
+    "url": "https://www.bviddm.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q131338761": {
+    "url": "https://absc.com.au/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10369456": {
+    "url": "https://www.seg-social.pt/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q137189665": {
+    "url": "https://www.quapawnation.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q18432909": {
+    "url": "https://www.ogrod.uw.edu.pl/en",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q123561297": {
+    "url": "https://www.sjal.fi/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106920188": {
+    "url": "https://www.stmaryskids.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112075419": {
+    "url": "https://nizamiye.ng/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q118367834": {
+    "url": "https://www.bluedanubefilmfestival.hu/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11375006": {
+    "url": "https://heiankyosouseikan.asny.ne.jp/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q136975745": {
+    "url": "https://visitpocatello.com/the-fort-hall-replica",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1204937": {
+    "url": "https://www.dhv.de/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1404254": {
+    "url": "https://www.felsenkeller-leipzig.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109911106": {
+    "url": "https://universitaspahlawan.ac.id/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1205125": {
+    "url": "https://www.dmfv.aero/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q123377654": {
+    "url": "https://www.finalgirlsberlin.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106836951": {
+    "url": "https://archives.cityofsydney.nsw.gov.au/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1202378": {
+    "url": "https://www.desg.de/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1204579": {
+    "url": "https://aikido-bund.de/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106858974": {
+    "url": "https://www.hans-thoma-museum.de/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10829079": {
+    "url": "https://www.unklab.ac.id/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q142365973": {
+    "url": "https://mosd.bayelsastate.gov.ng/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112759314": {
+    "url": "https://www.bibliotecasalaborsa.it/ragazzi",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110588651": {
+    "url": "https://nscw.nagaland.gov.in/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-3f3a95c2043cd44f9608": {
+    "url": "https://postgis.net/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-33facf964dc46747113f": {
+    "url": "https://ext-geodatakatalog-forv.lansstyrelsen.se/PlaneringsKatalogen/GetMetaDataById?id=08ec56a0-6b5c-4f83-b29e-375e6f1a34b9_C",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108802138": {
+    "url": "https://www.hollola.fi/hollolan-paakirjasto",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109913936": {
+    "url": "https://untara.ac.id/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q4385625": {
+    "url": "https://ayamepark.jp/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q7896274": {
+    "url": "https://www.usask.ca/law",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110659198": {
+    "url": "https://www.asafoagyeihospital.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10852084": {
+    "url": "https://www.php.co.jp/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106727464": {
+    "url": "https://spinnet.eu/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q5181789": {
+    "url": "https://www.ucv.ro/campus/puncte_de_atractie/gradina_botanica/prezentare.php",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112759248": {
+    "url": "https://comune.malalbergo.bo.it/it-it/vivere-il-comune/cultura/biblioteca-comunale-gloriano-tinarelli-47877-1-bec2f7a9f43f042fa6bc19b6b3e5ab20",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106459767": {
+    "url": "https://arastirma.tarimorman.gov.tr/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-22e9c85f34c264542916": {
+    "url": "https://nmreta.com/reta-projects",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106595414": {
+    "url": "https://kulturism.ee/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106640901": {
+    "url": "https://www.research.gov.ro/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583865": {
+    "url": "https://www.spenational.org/spe-media-festival",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1131080": {
+    "url": "https://hopital-cochin-port-royal.aphp.fr/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q136029767": {
+    "url": "https://centrocultural.ufg.br/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107724051": {
+    "url": "https://westland.edu.ng/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109411299": {
+    "url": "https://erdai.phhcc.gov.tw/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q4883646": {
+    "url": "https://www.detroitmi.gov/DepartmentsandAgencies/RecreationDepartment/Conservatory.aspx",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q6866816": {
+    "url": "https://mepyd.gob.do/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110044947": {
+    "url": "https://www.ict.edu.rs/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112290040": {
+    "url": "https://karpenisihospital.gr/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q131438091": {
+    "url": "https://denkmalverein-glauchau.de/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10432127": {
+    "url": "https://bohusarkiv.se/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q127611193": {
+    "url": "https://www.austinmuseumnevada.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109919819": {
+    "url": "https://binainsani.ac.id/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q86933624": {
+    "url": "https://bond.edu.au/intl/about-bond/academia/faculty-law",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q12750085": {
+    "url": "https://lazarvozarevic.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q6039995": {
+    "url": "https://www.icme.org.uk/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q120849591": {
+    "url": "https://dagworld.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124466798": {
+    "url": "https://www.spolocenskypavilon.sk/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106779478": {
+    "url": "https://www.knihovnabreclav.cz/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-25016967bbf8f0568b26": {
+    "url": "https://ogri.optcl.co.in/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-a82a9841a979254e6dda": {
+    "url": "https://ourgridfuture.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10843453": {
+    "url": "https://www.nidcd.nih.gov/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10395907": {
+    "url": "https://www.chess.cz/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q111081389": {
+    "url": "https://www.geschiedenismeterik.nl/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10927172": {
+    "url": "https://www.ntunhs.edu.tw/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106557512": {
+    "url": "https://hoembeka.be/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q135403187": {
+    "url": "https://oceaniashooting.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-0a8e0b3cac06d7d01f62": {
+    "url": "https://www.eso.bg/doc?13",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q100943637": {
+    "url": "https://ucthcalabar.gov.ng/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1863801": {
+    "url": "https://mta.maryland.gov/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q116619753": {
+    "url": "https://thegreenparrot.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10940069": {
+    "url": "https://hrss.tj.gov.cn/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583302": {
+    "url": "https://www.sjsff.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108913294": {
+    "url": "https://nema.gov.ng/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q104708962": {
+    "url": "https://mndp.qc.ca/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q620899": {
+    "url": "https://snk.sk/en",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q18127316": {
+    "url": "https://www.philippineaquatics.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106462766": {
+    "url": "https://www.gov.pl/web/pimmswia",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q100267063": {
+    "url": "https://afriheritage.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10930430": {
+    "url": "https://www.klcg.gov.tw/tw/Default/Index",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108747943": {
+    "url": "https://www.lestroispignons.com/en",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q119853713": {
+    "url": "https://www.buap.mx/content/complejo-cultural-universitario",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q131542731": {
+    "url": "https://radaslonskigojynzyka.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q136434422": {
+    "url": "https://www.ikastikoskiklos.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112759376": {
+    "url": "https://www.comune.ostellato.fe.it/4/4/biblioteca",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124542043": {
+    "url": "https://roodkapje.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q131311602": {
+    "url": "https://www.olddepotmuseum.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q111937862": {
+    "url": "https://www.las-art.foundation/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q9055975": {
+    "url": "https://ayubpark.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q134498569": {
+    "url": "https://ums.edu.my/gah",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106970629": {
+    "url": "https://iovine-young.usc.edu/discover",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112085143": {
+    "url": "https://bibliomarchenord.it/sebinaopac/library/montecalvo%20in%20foglia%20-%20biblioteca%20comunale/urbmv",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q131549066": {
+    "url": "https://www.clydeships.co.uk/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q105824426": {
+    "url": "https://www.cavazza.it/drupal/it/node/997",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q131589031": {
+    "url": "https://www.mola.gov.bh/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10660924": {
+    "url": "https://samidaiddaguovddas.no/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108195448": {
+    "url": "https://uthealtheasttexas.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112076089": {
+    "url": "https://www.comune.falconara-marittima.an.it/pagina2239_biblioteca.html",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q139833526": {
+    "url": "https://transports.gouv.tg/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q123858379": {
+    "url": "https://www.cmshb.cz/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10333749": {
+    "url": "https://www.pbtur.com.br/node/9985",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q6099542": {
+    "url": "https://hukuk.istanbul.edu.tr/tr",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-40ddb9add407f4bb6652": {
+    "url": "https://www.kyuden.co.jp/td/service/wheeling/disclosure.html",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-46917f58b6b783faa6b9": {
+    "url": "https://dtapr.ausgrid.com.au/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q5338579": {
+    "url": "https://www.jmu.edu/arboretum",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101836635": {
+    "url": "https://www.uniklinik-duesseldorf.de/patienten-besucher/klinikeninstitutezentren/institut-fuer-biochemie-und-molekularbiologie-ii",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10303307": {
+    "url": "https://www.investe.sp.gov.br/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1012699": {
+    "url": "https://www.bryant.edu/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124297563": {
+    "url": "https://www.museopiersanti.it/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q139327943": {
+    "url": "https://www.highspringsmuseum.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q4288990": {
+    "url": "https://mezinpark.com.ua/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q2466506": {
+    "url": "https://botanicalgarden.ubc.ca/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1205559": {
+    "url": "https://bauernkriegsmuseum.boeblingen.de/start",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125406079": {
+    "url": "https://www.artillerywa.org.au/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-ea6752222f775c13d26d": {
+    "url": "https://www.npei.ca/info-resources/load-capacity-map",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q142339521": {
+    "url": "https://mwasd.nasarawastate.gov.ng/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q117835566": {
+    "url": "https://www.bonairesidence.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1683445": {
+    "url": "https://www.jurassica.ch/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q202479": {
+    "url": "https://www.akademio-de-esperanto.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11329151": {
+    "url": "https://holdings.panasonic/global/corporate/about/history/panasonic-museum/facility/konosuke-museum.html",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q118952079": {
+    "url": "https://frtmromania.ro/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107672823": {
+    "url": "https://www.wcplib.info/local-history-and-genealogy",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q113429552": {
+    "url": "https://www.3812gallery.com/zh",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583848": {
+    "url": "https://www.savannahjea.org/sample/home-1a/community-programs",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1089780": {
+    "url": "https://christmasislandnationalpark.gov.au/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q102200423": {
+    "url": "https://www.vogiatzogloucollection.gr/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125604701": {
+    "url": "https://www.peachbeltstudio.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-583b84206bbd62e6b871": {
+    "url": "https://www.burlingtonelectric.com/distributed-generation",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q105094222": {
+    "url": "https://www.espita.ens.tn/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-162bf502cda7a0388818": {
+    "url": "https://opendata-kygeonet.opendata.arcgis.com/datasets/electric-service-areas-in-kentucky-psc/explore",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1091298": {
+    "url": "https://www.parcosila.it/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q137901677": {
+    "url": "https://gjilan.gjyqesori-rks.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-1cb02b99ebf56279b89b": {
+    "url": "https://geo-portal.si/gisapp/sodokart?public=on&lang=sl",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-b773ff6e0b3644d9af51": {
+    "url": "https://www.ceps.cz/en/hosting-capacity-map",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q7060292": {
+    "url": "https://nwculaw.edu/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q5702460": {
+    "url": "https://lourizan.xunta.gal/es",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q111179955": {
+    "url": "https://www.pogon.hr/en/o-nama/tko-smo",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583118": {
+    "url": "https://www.doclands.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q105298810": {
+    "url": "https://www.schorr-collection.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q118383110": {
+    "url": "https://www.inloft.cat/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q141936378": {
+    "url": "https://49er.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125153510": {
+    "url": "https://www.ulises.us/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q26736078": {
+    "url": "https://www.parconazionalepantelleria.it/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110907470": {
+    "url": "https://www.heemkundekringbakelenmilheeze.nl/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q3488501": {
+    "url": "https://www.cbo.gov.om/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11822629": {
+    "url": "https://www.polswim.pl/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10921986": {
+    "url": "https://www.hrbmu.edu.cn/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108518120": {
+    "url": "https://gormanmuseum.ucdavis.edu/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q123010525": {
+    "url": "https://www.prenzlauerberginale.berlin/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107361241": {
+    "url": "https://fac.dz/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q104717397": {
+    "url": "https://www.esi-archamps.eu/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10829139": {
+    "url": "https://tbd.edu.vn/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q131857956": {
+    "url": "https://www.comune.valmadrera.lc.it/it-it/vivere-il-comune/cosa-vedere/orto-botanico-43622-1-340d1b6a7bc3857d8486642764397b6f",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q111341667": {
+    "url": "https://sportcommission.lagosstate.gov.ng/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q6000346": {
+    "url": "https://www.ies.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10595635": {
+    "url": "https://www.bandybond.nl/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108737225": {
+    "url": "https://sky.zj.gov.cn/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q138314074": {
+    "url": "https://www.city.kagoshima-izumi.lg.jp/page/page_06618.html",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q533156": {
+    "url": "https://www.villacarlotta.it/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1783680": {
+    "url": "https://www.pienap.sk/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q116159250": {
+    "url": "https://www.sculpture.uk.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q105576298": {
+    "url": "https://bnu.edu.eg/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109329291": {
+    "url": "https://gmcambikapur.co.in/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q317714": {
+    "url": "https://www.botanischergarten.uni-jena.de/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107323438": {
+    "url": "https://publicworks.klcg.gov.tw/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107440047": {
+    "url": "https://www.gnparks.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109912275": {
+    "url": "https://www.pradita.ac.id/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q139913847": {
+    "url": "https://iamo.org.br/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q6971364": {
+    "url": "https://olemiss.edu/airandspacelaw",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q142350714": {
+    "url": "https://health.adamawastate.gov.ng/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q17592552": {
+    "url": "https://www.ssb-hannover.de/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q6674383": {
+    "url": "https://longuevue.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110316195": {
+    "url": "https://www.hopitalregionaldemaroua.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-21a1025f209723d6eab2": {
+    "url": "https://ptcul.uk.gov.in/substations",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110452735": {
+    "url": "https://www.shermangrinberg.com/wp",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q113352613": {
+    "url": "https://mechanics-trust.org.uk/railway-village-museum",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q12872473": {
+    "url": "https://epskavalas.gr/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q121505308": {
+    "url": "https://limburgs.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11592029": {
+    "url": "https://www.city.fukuyama.hiroshima.jp/site/kannabe-rekishiminzoku",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q136703229": {
+    "url": "https://www.valliartgallery.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-9ed026b4496439dd01b3": {
+    "url": "https://www.st.gov.my/resources/map-electricity-gas-supply-infrastructure-malaysia-2019-0",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112967448": {
+    "url": "https://www.diocesi.pavia.it/museo-diocesano",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10413471": {
+    "url": "https://www.raa.se/hitta-information/arkiv-och-bibliotek/besok-arkivet-och-biblioteket",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1205056": {
+    "url": "https://dlaxv.de/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-e101c37c4bdb2356761a": {
+    "url": "https://www.kegoc.kz/en/about/struktura-kompanii/filialy-mes?region0",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q606065": {
+    "url": "https://www.bibliotheque.nat.tn/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q132473187": {
+    "url": "https://showin-jinja.or.jp/guide-map/rekishikan",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583894": {
+    "url": "https://mizna.org/arabfilmfest",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q134610314": {
+    "url": "https://www.waldeburgerli.ch/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q104682085": {
+    "url": "https://www.historia-gr.ch/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108428179": {
+    "url": "https://mosconservatoria.wixsite.com/wmcc",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101254560": {
+    "url": "https://immunologie.charite.de/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109919139": {
+    "url": "https://www.uimedan.ac.id/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106936797": {
+    "url": "https://www.igongo.co.ug/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q135496450": {
+    "url": "https://mjsc.gouv.sn/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q142712160": {
+    "url": "https://elinvernaderocirco.es/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109367277": {
+    "url": "https://www.kkm-hp.jp/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107081549": {
+    "url": "https://collezionebalzan.it/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q115683581": {
+    "url": "https://historydocuments.ir/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583756": {
+    "url": "https://andshesdopetoo.com/pages/lady-wild-film-fest",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q135269732": {
+    "url": "https://www.normanmuseum.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101856794": {
+    "url": "https://generalhospitaloffa.ng/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q3491338": {
+    "url": "https://www.npcs.cz/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q127378450": {
+    "url": "https://sabisley.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101096659": {
+    "url": "https://hadahaku.jp/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106411684": {
+    "url": "https://www.gdbop.bg/bg",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583186": {
+    "url": "https://filmpittsburgh.org/pages/jfilm",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q141130987": {
+    "url": "https://mjsz-kmrjsz.webnode.hu/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124297329": {
+    "url": "https://www.istorecopavia.it/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11426656": {
+    "url": "https://ranzan-shiseki.spec.ed.jp/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-472458bd662bbd02540a": {
+    "url": "https://data.brla.gov/Government/Utility-Coverage-Area/3dv4-vdqq",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11464066": {
+    "url": "https://www.city.ono.hyogo.jp/soshikikarasagasu/kokokan",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-a4ab8530304a02b87786": {
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMGY3ODI4NWQtMWZkMS00YjJjLTk1YTUtOWEyYTk0NDdhMWQ3IiwidCI6IjkzYWVkYmRjLWNjNjctNDY1Mi1hYTEyLWQyNTBhODc2YWU3OSIsImMiOjh9",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q127605352": {
+    "url": "https://kofunkan.pref.kumamoto.jp/kikuchijo",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11304896": {
+    "url": "https://www.city.tome.miyagi.jp/satorusatoartmuseum",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q16126975": {
+    "url": "https://mped.gov.eg/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q6792382": {
+    "url": "https://mnbg.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109596919": {
+    "url": "https://www.eikei.ac.jp/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107586938": {
+    "url": "https://iru.gov.kw/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124664928": {
+    "url": "https://femcine.cl/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101579776": {
+    "url": "https://www.amitahealth.org/our-locations/hospitals/amita-health-adventist-medical-center-bolingbrook",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11389935": {
+    "url": "https://www.ski-japan.or.jp/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11007711": {
+    "url": "https://www.emtvalencia.es/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124297278": {
+    "url": "https://fondazionebriviosforza.it/la-fondazione",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-e40f3dc6f2e5074b608a": {
+    "url": "https://www.airitilibrary.com/Publication/alDetailedMesh?docid=10247297-202006-202007060015-202007060015-201-213",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107477960": {
+    "url": "https://www.kscoe.edu.ng/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q12735629": {
+    "url": "https://mfe.gov.ro/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q85996362": {
+    "url": "https://608004bb99edd.site123.me/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107064101": {
+    "url": "https://www.joutsa.fi/vapaa-aika/kirjasto",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1172158": {
+    "url": "https://www.verein-naturschutzpark.de/heidemuseum-wilsede",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q126396992": {
+    "url": "https://www.mlsd.gov.bh/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107360297": {
+    "url": "https://vicycling.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1145112": {
+    "url": "https://sma.unibo.it/it/il-sistema-museale/orto-botanico-ed-erbario",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q13102698": {
+    "url": "https://www.fscl.lu/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q119285801": {
+    "url": "https://dgej.hab.de/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-fb9f9bbe675faa6f6c26": {
+    "url": "https://tanahair.indonesia.go.id/sdi/dataset/c5511161-dc02-4c71-a853-f71149955abe",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-c1682a53c63f902e48ca": {
+    "url": "https://africa-eu-energy-partnership.org/regional-electricity-interconnection-and-market-integration-in-africa-is-taking-huge-strides-forward",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q122167030": {
+    "url": "https://www.pickleballnorge.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583340": {
+    "url": "https://tallahasseefilmfestival.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1524371": {
+    "url": "https://hpa-polo.co.uk/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q113532442": {
+    "url": "https://www.stelliascares.com.ng/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q100943489": {
+    "url": "https://www.cuk.ac.ke/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q127876269": {
+    "url": "https://pchs1882.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q21653871": {
+    "url": "https://nagakubo-kouen.jp/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10387881": {
+    "url": "https://www.univale.br/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q2327555": {
+    "url": "https://vilniausmiesto.teismas.lt/",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106411682": {
+    "url": "https://www.portofmoerdijk.nl/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q16637518": {
+    "url": "https://www.frmjama.ma/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q131469439": {
+    "url": "https://www.burg-tharandt.de/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q113530688": {
+    "url": "https://www.ocuville.com/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q105626386": {
+    "url": "https://www.stikesflora-medan.ac.id/",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q127876285": {
+    "url": "https://www.westporthistorical.com/",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q99298155": {
+    "url": "https://www.bracu.ac.bd/academics/institutes-and-schools/school-law",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109284988": {
+    "url": "https://kuopio.finna.fi/OrganisationInfo/Home?lng=en-gb",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q2901310": {
+    "url": "https://banq-saint-sulpice.business.site/",
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11508669": {
+    "url": "https://www.nihonsumo-renmei.jp/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q121266087": {
+    "url": "https://www.dinarda.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-3fa89f9c9e67b043f6ab": {
+    "url": "https://www.oakvillehydro.com/restricted-feeders-generation-capacity-map",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124695611": {
+    "url": "https://www.rockfordmnhistory.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583222": {
+    "url": "https://www.milledgevillefilmfest.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11416750": {
+    "url": "https://www.kure-bi.jp/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q123469789": {
+    "url": "https://www.wctsa.co.uk/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q121423075": {
+    "url": "https://www.nouvelles-vagues.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1117998": {
+    "url": "https://mnl.gov.hu/keml",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q12388492": {
+    "url": "https://www.ficbueu.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11282929": {
+    "url": "https://www.jsaf.or.jp/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112940382": {
+    "url": "https://www.comune.zogno.bg.it/aree/cultura-e-tempo-libero/biblioteca",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q2140443": {
+    "url": "https://spie.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q100125455": {
+    "url": "https://yossudarso.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101835833": {
+    "url": "https://kw.uni-paderborn.de/institut-fuer-anglistik-und-amerikanistik",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11411184": {
+    "url": "https://www.furukawa-museum.or.jp/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110241304": {
+    "url": "https://www.columbiaasia.com/indonesia/hospitals/medan/contact-us?locale=en",
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112290875": {
+    "url": "https://www.karystoshospital.gr/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109912211": {
+    "url": "https://ukitoraja.ac.id/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109301932": {
+    "url": "https://www.nshharchive.ca/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q137298476": {
+    "url": "https://www.iroc.ch/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q105267162": {
+    "url": "https://www.nema.kn/",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q104874710": {
+    "url": "https://www.embarcadere-montceau.fr/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q104876326": {
+    "url": "https://ensbiotech.edu.dz/",
+    "status": 302,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106911531": {
+    "url": "https://www.ci.campbell.ca.us/1031/Recreation-Community-Services",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11148524": {
+    "url": "https://www.zjhospital.com.cn/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q123273697": {
+    "url": "https://teslintlingitheritagecentre.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q115977987": {
+    "url": "https://cultura.gob.do/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q134963238": {
+    "url": "https://turismo.comune.terni.it/da-vedere/palazzo-montani-leoni",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q122828866": {
+    "url": "https://www.flatlandgallery.com/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q3075676": {
+    "url": "https://www.luomus.fi/en/kaisaniemi-botanic-garden",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124297171": {
+    "url": "https://www.capotrave.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124299521": {
+    "url": "https://www.camaldolicultura.it/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109370433": {
+    "url": "https://www.city.suwa.lg.jp/site/museum",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q104639823": {
+    "url": "https://rsudgunungsitolikabnias.co.id/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124297448": {
+    "url": "https://www.regione.umbria.it/turismo-attivita-sportive/uffici-informazione-e-accoglienza-turistica-iat-comprensoriali",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q142354770": {
+    "url": "https://mcst.bayelsastate.gov.ng/",
+    "status": 503,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11402467": {
+    "url": "https://www.hokkaido-garden.jp/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108867488": {
+    "url": "https://www.regionsjaelland.dk/sundhed/geo/nykoebingfsygehus/Om-sygehuset/Sider/default.aspx",
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108910008": {
+    "url": "https://www.susansheehangallery.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q127868606": {
+    "url": "https://oakhillcottage.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109439242": {
+    "url": "https://rsaudody.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q30282071": {
+    "url": "https://www.ncipd.org/index.php?lang=en",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101264775": {
+    "url": "https://www.sozwiss.hhu.de/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109076601": {
+    "url": "https://yaltakinofest.ru/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1230902": {
+    "url": "https://www.unisalento.it/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q122643726": {
+    "url": "https://adspc.ad.gov.ng/ministry-of-environment-and-natural-resources-development",
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10891300": {
+    "url": "https://dca.moi.gov.tw/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-f80a8996aec88957fea5": {
+    "url": "https://data-transpower.opendata.arcgis.com/datasets/0c8db240553f47b5844bdc2eb1146b9b_0/explore",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108284912": {
+    "url": "https://www.wwa-ro.bayern.de/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q104480480": {
+    "url": "https://qdr.syr.edu/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q111356165": {
+    "url": "https://www.artbeyondboundaries.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q134421205": {
+    "url": "https://hbg.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112759255": {
+    "url": "https://www.comune.mordano.bo.it/uffici/biblioteca-1",
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583866": {
+    "url": "https://mvfilmsociety.com/spectrumfilmfestival",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q100258566": {
+    "url": "https://www.eeaa.gov.eg/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101248543": {
+    "url": "https://iss.uni-koeln.de/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109911839": {
+    "url": "https://undikma.ac.id/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-5fbb88b4798d660fabb2": {
+    "url": "https://puc.sd.gov/10utilityyearplan/basin.aspx",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109292619": {
+    "url": "https://naturalresources.utah.gov/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q140198034": {
+    "url": "https://www.city.takarazuka.hyogo.jp/1060683/1060709/rekishi/1036695/1027618/index.html",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10333619": {
+    "url": "https://museupalacetedasartes.wordpress.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q105700803": {
+    "url": "https://balen.bibliotheek.be/",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q5429093": {
+    "url": "https://www.fd.ulaval.ca/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108464667": {
+    "url": "https://www.energie-mines.gov.bf/accueil",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q111370188": {
+    "url": "https://www.springborohistory.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q118395632": {
+    "url": "https://laquilarealelicenza.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-1ed22f58dc10a9d40da5": {
+    "url": "https://www.ergon.com.au/network/about-us/company-reports%2C-plans-and-charters/network-load-capacity-map",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109410725": {
+    "url": "https://www.gydfsy.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583313": {
+    "url": "https://sebastopolfilmfestival.org/",
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11149812": {
+    "url": "https://jtta.or.jp/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q133458589": {
+    "url": "https://www.csculturalcenter.com/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101378019": {
+    "url": "https://www.vfp-archaeologie.uni-muenchen.de/index.html",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124695659": {
+    "url": "https://www.beckercountyhistory.org/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101264757": {
+    "url": "https://www.modernes-japan.hhu.de/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107317753": {
+    "url": "https://www.menil.org/visit/campus/cy-twombly-gallery",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112085249": {
+    "url": "https://comune.tavullia.pu.it/luoghi/3192172/biblioteca-comunale",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-6bd761a49a9cea8e404f": {
+    "url": "https://www.alva.fi/yritykset-ja-yhteisot/sahkoverkko/sahkoliittymat/kapasiteettikartat",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1054169": {
+    "url": "https://www.centrepompidou-metz.fr/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q6961014": {
+    "url": "https://www.nalsar.ac.in/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q5583496": {
+    "url": "https://goodnestonepark.co.uk/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124695579": {
+    "url": "https://morrisoncountyhistory.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q132726880": {
+    "url": "https://monroeohhistoricalsociety.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q25455771": {
+    "url": "https://www.pt-jakarta.go.id/",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11312410": {
+    "url": "https://striped-house.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109345170": {
+    "url": "https://kjt.xinjiang.gov.cn/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125582889": {
+    "url": "https://www.beaufortfilmfestival.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583128": {
+    "url": "https://uaf.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124014044": {
+    "url": "https://www.festivaldecineeuropeo.pe/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112759286": {
+    "url": "https://bibliotechemontagnabolognese.it/biblioteca-san-benedetto-val-di-sambro",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-158c0ce9c6a5881714e7": {
+    "url": "https://www.eanetworks.co.nz/power/connecting-solar/distributed-generation",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112957393": {
+    "url": "https://disbud.sumbarprov.go.id/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124296902": {
+    "url": "https://www.asilodivignola.it/",
+    "status": 302,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1005530": {
+    "url": "https://www.bafg.de/",
+    "status": 302,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q141489630": {
+    "url": "https://kcdrainac.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110497447": {
+    "url": "https://mdo.uz/",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q105675371": {
+    "url": "https://museosygalerias.com/centro-cultural-de-artes-visuales",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q141189473": {
+    "url": "https://mdnac.gov.bi/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10272341": {
+    "url": "https://www.embrapa.br/gado-de-leite",
+    "status": 302,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1161037": {
+    "url": "https://momkult.hu/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109255796": {
+    "url": "https://museum.pau.edu.ng/",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108061891": {
+    "url": "https://www.strasbourg.eu/lieu/-/entity/id/4427079",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q466880": {
+    "url": "https://www.asce.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q123136896": {
+    "url": "https://www.kultur-bahnhof-eller.de/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q4709336": {
+    "url": "https://www.albanylaw.edu/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11380269": {
+    "url": "https://www.city.toyooka.lg.jp/1019810/1019847/itoh-museum",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11403773": {
+    "url": "https://kitazawa-museum.or.jp/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q12033136": {
+    "url": "https://lfs.cz/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109919809": {
+    "url": "https://umbulukumba.ac.id/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11886100": {
+    "url": "https://www.oulufilmfestival.fi/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1944374": {
+    "url": "https://www.cbm.gov.mm/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-8b2831dbe2c8f68455d9": {
+    "url": "https://www.opentripplanner.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110546159": {
+    "url": "https://www.medizinischerdienst.de/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110845638": {
+    "url": "https://provitaspecialisthospital.com/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110469285": {
+    "url": "https://karate.am/",
+    "status": 302,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107359505": {
+    "url": "https://pw.hl.gov.tw/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101541674": {
+    "url": "https://diocese44.fr/les-archives-diocesaines",
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112220874": {
+    "url": "https://www.wowfilmfestival.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q12060327": {
+    "url": "https://www.hodgesgardens.net/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11340324": {
+    "url": "https://www.maspro.co.jp/museum",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110191756": {
+    "url": "https://www.city.tochigi.lg.jp/site/museum-tcam",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q121088055": {
+    "url": "https://www.emmett-till.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124317236": {
+    "url": "https://sarean.info/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107362653": {
+    "url": "https://dnrec.alpha.delaware.gov/fish-wildlife",
+    "status": 302,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q320082": {
+    "url": "https://www.stadt-koeln.de/artikel/20040/index.html",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106512330": {
+    "url": "https://www.njd.uscourts.gov/historical-society",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q104532182": {
+    "url": "https://anr.vermont.gov/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110398548": {
+    "url": "https://vagan.bibliotek.io/",
+    "status": 307,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q104253060": {
+    "url": "https://kau.com.ua/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q111907434": {
+    "url": "https://www.bafrikacreationz.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-8a9ba204f63b91f73407": {
+    "url": "https://cammesaweb.cammesa.com/esquemas-unifilares",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106556521": {
+    "url": "https://gaverstreke.wordpress.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11061765": {
+    "url": "https://www.zslib.com.cn/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1050032": {
+    "url": "https://museupicassobcn.cat/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q128906594": {
+    "url": "https://usssaonline.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q5755210": {
+    "url": "https://www.highcourt.gov.bt/",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583798": {
+    "url": "https://www.outherenow.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q105952608": {
+    "url": "https://nqc.gov.ph/en",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-e9b3333f58a2ee759f2c": {
+    "url": "https://www.epe.gov.br/pt/areas-de-atuacao/energia-eletrica/planejamento-da-transmissao/bases-de-dados-de-simulacao",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q140782599": {
+    "url": "https://www.svbb.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109973470": {
+    "url": "https://musee-mupho.com/",
+    "status": 503,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q16664656": {
+    "url": "https://mduls.gov.rs/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101433843": {
+    "url": "https://rbg.vic.gov.au/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1138030": {
+    "url": "https://www.metmuseum.org/visit/plan-your-visit/met-cloisters",
+    "status": 429,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q113501321": {
+    "url": "https://lux.org.uk/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583168": {
+    "url": "https://www.heritagefilmfestival.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10829051": {
+    "url": "https://www.htu.edu.vn/",
+    "status": 302,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1479317": {
+    "url": "https://www.echecs.asso.fr/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11514132": {
+    "url": "https://shouwa-museum.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1656110": {
+    "url": "https://www.hockey.org.il/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109952558": {
+    "url": "https://isde.es/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1494550": {
+    "url": "https://www.rbnz.govt.nz/",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q118958727": {
+    "url": "https://www.khsnj.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q105886482": {
+    "url": "https://imar.org.pt/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1635759": {
+    "url": "https://www.lnb.lt/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107558123": {
+    "url": "https://www.antarctic.tas.gov.au/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q136662062": {
+    "url": "https://actionsociale.gouv.tg/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-e7e41b06eda88f5115e6": {
+    "url": "https://nw.tohoku-epco.co.jp/consignment/system/announcement/index.html",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q134006889": {
+    "url": "https://www.bacn.gov.py/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1761032": {
+    "url": "https://www.parcoappennino.it/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108676274": {
+    "url": "https://www.afrikaldia.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q121266092": {
+    "url": "https://eogy.lutheran.hu/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108670137": {
+    "url": "https://charlesmoffett.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108546885": {
+    "url": "https://www.action-sociale.gov.bf/accueil",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110240187": {
+    "url": "https://indrasarirsud.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106927252": {
+    "url": "https://www.fdu.edu/campuses/florham-campus",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q136783508": {
+    "url": "https://www.kec-jammerbugt.dk/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q142086952": {
+    "url": "https://dolfdarts.com/wdff",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110240182": {
+    "url": "https://www.rsup-drsitanala.go.id/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q141189478": {
+    "url": "https://mesrs.gov.bi/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q16097683": {
+    "url": "https://seoul.scourt.go.kr/",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q4314821": {
+    "url": "https://kitaphane.tatarstan.ru/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q113436243": {
+    "url": "https://www.artemodusoperandi.com/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112075534": {
+    "url": "https://www.comune.monteurano.fm.it/hh/index.php",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1151210": {
+    "url": "https://www.sxhm.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q104640343": {
+    "url": "https://amstin.snu.ac.kr/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "official-unep-resources": {
+    "url": "https://www.unep.org/resources",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q127502851": {
+    "url": "https://www.wchspa.org/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583702": {
+    "url": "https://filmonefest.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q105169394": {
+    "url": "https://www.scaht.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-8f1c337bb31e562642c7": {
+    "url": "https://www.aegcl.co.in/132-33kv-chapakhowa-substation",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q142365986": {
+    "url": "https://mowa.bayelsastate.gov.ng/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125407801": {
+    "url": "https://sands-iff.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q385057": {
+    "url": "https://www.cornellbotanicgardens.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106915135": {
+    "url": "https://www.leemiller.co.uk/component/Main/17ToA3p1yfaBss9G2InA3w..a",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q2266463": {
+    "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/unidade-de-conservacao/unidades-de-biomas/caatinga/lista-de-ucs/parna-da-chapada-da-diamantina/informacoes-sobre-visitacao-parna-da-chapada-da-diamantina",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q127111745": {
+    "url": "https://montidellariva.jimdofree.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q618661": {
+    "url": "https://nlv.gov.vn/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q113124546": {
+    "url": "https://campchesterfield.net/hett-art-gallery-museum",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q104787890": {
+    "url": "https://www.foc.ch/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q117384048": {
+    "url": "https://hawksinn.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q123942446": {
+    "url": "https://www.archives.norfolk.gov.uk/help-with-your-research/welfare-and-health/the-great-hospital",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109912670": {
+    "url": "https://www.unikamamuju.ac.id/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q113144602": {
+    "url": "https://www.toscanarisorgimento.it/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1092613": {
+    "url": "https://institutfrancais.de/deutschland/bildung/lehrprojekte/cinefete",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q2631605": {
+    "url": "https://www.mevaker.gov.il/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q113501791": {
+    "url": "https://galeriezone.nl/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q132178851": {
+    "url": "https://kentvillehistoricalsociety.ca/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1063818": {
+    "url": "https://www.onr.navy.mil/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q130534097": {
+    "url": "https://www2.lib.kanazawa.ishikawa.jp/kinsei/kinsei.htm",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q123562723": {
+    "url": "https://recis-bf.org/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q114878249": {
+    "url": "https://www.clarkcountyarhistory.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11676735": {
+    "url": "https://www.houzanhall.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109919725": {
+    "url": "https://untrib.ac.id/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11869692": {
+    "url": "https://www.kansanarkisto.fi/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q102316491": {
+    "url": "https://www.camiff.cm/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110660147": {
+    "url": "https://www.historyproject.org/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101243453": {
+    "url": "https://www.hendricks.org/danville-campus",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q100943881": {
+    "url": "https://icuzambia.net/",
+    "status": 308,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q105395553": {
+    "url": "https://lastu.finna.fi/OrganisationInfo/Home?lng=fi",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q314073": {
+    "url": "https://www.ifo.de/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q953092": {
+    "url": "https://sverigesnationalparker.se/en/choose-park---list/abisko-national-park",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q104850283": {
+    "url": "https://www.columbushistory.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q105446875": {
+    "url": "https://www.aubmed.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q142393587": {
+    "url": "https://www.cm-santana.com/areas-de-atuacao/servicos-municipais/cultura/casa-da-cultura",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q131338779": {
+    "url": "https://www.nzbsa.org.nz/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124695568": {
+    "url": "https://beltramihistory.org/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q97357933": {
+    "url": "https://www.judiciary.gov.sg/singapore-international-commercial-court",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11337013": {
+    "url": "https://benesse-artsite.jp/en/stay",
+    "status": 503,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1032154": {
+    "url": "https://www.cig-icg.gr/fr",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108303758": {
+    "url": "https://www.tourismbih.com/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101263563": {
+    "url": "https://biochem.uni-frankfurt.de/",
+    "status": 307,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107172243": {
+    "url": "https://www.rju.edu.np/index.php",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q133844653": {
+    "url": "https://www.minema.gov.rw/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q141552108": {
+    "url": "https://www.heichalbair.co.il/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101378305": {
+    "url": "https://www.biologie.uni-halle.de/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q122148": {
+    "url": "https://frauenfilmfest.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583193": {
+    "url": "https://laindiefilmfest.com/",
+    "status": 405,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110241507": {
+    "url": "https://rsud.dairikab.go.id/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-aa9ef91f582f9bf5e193": {
+    "url": "https://www.turkuenergia.fi/sahkoverkot/tietoa-sahkoverkostamme/jakeluverkon-kapasiteetti",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q5600709": {
+    "url": "https://www.ridecitylink.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q111722689": {
+    "url": "https://centredesartsdieppe.ca/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110845936": {
+    "url": "https://northlegonhospital.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q114352401": {
+    "url": "https://www.town.fukui-mihama.lg.jp/soshiki/30/3546.html",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101103814": {
+    "url": "https://www.saomamede.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q4948449": {
+    "url": "https://www.omu.ac.jp/bg",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124695635": {
+    "url": "https://proctorareahistoricalsociety.org/",
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1075023": {
+    "url": "https://chitwannationalpark.gov.np/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125407914": {
+    "url": "https://tenplaza.info/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11614982": {
+    "url": "https://hanatoizumi.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107174967": {
+    "url": "https://deckenmalerei.badw.de/",
+    "status": 307,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101393025": {
+    "url": "https://www.uni-muenster.de/Germanistik",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110174241": {
+    "url": "https://msuniversity.ac.in/",
+    "status": 405,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q141144986": {
+    "url": "https://vgkf-sachsen.de/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q123110291": {
+    "url": "https://alleganycountyhistory.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q67189624": {
+    "url": "https://santafebotanicalgarden.org/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q114068697": {
+    "url": "https://arquivohistorico.marinha.pt/",
+    "status": 405,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-ae9dcf389645f35f67e0": {
+    "url": "https://www.dgeg.gov.pt/pt/destaques/capacidades-de-injecao-rnt-e-rnd",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11337011": {
+    "url": "https://www.benesse-artsite.jp/",
+    "status": 503,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q118640045": {
+    "url": "https://www.santamarcelinacultura.org.br/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q48509": {
+    "url": "https://www.pontificiaacademialatinitatis.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110241646": {
+    "url": "https://ramsaysimedarby.co.id/rspb",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109913560": {
+    "url": "https://www.uui.ac.id/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q105840066": {
+    "url": "https://dga.gov.sa/",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q65074366": {
+    "url": "https://motca.gov.so/en",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110516940": {
+    "url": "https://www.nti.edu.ng/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110859252": {
+    "url": "https://bangpo-hospital.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112761997": {
+    "url": "https://www.goldenhistory.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107454617": {
+    "url": "https://marinetechcentre.ca/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q12820221": {
+    "url": "https://uzbbg.uz/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q113369863": {
+    "url": "https://www.purtonmuseumandhistoricalsociety.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124695589": {
+    "url": "https://nchsociety.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110226152": {
+    "url": "https://www.dongfangyy.com.cn/",
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q127435048": {
+    "url": "https://blackhistoryportsmouth.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109339471": {
+    "url": "https://www.touken-collection-nagoya.jp/",
+    "status": 302,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1026932": {
+    "url": "https://www.calstatela.edu/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-caccf6d5121a681c9e83": {
+    "url": "https://zbgis.skgeodesy.sk/mapka/sk/zakladna-mapa",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q117409050": {
+    "url": "https://www.cehibrux.be/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109362059": {
+    "url": "https://www.sensoji-h.or.jp/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1132918": {
+    "url": "https://www.nasjonalmuseet.no/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107097295": {
+    "url": "https://masarchery.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1573866": {
+    "url": "https://www.killarneynationalpark.ie/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125399920": {
+    "url": "https://www.kaboomfestival.nl/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109367518": {
+    "url": "https://www.florencedevoldere.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q111943786": {
+    "url": "https://www.fhc.gov.ng/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-065f3117f711f9240825": {
+    "url": "https://mapas.aresep.go.cr/server/rest/services/I_Energia_Externo/Infraestructura_vertical_energia_electrica/FeatureServer/0",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108265816": {
+    "url": "https://fnkcrr.ru/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10298390": {
+    "url": "https://www.hgo.min-saude.pt/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-d4923e7f396fec78b054": {
+    "url": "https://wiki.openstreetmap.org/wiki/ID",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1089471": {
+    "url": "https://www.ahepahosp.gr/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q15251785": {
+    "url": "https://www.zermatt.ch/museum",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106977807": {
+    "url": "https://www.baronamuseum.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11526757": {
+    "url": "https://www.city.nakatsugawa.lg.jp/museum/k",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11396893": {
+    "url": "https://www.city.kitakami.iwate.jp/life/kurashi_tetsuduki/bunka_sports/bunkashisetsu/toneyama",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110182584": {
+    "url": "https://www.mmh.org.tw/child",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q16555437": {
+    "url": "https://fimconi.it/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1276780": {
+    "url": "https://im.baden-wuerttemberg.de/",
+    "status": 307,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109913812": {
+    "url": "https://www.upbatam.ac.id/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124695588": {
+    "url": "https://www.historical.waseca.mn.us/",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-cc9bb81d60f57e4ea05f": {
+    "url": "https://www.zsdis.sk/Uvod/Online-sluzby/Mapa-pripojitelnosti",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q105593037": {
+    "url": "https://www.aria.org.uk/",
+    "status": 307,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-7e998f899bfc7e175613": {
+    "url": "https://www.i-de.es/en/conexion-red-electrica/suministro-electrico/mapa-capacidad-consumo",
+    "status": 503,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q126918263": {
+    "url": "https://misakoandrosen.jp/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q65206780": {
+    "url": "https://mova-ombudsman.gov.ua/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q3026688": {
+    "url": "https://www.zoomiami.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-f726de054e3feb3149e3": {
+    "url": "https://www.google.com/maps/d/viewer?ehbc=2E312F&mid=1BLKfx5w3f9C2aQBTOqVPfBPFFOn7x8k",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q17028819": {
+    "url": "https://www.syszwy.com.cn/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107518447": {
+    "url": "https://www.iaso.gr/paidiatriki-kliniki",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11385006": {
+    "url": "https://www.city.sano.lg.jp/sp/yoshizawakinembijutsukan",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10279335": {
+    "url": "https://arquitetura.ufba.br/",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q2600427": {
+    "url": "https://www.calanques-parcnational.fr/en",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q111668302": {
+    "url": "https://laguilde.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q117184690": {
+    "url": "https://www.hofburg.it/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q64605177": {
+    "url": "https://minzdrav.tatarstan.ru/tat",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124332479": {
+    "url": "https://museodelaxolote.org.mx/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q117794529": {
+    "url": "https://www.minubumwe.gov.rw/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1291186": {
+    "url": "https://www.parks.vic.gov.au/places-to-see/parks/alpine-national-park",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1027478": {
+    "url": "https://www.dlufl.edu.cn/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-14f97d9c59078d153c28": {
+    "url": "https://www.cree.gob.hn/mapa-del-sistema-interconectado-nacional",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110453694": {
+    "url": "https://library.ndsu.edu/ndsuarchives",
+    "status": 302,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q12592360": {
+    "url": "https://www.much.go.kr/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q5956234": {
+    "url": "https://ider.ut.ac.ir/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112711490": {
+    "url": "https://www.toyama-reha.or.jp/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q142144724": {
+    "url": "https://www.vsbih.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q142370318": {
+    "url": "https://mowi.zamfara.gov.ng/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q113369998": {
+    "url": "https://tavistockmuseum.co.uk/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q99298242": {
+    "url": "https://en.minervacenter.huji.ac.il/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101122043": {
+    "url": "https://balticseadocs.lv/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q60742181": {
+    "url": "https://uttaranchaluniversity.ac.in/colleges/law/deans-welcome-note",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107315660": {
+    "url": "https://www.men.niedersachsen.de/",
+    "status": 303,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q135224303": {
+    "url": "https://orlikgallery.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q116189199": {
+    "url": "https://bluemountainsculturalcentre.com.au/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-26ac1c083111def086a6": {
+    "url": "https://gse.com.ge/communication/Publications/Ten-Year-Network-Development-Plan-of-Georgia",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q3016196": {
+    "url": "https://osgoode.yorku.ca/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q113509748": {
+    "url": "https://otto-hellmeier.de/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112678597": {
+    "url": "https://www.hebecker.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109371251": {
+    "url": "https://www.celinejdallaire.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q134930824": {
+    "url": "https://www.bottegantica.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q118868807": {
+    "url": "https://www.lamutant.com/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q111081390": {
+    "url": "https://www.hktegelen.nl/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112759371": {
+    "url": "https://www.comune.lagosanto.fe.it/c038011/zf/index.php/servizi-aggiuntivi/index/index/idtesto/143",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q104825425": {
+    "url": "https://www.ighb.org.br/arquivo",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1106869": {
+    "url": "https://www.federnuoto.it/",
+    "status": 503,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107724058": {
+    "url": "https://dui.edu.ng/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11456481": {
+    "url": "https://www.pref.toyama.jp/1738/miryokukankou/bunka/bunkazai/3044",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109430938": {
+    "url": "https://www.unusumbar.ac.id/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106473107": {
+    "url": "https://metamateriales.cl/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q123983447": {
+    "url": "https://rafhornchurch.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583446": {
+    "url": "https://info.filmfestivalcircuit.com/atlanta-comedy-film-festival",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109912001": {
+    "url": "https://uss.ac.id/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109120156": {
+    "url": "https://nosdra.gov.ng/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-3367f40a29764f4e4124": {
+    "url": "https://www.cooleygo.com/documents/form-employee-offer-letter",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q113847295": {
+    "url": "https://www.chleiria.pt/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108537452": {
+    "url": "https://www.westsussex.gov.uk/find-my-nearest/library/details/api/type/library/view/midhurst-library",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q93341968": {
+    "url": "https://justice.kdsg.gov.ng/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107305801": {
+    "url": "https://www.prefecturedepolice.interieur.gouv.fr/presentation/les-directions-et-services/directions-de-soutien/service-de-la-memoire-et-des-affaires-culturelles/les-archives-de-la-prefecture-de-police",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q105094217": {
+    "url": "https://apbstunisia.tn/?lang=fr",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q130086167": {
+    "url": "https://www.mittd.gouv.sn/",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q932146": {
+    "url": "https://www.bcrp.gob.pe/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-0f3cdabf82c6932bc344": {
+    "url": "https://www.missingmaps.org/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112678270": {
+    "url": "https://www.bystrc.cz/kultura.html",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110901727": {
+    "url": "https://www.heemkundenispen.nl/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-035965afce071663c9d8": {
+    "url": "https://www.coned.com/en/business-partners/hosting-capacity",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q139567817": {
+    "url": "https://diplomatie.gouv.sn/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-3b5b2eca6bc8731465bf": {
+    "url": "https://www.litgrid.eu/index.php/aei-centras/aei-elektriniu-prijungimo-zemelapis/32331",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q2835200": {
+    "url": "https://www.jardin-vauville.fr/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1785861": {
+    "url": "https://losinyiostrov.ru/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q52372580": {
+    "url": "https://www.agd.sa.gov.au/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q105534030": {
+    "url": "https://www.aefutha.gov.ng/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101391546": {
+    "url": "https://www.itlr.uni-stuttgart.de/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11965363": {
+    "url": "https://plen.ku.dk/english/pfv/the-gardens",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q123472608": {
+    "url": "https://www.la-cfa.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-ec7153bf9f1504a100e8": {
+    "url": "https://www.osti.gov/servlets/purl/2569119",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q116971619": {
+    "url": "https://www.kabukiweb.net/about/service/kabukiza_gallery",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10855544": {
+    "url": "https://www.galleriaaccademiafirenze.it/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110452760": {
+    "url": "https://www.getty.edu/research/special_collections",
+    "status": 302,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1067140": {
+    "url": "https://www.macba.cat/ca",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q4504274": {
+    "url": "https://www.bcn.gob.ni/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-130b41cc04fd87e3e399": {
+    "url": "https://oeb.planview.ca/Ontario-capacity-map",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112090672": {
+    "url": "https://www.silkroad-museum.jp/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q126078785": {
+    "url": "https://muzeum-tarnobrzeg.pl/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110453316": {
+    "url": "https://www.edmonton.ca/city_government/edmonton_archives/city-of-edmonton-archives",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101267654": {
+    "url": "https://www.informatik.uni-wuerzburg.de/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q6954837": {
+    "url": "https://library.noaa.gov/",
+    "status": 302,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q100258025": {
+    "url": "https://www.upa.gov.eg/",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q122573647": {
+    "url": "https://niab-grodno.by/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q30930524": {
+    "url": "https://letrasto.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-dd1cf2cc80c3ba7dd567": {
+    "url": "https://www.edm.flexibihost.com/en/document/reports/relat%C3%B3rio-anual-de-estat%C3%ADsticaannual-estatistical-report",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "curated-8d00ddc012c33a2b1f7e": {
+    "url": "https://www.ufd.es/demanda",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110806844": {
+    "url": "https://usines-parfum.fragonard.com/musees/le-musee-jean-honore-fragonard",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-dd016278d70b059491c2": {
+    "url": "https://ssentransmission.opendatasoft.com/",
+    "status": 302,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1377944": {
+    "url": "https://www.bridge.no/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583255": {
+    "url": "https://nolahff.com/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q126718860": {
+    "url": "https://www.federdarts.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10906768": {
+    "url": "https://www.njszyy.cn/",
+    "status": 402,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112663614": {
+    "url": "https://dratyaf.center/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-7652b9b1e45a2bab3b20": {
+    "url": "https://www.netzausbau.de/Vorhaben/uebersicht/karte/karte.html",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q126384509": {
+    "url": "https://www.tumblr.com/queerwelsh",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q495374": {
+    "url": "https://korean.go.kr/",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11141654": {
+    "url": "https://www.henanlib.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124297089": {
+    "url": "https://progetti.unicatt.it/storico-ufficio-archivio-storico-d-ateneo-presentazione-5575",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q116961202": {
+    "url": "https://www.fortsmithhistory.org/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108737228": {
+    "url": "https://www.barkhauseninstitut.org/ueber-uns/wer-wir-sind",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q141336949": {
+    "url": "https://www.tribunalesagrarios.gob.mx/",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q137532995": {
+    "url": "https://museum.yongsan.go.kr/",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q156591": {
+    "url": "https://www.yadvashem.org/",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q141648270": {
+    "url": "https://www.ksb-oberhavel.eu/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-056df692ed4118f5d8af": {
+    "url": "https://www.ercot.com/gridinfo/transmission",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1205872": {
+    "url": "https://www.pferd-aktuell.de/",
+    "status": 308,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101261573": {
+    "url": "https://www.fsv.uni-jena.de/18860/institut-fuer-soziologie",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q25702525": {
+    "url": "https://bnkcuracao.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q6063031": {
+    "url": "https://mcd.gob.gt/tikal",
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q118489333": {
+    "url": "https://www.plan8tair.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q123483115": {
+    "url": "https://www.shichigahama.com/history/museum.html",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q120262528": {
+    "url": "https://www.roissyenfrance.fr/bouger-sortir/culture/bienvenue-au-centre-culturel-lorangerie",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11087851": {
+    "url": "https://www.uur.cz/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q123755659": {
+    "url": "https://www.igfsu.org/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q3642091": {
+    "url": "https://www.taalkommissie.co.za/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-5798dbb47d9d500e8008": {
+    "url": "https://www.stedin.net/zakelijk/open-data/liggingsdata-kabels-en-leidingen",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q131948697": {
+    "url": "https://azerbaijan.rs.gov.ru/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q113451164": {
+    "url": "https://www.chinigallery.com/",
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-ce82e1f7005b1cefadba": {
+    "url": "https://www.celec.gob.ec/transelectric/mapa-del-sistema-nacional-de-transmision-por-zonas-operativas",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q122609513": {
+    "url": "https://kultura-hranice.cz/mista/zamecky-klub",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10771879": {
+    "url": "https://hcma.vn/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-f68a6a698cb2c2522633": {
+    "url": "https://www.hydroone.com/business-services/generators/generation-capacity-map",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q123416488": {
+    "url": "https://fondazionecrfirenze.it/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q135447256": {
+    "url": "https://www.btu-info.de/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q120718067": {
+    "url": "https://www.houseofgaga.com/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-3e6813a0caff169b76ee": {
+    "url": "https://www.usgs.gov/data/powerline-corridors-western-united-states-and-canada",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q104761790": {
+    "url": "https://outfestperu.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112274987": {
+    "url": "https://artcollection.unicredit.eu/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112285923": {
+    "url": "https://eka-hosp.gr/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q5164313": {
+    "url": "https://www.corteconstitucional.gob.ec/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q100063135": {
+    "url": "https://leopold.wilderness.net/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10825953": {
+    "url": "https://vietnammedia.vnanet.vn/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q131386807": {
+    "url": "https://botanikum.de/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112076125": {
+    "url": "https://www.comune.santamarianuova.an.it/hh/index.php",
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q104844764": {
+    "url": "https://www.lrcn.gov.ng/",
+    "status": 500,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110453657": {
+    "url": "https://library.umkc.edu/glama",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106492832": {
+    "url": "https://madinahospital.so/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q130949003": {
+    "url": "https://ministryofeducation.kn.gov.ng/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "official-openfda": {
+    "url": "https://open.fda.gov/apis",
+    "status": 302,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109258542": {
+    "url": "https://sgu-edu-eg.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125543567": {
+    "url": "https://www.fargofilmfestival.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112759523": {
+    "url": "https://comune.soragna.pr.it/menu/27607/biblioteca",
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-13cc4e4359900c72f4a7": {
+    "url": "https://fgdl.org/fgdlmap",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107142333": {
+    "url": "https://nyahomedical.com/",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q111364000": {
+    "url": "https://www.myacpl.org/athens",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-0af3da23c70ff0a7d9f4": {
+    "url": "https://www.erthpower.com/erth-power-load-capacity-maps-now-available",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q100942461": {
+    "url": "https://www.wcu.edu.et/",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124695558": {
+    "url": "https://www.whitebearhistory.org/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q139833518": {
+    "url": "https://devbase.gouv.tg/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125491667": {
+    "url": "https://pap.natureareas.uz/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106091873": {
+    "url": "https://chn-elmaarouf.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q122973545": {
+    "url": "https://middleburgfilm.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101002674": {
+    "url": "https://www.uni-potsdam.de/de/ibb/ibb/standorte/guelpe",
+    "status": 303,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q124989169": {
+    "url": "https://kupferbergcenter.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q112076101": {
+    "url": "https://www.morrodalba.com/biblioteca",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110845998": {
+    "url": "https://stjohnshfc.com/",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-e3dc8361ccaf78ee9478": {
+    "url": "https://arxiv.org/abs/2010.10032",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q114270371": {
+    "url": "https://ccs.gssd.ca/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11392152": {
+    "url": "https://www.ono-hp.jp/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q101377986": {
+    "url": "https://www.rechtsmedizin.med.uni-muenchen.de/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q96021874": {
+    "url": "https://ansp.md/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q3315390": {
+    "url": "https://www.outre-mer.gouv.fr/",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q297202": {
+    "url": "https://www.asabe.org/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q105644927": {
+    "url": "https://www.zameksielecki.pl/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-bf577fe70a1b280f97b6": {
+    "url": "https://sig.energia.gob.ar/visor/visorsig.php",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q141171828": {
+    "url": "https://culture.gov.ge/",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10858356": {
+    "url": "https://www.valleyhospital.net/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q142354741": {
+    "url": "https://mobep.bayelsastate.gov.ng/",
+    "status": 503,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108276712": {
+    "url": "https://www.ihpst.utoronto.ca/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q4948478": {
+    "url": "https://www.tbw-whv.de/technische-betriebe/stadtgruen/Botanischer-Garten",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q111318619": {
+    "url": "https://ihrffa.net/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q115816173": {
+    "url": "https://www.ugandaboxingfederation.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q12872493": {
+    "url": "https://www.eskana.gr/",
+    "status": 204,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-009311cfe71a46a27c45": {
+    "url": "https://www.edistribucion.com/es/red-electrica/nodos-capacidad-red/capacidad-demanda.html",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q140895422": {
+    "url": "https://www.ministeredesinfrastructures.sn/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q2011703": {
+    "url": "https://www.arboretumdeversailleschevreloup.fr/en",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q116667968": {
+    "url": "https://www.coquitlam.ca/683/City-Archives",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q135001349": {
+    "url": "https://camomma.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583523": {
+    "url": "https://www.defyfilmfestival.com/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-7df145d025a9ee418908": {
+    "url": "https://www.repp.geo.uni-tuebingen.de/",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q114617425": {
+    "url": "https://www.otrlydivak.cz/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q5121577": {
+    "url": "https://www.cookcountycourt.org/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q117745663": {
+    "url": "https://degarthe-gallery.business.site/",
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q11360245": {
+    "url": "https://www.ueno-mori.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q40544": {
+    "url": "https://alaarchapark.kg/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q924551": {
+    "url": "https://nb.no/",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q108861048": {
+    "url": "https://www.fitzgibbon.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q37553059": {
+    "url": "https://www.netcourt.gov.cn/portal/main/domain/index.htm?lang=En",
+    "status": "dns-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106369314": {
+    "url": "https://www.mywju.org/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106477675": {
+    "url": "https://lerift.ca/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q17347004": {
+    "url": "https://supreme.gjyqesori-rks.org/",
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10286344": {
+    "url": "https://www.fipe.org.br/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q142365952": {
+    "url": "https://mop.bayelsastate.gov.ng/",
+    "status": 503,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q134452317": {
+    "url": "https://www.soas.ac.uk/soas-library/soas-gallery",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q4681683": {
+    "url": "https://www.botanicgardens.sa.gov.au/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q116055809": {
+    "url": "https://alardfilmfestival.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q116052810": {
+    "url": "https://minpre.gob.do/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "curated-67cec0c2e65ce35035e4": {
+    "url": "https://www.tauron-dystrybucja.pl/przylaczenie-do-sieci/dostepne-moce",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109292618": {
+    "url": "https://stateparks.utah.gov/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q139042118": {
+    "url": "https://essl.leeds.ac.uk/law",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q138835014": {
+    "url": "https://dilstonphysicgarden.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106595598": {
+    "url": "https://wa.swimming.org.au/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q107284067": {
+    "url": "https://www.ppfi.ps/ar",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q56693654": {
+    "url": "https://jb.ibb.unesp.br/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q106514696": {
+    "url": "https://histoiredrummond.com/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10726578": {
+    "url": "https://www.angstrom.uu.se/?languageId=1",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583541": {
+    "url": "https://hiberniantransmedia.org/moviehooley",
+    "status": 301,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q109713073": {
+    "url": "https://fmcbirninkebbi.gov.ng/home/contact_us",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q383931": {
+    "url": "https://www.kbr.be/",
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q10727491": {
+    "url": "https://bibliotek.orebro.se/",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q55155670": {
+    "url": "https://www.maastrichtuniversity.nl/about-um/faculties/faculty-law",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q110242809": {
+    "url": "https://biblio-jeunes.chaux-de-fonds.ch/",
+    "status": "network-error",
+    "checkedAt": "2026-12-24"
+  },
+  "wikidata-q118489930": {
+    "url": "https://www.swatch-art-peace-hotel.com/",
+    "status": "network-error",
     "checkedAt": "2026-12-24"
   }
 }

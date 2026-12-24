@@ -1,0 +1,16 @@
+{
+  "id": "discovered-c8ac8492324d7262",
+  "type": "software",
+  "domain": "infrastructure",
+  "name": "ClickHouse",
+  "summary": "ClickHouse® is a real-time analytics database management system",
+  "url": "https://github.com/clickhouse/clickhouse",
+  "source": "https://github.com/clickhouse/clickhouse",
+  "tags": [
+    "github",
+    "discovered",
+    "infrastructure"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

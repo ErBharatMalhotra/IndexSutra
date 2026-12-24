@@ -780,7 +780,7 @@
     "status": "public",
     "checkedAt": "2026-12-24",
     "archived": false,
-    "stars": 88718,
+    "stars": 88719,
     "pushedAt": "2026-10-16T03:32:19Z",
     "license": "AGPL-3.0",
     "canonical": "666ghj/MiroFish"
@@ -6214,7 +6214,7 @@
     "status": "public",
     "checkedAt": "2026-12-24",
     "archived": false,
-    "stars": 14981,
+    "stars": 14982,
     "pushedAt": "2024-11-14T03:16:41Z",
     "license": "MIT",
     "canonical": "AliaksandrSiarohin/first-order-model"
@@ -8346,7 +8346,7 @@
     "status": "public",
     "checkedAt": "2026-12-24",
     "archived": false,
-    "stars": 101547,
+    "stars": 101548,
     "pushedAt": "2026-12-24T01:31:42Z",
     "license": "MIT",
     "canonical": "angular/angular"
@@ -10460,7 +10460,7 @@
     "checkedAt": "2026-12-24",
     "archived": false,
     "stars": 1,
-    "pushedAt": "2026-12-23T16:43:38Z",
+    "pushedAt": "2026-12-24T13:59:57Z",
     "license": "MIT",
     "canonical": "arif-js/opensdr-mcp"
   },
@@ -11620,8 +11620,8 @@
     "status": "public",
     "checkedAt": "2026-12-24",
     "archived": false,
-    "stars": 13756,
-    "pushedAt": "2026-12-24T13:20:18Z",
+    "stars": 13757,
+    "pushedAt": "2026-12-24T13:59:45Z",
     "license": "MIT",
     "canonical": "assistant-ui/assistant-ui"
   },
@@ -15294,8 +15294,8 @@
     "status": "public",
     "checkedAt": "2026-12-24",
     "archived": false,
-    "stars": 65688,
-    "pushedAt": "2026-12-24T13:28:58Z",
+    "stars": 65692,
+    "pushedAt": "2026-12-24T14:01:04Z",
     "license": "NOASSERTION",
     "canonical": "BerriAI/litellm"
   },
@@ -19582,7 +19582,7 @@
     "status": "public",
     "checkedAt": "2026-12-24",
     "archived": false,
-    "stars": 90428,
+    "stars": 90434,
     "pushedAt": "2026-12-24T13:05:36Z",
     "license": "MIT",
     "canonical": "career-ops-hq/career-ops"
@@ -32211,7 +32211,7 @@
     "checkedAt": "2026-12-24",
     "archived": false,
     "stars": 12986,
-    "pushedAt": "2026-12-22T21:10:10Z",
+    "pushedAt": "2026-12-24T13:41:57Z",
     "license": "AGPL-3.0",
     "canonical": "drakkan/sftpgo"
   },
@@ -36913,7 +36913,7 @@
     "status": "public",
     "checkedAt": "2026-12-24",
     "archived": false,
-    "stars": 1923,
+    "stars": 1924,
     "pushedAt": "2026-11-27T08:00:21Z",
     "license": "MIT",
     "canonical": "exyte/Chat"
@@ -43075,7 +43075,7 @@
     "status": "public",
     "checkedAt": "2026-12-24",
     "archived": false,
-    "stars": 56419,
+    "stars": 56420,
     "pushedAt": "2026-12-11T11:43:49Z",
     "license": "MIT",
     "canonical": "ggml-org/whisper.cpp"
@@ -46531,7 +46531,7 @@
     "status": "public",
     "checkedAt": "2026-12-24",
     "archived": false,
-    "stars": 70493,
+    "stars": 70492,
     "pushedAt": "2026-12-23T16:17:05Z",
     "license": "GPL-3.0",
     "canonical": "gorhill/uBlock"
@@ -50908,7 +50908,7 @@
     "status": "public",
     "checkedAt": "2026-12-24",
     "archived": false,
-    "stars": 13563,
+    "stars": 13564,
     "pushedAt": "2026-12-24T11:38:38Z",
     "license": "MIT",
     "canonical": "HKUDS/ViMax"
@@ -55490,7 +55490,7 @@
     "status": "public",
     "checkedAt": "2026-12-24",
     "archived": false,
-    "stars": 17346,
+    "stars": 17347,
     "pushedAt": "2026-12-23T11:15:33Z",
     "license": "MIT",
     "canonical": "ionic-team/capacitor"
@@ -68400,7 +68400,7 @@
     "checkedAt": "2026-12-24",
     "archived": false,
     "stars": 193,
-    "pushedAt": "2026-12-23T16:46:22Z",
+    "pushedAt": "2026-12-24T13:45:46Z",
     "license": "MIT",
     "canonical": "lfnovo/content-core"
   },
@@ -77014,7 +77014,7 @@
     "checkedAt": "2026-12-24",
     "archived": false,
     "stars": 15,
-    "pushedAt": "2026-12-24T10:12:43Z",
+    "pushedAt": "2026-12-24T13:40:31Z",
     "license": "MIT",
     "canonical": "michael-denyer/memory-mcp"
   },
@@ -77395,7 +77395,7 @@
     "status": "public",
     "checkedAt": "2026-12-24",
     "archived": false,
-    "stars": 125907,
+    "stars": 125909,
     "pushedAt": "2026-12-24T03:44:59Z",
     "license": "MIT",
     "canonical": "microsoft/generative-ai-for-beginners"
@@ -85146,7 +85146,7 @@
     "checkedAt": "2026-12-24",
     "archived": false,
     "stars": 10,
-    "pushedAt": "2026-12-24T13:30:39Z",
+    "pushedAt": "2026-12-24T13:56:17Z",
     "license": "AGPL-3.0",
     "canonical": "nimbus-agent/Nimbus"
   },
@@ -89234,6 +89234,15 @@
     "license": "Apache-2.0",
     "canonical": "openfga/openfga"
   },
+  "openfootball/football.json": {
+    "status": "public",
+    "checkedAt": "2026-12-24",
+    "archived": false,
+    "stars": 1090,
+    "pushedAt": "2026-12-22T17:39:02Z",
+    "license": "CC0-1.0",
+    "canonical": "openfootball/football.json"
+  },
   "openfun/marsha": {
     "status": "public",
     "checkedAt": "2026-12-24",
@@ -90287,7 +90296,7 @@
     "checkedAt": "2026-12-24",
     "archived": false,
     "stars": 5433,
-    "pushedAt": "2026-12-23T23:09:46Z",
+    "pushedAt": "2026-12-24T13:52:42Z",
     "license": "MIT",
     "canonical": "Orkas-AI/Orkas"
   },
@@ -106286,7 +106295,7 @@
     "status": "public",
     "checkedAt": "2026-12-24",
     "archived": false,
-    "stars": 36750,
+    "stars": 36751,
     "pushedAt": "2026-12-24T13:22:48Z",
     "license": "Apache-2.0",
     "canonical": "seaweedfs/seaweedfs"
@@ -117915,7 +117924,7 @@
     "status": "public",
     "checkedAt": "2026-12-24",
     "archived": false,
-    "stars": 200242,
+    "stars": 200243,
     "pushedAt": "2026-12-24T13:19:43Z",
     "license": "Apache-2.0",
     "canonical": "tensorflow/tensorflow"
@@ -134172,7 +134181,7 @@
     "checkedAt": "2026-12-24",
     "archived": false,
     "stars": 2167,
-    "pushedAt": "2026-12-24T13:25:48Z",
+    "pushedAt": "2026-12-24T13:46:28Z",
     "license": "MIT",
     "canonical": "zereight/gitlab-mcp"
   },
@@ -135384,14 +135393,5 @@
     "pushedAt": "2026-09-15T19:07:17Z",
     "license": "MIT",
     "canonical": "zzzjy765/ottersnap-mcp"
-  },
-  "openfootball/football.json": {
-    "status": "public",
-    "checkedAt": "2026-12-24",
-    "archived": false,
-    "stars": 1090,
-    "pushedAt": "2026-12-22T17:39:02Z",
-    "license": "CC0-1.0",
-    "canonical": "openfootball/football.json"
   }
 }

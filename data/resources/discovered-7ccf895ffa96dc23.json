@@ -1,0 +1,16 @@
+{
+  "id": "discovered-7ccf895ffa96dc23",
+  "type": "reference",
+  "domain": "travel",
+  "name": "traewelling",
+  "summary": "Free check-in service to log your public transit journeys",
+  "url": "https://github.com/traewelling/traewelling",
+  "source": "https://github.com/traewelling/traewelling",
+  "tags": [
+    "github",
+    "discovered",
+    "travel"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

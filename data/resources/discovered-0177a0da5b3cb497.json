@@ -1,0 +1,16 @@
+{
+  "id": "discovered-0177a0da5b3cb497",
+  "type": "project",
+  "domain": "security",
+  "name": "crowdsec",
+  "summary": "Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.",
+  "url": "https://github.com/crowdsecurity/crowdsec",
+  "source": "https://github.com/crowdsecurity/crowdsec",
+  "tags": [
+    "github",
+    "discovered",
+    "security"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

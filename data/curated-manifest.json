@@ -42,7 +42,7 @@
   {
     "repo": "avelino/awesome-go",
     "domain": "development",
-    "revision": "58b2e3d754dbbc23b58ee29f879df215be11bdcb",
+    "revision": "32d84ff524cc886ae14d9416292fd89697cdf5df",
     "license": "MIT",
     "notice": "third-party/curated/avelino--awesome-go-LICENSE.txt",
     "found": 3237,
@@ -452,11 +452,11 @@
   {
     "repo": "open-energy-transition/Awesome-Electrical-Grid-Mapping",
     "domain": "energy",
-    "revision": "84bedbe3bfc372eb5ea63d0772969ff74d9ca193",
+    "revision": "e1eeaeef67c5c83597f18f9aba25231c8ebc4bf7",
     "license": "CC0-1.0",
     "notice": "third-party/curated/open-energy-transition--Awesome-Electrical-Grid-Mapping-LICENSE.txt",
-    "found": 860,
-    "added": 859,
+    "found": 878,
+    "added": 877,
     "status": "indexed"
   },
   {

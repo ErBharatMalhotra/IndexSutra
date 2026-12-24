@@ -1,0 +1,16 @@
+{
+  "id": "discovered-210ef6e13550d79d",
+  "type": "dataset",
+  "domain": "transport",
+  "name": "city2graph",
+  "summary": "Transform geospatial relations into graphs for Graph Neural Networks and spatial network analysis",
+  "url": "https://github.com/c2g-dev/city2graph",
+  "source": "https://github.com/c2g-dev/city2graph",
+  "tags": [
+    "github",
+    "discovered",
+    "transport"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

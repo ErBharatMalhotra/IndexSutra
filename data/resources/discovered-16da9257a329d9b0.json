@@ -1,0 +1,16 @@
+{
+  "id": "discovered-16da9257a329d9b0",
+  "type": "software",
+  "domain": "finance",
+  "name": "beancount-io",
+  "summary": "💰 Double-entry bookkeeping made easy — plain-text accounting for humans and AI agents. Polished iOS & Android app built with React Native + Expo.",
+  "url": "https://github.com/bex-co/beancount-io",
+  "source": "https://github.com/bex-co/beancount-io",
+  "tags": [
+    "github",
+    "discovered",
+    "finance"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

@@ -1,0 +1,16 @@
+{
+  "id": "discovered-3fffd2633fde02ba",
+  "type": "project",
+  "domain": "science",
+  "name": "julia",
+  "summary": "The Julia Programming Language",
+  "url": "https://github.com/julialang/julia",
+  "source": "https://github.com/julialang/julia",
+  "tags": [
+    "github",
+    "discovered",
+    "science"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

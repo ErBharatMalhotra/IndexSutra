@@ -1,0 +1,16 @@
+{
+  "id": "discovered-6866c6d14628e1b2",
+  "type": "software",
+  "domain": "productivity",
+  "name": "activitywatch",
+  "summary": "The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.",
+  "url": "https://github.com/activitywatch/activitywatch",
+  "source": "https://github.com/activitywatch/activitywatch",
+  "tags": [
+    "github",
+    "discovered",
+    "productivity"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

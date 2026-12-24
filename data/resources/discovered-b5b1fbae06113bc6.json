@@ -1,0 +1,16 @@
+{
+  "id": "discovered-b5b1fbae06113bc6",
+  "type": "dataset",
+  "domain": "environment",
+  "name": "Oceananigans.jl",
+  "summary": "🌊  Julia software for fast, friendly, flexible, ocean-flavored fluid dynamics on CPUs and GPUs",
+  "url": "https://github.com/clima/oceananigans.jl",
+  "source": "https://github.com/clima/oceananigans.jl",
+  "tags": [
+    "github",
+    "discovered",
+    "environment"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}
