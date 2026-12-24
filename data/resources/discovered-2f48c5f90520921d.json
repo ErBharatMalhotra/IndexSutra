@@ -1,0 +1,16 @@
+{
+  "id": "discovered-2f48c5f90520921d",
+  "type": "reference",
+  "domain": "law",
+  "name": "tw-legal-rag",
+  "summary": "Dr.Legal 法律偵探的台灣法律 MCP 伺服器與 CLI：檢索 2,294 萬筆裁判書、現行法條、行政函釋及勞動裁決，支援全文調閱、審級關聯與引用查核。可連接 Claude、ChatGPT、Gemini CLI、Codex 等 AI 工具；免費使用，需登入帳號。Taiwan legal MCP server & CLI: judgments, statutes, agency rulings and verifiable citations.",
+  "url": "https://github.com/aa0101181514/tw-legal-rag",
+  "source": "https://github.com/aa0101181514/tw-legal-rag",
+  "tags": [
+    "github",
+    "discovered",
+    "law"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

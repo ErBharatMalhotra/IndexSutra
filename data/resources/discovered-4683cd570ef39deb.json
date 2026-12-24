@@ -1,0 +1,16 @@
+{
+  "id": "discovered-4683cd570ef39deb",
+  "type": "agent",
+  "domain": "ai",
+  "name": "magpie",
+  "summary": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+  "url": "https://github.com/yetone/magpie",
+  "source": "https://github.com/yetone/magpie",
+  "tags": [
+    "github",
+    "discovered",
+    "ai"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

@@ -1,0 +1,16 @@
+{
+  "id": "discovered-9d3cecd04f728286",
+  "type": "reference",
+  "domain": "reading",
+  "name": "openlibrary",
+  "summary": "One webpage for every book ever published!",
+  "url": "https://github.com/internetarchive/openlibrary",
+  "source": "https://github.com/internetarchive/openlibrary",
+  "tags": [
+    "github",
+    "discovered",
+    "reading"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

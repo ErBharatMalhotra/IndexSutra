@@ -1,0 +1,16 @@
+{
+  "id": "discovered-588bb400f1c42379",
+  "type": "reference",
+  "domain": "health",
+  "name": "zato",
+  "summary": "ESB, SOA, REST, APIs and Cloud Integrations in Python",
+  "url": "https://github.com/zatosource/zato",
+  "source": "https://github.com/zatosource/zato",
+  "tags": [
+    "github",
+    "discovered",
+    "health"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

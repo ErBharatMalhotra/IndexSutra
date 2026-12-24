@@ -1,0 +1,16 @@
+{
+  "id": "discovered-55158cddc7528cde",
+  "type": "software",
+  "domain": "infrastructure",
+  "name": "kandev",
+  "summary": "AI Kanban & Development Environment. Orchestrate multiple agents, review changes, open PRs. Multi-provider, self-hostable, no telemetry.",
+  "url": "https://github.com/kdlbs/kandev",
+  "source": "https://github.com/kdlbs/kandev",
+  "tags": [
+    "github",
+    "discovered",
+    "infrastructure"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

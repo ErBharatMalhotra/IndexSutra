@@ -651,13 +651,13 @@
     }
   },
   {
-    "id": "datacite-0505d3cc3a9a71059bd2",
+    "id": "datacite-21575b56e68fb2f1b063",
     "type": "dataset",
     "domain": "science",
     "name": "DEVELOPING STUDENTS' SCIENTIFIC RESEARCH SKILLS THROUGH THE SORPTION-SPECTROPHOTOMETRIC DETERMINATION OF HEAVY d-METAL IONS",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.25588599",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.25588599",
+    "url": "https://doi.org/10.5281/zenodo.25588598",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25588598",
     "tags": [
       "science",
       "dataset",
@@ -666,7 +666,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.25588599",
+      "doi": "10.5281/zenodo.25588598",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -882,13 +882,13 @@
     }
   },
   {
-    "id": "datacite-558e4992059039a74da4",
+    "id": "datacite-8d1a4a6377f514fd2815",
     "type": "dataset",
     "domain": "science",
     "name": "SCIENTIFIC AND THEORETICAL FOUNDATIONS OF INDUSTRIAL DIVERSIFICATION IN THE REGIONAL ECONOMY AND FORMING LONG-TERM COMPETITIVE ADVANTAGE OF ENTERPRISES",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.25565309",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.25565309",
+    "url": "https://doi.org/10.5281/zenodo.25565308",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25565308",
     "tags": [
       "science",
       "dataset",
@@ -897,7 +897,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.25565309",
+      "doi": "10.5281/zenodo.25565308",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -1953,13 +1953,13 @@
     }
   },
   {
-    "id": "datacite-d6520e0d10cda202d2ef",
+    "id": "datacite-e650e4629bc738c69a91",
     "type": "dataset",
     "domain": "science",
     "name": "Scientific Article Development Files - Version 2",
     "summary": "Research dataset · B2SHARE (2026).",
-    "url": "https://doi.org/10.23728/b2share.p8jkj-kvt66",
-    "source": "https://api.datacite.org/dois/10.23728/b2share.p8jkj-kvt66",
+    "url": "https://doi.org/10.23728/b2share.wn6rg-zdw41",
+    "source": "https://api.datacite.org/dois/10.23728/b2share.wn6rg-zdw41",
     "tags": [
       "science",
       "dataset",
@@ -1968,7 +1968,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.23728/b2share.p8jkj-kvt66",
+      "doi": "10.23728/b2share.wn6rg-zdw41",
       "year": 2026,
       "publisher": "B2SHARE"
     }
@@ -2100,13 +2100,13 @@
     }
   },
   {
-    "id": "datacite-040ae1b6d3dc19b67bad",
+    "id": "datacite-01f7555e29fa1f26538f",
     "type": "dataset",
     "domain": "science",
     "name": "Comprehensive Data Package of GASPOL SAINS: An Integrated Scientific Reasoning Model to Foster Scientific Literacy in Indonesian Schools",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.25273077",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.25273077",
+    "url": "https://doi.org/10.5281/zenodo.25273078",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25273078",
     "tags": [
       "science",
       "dataset",
@@ -2115,19 +2115,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.25273077",
+      "doi": "10.5281/zenodo.25273078",
       "year": 2026,
       "publisher": "Zenodo"
     }
   },
   {
-    "id": "datacite-d472ec06241c16e9dba4",
+    "id": "datacite-8164222aeff419bc46c3",
     "type": "dataset",
     "domain": "science",
     "name": "A traceable GRACE/GRACE-FO Level-1C scientific dataset (2002-2026) for reproducible mass-change analysis (ACC)",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.24246421",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.24246421",
+    "url": "https://doi.org/10.5281/zenodo.25226678",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25226678",
     "tags": [
       "science",
       "dataset",
@@ -2136,7 +2136,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.24246421",
+      "doi": "10.5281/zenodo.25226678",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -2184,13 +2184,13 @@
     }
   },
   {
-    "id": "datacite-0be6cbcf8a5eb5dab88e",
+    "id": "datacite-8ad1c39a612453406c00",
     "type": "dataset",
     "domain": "science",
     "name": "A traceable GRACE/GRACE-FO Level-2 scientific dataset (2002-2026) for reproducible mass-change analysis",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.24680160",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.24680160",
+    "url": "https://doi.org/10.5281/zenodo.24680159",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24680159",
     "tags": [
       "science",
       "dataset",
@@ -2199,7 +2199,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.24680160",
+      "doi": "10.5281/zenodo.24680159",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -2373,13 +2373,13 @@
     }
   },
   {
-    "id": "datacite-df696b828c0e31703c82",
+    "id": "datacite-e3d3ad2386f16905a558",
     "type": "dataset",
     "domain": "science",
     "name": "Scientific literature on carbon dioxide removal",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.25235430",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.25235430",
+    "url": "https://doi.org/10.5281/zenodo.25235431",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25235431",
     "tags": [
       "science",
       "dataset",
@@ -2388,7 +2388,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.25235430",
+      "doi": "10.5281/zenodo.25235431",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -2646,13 +2646,13 @@
     }
   },
   {
-    "id": "datacite-c424d6311951752d0ee3",
+    "id": "datacite-605d9ca07dfcfa0b399a",
     "type": "dataset",
     "domain": "science",
     "name": "Replication Package: Imprints Stratify — The Asymmetric Rigidity of Institutionalized Risk Grammar in Scientific Labor Markets (Anonymous Deposit)",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.23494466",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.23494466",
+    "url": "https://doi.org/10.5281/zenodo.23494467",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23494467",
     "tags": [
       "science",
       "dataset",
@@ -2661,19 +2661,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.23494466",
+      "doi": "10.5281/zenodo.23494467",
       "year": 2026,
       "publisher": "Zenodo"
     }
   },
   {
-    "id": "datacite-619d65928752f5dc32b0",
+    "id": "datacite-c57c5464c4b9b2285cab",
     "type": "dataset",
     "domain": "science",
     "name": "Replication materials: Accountability Externalization in Scientific-Misconduct Sanctions (H1-H4 analyses)",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.23466332",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.23466332",
+    "url": "https://doi.org/10.5281/zenodo.23466333",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23466333",
     "tags": [
       "science",
       "dataset",
@@ -2682,7 +2682,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.23466332",
+      "doi": "10.5281/zenodo.23466333",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -3003,13 +3003,13 @@
     }
   },
   {
-    "id": "datacite-59d82f9d3ca38ce9f833",
+    "id": "datacite-65ebee6efaa8170ff589",
     "type": "dataset",
     "domain": "science",
     "name": "Interventions to increase scientific output of residents: systematic review search materials",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.25130495",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.25130495",
+    "url": "https://doi.org/10.5281/zenodo.25130496",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25130496",
     "tags": [
       "science",
       "dataset",
@@ -3018,19 +3018,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.25130495",
+      "doi": "10.5281/zenodo.25130496",
       "year": 2026,
       "publisher": "Zenodo"
     }
   },
   {
-    "id": "datacite-08e5e9a7b7367434a3eb",
+    "id": "datacite-f4c1b1a5a1922931fe8a",
     "type": "dataset",
     "domain": "science",
     "name": "SCIENTIFIC AND METHODOLOGICAL FOUNDATIONS FOR DEVELOPING A TECHNOLOGY OF PRODUCING MODIFIED POLYMER COATINGS FOR EXTERNAL CORROSION PROTECTION OF OIL AND GAS PIPELINES",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.25125727",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.25125727",
+    "url": "https://doi.org/10.5281/zenodo.25125726",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25125726",
     "tags": [
       "science",
       "dataset",
@@ -3039,7 +3039,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.25125727",
+      "doi": "10.5281/zenodo.25125726",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -3171,13 +3171,13 @@
     }
   },
   {
-    "id": "datacite-7e0e66ed8f51f646526c",
+    "id": "datacite-6e6ed46787cf04bf4fac",
     "type": "dataset",
     "domain": "science",
     "name": "Checklist of extant Isoptera (termites): Latin scientific names with Chinese standard names (version 2026.12.11)",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.25093898",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.25093898",
+    "url": "https://doi.org/10.5281/zenodo.23646835",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23646835",
     "tags": [
       "science",
       "dataset",
@@ -3186,7 +3186,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.25093898",
+      "doi": "10.5281/zenodo.23646835",
       "year": 2026,
       "publisher": "Zenodo"
     }

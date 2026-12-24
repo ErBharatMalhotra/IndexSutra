@@ -1,0 +1,16 @@
+{
+  "id": "discovered-425e683118725650",
+  "type": "dataset",
+  "domain": "sports",
+  "name": "EPGTalk",
+  "summary": "📡 4,000+ channels. 7 guides. $0. Forever. 🇺🇸🇬🇧🇨🇦🇲🇽🏆🆓 Free auto-updating XMLTV EPG for TiviMate, Kodi, Plex & any IPTV app — plus a live TV guide, 🔎 Ask EPGTalk, live sports & playoff brackets at epgtalk.com",
+  "url": "https://github.com/acidjesuz/epgtalk",
+  "source": "https://github.com/acidjesuz/epgtalk",
+  "tags": [
+    "github",
+    "discovered",
+    "sports"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

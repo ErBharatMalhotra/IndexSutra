@@ -1,0 +1,16 @@
+{
+  "id": "discovered-6bbcd9a9ea73cc08",
+  "type": "tool",
+  "domain": "ai",
+  "name": "OpenUltron",
+  "summary": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
+  "url": "https://github.com/codewithnitish01/openultron",
+  "source": "https://github.com/codewithnitish01/openultron",
+  "tags": [
+    "github",
+    "discovered",
+    "ai"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

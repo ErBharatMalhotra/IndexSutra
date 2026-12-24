@@ -1,0 +1,16 @@
+{
+  "id": "discovered-415cb25759660433",
+  "type": "api",
+  "domain": "development",
+  "name": "public-apis",
+  "summary": "A collective list of free APIs",
+  "url": "https://github.com/public-apis/public-apis",
+  "source": "https://github.com/public-apis/public-apis",
+  "tags": [
+    "github",
+    "discovered",
+    "development"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

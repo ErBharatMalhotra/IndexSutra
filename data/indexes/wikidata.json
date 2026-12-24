@@ -5334,6 +5334,27 @@
     }
   },
   {
+    "id": "wikidata-q11377188",
+    "type": "website",
+    "domain": "arts",
+    "name": "Toyo Ito Museum of Architecture",
+    "summary": "museum in Imabari, Ehime, Japan",
+    "url": "https://www.tima-imabari.jp/",
+    "source": "https://www.wikidata.org/wiki/Q11377188",
+    "tags": [
+      "arts",
+      "wikidata"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "wikidataSource": {
+      "item": "Q11377188",
+      "class": "Q207694",
+      "checkedAt": "2026-12-24",
+      "license": "CC0-1.0"
+    }
+  },
+  {
     "id": "wikidata-q11377193",
     "type": "website",
     "domain": "arts",
@@ -8793,27 +8814,6 @@
     "reviewedAt": null,
     "wikidataSource": {
       "item": "Q11620132",
-      "class": "Q207694",
-      "checkedAt": "2026-12-24",
-      "license": "CC0-1.0"
-    }
-  },
-  {
-    "id": "wikidata-q11620185",
-    "type": "website",
-    "domain": "arts",
-    "name": "Hishikawa Moronobu Memorial Museum",
-    "summary": "art museum in Japan",
-    "url": "https://www.town.kyonan.chiba.jp/site/hishikawamoronobukinenkan",
-    "source": "https://www.wikidata.org/wiki/Q11620185",
-    "tags": [
-      "arts",
-      "wikidata"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "wikidataSource": {
-      "item": "Q11620185",
       "class": "Q207694",
       "checkedAt": "2026-12-24",
       "license": "CC0-1.0"

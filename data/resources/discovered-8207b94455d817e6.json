@@ -1,0 +1,16 @@
+{
+  "id": "discovered-8207b94455d817e6",
+  "type": "dataset",
+  "domain": "environment",
+  "name": "better_thermostat",
+  "summary": "This custom component for Home Assistant will add crucial features to your climate-controlling TRV (Thermostatic Radiator Valves) to save you the work of creating automations to make it smart. It combines a room-temperature sensor, window/d",
+  "url": "https://github.com/kartoffeltoby/better_thermostat",
+  "source": "https://github.com/kartoffeltoby/better_thermostat",
+  "tags": [
+    "github",
+    "discovered",
+    "environment"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

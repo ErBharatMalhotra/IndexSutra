@@ -1749,6 +1749,12 @@
         "website": "https://insho-domoto.com/"
       },
       {
+        "id": "Q11377188",
+        "label": "Toyo Ito Museum of Architecture",
+        "description": "museum in Imabari, Ehime, Japan",
+        "website": "https://www.tima-imabari.jp/"
+      },
+      {
         "id": "Q11377193",
         "label": "Ōmishima Museum of Art",
         "description": "art museum in Imabari, Ehime, Japan",
@@ -2995,12 +3001,6 @@
         "label": "Hanatori Ōtsuka Art Museum",
         "description": "art museum in Ibara, Okayama, Japan",
         "website": "https://www.hanatori-museum.jp/"
-      },
-      {
-        "id": "Q11620185",
-        "label": "Hishikawa Moronobu Memorial Museum",
-        "description": "art museum in Japan",
-        "website": "https://www.town.kyonan.chiba.jp/site/hishikawamoronobukinenkan/"
       }
     ]
   },

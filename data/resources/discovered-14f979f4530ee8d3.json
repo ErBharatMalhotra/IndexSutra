@@ -1,0 +1,16 @@
+{
+  "id": "discovered-14f979f4530ee8d3",
+  "type": "project",
+  "domain": "security",
+  "name": "Reverse-Engineering",
+  "summary": "A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR and 32-bit RISC-V architectures.",
+  "url": "https://github.com/mytechnotalent/reverse-engineering",
+  "source": "https://github.com/mytechnotalent/reverse-engineering",
+  "tags": [
+    "github",
+    "discovered",
+    "security"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}
