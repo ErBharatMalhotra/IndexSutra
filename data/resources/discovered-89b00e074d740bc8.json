@@ -1,0 +1,15 @@
+{
+  "id": "discovered-89b00e074d740bc8",
+  "type": "mcp",
+  "domain": "ai",
+  "name": "free-proxy-list",
+  "summary": "Free proxy list, verified around the clock: HTTP, HTTPS, SOCKS4 and SOCKS5 proxies with country, anonymity, latency and uptime on every row, updated several times a day. Live list, proxy checker, keyless API and MCP server at hproxy.com.",
+  "url": "https://github.com/hproxy-com/free-proxy-list",
+  "source": "https://github.com/hproxy-com/free-proxy-list",
+  "tags": [
+    "github",
+    "discovered"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

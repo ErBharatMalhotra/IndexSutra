@@ -1,0 +1,15 @@
+{
+  "id": "discovered-c4587bb621125283",
+  "type": "mcp",
+  "domain": "ai",
+  "name": "SLMAgents",
+  "summary": "Run 27 autonomous local AI agents 100% offline on standard CPUs (0 GPU, $0 API cost) — llama.cpp GGUF, INT4/INT8 ONNX, HSPNet CPU RAG, Text-to-SQL & MCP server.",
+  "url": "https://github.com/slmagentslab/slmagents",
+  "source": "https://github.com/slmagentslab/slmagents",
+  "tags": [
+    "github",
+    "discovered"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

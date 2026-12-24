@@ -1,0 +1,15 @@
+{
+  "id": "discovered-4663faf9edf76cd7",
+  "type": "mcp",
+  "domain": "ai",
+  "name": "Little-Mungbean",
+  "summary": "A simple, lightweight AI gateway manager. It allows Codex, Claude and Antigravity to share a switchable, observable local gateway. It supports multi-API provider management, Multi-Account Management, model injection, local protocol conversi",
+  "url": "https://github.com/znnz-api/little-mungbean",
+  "source": "https://github.com/znnz-api/little-mungbean",
+  "tags": [
+    "github",
+    "discovered"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

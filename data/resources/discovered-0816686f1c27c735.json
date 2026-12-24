@@ -1,0 +1,15 @@
+{
+  "id": "discovered-0816686f1c27c735",
+  "type": "mcp",
+  "domain": "ai",
+  "name": "tri-brain",
+  "summary": "Give Claude a team: free AI models for second opinions, Google's Antigravity agent as a second team, and a live board where Claude and your Antigravity app hand off work. Claude Code plugin + MCP server. Free.",
+  "url": "https://github.com/marwan19-saber/tri-brain",
+  "source": "https://github.com/marwan19-saber/tri-brain",
+  "tags": [
+    "github",
+    "discovered"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

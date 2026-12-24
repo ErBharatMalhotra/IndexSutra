@@ -1,0 +1,15 @@
+{
+  "id": "discovered-6d34f52effe167b1",
+  "type": "mcp",
+  "domain": "ai",
+  "name": "tender-bid-checker-bidmatch",
+  "summary": "Tender compliance & bid checker for DeepSeek Harness, VS Code, Cursor & Claude Code. DeepSeek Harness 标书检查、废标项检查与投标文件响应核对插件：extract mandatory clauses and scoring items from a Chinese tender (PDF, Word), find each response in your bid, flag ",
+  "url": "https://github.com/gifts1912/tender-bid-checker-bidmatch",
+  "source": "https://github.com/gifts1912/tender-bid-checker-bidmatch",
+  "tags": [
+    "github",
+    "discovered"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

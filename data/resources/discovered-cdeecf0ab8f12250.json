@@ -1,0 +1,15 @@
+{
+  "id": "discovered-cdeecf0ab8f12250",
+  "type": "mcp",
+  "domain": "ai",
+  "name": "media-tools",
+  "summary": "Media tools for coding agents: image, video and audio measurements, edits and craft skills.",
+  "url": "https://github.com/craft-agent/media-tools",
+  "source": "https://github.com/craft-agent/media-tools",
+  "tags": [
+    "github",
+    "discovered"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

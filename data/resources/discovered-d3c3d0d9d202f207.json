@@ -1,0 +1,15 @@
+{
+  "id": "discovered-d3c3d0d9d202f207",
+  "type": "mcp",
+  "domain": "ai",
+  "name": "mushi-mushi",
+  "summary": "The bug button for apps built with AI. A user taps it; you get the cause in plain English with the file and line, and a fix prompt in your editor. For web, React Native, iOS and Android apps. Set up with one command: npx mushi-mushi. Open s",
+  "url": "https://github.com/kensaurus/mushi-mushi",
+  "source": "https://github.com/kensaurus/mushi-mushi",
+  "tags": [
+    "github",
+    "discovered"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

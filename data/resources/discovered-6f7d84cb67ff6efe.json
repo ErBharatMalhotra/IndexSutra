@@ -1,0 +1,15 @@
+{
+  "id": "discovered-6f7d84cb67ff6efe",
+  "type": "mcp",
+  "domain": "ai",
+  "name": "apify-web-data-mcp",
+  "summary": "Reddit, Instagram, TikTok, YouTube, Google Maps, Zillow and jobs data as MCP tool sets, served by Apify's hosted MCP server",
+  "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
+  "source": "https://github.com/benthepythondev00/apify-web-data-mcp",
+  "tags": [
+    "github",
+    "discovered"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

@@ -1,0 +1,15 @@
+{
+  "id": "discovered-28175f2185646a0f",
+  "type": "mcp",
+  "domain": "ai",
+  "name": "cuttlely",
+  "summary": "Context-aware agent orchestration. Open source, Apache-2.0.",
+  "url": "https://github.com/cuttlely/cuttlely",
+  "source": "https://github.com/cuttlely/cuttlely",
+  "tags": [
+    "github",
+    "discovered"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

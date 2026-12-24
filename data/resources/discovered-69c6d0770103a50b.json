@@ -1,0 +1,15 @@
+{
+  "id": "discovered-69c6d0770103a50b",
+  "type": "mcp",
+  "domain": "ai",
+  "name": "agent-skills",
+  "summary": "Agent skills that give AI agents live web data — search, scrape, and extract structured data with Extraction Templates and Web Search Agents, plus one-command business intelligence workflows. Plugin and MCP server for Claude Code, Cursor, C",
+  "url": "https://github.com/nimbleway/agent-skills",
+  "source": "https://github.com/nimbleway/agent-skills",
+  "tags": [
+    "github",
+    "discovered"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}
