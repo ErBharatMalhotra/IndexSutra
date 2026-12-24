@@ -22,7 +22,7 @@ Open http://localhost:3000. Use `npm run build` to generate `dist/` and `npm sta
 
 Run `npm run stats` or inspect `/api/v1/coverage.json` on the built site. Counts distinguish listings, curated sources, Wikidata entries, public GitHub repositories, successful HTTPS HEAD checks and product pricing reviews. These signals have different scopes. A public repository check does not validate a particular file, and a successful HEAD response does not certify safety or content quality.
 
-The catalog includes licensed snapshots of Awesome lists, Public APIs and Awesome Selfhosted, selected curated sources, Wikidata official-website records, Crossref research metadata and DataCite dataset metadata. Wikidata imports are capped at 500 query rows per configured class, Crossref at 500 per topic and DataCite at 300 per topic. Coverage is broad and uneven, and the source list is not exhaustive. Prices remain unknown unless evidence is recorded.
+The catalog includes licensed snapshots of Awesome lists, Public APIs and Awesome Selfhosted, selected curated sources, Wikidata official-website records, Crossref research metadata, DataCite dataset metadata and Project Gutenberg text catalog metadata. Wikidata imports are capped at 500 query rows per configured class, Crossref at 500 per topic and DataCite at 300 per topic. Coverage is broad and uneven, and the source list is not exhaustive. Prices remain unknown unless evidence is recorded.
 
 See [Coverage and sources](docs/COVERAGE.md) for provenance, limits, refresh commands and quality checks.
 See [Competitive position](docs/POSITIONING.md) for comparable strengths and the limits of size rankings.
@@ -38,6 +38,7 @@ See [Competitive position](docs/POSITIONING.md) for comparable strengths and the
 | `npm run import:wikidata -- --refresh` | Refresh a rotating subset of Wikidata classes |
 | `npm run import:research -- --refresh` | Refresh a Crossref research topic |
 | `npm run import:datacite -- --refresh` | Refresh a DataCite dataset topic |
+| `npm run import:gutenberg -- --refresh` | Refresh the weekly text catalog metadata |
 | `npm run audit:curated -- --refresh` | Check a rotating subset of GitHub repositories |
 | `npm run audit:links` | Check up to 250 stale or new public HTTPS links |
 | `npm run discover` | Find review candidates across all topics |

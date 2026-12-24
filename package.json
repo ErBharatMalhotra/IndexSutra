@@ -33,6 +33,7 @@
     "stats": "node scripts/coverage.js",
     "import:research": "node scripts/import-research.js",
     "import:datacite": "node scripts/import-datacite.js",
+    "import:gutenberg": "node scripts/import-gutenberg.js",
     "confirm:missing": "node scripts/confirm-missing-links.js"
   },
   "devDependencies": {

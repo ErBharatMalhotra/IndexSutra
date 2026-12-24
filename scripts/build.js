@@ -18,14 +18,21 @@ async function write(path, content) {
 }
 const json = value => JSON.stringify(value, null, 2) + '\n';
 await write('data/catalog.json', JSON.stringify(entries));
-await write('data/search.json',JSON.stringify(entries.map(e => ({
-  id:e.id,name:e.name,summary:e.summary,type:e.type,domain:domainOf(e),tags:e.tags,
+const searchEntries = entries.map((e,order) => ({
+  order,
+  id:e.id,name:e.name,summary:e.summary,url:e.url,type:e.type,domain:domainOf(e),tags:e.tags,
   pricing:e.pricing,reviewedAt:e.reviewedAt,contributor:e.contributor,
   pricingEvidence:e.pricingEvidence ? {scope:e.pricingEvidence.scope} : undefined,
   repositoryHealth:e.repositoryHealth ? {status:e.repositoryHealth.status,archived:e.repositoryHealth.archived} : undefined,
   linkHealth:e.linkHealth ? {status:e.linkHealth.status} : undefined,
   curatedSource:e.curatedSource ? {section:e.curatedSource.section} : undefined
-}))));
+}));
+// Keep the complete export available, while loading only the needed topic in the UI.
+await write('data/search.json',JSON.stringify(searchEntries));
+await write('data/search-preview.json',JSON.stringify(searchEntries.slice(0,48)));
+for (const domain of Object.keys(DOMAINS))
+  await write('data/search/' + domain + '.json',JSON.stringify(searchEntries.filter(e => e.domain === domain)));
+await write('badges/listed.svg',badgeSvg());
 await write('data/contributors.json', json(contributors));
 await write('api/v1/contributors.json', json(contributors.map(c => ({ ...c,
   contributions:entries.filter(e => e.contributor?.toLowerCase() === c.handle.toLowerCase()).length }))));
@@ -70,7 +77,8 @@ for (let i=0; i<entries.length; i+=80) {
     paths.push('resources/'+entry.id+'.html');
     return [
       write('api/v1/resources/' + entry.id + '.json', json(entry)),
-      write('badges/listed/' + entry.id + '.svg', badgeSvg()),
+      // Preserve old per-resource badge URLs. New bulk catalog records use the shared badge.
+      ...(entry.gutenbergSource ? [] : [write('badges/listed/' + entry.id + '.svg', badgeSvg())]),
       write('resources/'+entry.id+'.html',resourcePage(entry,related.get(entry.id),base))
     ];
   }));

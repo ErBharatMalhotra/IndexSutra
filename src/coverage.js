@@ -1,6 +1,6 @@
 import { DOMAINS, domainOf } from './catalog.js';
 export function coverage(entries) {
-  const empty = () => ({resources:0,curated:0,wikidata:0,researchPapers:0,dataciteDatasets:0,repositoryEntries:0,publicRepositories:0,notArchivedRepositories:0,
+  const empty = () => ({resources:0,curated:0,wikidata:0,researchPapers:0,dataciteDatasets:0,gutenbergBooks:0,repositoryEntries:0,publicRepositories:0,notArchivedRepositories:0,
     reachableLinks:0,linkChecked:0,productPricingReviewed:0});
   const total = empty(), domains = Object.fromEntries(Object.keys(DOMAINS).map(d => [d,empty()]));
   const repos = new Map();
@@ -11,6 +11,7 @@ export function coverage(entries) {
       if (entry.wikidataSource) counts.wikidata++;
       if (entry.crossrefSource) counts.researchPapers++;
       if (entry.dataciteSource) counts.dataciteDatasets++;
+      if (entry.gutenbergSource) counts.gutenbergBooks++;
       if (entry.repositoryHealth?.status === 'public') {
         counts.repositoryEntries++;
         if (!repos.has(counts)) repos.set(counts,{public:new Set(),active:new Set()});

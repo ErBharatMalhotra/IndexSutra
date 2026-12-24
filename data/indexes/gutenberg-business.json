@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "gutenberg-1576",
+    "type": "book",
+    "domain": "business",
+    "name": "A Unique Story of a Marvellous Career: Life of Hon. Phineas T. Barnum",
+    "summary": "Project Gutenberg ebook · Benton, Joel, 1832-1911 · en",
+    "url": "https://www.gutenberg.org/ebooks/1576",
+    "source": "https://www.gutenberg.org/ebooks/1576",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 1576,
+      "language": "en",
+      "authors": "Benton, Joel, 1832-1911",
+      "issued": "1998-12-01"
+    }
+  },
+  {
+    "id": "gutenberg-3037",
+    "type": "book",
+    "domain": "business",
+    "name": "The Age of Big Business: A Chronicle of the Captains of Industry",
+    "summary": "Project Gutenberg ebook · Hendrick, Burton Jesse, 1870-1949 · en",
+    "url": "https://www.gutenberg.org/ebooks/3037",
+    "source": "https://www.gutenberg.org/ebooks/3037",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 3037,
+      "language": "en",
+      "authors": "Hendrick, Burton Jesse, 1870-1949",
+      "issued": "2002-01-01"
+    }
+  },
+  {
+    "id": "gutenberg-3209",
+    "type": "book",
+    "domain": "business",
+    "name": "Mr. Honey's Medium Business Dictionary (English-German)",
+    "summary": "Project Gutenberg ebook · Honig, Winfried · de; en",
+    "url": "https://www.gutenberg.org/ebooks/3209",
+    "source": "https://www.gutenberg.org/ebooks/3209",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 3209,
+      "language": "de; en",
+      "authors": "Honig, Winfried",
+      "issued": "2002-05-01"
+    }
+  },
+  {
+    "id": "gutenberg-3210",
+    "type": "book",
+    "domain": "business",
+    "name": "Mr. Honey's Small Banking Dictionary (German-English)",
+    "summary": "Project Gutenberg ebook · Honig, Winfried · de; en",
+    "url": "https://www.gutenberg.org/ebooks/3210",
+    "source": "https://www.gutenberg.org/ebooks/3210",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 3210,
+      "language": "de; en",
+      "authors": "Honig, Winfried",
+      "issued": "2002-05-01"
+    }
+  },
+  {
+    "id": "gutenberg-3211",
+    "type": "book",
+    "domain": "business",
+    "name": "Mr. Honey's Small Banking Dictionary (English-German)",
+    "summary": "Project Gutenberg ebook · Honig, Winfried · de; en",
+    "url": "https://www.gutenberg.org/ebooks/3211",
+    "source": "https://www.gutenberg.org/ebooks/3211",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 3211,
+      "language": "de; en",
+      "authors": "Honig, Winfried",
+      "issued": "2002-05-01"
+    }
+  },
+  {
+    "id": "gutenberg-3215",
+    "type": "book",
+    "domain": "business",
+    "name": "Mr. Honey's Insurance Dictionary (English-German)",
+    "summary": "Project Gutenberg ebook · Honig, Winfried · de; en",
+    "url": "https://www.gutenberg.org/ebooks/3215",
+    "source": "https://www.gutenberg.org/ebooks/3215",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 3215,
+      "language": "de; en",
+      "authors": "Honig, Winfried",
+      "issued": "2002-05-01"
+    }
+  },
+  {
+    "id": "gutenberg-3217",
+    "type": "book",
+    "domain": "business",
+    "name": "Mr. Honey's Small Business Dictionary (English-German)",
+    "summary": "Project Gutenberg ebook · Honig, Winfried · de; en",
+    "url": "https://www.gutenberg.org/ebooks/3217",
+    "source": "https://www.gutenberg.org/ebooks/3217",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 3217,
+      "language": "de; en",
+      "authors": "Honig, Winfried",
+      "issued": "2002-05-01"
+    }
+  },
+  {
+    "id": "gutenberg-3221",
+    "type": "book",
+    "domain": "business",
+    "name": "Mr. Honey's Large Business Dictionary (English-German)",
+    "summary": "Project Gutenberg ebook · Honig, Winfried · de; en",
+    "url": "https://www.gutenberg.org/ebooks/3221",
+    "source": "https://www.gutenberg.org/ebooks/3221",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 3221,
+      "language": "de; en",
+      "authors": "Honig, Winfried",
+      "issued": "2002-05-01"
+    }
+  },
+  {
+    "id": "gutenberg-3223",
+    "type": "book",
+    "domain": "business",
+    "name": "Mr. Honey's Correspondence Dictionary (English-German)",
+    "summary": "Project Gutenberg ebook · Honig, Winfried · de; en",
+    "url": "https://www.gutenberg.org/ebooks/3223",
+    "source": "https://www.gutenberg.org/ebooks/3223",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 3223,
+      "language": "de; en",
+      "authors": "Honig, Winfried",
+      "issued": "2002-05-01"
+    }
+  },
+  {
+    "id": "gutenberg-3224",
+    "type": "book",
+    "domain": "business",
+    "name": "Mr. Honey's Work Study Dictionary (German-English)",
+    "summary": "Project Gutenberg ebook · Honig, Winfried · de; en",
+    "url": "https://www.gutenberg.org/ebooks/3224",
+    "source": "https://www.gutenberg.org/ebooks/3224",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 3224,
+      "language": "de; en",
+      "authors": "Honig, Winfried",
+      "issued": "2002-05-01"
+    }
+  },
+  {
+    "id": "gutenberg-3225",
+    "type": "book",
+    "domain": "business",
+    "name": "Mr. Honey's Work Study Dictionary (English-German)",
+    "summary": "Project Gutenberg ebook · Honig, Winfried · de; en",
+    "url": "https://www.gutenberg.org/ebooks/3225",
+    "source": "https://www.gutenberg.org/ebooks/3225",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 3225,
+      "language": "de; en",
+      "authors": "Honig, Winfried",
+      "issued": "2002-05-01"
+    }
+  },
+  {
+    "id": "gutenberg-6103",
+    "type": "book",
+    "domain": "business",
+    "name": "Tales of the Road",
+    "summary": "Project Gutenberg ebook · Crewdson, Charles N. (Charles Newman), 1870-1941 · en",
+    "url": "https://www.gutenberg.org/ebooks/6103",
+    "source": "https://www.gutenberg.org/ebooks/6103",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 6103,
+      "language": "en",
+      "authors": "Crewdson, Charles N. (Charles Newman), 1870-1941",
+      "issued": "2004-07-01"
+    }
+  },
+  {
+    "id": "gutenberg-6435",
+    "type": "book",
+    "domain": "business",
+    "name": "The Principles of Scientific Management",
+    "summary": "Project Gutenberg ebook · Taylor, Frederick Winslow, 1856-1915 · en",
+    "url": "https://www.gutenberg.org/ebooks/6435",
+    "source": "https://www.gutenberg.org/ebooks/6435",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 6435,
+      "language": "en",
+      "authors": "Taylor, Frederick Winslow, 1856-1915",
+      "issued": "2004-09-01"
+    }
+  },
+  {
+    "id": "gutenberg-6464",
+    "type": "book",
+    "domain": "business",
+    "name": "Shop Management",
+    "summary": "Project Gutenberg ebook · Taylor, Frederick Winslow, 1856-1915 · en",
+    "url": "https://www.gutenberg.org/ebooks/6464",
+    "source": "https://www.gutenberg.org/ebooks/6464",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 6464,
+      "language": "en",
+      "authors": "Taylor, Frederick Winslow, 1856-1915",
+      "issued": "2004-09-01"
+    }
+  },
+  {
+    "id": "gutenberg-7309",
+    "type": "book",
+    "domain": "business",
+    "name": "Business Correspondence, Vol. 1: How to Write a Business Letter",
+    "summary": "Project Gutenberg ebook · Anonymous · en",
+    "url": "https://www.gutenberg.org/ebooks/7309",
+    "source": "https://www.gutenberg.org/ebooks/7309",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 7309,
+      "language": "en",
+      "authors": "Anonymous",
+      "issued": "2005-01-01"
+    }
+  },
+  {
+    "id": "gutenberg-7428",
+    "type": "book",
+    "domain": "business",
+    "name": "The consumer viewpoint",
+    "summary": "Project Gutenberg ebook · Bentley, Mildred Maddocks, 1881-1955 · en",
+    "url": "https://www.gutenberg.org/ebooks/7428",
+    "source": "https://www.gutenberg.org/ebooks/7428",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 7428,
+      "language": "en",
+      "authors": "Bentley, Mildred Maddocks, 1881-1955",
+      "issued": "2005-02-01"
+    }
+  },
+  {
+    "id": "gutenberg-8581",
+    "type": "book",
+    "domain": "business",
+    "name": "The art of money getting",
+    "summary": "Project Gutenberg ebook · Barnum, P. T. (Phineas Taylor), 1810-1891 · en",
+    "url": "https://www.gutenberg.org/ebooks/8581",
+    "source": "https://www.gutenberg.org/ebooks/8581",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 8581,
+      "language": "en",
+      "authors": "Barnum, P. T. (Phineas Taylor), 1810-1891",
+      "issued": "2005-07-01"
+    }
+  },
+  {
+    "id": "gutenberg-9951",
+    "type": "book",
+    "domain": "business",
+    "name": "Arbetets Herravälde",
+    "summary": "Project Gutenberg ebook · Carnegie, Andrew, 1835-1919 · sv",
+    "url": "https://www.gutenberg.org/ebooks/9951",
+    "source": "https://www.gutenberg.org/ebooks/9951",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 9951,
+      "language": "sv",
+      "authors": "Carnegie, Andrew, 1835-1919",
+      "issued": "2006-02-01"
+    }
+  },
+  {
+    "id": "gutenberg-14444",
+    "type": "book",
+    "domain": "business",
+    "name": "The Complete English Tradesman (1839 ed.)",
+    "summary": "Project Gutenberg ebook · Defoe, Daniel, 1661?-1731 · en",
+    "url": "https://www.gutenberg.org/ebooks/14444",
+    "source": "https://www.gutenberg.org/ebooks/14444",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 14444,
+      "language": "en",
+      "authors": "Defoe, Daniel, 1661?-1731",
+      "issued": "2004-12-24"
+    }
+  },
+  {
+    "id": "gutenberg-14589",
+    "type": "book",
+    "domain": "business",
+    "name": "Certain Success",
+    "summary": "Project Gutenberg ebook · Hawkins, Norval A. · en",
+    "url": "https://www.gutenberg.org/ebooks/14589",
+    "source": "https://www.gutenberg.org/ebooks/14589",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 14589,
+      "language": "en",
+      "authors": "Hawkins, Norval A.",
+      "issued": "2005-01-04"
+    }
+  },
+  {
+    "id": "gutenberg-15161",
+    "type": "book",
+    "domain": "business",
+    "name": "Great Fortunes, and How They Were Made",
+    "summary": "Project Gutenberg ebook · McCabe, James Dabney, 1842-1883; Bensell, Edmund Birckhead, 1842-1894 [Illustrator]; Bensell, George F. (George Frederick), 1837-1879 [Illustrator] · en",
+    "url": "https://www.gutenberg.org/ebooks/15161",
+    "source": "https://www.gutenberg.org/ebooks/15161",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 15161,
+      "language": "en",
+      "authors": "McCabe, James Dabney, 1842-1883; Bensell, Edmund Birckhead, 1842-1894 [Illustrator]; Bensell, George F. (George Frederick), 1837-1879 [Illustrator]",
+      "issued": "2005-02-24"
+    }
+  },
+  {
+    "id": "gutenberg-17374",
+    "type": "book",
+    "domain": "business",
+    "name": "Bank of the Manhattan Company, Chartered 1799: A Progressive Commercial Bank",
+    "summary": "Project Gutenberg ebook · Anonymous · en",
+    "url": "https://www.gutenberg.org/ebooks/17374",
+    "source": "https://www.gutenberg.org/ebooks/17374",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 17374,
+      "language": "en",
+      "authors": "Anonymous",
+      "issued": "2005-12-22"
+    }
+  },
+  {
+    "id": "gutenberg-18889",
+    "type": "book",
+    "domain": "business",
+    "name": "Mémoire sur la réunion des trois services, des postes aux chevaux, de la poste aux lettres, et des messageries, sous une seule administration",
+    "summary": "Project Gutenberg ebook · Fenis, M. · fr",
+    "url": "https://www.gutenberg.org/ebooks/18889",
+    "source": "https://www.gutenberg.org/ebooks/18889",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 18889,
+      "language": "fr",
+      "authors": "Fenis, M.",
+      "issued": "2006-07-22"
+    }
+  },
+  {
+    "id": "gutenberg-20064",
+    "type": "book",
+    "domain": "business",
+    "name": "Captains of Industry; or, Men of Business Who Did Something Besides Making Money",
+    "summary": "Project Gutenberg ebook · Parton, James, 1822-1891 · en",
+    "url": "https://www.gutenberg.org/ebooks/20064",
+    "source": "https://www.gutenberg.org/ebooks/20064",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 20064,
+      "language": "en",
+      "authors": "Parton, James, 1822-1891",
+      "issued": "2006-12-09"
+    }
+  },
+  {
+    "id": "gutenberg-22418",
+    "type": "book",
+    "domain": "business",
+    "name": "Dollars and Sense",
+    "summary": "Project Gutenberg ebook · Hunter, William Crosbie, 1866- · en",
+    "url": "https://www.gutenberg.org/ebooks/22418",
+    "source": "https://www.gutenberg.org/ebooks/22418",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 22418,
+      "language": "en",
+      "authors": "Hunter, William Crosbie, 1866-",
+      "issued": "2007-08-27"
+    }
+  },
+  {
+    "id": "gutenberg-22683",
+    "type": "book",
+    "domain": "business",
+    "name": "Practical Pointers for Patentees",
+    "summary": "Project Gutenberg ebook · Cresee, Franklin Allison · en",
+    "url": "https://www.gutenberg.org/ebooks/22683",
+    "source": "https://www.gutenberg.org/ebooks/22683",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 22683,
+      "language": "en",
+      "authors": "Cresee, Franklin Allison",
+      "issued": "2007-09-20"
+    }
+  },
+  {
+    "id": "gutenberg-23025",
+    "type": "book",
+    "domain": "business",
+    "name": "The Book of Business Etiquette",
+    "summary": "Project Gutenberg ebook · Braddy, Nella, 1894-1973 · en",
+    "url": "https://www.gutenberg.org/ebooks/23025",
+    "source": "https://www.gutenberg.org/ebooks/23025",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 23025,
+      "language": "en",
+      "authors": "Braddy, Nella, 1894-1973",
+      "issued": "2007-10-13"
+    }
+  },
+  {
+    "id": "gutenberg-23547",
+    "type": "book",
+    "domain": "business",
+    "name": "Sam Lambert and the New Way Store: A Book for Clothiers and Their Clerks",
+    "summary": "Project Gutenberg ebook · Unknown · en",
+    "url": "https://www.gutenberg.org/ebooks/23547",
+    "source": "https://www.gutenberg.org/ebooks/23547",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 23547,
+      "language": "en",
+      "authors": "Unknown",
+      "issued": "2007-11-19"
+    }
+  },
+  {
+    "id": "gutenberg-23595",
+    "type": "book",
+    "domain": "business",
+    "name": "Little Journeys to the Homes of the Great - Volume 11 Little Journeys to the Homes of Great Businessmen",
+    "summary": "Project Gutenberg ebook · Hubbard, Elbert, 1856-1915 · en",
+    "url": "https://www.gutenberg.org/ebooks/23595",
+    "source": "https://www.gutenberg.org/ebooks/23595",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 23595,
+      "language": "en",
+      "authors": "Hubbard, Elbert, 1856-1915",
+      "issued": "2007-11-22"
+    }
+  },
+  {
+    "id": "gutenberg-24423",
+    "type": "book",
+    "domain": "business",
+    "name": "Fifty years with the Revere Copper Co. A Paper Read at the Stockholders' Meeting held on Monday 24 March 1890",
+    "summary": "Project Gutenberg ebook · Snow, S. T. (Samuel Thomas), 1824-1901 · en",
+    "url": "https://www.gutenberg.org/ebooks/24423",
+    "source": "https://www.gutenberg.org/ebooks/24423",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 24423,
+      "language": "en",
+      "authors": "Snow, S. T. (Samuel Thomas), 1824-1901",
+      "issued": "2008-01-25"
+    }
+  },
+  {
+    "id": "gutenberg-27957",
+    "type": "book",
+    "domain": "business",
+    "name": "Plain Facts",
+    "summary": "Project Gutenberg ebook · Bauman, G. A. · en",
+    "url": "https://www.gutenberg.org/ebooks/27957",
+    "source": "https://www.gutenberg.org/ebooks/27957",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 27957,
+      "language": "en",
+      "authors": "Bauman, G. A.",
+      "issued": "2009-02-01"
+    }
+  },
+  {
+    "id": "gutenberg-29276",
+    "type": "book",
+    "domain": "business",
+    "name": "Morals in Trade and Commerce",
+    "summary": "Project Gutenberg ebook · Anderson, Frank B., 1863-1935 · en",
+    "url": "https://www.gutenberg.org/ebooks/29276",
+    "source": "https://www.gutenberg.org/ebooks/29276",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 29276,
+      "language": "en",
+      "authors": "Anderson, Frank B., 1863-1935",
+      "issued": "2009-06-30"
+    }
+  },
+  {
+    "id": "gutenberg-29562",
+    "type": "book",
+    "domain": "business",
+    "name": "The clock that had no hands, and nineteen other essays about advertising",
+    "summary": "Project Gutenberg ebook · Kaufman, Herbert, 1878-1947 · en",
+    "url": "https://www.gutenberg.org/ebooks/29562",
+    "source": "https://www.gutenberg.org/ebooks/29562",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 29562,
+      "language": "en",
+      "authors": "Kaufman, Herbert, 1878-1947",
+      "issued": "2009-08-01"
+    }
+  },
+  {
+    "id": "gutenberg-29641",
+    "type": "book",
+    "domain": "business",
+    "name": "The business career in its public relations",
+    "summary": "Project Gutenberg ebook · Shaw, Albert, 1857-1947 · en",
+    "url": "https://www.gutenberg.org/ebooks/29641",
+    "source": "https://www.gutenberg.org/ebooks/29641",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 29641,
+      "language": "en",
+      "authors": "Shaw, Albert, 1857-1947",
+      "issued": "2009-08-09"
+    }
+  },
+  {
+    "id": "gutenberg-29673",
+    "type": "book",
+    "domain": "business",
+    "name": "Creating Capital Money-making as an aim in business",
+    "summary": "Project Gutenberg ebook · Lipman, Frederick L. (Frederic Lockwood), 1866- · en",
+    "url": "https://www.gutenberg.org/ebooks/29673",
+    "source": "https://www.gutenberg.org/ebooks/29673",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 29673,
+      "language": "en",
+      "authors": "Lipman, Frederick L. (Frederic Lockwood), 1866-",
+      "issued": "2009-08-12"
+    }
+  },
+  {
+    "id": "gutenberg-31073",
+    "type": "book",
+    "domain": "business",
+    "name": "How Department Stores Are Carried On",
+    "summary": "Project Gutenberg ebook · Phillips, W. B. (Wesley Briggs) · en",
+    "url": "https://www.gutenberg.org/ebooks/31073",
+    "source": "https://www.gutenberg.org/ebooks/31073",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 31073,
+      "language": "en",
+      "authors": "Phillips, W. B. (Wesley Briggs)",
+      "issued": "2010-01-25"
+    }
+  },
+  {
+    "id": "gutenberg-31494",
+    "type": "book",
+    "domain": "business",
+    "name": "The Young Man in Business",
+    "summary": "Project Gutenberg ebook · Bok, Edward William, 1863-1930 · en",
+    "url": "https://www.gutenberg.org/ebooks/31494",
+    "source": "https://www.gutenberg.org/ebooks/31494",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 31494,
+      "language": "en",
+      "authors": "Bok, Edward William, 1863-1930",
+      "issued": "2010-03-03"
+    }
+  },
+  {
+    "id": "gutenberg-33446",
+    "type": "book",
+    "domain": "business",
+    "name": "Lace Curtain Cleaning: A Successful Home Business",
+    "summary": "Project Gutenberg ebook · Leigh, Sarah Ann, 1869- · en",
+    "url": "https://www.gutenberg.org/ebooks/33446",
+    "source": "https://www.gutenberg.org/ebooks/33446",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 33446,
+      "language": "en",
+      "authors": "Leigh, Sarah Ann, 1869-",
+      "issued": "2010-08-16"
+    }
+  },
+  {
+    "id": "gutenberg-35066",
+    "type": "book",
+    "domain": "business",
+    "name": "Guide to Hotel Housekeeping",
+    "summary": "Project Gutenberg ebook · Palmer, Mary E. (Mary Elizabeth), 1868- · en",
+    "url": "https://www.gutenberg.org/ebooks/35066",
+    "source": "https://www.gutenberg.org/ebooks/35066",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 35066,
+      "language": "en",
+      "authors": "Palmer, Mary E. (Mary Elizabeth), 1868-",
+      "issued": "2011-01-25"
+    }
+  },
+  {
+    "id": "gutenberg-37924",
+    "type": "book",
+    "domain": "business",
+    "name": "Forging Ahead in Business",
+    "summary": "Project Gutenberg ebook · Alexander Hamilton Institute (U.S.) · en",
+    "url": "https://www.gutenberg.org/ebooks/37924",
+    "source": "https://www.gutenberg.org/ebooks/37924",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 37924,
+      "language": "en",
+      "authors": "Alexander Hamilton Institute (U.S.)",
+      "issued": "2011-11-05"
+    }
+  },
+  {
+    "id": "gutenberg-38903",
+    "type": "book",
+    "domain": "business",
+    "name": "The Business of Mining A brief non-technical exposition of the principles involved in the profitable operation of mines",
+    "summary": "Project Gutenberg ebook · Hoskin, Arthur J. (Arthur Joseph), 1869- · en",
+    "url": "https://www.gutenberg.org/ebooks/38903",
+    "source": "https://www.gutenberg.org/ebooks/38903",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 38903,
+      "language": "en",
+      "authors": "Hoskin, Arthur J. (Arthur Joseph), 1869-",
+      "issued": "2012-02-16"
+    }
+  },
+  {
+    "id": "gutenberg-38921",
+    "type": "book",
+    "domain": "business",
+    "name": "The Romance of a Great Store",
+    "summary": "Project Gutenberg ebook · Hungerford, Edward, 1875-1948; Bailey, Vernon Howe, 1874-1953 [Illustrator] · en",
+    "url": "https://www.gutenberg.org/ebooks/38921",
+    "source": "https://www.gutenberg.org/ebooks/38921",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 38921,
+      "language": "en",
+      "authors": "Hungerford, Edward, 1875-1948; Bailey, Vernon Howe, 1874-1953 [Illustrator]",
+      "issued": "2012-02-18"
+    }
+  },
+  {
+    "id": "gutenberg-39761",
+    "type": "book",
+    "domain": "business",
+    "name": "The Knack of Managing",
+    "summary": "Project Gutenberg ebook · Urquhart, Lewis K.; Watson, Herbert · en",
+    "url": "https://www.gutenberg.org/ebooks/39761",
+    "source": "https://www.gutenberg.org/ebooks/39761",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 39761,
+      "language": "en",
+      "authors": "Urquhart, Lewis K.; Watson, Herbert",
+      "issued": "2012-05-22"
+    }
+  },
+  {
+    "id": "gutenberg-44853",
+    "type": "book",
+    "domain": "business",
+    "name": "Letters from an Old Railway Official to His Son, a Division Superintendent",
+    "summary": "Project Gutenberg ebook · Hine, Charles De Lano, 1867-1927 · en",
+    "url": "https://www.gutenberg.org/ebooks/44853",
+    "source": "https://www.gutenberg.org/ebooks/44853",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 44853,
+      "language": "en",
+      "authors": "Hine, Charles De Lano, 1867-1927",
+      "issued": "2014-02-09"
+    }
+  },
+  {
+    "id": "gutenberg-45444",
+    "type": "book",
+    "domain": "business",
+    "name": "Letters from an Old Railway Official. Second Series: [To] His Son, a General Manager",
+    "summary": "Project Gutenberg ebook · Hine, Charles De Lano, 1867-1927 · en",
+    "url": "https://www.gutenberg.org/ebooks/45444",
+    "source": "https://www.gutenberg.org/ebooks/45444",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 45444,
+      "language": "en",
+      "authors": "Hine, Charles De Lano, 1867-1927",
+      "issued": "2014-04-21"
+    }
+  },
+  {
+    "id": "gutenberg-46121",
+    "type": "book",
+    "domain": "business",
+    "name": "Henry Ford's Own Story How a Farmer Boy Rose to the Power that goes with Many Millions, Yet Never Lost Touch with Humanity",
+    "summary": "Project Gutenberg ebook · Lane, Rose Wilder, 1886-1968 · en",
+    "url": "https://www.gutenberg.org/ebooks/46121",
+    "source": "https://www.gutenberg.org/ebooks/46121",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 46121,
+      "language": "en",
+      "authors": "Lane, Rose Wilder, 1886-1968",
+      "issued": "2014-06-28"
+    }
+  },
+  {
+    "id": "gutenberg-46512",
+    "type": "book",
+    "domain": "business",
+    "name": "How to Succeed as an Inventor Showing the Wonderful Possibilities in the Field of Invention; the Dangers to Be Avoided; the Inventions Needed; How to Perfect and Develop New Ideas to the Money Making Stage",
+    "summary": "Project Gutenberg ebook · Smith, Goodwin Brooke, 1870- · en",
+    "url": "https://www.gutenberg.org/ebooks/46512",
+    "source": "https://www.gutenberg.org/ebooks/46512",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 46512,
+      "language": "en",
+      "authors": "Smith, Goodwin Brooke, 1870-",
+      "issued": "2014-08-05"
+    }
+  },
+  {
+    "id": "gutenberg-48232",
+    "type": "book",
+    "domain": "business",
+    "name": "The Robinson Telegraphic Cipher",
+    "summary": "Project Gutenberg ebook · Robinson, Stephen L. (Telegrapher) · en",
+    "url": "https://www.gutenberg.org/ebooks/48232",
+    "source": "https://www.gutenberg.org/ebooks/48232",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 48232,
+      "language": "en",
+      "authors": "Robinson, Stephen L. (Telegrapher)",
+      "issued": "2015-02-11"
+    }
+  },
+  {
+    "id": "gutenberg-48465",
+    "type": "book",
+    "domain": "business",
+    "name": "United States Steel: A Corporation with a Soul",
+    "summary": "Project Gutenberg ebook · Cotter, Arundel, 1883-1952 · en",
+    "url": "https://www.gutenberg.org/ebooks/48465",
+    "source": "https://www.gutenberg.org/ebooks/48465",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 48465,
+      "language": "en",
+      "authors": "Cotter, Arundel, 1883-1952",
+      "issued": "2015-03-12"
+    }
+  },
+  {
+    "id": "gutenberg-48879",
+    "type": "book",
+    "domain": "business",
+    "name": "Chapters on the History of the Southern Pacific",
+    "summary": "Project Gutenberg ebook · Daggett, Stuart, 1881-1954 · en",
+    "url": "https://www.gutenberg.org/ebooks/48879",
+    "source": "https://www.gutenberg.org/ebooks/48879",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 48879,
+      "language": "en",
+      "authors": "Daggett, Stuart, 1881-1954",
+      "issued": "2015-05-05"
+    }
+  },
+  {
+    "id": "gutenberg-49384",
+    "type": "book",
+    "domain": "business",
+    "name": "Selling Home Furnishings: A Training Program",
+    "summary": "Project Gutenberg ebook · Rau, Roscoe R.; Shaw, Walter F. · en",
+    "url": "https://www.gutenberg.org/ebooks/49384",
+    "source": "https://www.gutenberg.org/ebooks/49384",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 49384,
+      "language": "en",
+      "authors": "Rau, Roscoe R.; Shaw, Walter F.",
+      "issued": "2015-07-07"
+    }
+  },
+  {
+    "id": "gutenberg-49912",
+    "type": "book",
+    "domain": "business",
+    "name": "The Employments of Women: A Cyclopædia of Woman's Work",
+    "summary": "Project Gutenberg ebook · Penny, Virginia, 1826- · en",
+    "url": "https://www.gutenberg.org/ebooks/49912",
+    "source": "https://www.gutenberg.org/ebooks/49912",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 49912,
+      "language": "en",
+      "authors": "Penny, Virginia, 1826-",
+      "issued": "2015-09-08"
+    }
+  },
+  {
+    "id": "gutenberg-50875",
+    "type": "book",
+    "domain": "business",
+    "name": "The Business Library: What it is and what it does",
+    "summary": "Project Gutenberg ebook · Krause, Louise B. (Louise Beerstecher) · en",
+    "url": "https://www.gutenberg.org/ebooks/50875",
+    "source": "https://www.gutenberg.org/ebooks/50875",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 50875,
+      "language": "en",
+      "authors": "Krause, Louise B. (Louise Beerstecher)",
+      "issued": "2016-01-07"
+    }
+  },
+  {
+    "id": "gutenberg-52256",
+    "type": "book",
+    "domain": "business",
+    "name": "The Lead Pencil Manufactory of A. W. Faber at Stein near Nürnberg, Bavaria An Historical Sketch",
+    "summary": "Project Gutenberg ebook · Faber-Castell (Firm) · en",
+    "url": "https://www.gutenberg.org/ebooks/52256",
+    "source": "https://www.gutenberg.org/ebooks/52256",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 52256,
+      "language": "en",
+      "authors": "Faber-Castell (Firm)",
+      "issued": "2016-06-07"
+    }
+  },
+  {
+    "id": "gutenberg-54149",
+    "type": "book",
+    "domain": "business",
+    "name": "A History of Advertising from the Earliest Times.",
+    "summary": "Project Gutenberg ebook · Sampson, Henry, 1841-1891 · en",
+    "url": "https://www.gutenberg.org/ebooks/54149",
+    "source": "https://www.gutenberg.org/ebooks/54149",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 54149,
+      "language": "en",
+      "authors": "Sampson, Henry, 1841-1891",
+      "issued": "2017-02-10"
+    }
+  },
+  {
+    "id": "gutenberg-54892",
+    "type": "book",
+    "domain": "business",
+    "name": "A Publisher's Confession",
+    "summary": "Project Gutenberg ebook · Page, Walter Hines, 1855-1918 [Adapter] · en",
+    "url": "https://www.gutenberg.org/ebooks/54892",
+    "source": "https://www.gutenberg.org/ebooks/54892",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 54892,
+      "language": "en",
+      "authors": "Page, Walter Hines, 1855-1918 [Adapter]",
+      "issued": "2017-06-11"
+    }
+  },
+  {
+    "id": "gutenberg-54962",
+    "type": "book",
+    "domain": "business",
+    "name": "Retail Shoe Salesmanship",
+    "summary": "Project Gutenberg ebook · Hamilton, George F.; Butterworth, Frank; Conner, H. T.; Geuting, A. H. · en",
+    "url": "https://www.gutenberg.org/ebooks/54962",
+    "source": "https://www.gutenberg.org/ebooks/54962",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 54962,
+      "language": "en",
+      "authors": "Hamilton, George F.; Butterworth, Frank; Conner, H. T.; Geuting, A. H.",
+      "issued": "2017-06-22"
+    }
+  },
+  {
+    "id": "gutenberg-56006",
+    "type": "book",
+    "domain": "business",
+    "name": "One thousand ways to make money",
+    "summary": "Project Gutenberg ebook · Fox, Page · en",
+    "url": "https://www.gutenberg.org/ebooks/56006",
+    "source": "https://www.gutenberg.org/ebooks/56006",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 56006,
+      "language": "en",
+      "authors": "Fox, Page",
+      "issued": "2017-11-19"
+    }
+  },
+  {
+    "id": "gutenberg-56018",
+    "type": "book",
+    "domain": "business",
+    "name": "Business Administration: Theory, Practice and Application. [Vol. 1] Business Economics",
+    "summary": "Project Gutenberg ebook · Moody, Walter D. (Walter Dwight), 1874-1920 [Editor]; Austin, Oscar P. (Oscar Phelps), 1848?-1933 [Contributor]; Bogart, Ernest L. (Ernest Ludlow), 1870-1958 [Contributor]; MacClintock, Samuel [Editor] · en",
+    "url": "https://www.gutenberg.org/ebooks/56018",
+    "source": "https://www.gutenberg.org/ebooks/56018",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 56018,
+      "language": "en",
+      "authors": "Moody, Walter D. (Walter Dwight), 1874-1920 [Editor]; Austin, Oscar P. (Oscar Phelps), 1848?-1933 [Contributor]; Bogart, Ernest L. (Ernest Ludlow), 1870-1958 [Contributor]; MacClintock, Samuel [Editor]",
+      "issued": "2017-11-21"
+    }
+  },
+  {
+    "id": "gutenberg-59016",
+    "type": "book",
+    "domain": "business",
+    "name": "Post Exchange Methods A Manual for Exchange Stewards, Exchange Officers, Members of Exchange Councils, Commanding Officers, Being an Exposition of a Simple and Efficient System of Accounting Which Is Applicable to Large and to Small Exchanges Alike.",
+    "summary": "Project Gutenberg ebook · Bunker, Paul D. (Paul Delmont), 1881-1943 · en",
+    "url": "https://www.gutenberg.org/ebooks/59016",
+    "source": "https://www.gutenberg.org/ebooks/59016",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 59016,
+      "language": "en",
+      "authors": "Bunker, Paul D. (Paul Delmont), 1881-1943",
+      "issued": "2019-03-05"
+    }
+  },
+  {
+    "id": "gutenberg-59176",
+    "type": "book",
+    "domain": "business",
+    "name": "Selling Things",
+    "summary": "Project Gutenberg ebook · Marden, Orison Swett, 1848-1924; MacGrail, Joseph Francis, 1873- · en",
+    "url": "https://www.gutenberg.org/ebooks/59176",
+    "source": "https://www.gutenberg.org/ebooks/59176",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 59176,
+      "language": "en",
+      "authors": "Marden, Orison Swett, 1848-1924; MacGrail, Joseph Francis, 1873-",
+      "issued": "2019-03-31"
+    }
+  },
+  {
+    "id": "gutenberg-59844",
+    "type": "book",
+    "domain": "business",
+    "name": "The Science of Getting Rich",
+    "summary": "Project Gutenberg ebook · Wattles, W. D. (Wallace Delois), 1860-1911 · en",
+    "url": "https://www.gutenberg.org/ebooks/59844",
+    "source": "https://www.gutenberg.org/ebooks/59844",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 59844,
+      "language": "en",
+      "authors": "Wattles, W. D. (Wallace Delois), 1860-1911",
+      "issued": "2019-06-30"
+    }
+  },
+  {
+    "id": "gutenberg-60692",
+    "type": "book",
+    "domain": "business",
+    "name": "The History of the Standard Oil Company",
+    "summary": "Project Gutenberg ebook · Tarbell, Ida M. (Ida Minerva), 1857-1944 · en",
+    "url": "https://www.gutenberg.org/ebooks/60692",
+    "source": "https://www.gutenberg.org/ebooks/60692",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 60692,
+      "language": "en",
+      "authors": "Tarbell, Ida M. (Ida Minerva), 1857-1944",
+      "issued": "2019-11-15"
+    }
+  },
+  {
+    "id": "gutenberg-62231",
+    "type": "book",
+    "domain": "business",
+    "name": "One Thousand Ways to Make a Living; or, An Encyclopædia of Plans to Make Money",
+    "summary": "Project Gutenberg ebook · Dunphy, Harold Morse, 1882-1949 · en",
+    "url": "https://www.gutenberg.org/ebooks/62231",
+    "source": "https://www.gutenberg.org/ebooks/62231",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 62231,
+      "language": "en",
+      "authors": "Dunphy, Harold Morse, 1882-1949",
+      "issued": "2020-05-25"
+    }
+  },
+  {
+    "id": "gutenberg-64277",
+    "type": "book",
+    "domain": "business",
+    "name": "Letters From an Old Time Salesman to His Son",
+    "summary": "Project Gutenberg ebook · James, Roy Lester, 1884-; Aspley, John Cameron, 1888-1969 [Author of introduction, etc.] · en",
+    "url": "https://www.gutenberg.org/ebooks/64277",
+    "source": "https://www.gutenberg.org/ebooks/64277",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 64277,
+      "language": "en",
+      "authors": "James, Roy Lester, 1884-; Aspley, John Cameron, 1888-1969 [Author of introduction, etc.]",
+      "issued": "2021-01-12"
+    }
+  },
+  {
+    "id": "gutenberg-64412",
+    "type": "book",
+    "domain": "business",
+    "name": "How to Make Money",
+    "summary": "Project Gutenberg ebook · Dunlap, John V. · en",
+    "url": "https://www.gutenberg.org/ebooks/64412",
+    "source": "https://www.gutenberg.org/ebooks/64412",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 64412,
+      "language": "en",
+      "authors": "Dunlap, John V.",
+      "issued": "2021-01-28"
+    }
+  },
+  {
+    "id": "gutenberg-65322",
+    "type": "book",
+    "domain": "business",
+    "name": "How to Get Rich",
+    "summary": "Project Gutenberg ebook · Anonymous · en",
+    "url": "https://www.gutenberg.org/ebooks/65322",
+    "source": "https://www.gutenberg.org/ebooks/65322",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 65322,
+      "language": "en",
+      "authors": "Anonymous",
+      "issued": "2021-05-11"
+    }
+  },
+  {
+    "id": "gutenberg-65336",
+    "type": "book",
+    "domain": "business",
+    "name": "The Personal Relation in Industry",
+    "summary": "Project Gutenberg ebook · Rockefeller, John D., Jr. (John Davison), 1874-1960 · en",
+    "url": "https://www.gutenberg.org/ebooks/65336",
+    "source": "https://www.gutenberg.org/ebooks/65336",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 65336,
+      "language": "en",
+      "authors": "Rockefeller, John D., Jr. (John Davison), 1874-1960",
+      "issued": "2021-05-14"
+    }
+  },
+  {
+    "id": "gutenberg-66148",
+    "type": "book",
+    "domain": "business",
+    "name": "The Wizard of Wall Street and His Wealth; or, The Life and Deeds of Jay Gould",
+    "summary": "Project Gutenberg ebook · White, Trumbull, 1868-1941 · en",
+    "url": "https://www.gutenberg.org/ebooks/66148",
+    "source": "https://www.gutenberg.org/ebooks/66148",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 66148,
+      "language": "en",
+      "authors": "White, Trumbull, 1868-1941",
+      "issued": "2021-08-26"
+    }
+  },
+  {
+    "id": "gutenberg-70042",
+    "type": "book",
+    "domain": "business",
+    "name": "Des paquebots transatlantiques",
+    "summary": "Project Gutenberg ebook · Le Hir, Jean Louis, 1806-1880 · fr",
+    "url": "https://www.gutenberg.org/ebooks/70042",
+    "source": "https://www.gutenberg.org/ebooks/70042",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 70042,
+      "language": "fr",
+      "authors": "Le Hir, Jean Louis, 1806-1880",
+      "issued": "2023-02-14"
+    }
+  },
+  {
+    "id": "gutenberg-70188",
+    "type": "book",
+    "domain": "business",
+    "name": "Advertising by motion pictures",
+    "summary": "Project Gutenberg ebook · Dench, Ernest A. (Ernest Alfred), 1895-1949 · en",
+    "url": "https://www.gutenberg.org/ebooks/70188",
+    "source": "https://www.gutenberg.org/ebooks/70188",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 70188,
+      "language": "en",
+      "authors": "Dench, Ernest A. (Ernest Alfred), 1895-1949",
+      "issued": "2023-03-02"
+    }
+  },
+  {
+    "id": "gutenberg-70367",
+    "type": "book",
+    "domain": "business",
+    "name": "Accounting theory and practice, Volume 1 (of 3)",
+    "summary": "Project Gutenberg ebook · Kester, Roy B. (Roy Bernard), 1882-1965 · en",
+    "url": "https://www.gutenberg.org/ebooks/70367",
+    "source": "https://www.gutenberg.org/ebooks/70367",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 70367,
+      "language": "en",
+      "authors": "Kester, Roy B. (Roy Bernard), 1882-1965",
+      "issued": "2023-03-24"
+    }
+  },
+  {
+    "id": "gutenberg-70556",
+    "type": "book",
+    "domain": "business",
+    "name": "Accounting theory and practice, Volume 2 (of 3)",
+    "summary": "Project Gutenberg ebook · Kester, Roy B. (Roy Bernard), 1882-1965 · en",
+    "url": "https://www.gutenberg.org/ebooks/70556",
+    "source": "https://www.gutenberg.org/ebooks/70556",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 70556,
+      "language": "en",
+      "authors": "Kester, Roy B. (Roy Bernard), 1882-1965",
+      "issued": "2023-04-15"
+    }
+  },
+  {
+    "id": "gutenberg-71042",
+    "type": "book",
+    "domain": "business",
+    "name": "Poster advertising",
+    "summary": "Project Gutenberg ebook · Hawkins, George Henry Edward, 1872-1941 · en",
+    "url": "https://www.gutenberg.org/ebooks/71042",
+    "source": "https://www.gutenberg.org/ebooks/71042",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 71042,
+      "language": "en",
+      "authors": "Hawkins, George Henry Edward, 1872-1941",
+      "issued": "2023-06-25"
+    }
+  },
+  {
+    "id": "gutenberg-71267",
+    "type": "book",
+    "domain": "business",
+    "name": "How to conduct a small mail order business",
+    "summary": "Project Gutenberg ebook · Skinner, W. E. (William E.) · en",
+    "url": "https://www.gutenberg.org/ebooks/71267",
+    "source": "https://www.gutenberg.org/ebooks/71267",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 71267,
+      "language": "en",
+      "authors": "Skinner, W. E. (William E.)",
+      "issued": "2023-07-24"
+    }
+  },
+  {
+    "id": "gutenberg-71434",
+    "type": "book",
+    "domain": "business",
+    "name": "Vom Reisen und Reisen lassen",
+    "summary": "Project Gutenberg ebook · Kaestner, Gerhard · de",
+    "url": "https://www.gutenberg.org/ebooks/71434",
+    "source": "https://www.gutenberg.org/ebooks/71434",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 71434,
+      "language": "de",
+      "authors": "Kaestner, Gerhard",
+      "issued": "2023-08-18"
+    }
+  },
+  {
+    "id": "gutenberg-73606",
+    "type": "book",
+    "domain": "business",
+    "name": "The art of decorating dry goods windows and interiors",
+    "summary": "Project Gutenberg ebook · Baum, L. Frank (Lyman Frank), 1856-1919 · en",
+    "url": "https://www.gutenberg.org/ebooks/73606",
+    "source": "https://www.gutenberg.org/ebooks/73606",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 73606,
+      "language": "en",
+      "authors": "Baum, L. Frank (Lyman Frank), 1856-1919",
+      "issued": "2024-05-11"
+    }
+  },
+  {
+    "id": "gutenberg-73946",
+    "type": "book",
+    "domain": "business",
+    "name": "Moyens infaillibles de devenir riche",
+    "summary": "Project Gutenberg ebook · Nossy, Antoine de · fr",
+    "url": "https://www.gutenberg.org/ebooks/73946",
+    "source": "https://www.gutenberg.org/ebooks/73946",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 73946,
+      "language": "fr",
+      "authors": "Nossy, Antoine de",
+      "issued": "2024-06-29"
+    }
+  },
+  {
+    "id": "gutenberg-75944",
+    "type": "book",
+    "domain": "business",
+    "name": "The Royal Exchange",
+    "summary": "Project Gutenberg ebook · Mason, A. E. W. (Alfred Edward Woodley), 1865-1948 · en",
+    "url": "https://www.gutenberg.org/ebooks/75944",
+    "source": "https://www.gutenberg.org/ebooks/75944",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 75944,
+      "language": "en",
+      "authors": "Mason, A. E. W. (Alfred Edward Woodley), 1865-1948",
+      "issued": "2025-04-23"
+    }
+  },
+  {
+    "id": "gutenberg-77052",
+    "type": "book",
+    "domain": "business",
+    "name": "An idea that saved a business",
+    "summary": "Project Gutenberg ebook · Dreyfuss, Leonard, 1886-1969 · en",
+    "url": "https://www.gutenberg.org/ebooks/77052",
+    "source": "https://www.gutenberg.org/ebooks/77052",
+    "tags": [
+      "business",
+      "book",
+      "project-gutenberg"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "gutenbergSource": {
+      "id": 77052,
+      "language": "en",
+      "authors": "Dreyfuss, Leonard, 1886-1969",
+      "issued": "2025-10-14"
+    }
+  }
+]

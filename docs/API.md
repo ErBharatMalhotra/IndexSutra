@@ -12,7 +12,9 @@ After building, serve `dist/` from any static host.
 | `/api/v1/domains/<domain>.json` | Resources for a topic |
 | `/api/v1/types/mcp.json` | Resources of one category |
 | `/api/v1/resources/<id>.json` | One resource |
-| `/badges/listed/<id>.svg` | Listed-project badge |
+| `/badges/listed.svg` | Shared listing badge, linked to the individual resource in README Markdown |
+
+Legacy per-resource badge URLs remain available for previously published entries.
 
 For GitHub Pages, prefix paths with the repository base URL. Static files do not support server-side query parameters.
 

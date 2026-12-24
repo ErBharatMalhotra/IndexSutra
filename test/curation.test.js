@@ -7,7 +7,15 @@ import { parseCurated } from '../src/curation.js';
 import { githubRepository } from '../src/quality.js';
 import { checkableUrl, publicIPv4 } from '../src/public-links.js';
 import { resourcePage, topicPage, sitemap } from '../src/static-pages.js';
+import { catalogRows, bookDomain } from '../src/gutenberg.js';
 const revision = 'a'.repeat(40);
+test('Gutenberg CSV handles quoted lines and classifies editorial shelves', () => {
+  assert.deepEqual([...catalogRows('Title,Authors\r\n"A, B","One ""Two""\nThree"\r\n')],
+    [['Title','Authors'],['A, B','One "Two"\nThree']]);
+  assert.equal(bookDomain('Category: Law & Criminology'), 'law');
+  assert.equal(bookDomain('Category: Historical Novels; Category: History - Modern (1750+)'), 'reading');
+  assert.equal(bookDomain('Category: Science - Earth/Agricultural/Farming'), 'agriculture');
+});
 test('curated formats retain pinned provenance and reject unsafe or unrelated links', () => {
   const source = {repo:'example/list',domain:'data',type:'dataset'};
   const entries = parseCurated('## Datasets\n- [Useful](https://example.org/data) - Open data for testing.\n- [Issue](https://github.com/foo/bar/issues/1)\n- [Bad](https://user:pass@example.org/)\n- [Useful again](https://example.org/data)',source,revision);
@@ -52,6 +60,9 @@ test('large source adapters retain distinct provenance without article text', as
   assert.ok(datasets.length > 100);
   assert.ok(datasets.every(e => e.type === 'dataset' && e.source.startsWith('https://api.datacite.org/dois/') &&
     e.url.startsWith('https://doi.org/') && e.pricing === 'unknown'));
+  const books = entries.filter(e => e.gutenbergSource);
+  assert.ok(books.length > 10000);
+  assert.ok(books.every(e => e.type === 'book' && e.url === 'https://www.gutenberg.org/ebooks/' + e.gutenbergSource.id));
 });
 test('static pages escape content and sitemap uses absolute URLs', () => {
   const entry = {id:'example',name:'<script>',summary:'A & B',type:'tool',domain:'ai',url:'https://example.org/',source:'https://example.org/'};

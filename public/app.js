@@ -31,6 +31,30 @@ const icon = type => {
   return '<span class="type-icon" style="--tbg:' + bg + ';--tfg:' + fg + '"><svg viewBox="0 0 24 24" aria-hidden="true">' + (ICONS[type] || '<path d="M4 5h7l2 2h7v13H4Z"/>') + '</svg></span>';
 };
 let entries = [], contributors = [], config = {}, pageSize = 12, activeType = '', activeDomain = '', activeTag = '', activePricing = '', activeQuality = '', query = '', lastPage = '#explore', rendered = false;
+const searchById = new Map(), loadedDomains = new Set(), pendingDomains = new Map();
+let allSearchLoaded = false, allSearchPromise;
+function addSearchRows(rows) {
+  for (const row of rows) searchById.set(row.id,row);
+  entries = [...searchById.values()].sort((a,b) => a.order-b.order);
+}
+async function loadSearchDomain(domain) {
+  if (loadedDomains.has(domain)) return;
+  if (!pendingDomains.has(domain)) pendingDomains.set(domain,(async () => {
+    const response = await fetch('./data/search/' + domain + '.json');
+    if (!response.ok) throw Error('Could not load this topic.');
+    addSearchRows(await response.json()); loadedDomains.add(domain);
+  })().finally(() => pendingDomains.delete(domain)));
+  return pendingDomains.get(domain);
+}
+function loadAllSearch() {
+  if (allSearchLoaded) return Promise.resolve();
+  allSearchPromise ||= (async () => {
+    const domains = Object.keys(DOMAINS);
+    for (let i=0; i<domains.length; i+=4) await Promise.all(domains.slice(i,i+4).map(loadSearchDomain));
+    allSearchLoaded = true;
+  })().finally(() => { allSearchPromise = null; });
+  return allSearchPromise;
+}
 const searchText = new WeakMap();
 const collections = [
   {name:'Learning resources', description:'Courses and textbooks for independent study.', ids:['khan-academy','mit-opencourseware','openstax','nptel']},
@@ -64,11 +88,23 @@ function matches(e) {
     query.toLowerCase().trim().split(/\s+/).filter(Boolean).every(w => text.includes(w));
 }
 function renderResults() {
+  const filtered = !!(activeType || activeDomain || activeTag || activePricing || activeQuality || query.trim());
+  const ready = activeDomain ? loadedDomains.has(activeDomain) : allSearchLoaded;
+  if ((filtered && !ready) || (!filtered && pageSize > 48 && !allSearchLoaded)) {
+    $('#result-count').textContent = 'Loading…';
+    $('#card-list').innerHTML = '<p class="empty">Loading matching resources…</p>';
+    $('#more').hidden = true;
+    const request = activeDomain ? loadSearchDomain(activeDomain) : loadAllSearch();
+    request.then(() => { if (route().path === 'explore' || !location.hash) renderResults(); })
+      .catch(error => { if ($('#card-list')) $('#card-list').textContent = error.message + ' Try again.'; });
+    return;
+  }
   const results = entries.filter(matches);
-  $('#result-count').textContent = results.length + ' resources';
+  const count = !filtered && !allSearchLoaded ? taxonomy.domains.reduce((n,d) => n+d.count,0) : results.length;
+  $('#result-count').textContent = count + ' resources';
   $('#card-list').innerHTML = results.length ? results.slice(0,pageSize).map(card).join('') : '<div class="empty">No resources match these filters. Pricing is shown only when recorded. ' +
     (activePricing ? '<button class="text-button" data-clear-pricing>Clear pricing filter</button>' : 'Try a different search or category.') + '</div>';
-  $('#more').hidden = results.length <= pageSize;
+  $('#more').hidden = count <= pageSize;
   document.querySelectorAll('[data-type]').forEach(b => {
     const selected = b.dataset.type === activeType;
     b.classList.toggle('active', selected); b.setAttribute('aria-pressed', String(selected));
@@ -134,11 +170,16 @@ function renderCollections() {
   $('#view').innerHTML = '<section class="panel"><div class="overline">CURATED RESOURCES</div><h2 class="page-title">Collections</h2><p class="muted">Starting points assembled from the index.</p></section>' +
     '<div class="cards">' + collections.map((c,i) => '<article class="card collection-card"><div class="card-top">' + icon('framework') + '<h3>' + escapeHtml(c.name) + '</h3></div><p>' + escapeHtml(c.description) + '</p><a class="text-button" href="#collection/' + i + '">Open collection →</a></article>').join('') + '</div>';
 }
-function renderCollection(i) {
+async function renderCollection(i) {
   const c = collections[i];
   if (!c) return renderCollections();
   $('#hero').hidden = true;
-  const selected = c.ids.map(id => entries.find(e => e.id === id)).filter(Boolean);
+  const selected = (await Promise.all(c.ids.map(async id => {
+    if (searchById.has(id)) return searchById.get(id);
+    try { const r = await fetch('./api/v1/resources/' + id + '.json'); return r.ok ? await r.json() : null; }
+    catch { return null; }
+  }))).filter(Boolean);
+  if (route().path !== 'collection/' + i) return;
   $('#view').innerHTML = '<section class="panel"><a href="#collections">← Collections</a><h2 class="page-title">' + escapeHtml(c.name) + '</h2><p class="muted">' + escapeHtml(c.description) + '</p></section><div class="cards">' + selected.map(card).join('') + '</div>';
 }
 function contributorRows() {
@@ -188,7 +229,6 @@ const detailCache = new Map();
 async function openResource(id) {
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id || '')) return;
   const dialog = $('#resource-dialog');
-  if (!entries.some(x => x.id === id)) { if (dialog.open) dialog.close(); return; }
   let e = detailCache.get(id);
   if (!e) {
     try {
@@ -204,7 +244,7 @@ async function openResource(id) {
     }
   }
   if (route().path !== 'resource/' + id) return;
-  const badge = new URL('./badges/listed/' + e.id + '.svg', document.baseURI).href;
+  const badge = new URL('./badges/listed.svg', document.baseURI).href;
   const page = location.href.split('#')[0] + '#resource/' + e.id;
   const markdown = '[![Listed on IndexSutra](' + badge + ')](' + page + ')';
   $('#resource-content').innerHTML = '<div class="dialog-head"><div>' + icon(e.type) + '<div class="overline">' + LABELS[e.type] + '</div><h2>' + escapeHtml(e.name) + '</h2></div><button class="close" data-close aria-label="Close">×</button></div>' +
@@ -213,6 +253,8 @@ async function openResource(id) {
     (e.repositoryHealth ? '<p class="detail-meta">GitHub repository public · ' + (e.repositoryHealth.archived ? 'Archived' : 'Not archived') + ' · ' + escapeHtml(e.repositoryHealth.stars) + ' stars · checked ' + escapeHtml(e.repositoryHealth.checkedAt) + '. Individual links and code quality are not verified.</p>' : '') +
     (e.linkHealth ? '<p class="detail-meta">Link HEAD check: ' + escapeHtml(e.linkHealth.status) + ' · ' + escapeHtml(e.linkHealth.checkedAt) + '. Redirects are not followed.</p>' : '') +
     (e.crossrefSource ? '<p class="detail-meta">Journal: ' + escapeHtml(e.crossrefSource.journal) + ' · ' + escapeHtml(e.crossrefSource.year) + ' · DOI ' + escapeHtml(e.crossrefSource.doi) + '. Access and research validity are unverified.</p>' : '') +
+    (e.dataciteSource ? '<p class="detail-meta">DataCite · ' + escapeHtml(e.dataciteSource.doi) + '. Dataset access and licensing depend on the provider.</p>' : '') +
+    (e.gutenbergSource ? '<p class="detail-meta">Project Gutenberg catalog · Language ' + escapeHtml(e.gutenbergSource.language) + '. Access and rights vary by jurisdiction.</p>' : '') +
     (e.curatedSource ? '<p class="detail-meta">Curated source: ' + escapeHtml(e.curatedSource.repo) + ' · ' + escapeHtml(e.curatedSource.section) +
       (e.curatedSource.license ? ' · ' + escapeHtml(e.curatedSource.license) : '') +
       (e.selfhostedSource ? ' · <a href="./third-party/selfhosted-AUTHORS.txt">Authors</a> · <a href="./third-party/selfhosted-LICENSE.txt">License</a> · Metadata adapted and deduplicated.' :
@@ -242,6 +284,13 @@ function renderRoute() {
   if ($('#resource-dialog').open) $('#resource-dialog').close();
   lastPage = location.hash || '#explore';
   rendered = true;
+  if (['community','contributor'].includes(section) && !allSearchLoaded) {
+    $('#hero').hidden = true;
+    $('#view').innerHTML = '<p class="empty">Loading community index…</p>';
+    loadAllSearch().then(() => { if (route().path === path) renderRoute(); })
+      .catch(error => { if (route().path === path) $('#view').textContent = error.message; });
+    return;
+  }
   if (section === 'browse') renderBrowse();
   else if (path === 'source/fmhy') renderSourceExplorer();
   else if (section === 'collections') renderCollections();
@@ -319,7 +368,7 @@ document.addEventListener('keydown', e => {
 });
 $('#submit-domain').innerHTML = Object.entries(DOMAINS).map(([key,label]) => '<option value="' + key + '">' + escapeHtml(label) + '</option>').join('');
 $('#submit-type').innerHTML = TYPES.map(t => '<option value="' + t + '">' + LABELS[t] + '</option>').join('');
-$('#submit-form').addEventListener('submit', e => {
+$('#submit-form').addEventListener('submit', async e => {
   e.preventDefault();
   const f = Object.fromEntries(new FormData(e.currentTarget));
   const id = f.name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
@@ -330,7 +379,8 @@ $('#submit-form').addEventListener('submit', e => {
     if (!id || !tags.length || !tags.every(t => /^[a-z0-9-]+$/.test(t))) throw Error('Use a name and valid English tags.');
     if (![f.url,f.source].every(v => new URL(v).protocol === 'https:')) throw Error('Use HTTPS URLs.');
     if (!f.summary.trim()) throw Error('Add a description.');
-    if (entries.some(x => x.id === id || x.url.replace(/\/$/,'') === f.url.replace(/\/$/,''))) throw Error('This ID or URL is already listed.');
+    await loadAllSearch();
+    if (entries.some(x => x.id === id || x.url?.replace(/\/$/,'') === f.url.replace(/\/$/,''))) throw Error('This ID or URL is already listed.');
     if (f.contributor && !/^[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,37}[a-zA-Z0-9])?$/.test(f.contributor)) throw Error('Invalid GitHub handle.');
     const record = {id,type:f.type,domain:f.domain,name:f.name.trim(),summary:f.summary.trim(),url:f.url,source:f.source,tags,pricing:'unknown',reviewedAt:null};
     if (f.contributor) record.contributor = f.contributor;
@@ -346,9 +396,9 @@ $('#submit-form').addEventListener('submit', e => {
   } catch (error) { message.textContent = error.message; }
 });
 try {
-  const response = await fetch('./data/search.json');
+  const response = await fetch('./data/search-preview.json');
   if (!response.ok) throw Error('Catalog could not be loaded.');
-  entries = await response.json();
+  addSearchRows(await response.json());
   try { contributors = await (await fetch('./data/contributors.json')).json(); } catch {}
   try { config = await (await fetch('./data/config.json')).json(); } catch {}
   window.addEventListener('hashchange', renderRoute);

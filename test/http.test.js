@@ -38,6 +38,9 @@ test('built site and read-only HTTP API serve the same catalog', async () => {
     const search = await (await get('/data/search.json')).json();
     assert.equal(search.length, all.count);
     assert.equal(search[0].source, undefined);
+    const preview = await (await get('/data/search-preview.json')).json();
+    const reading = await (await get('/data/search/reading.json')).json();
+    assert.ok(preview.length <= 48 && reading.length > 1000 && reading.every(r => r.domain === 'reading'));
     assert.equal((await get('/api/v1/coverage.json')).status, 200);
     assert.equal((await get('/resources/' + all.resources[0].id + '.html')).status, 200);
     assert.equal((await get('/topics/index.html')).status, 200);
@@ -47,6 +50,7 @@ test('built site and read-only HTTP API serve the same catalog', async () => {
     assert.equal((await get('/api/v1/resources/missing')).status, 404);
     assert.equal((await fetch(base + '/api/v1/resources', { method: 'POST' })).status, 405);
     assert.equal((await get('/badges/listed/' + all.resources[0].id + '.svg')).status, 200);
+    assert.equal((await get('/badges/listed.svg')).status, 200);
     const types = await (await get('/api/v1/types')).json();
     assert.equal(types.length, TYPES.length);
   } finally {
