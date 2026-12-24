@@ -1,0 +1,14 @@
+{
+  "id": "firecrawl-project",
+  "type": "project",
+  "name": "Firecrawl",
+  "summary": "An open-source web data extraction and crawling project.",
+  "url": "https://github.com/firecrawl/firecrawl",
+  "source": "https://github.com/firecrawl/firecrawl",
+  "tags": [
+    "crawling",
+    "web"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

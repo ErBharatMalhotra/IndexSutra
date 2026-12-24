@@ -1,0 +1,14 @@
+{
+  "id": "caddy",
+  "type": "software",
+  "domain": "infrastructure",
+  "name": "Caddy",
+  "summary": "A web server with automatic HTTPS support.",
+  "url": "https://caddyserver.com",
+  "source": "https://caddyserver.com",
+  "tags": [
+    "infrastructure"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

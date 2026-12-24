@@ -1,0 +1,14 @@
+{
+  "id": "wikimedia-commons",
+  "type": "website",
+  "domain": "media",
+  "name": "Wikimedia Commons",
+  "summary": "A repository of freely licensed media files.",
+  "url": "https://commons.wikimedia.org",
+  "source": "https://commons.wikimedia.org",
+  "tags": [
+    "media"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "langgraph",
+  "type": "framework",
+  "name": "LangGraph",
+  "summary": "Framework for stateful agent workflows.",
+  "url": "https://github.com/langchain-ai/langgraph",
+  "source": "https://github.com/langchain-ai/langgraph",
+  "tags": [
+    "agent",
+    "workflow"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

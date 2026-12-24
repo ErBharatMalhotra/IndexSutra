@@ -1,0 +1,14 @@
+{
+  "id": "eff-surveillance-self-defense",
+  "type": "reference",
+  "domain": "security",
+  "name": "EFF Surveillance Self-Defense",
+  "summary": "Guides to choosing digital privacy practices.",
+  "url": "https://ssd.eff.org",
+  "source": "https://ssd.eff.org",
+  "tags": [
+    "security"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

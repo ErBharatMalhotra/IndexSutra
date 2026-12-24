@@ -1,0 +1,14 @@
+{
+  "id": "lm-studio",
+  "type": "tool",
+  "name": "LM Studio",
+  "summary": "Desktop application for running local language models.",
+  "url": "https://lmstudio.ai",
+  "source": "https://lmstudio.ai",
+  "tags": [
+    "local",
+    "desktop"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

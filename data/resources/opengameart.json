@@ -1,0 +1,14 @@
+{
+  "id": "opengameart",
+  "type": "website",
+  "domain": "gaming",
+  "name": "OpenGameArt",
+  "summary": "A collection of game assets with license information.",
+  "url": "https://opengameart.org",
+  "source": "https://opengameart.org",
+  "tags": [
+    "gaming"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

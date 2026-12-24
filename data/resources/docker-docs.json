@@ -1,0 +1,14 @@
+{
+  "id": "docker-docs",
+  "type": "reference",
+  "domain": "infrastructure",
+  "name": "Docker Docs",
+  "summary": "Documentation for containers and Docker tooling.",
+  "url": "https://docs.docker.com",
+  "source": "https://docs.docker.com",
+  "tags": [
+    "infrastructure"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

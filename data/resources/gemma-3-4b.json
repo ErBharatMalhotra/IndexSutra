@@ -1,0 +1,14 @@
+{
+  "id": "gemma-3-4b",
+  "type": "model",
+  "name": "Gemma 3 4B",
+  "summary": "Instruction-tuned multimodal Gemma model.",
+  "url": "https://huggingface.co/google/gemma-3-4b-it",
+  "source": "https://huggingface.co/google/gemma-3-4b-it",
+  "tags": [
+    "vision",
+    "language"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "the-odin-project",
+  "type": "course",
+  "domain": "development",
+  "name": "The Odin Project",
+  "summary": "A community-built web development curriculum.",
+  "url": "https://www.theodinproject.com",
+  "source": "https://www.theodinproject.com",
+  "tags": [
+    "development"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

@@ -1,0 +1,15 @@
+{
+  "id": "fmhy-education",
+  "type": "list",
+  "domain": "education",
+  "name": "FMHY Education",
+  "summary": "A community-maintained FMHY index covering education.",
+  "url": "https://fmhy.net/educational",
+  "source": "https://fmhy.net/educational",
+  "tags": [
+    "education"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null,
+  "via": "https://fmhy.net/"
+}

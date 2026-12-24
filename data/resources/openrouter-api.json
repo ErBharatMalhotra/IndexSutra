@@ -1,0 +1,14 @@
+{
+  "id": "openrouter-api",
+  "type": "api",
+  "name": "OpenRouter API",
+  "summary": "API for accessing models from multiple providers.",
+  "url": "https://openrouter.ai/docs",
+  "source": "https://openrouter.ai/docs",
+  "tags": [
+    "inference",
+    "models"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

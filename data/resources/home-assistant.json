@@ -1,0 +1,14 @@
+{
+  "id": "home-assistant",
+  "type": "software",
+  "domain": "infrastructure",
+  "name": "Home Assistant",
+  "summary": "A home automation platform.",
+  "url": "https://www.home-assistant.io",
+  "source": "https://www.home-assistant.io",
+  "tags": [
+    "infrastructure"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

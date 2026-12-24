@@ -1,0 +1,15 @@
+{
+  "id": "fmhy-non-english",
+  "type": "list",
+  "domain": "education",
+  "name": "FMHY Non-English",
+  "summary": "A community-maintained FMHY index covering non-english.",
+  "url": "https://fmhy.net/non-english",
+  "source": "https://fmhy.net/non-english",
+  "tags": [
+    "education"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null,
+  "via": "https://fmhy.net/"
+}

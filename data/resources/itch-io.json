@@ -1,0 +1,14 @@
+{
+  "id": "itch-io",
+  "type": "website",
+  "domain": "gaming",
+  "name": "itch.io",
+  "summary": "A marketplace and community for independent games.",
+  "url": "https://itch.io",
+  "source": "https://itch.io",
+  "tags": [
+    "gaming"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

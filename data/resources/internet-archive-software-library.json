@@ -1,0 +1,14 @@
+{
+  "id": "internet-archive-software-library",
+  "type": "website",
+  "domain": "general",
+  "name": "Internet Archive Software Library",
+  "summary": "An archive of software and related material.",
+  "url": "https://archive.org/details/software",
+  "source": "https://archive.org/details/software",
+  "tags": [
+    "general"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

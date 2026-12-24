@@ -1,0 +1,14 @@
+{
+  "id": "context7",
+  "type": "mcp",
+  "name": "Context7",
+  "summary": "MCP tools for retrieving library documentation.",
+  "url": "https://github.com/upstash/context7",
+  "source": "https://github.com/upstash/context7",
+  "tags": [
+    "documentation",
+    "search"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

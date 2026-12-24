@@ -1,0 +1,14 @@
+{
+  "id": "f-droid",
+  "type": "website",
+  "domain": "mobile",
+  "name": "F-Droid",
+  "summary": "A catalog of free and open-source Android apps.",
+  "url": "https://f-droid.org",
+  "source": "https://f-droid.org",
+  "tags": [
+    "mobile"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

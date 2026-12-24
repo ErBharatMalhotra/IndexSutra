@@ -1,0 +1,14 @@
+{
+  "id": "doab",
+  "type": "website",
+  "domain": "reading",
+  "name": "DOAB",
+  "summary": "A directory of open-access scholarly books.",
+  "url": "https://www.doabooks.org",
+  "source": "https://www.doabooks.org",
+  "tags": [
+    "reading"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

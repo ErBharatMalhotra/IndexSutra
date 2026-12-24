@@ -1,0 +1,14 @@
+{
+  "id": "zotero",
+  "type": "software",
+  "domain": "science",
+  "name": "Zotero",
+  "summary": "A research reference and citation manager.",
+  "url": "https://www.zotero.org",
+  "source": "https://www.zotero.org",
+  "tags": [
+    "science"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

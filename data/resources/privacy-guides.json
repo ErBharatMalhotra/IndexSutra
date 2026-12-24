@@ -1,0 +1,14 @@
+{
+  "id": "privacy-guides",
+  "type": "list",
+  "domain": "security",
+  "name": "Privacy Guides",
+  "summary": "Community recommendations for privacy software and services.",
+  "url": "https://www.privacyguides.org",
+  "source": "https://www.privacyguides.org",
+  "tags": [
+    "security"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

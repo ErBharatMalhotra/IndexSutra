@@ -1,0 +1,14 @@
+{
+  "id": "odoo",
+  "type": "software",
+  "domain": "business",
+  "name": "Odoo",
+  "summary": "A suite of business management applications.",
+  "url": "https://www.odoo.com",
+  "source": "https://www.odoo.com",
+  "tags": [
+    "business"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "cline",
+  "type": "agent",
+  "name": "Cline",
+  "summary": "Coding agent for editor-based development.",
+  "url": "https://cline.bot",
+  "source": "https://cline.bot",
+  "tags": [
+    "coding",
+    "editor"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

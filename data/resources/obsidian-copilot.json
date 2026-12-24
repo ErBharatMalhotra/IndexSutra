@@ -1,0 +1,14 @@
+{
+  "id": "obsidian-copilot",
+  "type": "plugin",
+  "name": "Obsidian Copilot",
+  "summary": "AI assistant plugin for Obsidian.",
+  "url": "https://github.com/logancyang/obsidian-copilot",
+  "source": "https://github.com/logancyang/obsidian-copilot",
+  "tags": [
+    "notes",
+    "chat"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

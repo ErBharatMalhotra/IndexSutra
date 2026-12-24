@@ -1,0 +1,14 @@
+{
+  "id": "keepassxc",
+  "type": "software",
+  "domain": "security",
+  "name": "KeePassXC",
+  "summary": "A local password database manager.",
+  "url": "https://keepassxc.org",
+  "source": "https://keepassxc.org",
+  "tags": [
+    "security"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

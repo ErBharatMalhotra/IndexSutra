@@ -1,0 +1,14 @@
+{
+  "id": "gimp",
+  "type": "software",
+  "domain": "media",
+  "name": "GIMP",
+  "summary": "An image editor for raster graphics.",
+  "url": "https://www.gimp.org",
+  "source": "https://www.gimp.org",
+  "tags": [
+    "media"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

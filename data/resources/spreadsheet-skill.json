@@ -1,0 +1,14 @@
+{
+  "id": "spreadsheet-skill",
+  "type": "skill",
+  "name": "Spreadsheet Skill",
+  "summary": "Agent skill for spreadsheet tasks.",
+  "url": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+  "source": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+  "tags": [
+    "documents",
+    "spreadsheet"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

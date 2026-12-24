@@ -1,0 +1,74 @@
+{
+  "browser-use-project": {
+    "url": "https://github.com/browser-use/browser-use",
+    "license": "MIT",
+    "checkedAt": "2026-12-24",
+    "source": "https://api.github.com/repos/browser-use/browser-use"
+  },
+  "context7": {
+    "url": "https://github.com/upstash/context7",
+    "license": "MIT",
+    "checkedAt": "2026-12-24",
+    "source": "https://api.github.com/repos/upstash/context7"
+  },
+  "continue-extensions": {
+    "url": "https://github.com/continuedev/continue",
+    "license": "Apache-2.0",
+    "checkedAt": "2026-12-24",
+    "source": "https://api.github.com/repos/continuedev/continue"
+  },
+  "firecrawl-project": {
+    "url": "https://github.com/firecrawl/firecrawl",
+    "license": "AGPL-3.0",
+    "checkedAt": "2026-12-24",
+    "source": "https://api.github.com/repos/firecrawl/firecrawl"
+  },
+  "gemini-cli": {
+    "url": "https://github.com/google-gemini/gemini-cli",
+    "license": "Apache-2.0",
+    "checkedAt": "2026-12-24",
+    "source": "https://api.github.com/repos/google-gemini/gemini-cli"
+  },
+  "github-mcp-server": {
+    "url": "https://github.com/github/github-mcp-server",
+    "license": "MIT",
+    "checkedAt": "2026-12-24",
+    "source": "https://api.github.com/repos/github/github-mcp-server"
+  },
+  "langgraph": {
+    "url": "https://github.com/langchain-ai/langgraph",
+    "license": "MIT",
+    "checkedAt": "2026-12-24",
+    "source": "https://api.github.com/repos/langchain-ai/langgraph"
+  },
+  "llamaindex-project": {
+    "url": "https://github.com/run-llama/llama_index",
+    "license": "MIT",
+    "checkedAt": "2026-12-24",
+    "source": "https://api.github.com/repos/run-llama/llama_index"
+  },
+  "obsidian-copilot": {
+    "url": "https://github.com/logancyang/obsidian-copilot",
+    "license": "AGPL-3.0",
+    "checkedAt": "2026-12-24",
+    "source": "https://api.github.com/repos/logancyang/obsidian-copilot"
+  },
+  "playwright-mcp": {
+    "url": "https://github.com/microsoft/playwright-mcp",
+    "license": "Apache-2.0",
+    "checkedAt": "2026-12-24",
+    "source": "https://api.github.com/repos/microsoft/playwright-mcp"
+  },
+  "semantic-kernel": {
+    "url": "https://github.com/microsoft/semantic-kernel",
+    "license": "MIT",
+    "checkedAt": "2026-12-24",
+    "source": "https://api.github.com/repos/microsoft/semantic-kernel"
+  },
+  "swe-agent": {
+    "url": "https://github.com/SWE-agent/SWE-agent",
+    "license": "MIT",
+    "checkedAt": "2026-12-24",
+    "source": "https://api.github.com/repos/SWE-agent/SWE-agent"
+  }
+}

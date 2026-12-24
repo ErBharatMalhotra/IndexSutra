@@ -1,0 +1,14 @@
+{
+  "id": "internet-archive",
+  "type": "website",
+  "domain": "media",
+  "name": "Internet Archive",
+  "summary": "A digital library of archived media and websites.",
+  "url": "https://archive.org",
+  "source": "https://archive.org",
+  "tags": [
+    "media"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

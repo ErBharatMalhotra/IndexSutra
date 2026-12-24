@@ -1,0 +1,14 @@
+{
+  "id": "erpnext",
+  "type": "software",
+  "domain": "business",
+  "name": "ERPNext",
+  "summary": "An open-source business resource planning system.",
+  "url": "https://erpnext.com",
+  "source": "https://erpnext.com",
+  "tags": [
+    "business"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

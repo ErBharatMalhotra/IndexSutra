@@ -1,0 +1,14 @@
+{
+  "id": "alternativeto",
+  "type": "website",
+  "domain": "general",
+  "name": "AlternativeTo",
+  "summary": "A catalog for finding software alternatives.",
+  "url": "https://alternativeto.net",
+  "source": "https://alternativeto.net",
+  "tags": [
+    "general"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

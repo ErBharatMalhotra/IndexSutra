@@ -1,0 +1,50 @@
+name: Refresh catalog proposals
+on:
+  schedule:
+    - cron: '11 5 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  propose:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check for an existing proposal
+        id: pending
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          count=$(gh pr list --state open --limit 100 --json headRefName --jq '[.[] | select(.headRefName | startswith("automation/catalog-"))] | length')
+          echo "count=$count" >> "$GITHUB_OUTPUT"
+      - name: Refresh licensed sources and prepare candidates
+        if: steps.pending.outputs.count == '0'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          npm run import:awesome
+          npm run import:awelist
+          npm run import:public-apis
+          npm run discover
+          npm run review -- propose 10
+          npm run validate
+          npm test
+      - name: Open draft pull request
+        if: steps.pending.outputs.count == '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          COMMIT_NAME: ${{ vars.CATALOG_COMMIT_NAME }}
+          COMMIT_EMAIL: ${{ vars.CATALOG_COMMIT_EMAIL }}
+        run: |
+          git add data/indexes data/resources third-party
+          if git diff --cached --quiet; then exit 0; fi
+          test -n "$COMMIT_NAME" && test -n "$COMMIT_EMAIL"
+          branch="automation/catalog-$GITHUB_RUN_ID"
+          git switch -c "$branch"
+          git -c user.name="$COMMIT_NAME" -c user.email="$COMMIT_EMAIL" commit -m "Refresh catalog sources and propose resources"
+          git push origin "$branch"
+          gh pr create --draft --head "$branch" --title "Review catalog refresh" --body "Review imported source changes and new unreviewed GitHub candidates before merging."

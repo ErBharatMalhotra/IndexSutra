@@ -1,0 +1,15 @@
+{
+  "id": "fmhy-privacy",
+  "type": "list",
+  "domain": "security",
+  "name": "FMHY Privacy",
+  "summary": "A community-maintained FMHY index covering privacy.",
+  "url": "https://fmhy.net/privacy",
+  "source": "https://fmhy.net/privacy",
+  "tags": [
+    "security"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null,
+  "via": "https://fmhy.net/"
+}

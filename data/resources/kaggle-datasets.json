@@ -1,0 +1,14 @@
+{
+  "id": "kaggle-datasets",
+  "type": "website",
+  "domain": "data",
+  "name": "Kaggle Datasets",
+  "summary": "A catalog of datasets for analysis and machine learning.",
+  "url": "https://www.kaggle.com/datasets",
+  "source": "https://www.kaggle.com/datasets",
+  "tags": [
+    "data"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

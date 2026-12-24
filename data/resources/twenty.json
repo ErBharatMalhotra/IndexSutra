@@ -1,0 +1,14 @@
+{
+  "id": "twenty",
+  "type": "software",
+  "domain": "business",
+  "name": "Twenty",
+  "summary": "An open-source customer relationship manager.",
+  "url": "https://twenty.com",
+  "source": "https://twenty.com",
+  "tags": [
+    "business"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "whisper-large-v3",
+  "type": "model",
+  "name": "Whisper Large v3",
+  "summary": "Multilingual speech recognition model.",
+  "url": "https://huggingface.co/openai/whisper-large-v3",
+  "source": "https://huggingface.co/openai/whisper-large-v3",
+  "tags": [
+    "audio",
+    "transcription"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

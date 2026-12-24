@@ -1,0 +1,14 @@
+{
+  "id": "openhands",
+  "type": "agent",
+  "name": "OpenHands",
+  "summary": "Platform for software engineering agents.",
+  "url": "https://openhands.dev",
+  "source": "https://openhands.dev",
+  "tags": [
+    "coding",
+    "automation"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

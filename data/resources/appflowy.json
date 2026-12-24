@@ -1,0 +1,14 @@
+{
+  "id": "appflowy",
+  "type": "software",
+  "domain": "productivity",
+  "name": "AppFlowy",
+  "summary": "A collaborative workspace for notes and projects.",
+  "url": "https://appflowy.io",
+  "source": "https://appflowy.io",
+  "tags": [
+    "productivity"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

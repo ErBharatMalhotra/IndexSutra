@@ -1,0 +1,14 @@
+{
+  "id": "llamaindex-project",
+  "type": "project",
+  "name": "LlamaIndex",
+  "summary": "An open-source framework for connecting language models with application data.",
+  "url": "https://github.com/run-llama/llama_index",
+  "source": "https://github.com/run-llama/llama_index",
+  "tags": [
+    "rag",
+    "data"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

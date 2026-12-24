@@ -1,0 +1,14 @@
+{
+  "id": "ollama",
+  "type": "tool",
+  "name": "Ollama",
+  "summary": "Run and manage language models locally.",
+  "url": "https://ollama.com",
+  "source": "https://ollama.com",
+  "tags": [
+    "local",
+    "models"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

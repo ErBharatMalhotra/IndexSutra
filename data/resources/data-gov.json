@@ -1,0 +1,14 @@
+{
+  "id": "data-gov",
+  "type": "website",
+  "domain": "data",
+  "name": "Data.gov",
+  "summary": "A catalog of United States government open data.",
+  "url": "https://data.gov",
+  "source": "https://data.gov",
+  "tags": [
+    "data"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "duckdb",
+  "type": "software",
+  "domain": "data",
+  "name": "DuckDB",
+  "summary": "An embedded analytical SQL database.",
+  "url": "https://duckdb.org",
+  "source": "https://duckdb.org",
+  "tags": [
+    "data"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

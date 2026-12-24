@@ -1,0 +1,14 @@
+{
+  "id": "swayam",
+  "type": "course",
+  "domain": "education",
+  "name": "SWAYAM",
+  "summary": "Online courses offered through India's learning platform.",
+  "url": "https://swayam.gov.in",
+  "source": "https://swayam.gov.in",
+  "tags": [
+    "education"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

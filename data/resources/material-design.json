@@ -1,0 +1,14 @@
+{
+  "id": "material-design",
+  "type": "reference",
+  "domain": "design",
+  "name": "Material Design",
+  "summary": "Design guidance and components for digital interfaces.",
+  "url": "https://m3.material.io",
+  "source": "https://m3.material.io",
+  "tags": [
+    "design"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

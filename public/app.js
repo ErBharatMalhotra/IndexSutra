@@ -1,0 +1,309 @@
+const taxonomy = await (await fetch('./data/taxonomy.json')).json();
+const TYPES = taxonomy.types.map(t => t.type);
+const LABELS = Object.fromEntries(taxonomy.types.map(t => [t.type, t.label]));
+const DOMAINS = Object.fromEntries(taxonomy.domains.map(d => [d.domain, d.label]));
+const domainOf = e => e.domain || 'ai';
+const COLORS = {
+  tool:['#ece8ff','#5841cc'],agent:['#e2edff','#285cb4'],mcp:['#dff5ef','#11785f'],
+  skill:['#fbe6f2','#a73979'],api:['#e1f3fc','#176e95'],model:['#eee5ff','#713dc0'],
+  dataset:['#fff0d9','#956111'],framework:['#e2f4e8','#2b8050'],plugin:['#fbe7dd','#a54d2a'],
+  prompt:['#f1e7ff','#7546ad'],workflow:['#e0f1f5','#267385'],project:['#e9edf6','#42557f']
+};
+const ICONS = {
+  tool:'<path d="m14 6 4 4-9 9H5v-4Z"/><path d="m12 8 4 4"/>',
+  agent:'<rect x="4" y="7" width="16" height="13" rx="3"/><path d="M12 7V3m-2 0h4M8 12h1m6 0h1M9 16h6"/>',
+  mcp:'<path d="m9 3 2 2-6 6a4 4 0 0 0 6 6l6-6 2 2M15 3l3 3-8 8"/>',
+  skill:'<path d="m12 3 2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5Z"/>',
+  api:'<path d="m8 5-5 7 5 7m8-14 5 7-5 7m-3-16-2 18"/>',
+  model:'<path d="m12 3 8 4.5v9L12 21l-8-4.5v-9Z M4 7.5l8 4.5 8-4.5M12 12v9"/>',
+  dataset:'<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/>',
+  framework:'<rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/>',
+  plugin:'<path d="M8 3v5m8-5v5M5 8h14v3a7 7 0 0 1-7 7v3m0-3a7 7 0 0 1-7-7Z"/>',
+  prompt:'<path d="M4 4h16v12H9l-5 4Z M8 8h8m-8 4h5"/>',
+  project:'<circle cx="6" cy="5" r="2"/><circle cx="18" cy="7" r="2"/><circle cx="6" cy="19" r="2"/><path d="M6 7v10m12-8c0 5-12 3-12 8"/>',
+  workflow:'<rect x="3" y="3" width="7" height="6" rx="1.5"/><rect x="14" y="15" width="7" height="6" rx="1.5"/><path d="M6.5 9v5h11v1"/>'
+};
+const $ = selector => document.querySelector(selector);
+const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl = value => { try { const u = new URL(value); return u.protocol === 'https:' ? escapeHtml(u.href) : '#'; } catch { return '#'; } };
+const icon = type => {
+  const [bg, fg] = COLORS[type] || COLORS.tool;
+  return '<span class="type-icon" style="--tbg:' + bg + ';--tfg:' + fg + '"><svg viewBox="0 0 24 24" aria-hidden="true">' + (ICONS[type] || '<path d="M4 5h7l2 2h7v13H4Z"/>') + '</svg></span>';
+};
+let entries = [], contributors = [], config = {}, pageSize = 12, activeType = '', activeDomain = '', activeTag = '', activePricing = '', query = '', lastPage = '#explore', rendered = false;
+const collections = [
+  {name:'Learning resources', description:'Courses and textbooks for independent study.', ids:['khan-academy','mit-opencourseware','openstax','nptel']},
+  {name:'Privacy essentials', description:'Practical privacy guidance and software.', ids:['privacy-guides','keepassxc','bitwarden','eff-surveillance-self-defense']},
+  {name:'Open media toolkit', description:'Tools for creating and editing media.', ids:['blender','gimp','kdenlive','audacity']},
+  {name:'Local AI starter kit', description:'Run models and tools on your own machine.', ids:['ollama','open-webui','lm-studio','ollama-api']},
+  {name:'AI coding toolkit', description:'Coding agents, editors and browser integrations.', ids:['opencode','aider','cline','playwright-mcp','continue']},
+  {name:'MCP essentials', description:'Connect agents to developer tools and documentation.', ids:['github-mcp-server','playwright-mcp','context7','filesystem-mcp']},
+  {name:'Build with models', description:'Explore model APIs and agent frameworks.', ids:['openrouter-api','gemini-api','langgraph','pydanticai']}
+];
+function route() {
+  const [path, search = ''] = (location.hash.slice(1) || 'explore').split('?');
+  return { path, params: new URLSearchParams(search) };
+}
+function card(e) {
+  const [bg, fg] = COLORS[e.type] || COLORS.tool;
+  return '<article class="card" style="--tbg:' + bg + ';--tfg:' + fg + '">' +
+    '<div class="card-top">' + icon(e.type) + '<div><h3><a class="card-title" href="#resource/' + e.id + '">' + escapeHtml(e.name) + '</a></h3><div class="type-label">' + LABELS[e.type] + '</div></div></div>' +
+    '<p>' + escapeHtml(e.summary) + '</p><div class="tags">' + e.tags.map(t => '<button class="tag" data-tag="' + escapeHtml(t) + '">' + escapeHtml(t) + '</button>').join('') + '</div>' +
+    '<div class="card-bottom"><span>' + (e.pricingEvidence?.scope === 'list-access' ? 'Free to read' : e.pricingEvidence?.scope === 'repository-license' ? 'Open-source license' : e.reviewedAt ? 'Reviewed ' + escapeHtml(e.reviewedAt) : 'Source listed') + '</span><a class="text-button" href="#resource/' + e.id + '">View details →</a></div></article>';
+}
+function matches(e) {
+  const text = [e.name,e.summary,e.type,domainOf(e),...e.tags].join(' ').toLowerCase();
+  return (!activeType || e.type === activeType) && (!activeDomain || domainOf(e) === activeDomain) && (!activeTag || e.tags.includes(activeTag)) && (!activePricing || (e.pricing || 'unknown') === activePricing) && query.toLowerCase().trim().split(/\s+/).filter(Boolean).every(w => text.includes(w));
+}
+function renderResults() {
+  const results = entries.filter(matches);
+  $('#result-count').textContent = results.length + ' resources';
+  $('#card-list').innerHTML = results.length ? results.slice(0,pageSize).map(card).join('') : '<div class="empty">No resources match these filters. Pricing is shown only when recorded. ' +
+    (activePricing ? '<button class="text-button" data-clear-pricing>Clear pricing filter</button>' : 'Try a different search or category.') + '</div>';
+  $('#more').hidden = results.length <= pageSize;
+  document.querySelectorAll('[data-type]').forEach(b => {
+    const selected = b.dataset.type === activeType;
+    b.classList.toggle('active', selected); b.setAttribute('aria-pressed', String(selected));
+  });
+}
+function explore() {
+  $('#hero').hidden = false;
+  $('#search').value = query;
+  $('#view').innerHTML = '<section><div class="section-heading"><div><div class="overline">RESOURCE DIRECTORY</div><h2>Explore the index</h2><p>Browse by resource type or search the catalog.</p></div><span class="count" id="result-count"></span></div>' +
+    (activeTag ? '<p class="tag-filter">Tag: ' + escapeHtml(activeTag) + ' <button class="text-button" data-clear-tag>Clear</button></p>' : '') +
+    '<div class="domain-browser"><label for="domain-filter">Browse topics</label><select id="domain-filter"><option value="">All topics</option>' +
+    taxonomy.domains.map(d => '<option value="' + d.domain + '"' + (d.domain === activeDomain ? ' selected' : '') + '>' + escapeHtml(d.label) + ' (' + d.count + ')</option>').join('') + '</select></div>' +
+    '<div class="filters" aria-label="Resource categories">' + ['',...TYPES].map(t => '<button class="chip" data-type="' + t + '" aria-pressed="false">' + (t ? LABELS[t] : 'All resources') + '</button>').join('') + '</div>' +
+    '<div class="filter-row"><label for="pricing-filter">Pricing / access</label><select id="pricing-filter"><option value="">Any pricing</option>' +
+    ['free','freemium','paid','unknown'].map(p => '<option value="' + p + '"' + (p === activePricing ? ' selected' : '') + '>' + p[0].toUpperCase() + p.slice(1) + '</option>').join('') + '</select></div>' +
+    '<div class="cards" id="card-list"></div><button class="more" id="more">Load more</button></section>';
+  renderResults();
+}
+const titleCase = s => s.split('-').map(w => w ? w[0].toUpperCase() + w.slice(1) : '').join(' ');
+let browseData;
+async function renderBrowse() {
+  $('#hero').hidden = true;
+  $('#view').innerHTML = '<section class="panel"><div class="overline">TOPIC DIRECTORY</div><h2 class="page-title">Browse topics</h2><p>Explore sections and subtopics across the catalog.</p></section><div id="browse-sections"></div>' +
+    '<section class="panel"><h3>External source explorer</h3><p>Browse the local FMHY wiki link index when enabled.</p><a class="detail-link" href="#source/fmhy">Explore FMHY ↗</a></section>';
+  try {
+    browseData ||= await (await fetch('./data/browse.json')).json();
+    if (!$('#browse-sections')) return;
+    $('#browse-sections').innerHTML = browseData.map(d =>
+      '<details class="panel browse-section"><summary>' + escapeHtml(d.label) + ' <span class="count">' + d.count + '</span></summary>' +
+      '<a class="detail-link" href="#explore?domain=' + d.domain + '">All ' + escapeHtml(d.label) + '</a><div class="browse-tags">' +
+      d.sections.map(s => '<a class="detail-link" href="#explore?domain=' + d.domain + '&amp;tag=' + encodeURIComponent(s.tag) + '">' + escapeHtml(titleCase(s.tag)) + ' · ' + s.count + '</a>').join('') + '</div></details>').join('');
+  } catch { if ($('#browse-sections')) $('#browse-sections').textContent = 'Could not load topic sections.'; }
+}
+async function renderSourceExplorer() {
+  $('#hero').hidden = true;
+  $('#view').innerHTML = '<section class="panel"><h2 class="page-title">FMHY source explorer</h2><p>Loading local source index…</p></section>';
+  try {
+    const response = await fetch('./api/v1/explorers/fmhy.json');
+    if (!response.ok) throw Error();
+    const data = await response.json();
+    if (route().path !== 'source/fmhy') return;
+    $('#view').innerHTML = '<section class="panel"><a href="#browse">← Browse topics</a><h2 class="page-title">FMHY source explorer</h2>' +
+      '<p>Local link index from the FMHY wiki. Notes remain at the original source.</p><p class="muted">Revision ' + escapeHtml(data.revision.slice(0,12)) + ' · ' + escapeHtml(data.refreshedAt.slice(0,10)) + '</p>' +
+      '<label>Filter sections or links <input id="source-search" type="search" placeholder="Search FMHY links"></label></section><div id="source-groups"></div>';
+    const render = () => {
+      const q = $('#source-search').value.toLowerCase().trim();
+      const groups = data.groups.map(g => ({...g, resources:g.resources.filter(r => !q || g.title.toLowerCase().includes(q) || r.name.toLowerCase().includes(q))})).filter(g => g.resources.length);
+      $('#source-groups').innerHTML = groups.map((g,i) => '<details class="panel source-group" data-group="' + i + '"><summary>' + escapeHtml(g.title) + ' · ' + g.resources.length + '</summary>' +
+        '<a class="detail-link" target="_blank" rel="noopener noreferrer" href="' + safeUrl(g.source) + '">Source section ↗</a><div class="browse-tags">' +
+        g.resources.map(r => '<a class="detail-link" target="_blank" rel="noopener noreferrer" href="' + safeUrl(r.url) + '">' + escapeHtml(r.name) + ' ↗</a>').join('') + '</div></details>').join('') || '<p class="empty">No matching links.</p>';
+    };
+    $('#source-search').addEventListener('input', render); render();
+  } catch {
+    if (route().path === 'source/fmhy') $('#view').innerHTML = '<section class="panel"><a href="#browse">← Browse topics</a><h2 class="page-title">FMHY source explorer</h2>' +
+      '<p>The local explorer needs a source refresh. Run <code>npm run refresh:fmhy</code> in the repository, then restart the local server.</p>' +
+      '<a class="detail-link" href="https://fmhy.net/" target="_blank" rel="noopener noreferrer">Visit FMHY ↗</a></section>';
+  }
+}
+function renderCollections() {
+  $('#hero').hidden = true;
+  $('#view').innerHTML = '<section class="panel"><div class="overline">CURATED RESOURCES</div><h2 class="page-title">Collections</h2><p class="muted">Starting points assembled from the index.</p></section>' +
+    '<div class="cards">' + collections.map((c,i) => '<article class="card collection-card"><div class="card-top">' + icon('framework') + '<h3>' + escapeHtml(c.name) + '</h3></div><p>' + escapeHtml(c.description) + '</p><a class="text-button" href="#collection/' + i + '">Open collection →</a></article>').join('') + '</div>';
+}
+function renderCollection(i) {
+  const c = collections[i];
+  if (!c) return renderCollections();
+  $('#hero').hidden = true;
+  const selected = c.ids.map(id => entries.find(e => e.id === id)).filter(Boolean);
+  $('#view').innerHTML = '<section class="panel"><a href="#collections">← Collections</a><h2 class="page-title">' + escapeHtml(c.name) + '</h2><p class="muted">' + escapeHtml(c.description) + '</p></section><div class="cards">' + selected.map(card).join('') + '</div>';
+}
+function contributorRows() {
+  const people = new Map(contributors.map(c => [c.handle.toLowerCase(), {...c, count:0}]));
+  for (const e of entries) if (e.contributor) {
+    const key = e.contributor.toLowerCase();
+    if (!people.has(key)) people.set(key, {handle:e.contributor, displayName:e.contributor, role:'Contributor', count:0});
+    people.get(key).count++;
+  }
+  return [...people.values()].sort((a,b) => b.count-a.count || a.handle.localeCompare(b.handle));
+}
+function renderCommunity() {
+  $('#hero').hidden = true;
+  const people = contributorRows();
+  $('#view').innerHTML = '<section class="panel"><div class="overline">OPEN CONTRIBUTIONS</div><h2 class="page-title">Community</h2><p>Submit resources or corrections through the repository.</p><button class="primary" data-submit>Submit a resource</button></section>' +
+    '<section class="panel"><h3>Contributor leaderboard</h3><p>Ranked by accepted resource submissions.</p>' +
+    (people.length ? '<ol class="leaderboard">' + people.map(p => '<li><a href="#contributor/' + encodeURIComponent(p.handle.toLowerCase()) + '">' + escapeHtml(p.displayName || p.handle) + '</a> · ' + escapeHtml(p.role || 'Contributor') + ' · ' + p.count + ' listings</li>').join('') + '</ol>' : '<p>No credited contributions yet.</p>') + '</section>' +
+    '<section class="panel"><h3>README badges</h3><p>Listed projects and contributors can copy badges from their detail pages. Badges indicate inclusion or credit.</p></section>';
+}
+function renderContributor(handle) {
+  if (!/^[a-z0-9](?:[a-z0-9-]{0,37}[a-z0-9])?$/.test(handle)) return renderCommunity();
+  const person = contributorRows().find(p => p.handle.toLowerCase() === handle);
+  if (!person) return renderCommunity();
+  const credited = entries.filter(e => e.contributor?.toLowerCase() === handle);
+  $('#hero').hidden = true;
+  const badge = new URL('./badges/contributor/' + handle + '.svg', document.baseURI).href;
+  const page = location.href.split('#')[0] + '#contributor/' + handle;
+  $('#view').innerHTML = '<section class="panel"><a href="#community">← Community</a><div class="overline">' + escapeHtml(person.role || 'Contributor') + '</div><h2 class="page-title">' + escapeHtml(person.displayName || person.handle) + '</h2>' +
+    '<p>' + credited.length + ' accepted resource contributions.</p><a class="detail-link" target="_blank" rel="noopener noreferrer" href="https://github.com/' + encodeURIComponent(person.handle) + '">GitHub profile ↗</a>' +
+    '<img class="badge-preview" src="' + escapeHtml(badge) + '" alt="IndexSutra Contributor"><button class="text-button" id="copy-contributor">Copy badge Markdown</button><textarea id="contributor-code" class="code" readonly hidden></textarea><p id="contributor-status" role="status"></p></section>' +
+    (credited.length ? '<div class="cards">' + credited.map(card).join('') + '</div>' : '');
+  $('#copy-contributor').addEventListener('click', async () => {
+    const markdown = '[![IndexSutra Contributor](' + badge + ')](' + page + ')';
+    try { await navigator.clipboard.writeText(markdown); $('#contributor-status').textContent = 'Copied.'; }
+    catch { const field = $('#contributor-code'); field.hidden = false; field.value = markdown; field.select(); }
+  });
+}
+function renderDevelopers() {
+  $('#hero').hidden = true;
+  $('#view').innerHTML = '<section class="panel"><div class="overline">DEVELOPER ACCESS</div><h2 class="page-title">Use the index</h2><p>Read the public catalog as JSON or run the local read-only MCP server.</p></section>' +
+    '<section class="panel"><h3>Static JSON endpoints</h3><p>These files work on static hosting.</p><a class="detail-link" href="./api/v1/resources.json">Full catalog ↗</a><a class="detail-link" href="./api/v1/types.json">Categories ↗</a><a class="detail-link" href="./api/v1/types/mcp.json">MCP resources ↗</a></section>' +
+    '<section class="panel"><h3>Local search API</h3><p>With the Node server running, use this route for filtered results.</p><pre>GET /api/v1/resources?q=coding&amp;type=agent&amp;limit=20</pre></section>' +
+    '<section class="panel"><h3>MCP server</h3><p>Run from the project directory. The server provides search_resources, get_resource, list_categories and list_domains.</p><pre>node scripts/mcp.js</pre><p class="muted">Configure your MCP client with the absolute path to scripts/mcp.js.</p></section>';
+}
+function openResource(id) {
+  const e = entries.find(x => x.id === id);
+  const dialog = $('#resource-dialog');
+  if (!e) { if (dialog.open) dialog.close(); return; }
+  const badge = new URL('./badges/listed/' + e.id + '.svg', document.baseURI).href;
+  const page = location.href.split('#')[0] + '#resource/' + e.id;
+  const markdown = '[![Listed on IndexSutra](' + badge + ')](' + page + ')';
+  $('#resource-content').innerHTML = '<div class="dialog-head"><div>' + icon(e.type) + '<div class="overline">' + LABELS[e.type] + '</div><h2>' + escapeHtml(e.name) + '</h2></div><button class="close" data-close aria-label="Close">×</button></div>' +
+    '<p>' + escapeHtml(e.summary) + '</p><div class="tags">' + e.tags.map(t => '<button class="tag" data-tag="' + escapeHtml(t) + '">' + escapeHtml(t) + '</button>').join('') + '</div>' +
+    (e.access ? '<p class="detail-meta">Upstream reports authentication: ' + escapeHtml(e.access.auth) + ' · CORS: ' + escapeHtml(e.access.cors) + '. Confirm with the provider.</p>' : '') +
+    (e.pricingEvidence?.scope === 'list-access' ? '<p class="detail-meta">Free to read the list · checked ' + escapeHtml(e.pricingEvidence.checkedAt) + '. Linked resources may have separate prices. <a href="' + safeUrl(e.pricingEvidence.url) + '" target="_blank" rel="noopener noreferrer">Access source ↗</a></p>' : '') +
+    (e.pricingEvidence?.scope === 'repository-license' ? '<p class="detail-meta">Repository license: ' + escapeHtml(e.pricingEvidence.license) + ' · checked ' + escapeHtml(e.pricingEvidence.checkedAt) + '. Hosted services may cost extra. <a href="' + safeUrl(e.pricingEvidence.url) + '" target="_blank" rel="noopener noreferrer">GitHub metadata ↗</a></p>' : '') +
+    (e.pricingEvidence?.scope === 'product' ? '<p class="detail-meta">' + escapeHtml(e.pricingEvidence.note) + ' · checked ' + escapeHtml(e.pricingEvidence.checkedAt) + ' <a href="' + safeUrl(e.pricingEvidence.url) + '" target="_blank" rel="noopener noreferrer">Pricing source ↗</a></p>' : '') +
+    '<p class="detail-meta">Pricing: ' + escapeHtml(e.pricing || 'unknown') + ' · ' + (e.reviewedAt ? 'Reviewed ' + escapeHtml(e.reviewedAt) : 'Review date not recorded') + '</p>' +
+    '<a class="detail-link" target="_blank" rel="noopener noreferrer" href="' + safeUrl(e.url) + '">Visit resource ↗</a>' +
+    '<a class="detail-link" target="_blank" rel="noopener noreferrer" href="' + safeUrl(e.source) + '">Source ↗</a>' +
+    (e.via ? '<a class="detail-link" target="_blank" rel="noopener noreferrer" href="' + safeUrl(e.via) + '">Index source ↗</a>' : '') +
+    '<div class="panel"><h3>Listed project badge</h3><img class="badge-preview" src="' + escapeHtml(badge) + '" alt="Listed on IndexSutra"><p class="muted">A listing badge indicates inclusion, not certification.</p><button class="text-button" id="copy-badge">Copy Markdown</button><textarea id="badge-code" class="code" readonly hidden></textarea><p id="copy-status" role="status"></p></div>';
+  if (!dialog.open) dialog.showModal();
+  $('#copy-badge').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(markdown); $('#copy-status').textContent = 'Copied.'; }
+    catch { const field = $('#badge-code'); field.hidden = false; field.value = markdown; field.select(); $('#copy-status').textContent = 'Copy the selected Markdown.'; }
+  });
+}
+function renderRoute() {
+  const {path, params} = route();
+  const section = path.split('/')[0];
+  document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('active', a.dataset.nav === (section === 'resource' || section === 'collection' ? (section === 'resource' ? 'explore' : 'collections') : section)));
+  if (section === 'resource') {
+    if (!rendered) { explore(); rendered = true; }
+    openResource(path.split('/')[1]); return;
+  }
+  if ($('#resource-dialog').open) $('#resource-dialog').close();
+  lastPage = location.hash || '#explore';
+  rendered = true;
+  if (section === 'browse') renderBrowse();
+  else if (path === 'source/fmhy') renderSourceExplorer();
+  else if (section === 'collections') renderCollections();
+  else if (section === 'collection') renderCollection(Number(path.split('/')[1]));
+  else if (section === 'community') renderCommunity();
+  else if (section === 'contributor') renderContributor(path.split('/')[1] || '');
+  else if (section === 'developers') renderDevelopers();
+  else {
+    activeTag = /^[a-z0-9-]+$/.test(params.get('tag') || '') ? params.get('tag') : '';
+    activeDomain = Object.hasOwn(DOMAINS, params.get('domain')) ? params.get('domain') : '';
+    activeType = TYPES.includes(params.get('type')) ? params.get('type') : '';
+    query = params.get('q') || '';
+    activePricing = ['free','freemium','paid','unknown'].includes(params.get('pricing')) ? params.get('pricing') : '';
+    explore();
+  }
+}
+function syncExploreUrl() {
+  const params = new URLSearchParams();
+  if (activeType) params.set('type', activeType);
+  if (activeDomain) params.set('domain', activeDomain);
+  if (activeTag) params.set('tag', activeTag);
+  if (activePricing) params.set('pricing', activePricing);
+  if (query.trim()) params.set('q', query.trim());
+  const hash = '#explore' + (params.size ? '?' + params.toString() : '');
+  history.replaceState(null, '', hash);
+  lastPage = hash;
+}
+function openSubmit() { $('#submit-dialog').showModal(); }
+function downloadJson(data, filename) {
+  const blob = new Blob([JSON.stringify(data,null,2) + '\n'], {type:'application/json'});
+  const href = URL.createObjectURL(blob), a = document.createElement('a');
+  a.href = href; a.download = filename; a.click(); setTimeout(() => URL.revokeObjectURL(href), 1000);
+}
+document.addEventListener('change', event => {
+  if (event.target.id === 'domain-filter') {
+    activeDomain = event.target.value; pageSize = 12; syncExploreUrl(); renderResults();
+  }
+  if (event.target.id === 'pricing-filter') {
+    activePricing = event.target.value; pageSize = 12; syncExploreUrl(); renderResults();
+  }
+});
+document.addEventListener('click', event => {
+  if (event.target.closest('[data-clear-pricing]')) { activePricing = ''; syncExploreUrl(); explore(); }
+  if (event.target.closest('[data-clear-tag]')) { activeTag = ''; syncExploreUrl(); explore(); }
+  const tag = event.target.closest('[data-tag]');
+  if (tag) { location.hash = '#explore?tag=' + encodeURIComponent(tag.dataset.tag); $('#resource-dialog').close(); }
+  const type = event.target.closest('[data-type]');
+  if (type) { activeType = type.dataset.type; pageSize = 12; syncExploreUrl(); renderResults(); }
+  if (event.target.closest('#more')) { pageSize += 12; renderResults(); }
+  if (event.target.closest('#contribute,[data-submit]')) openSubmit();
+  const close = event.target.closest('[data-close]');
+  if (close) close.closest('dialog').close();
+});
+$('#resource-dialog').addEventListener('close', () => {
+  if (location.hash.startsWith('#resource/')) location.hash = lastPage;
+});
+$('#search').addEventListener('input', e => { query = e.target.value; pageSize = 12; syncExploreUrl(); renderResults(); });
+document.addEventListener('keydown', e => {
+  if (e.key === '/' && !['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName) && !document.querySelector('dialog[open]') && !$('#hero').hidden) {
+    e.preventDefault(); $('#search').focus();
+  }
+});
+$('#submit-domain').innerHTML = Object.entries(DOMAINS).map(([key,label]) => '<option value="' + key + '">' + escapeHtml(label) + '</option>').join('');
+$('#submit-type').innerHTML = TYPES.map(t => '<option value="' + t + '">' + LABELS[t] + '</option>').join('');
+$('#submit-form').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = Object.fromEntries(new FormData(e.currentTarget));
+  const id = f.name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+  const tags = [...new Set(f.tags.toLowerCase().split(',').map(t => t.trim().replace(/\s+/g,'-')).filter(Boolean))];
+  const message = $('#form-message'), actions = $('#submission-actions');
+  actions.replaceChildren();
+  try {
+    if (!id || !tags.length || !tags.every(t => /^[a-z0-9-]+$/.test(t))) throw Error('Use a name and valid English tags.');
+    if (![f.url,f.source].every(v => new URL(v).protocol === 'https:')) throw Error('Use HTTPS URLs.');
+    if (!f.summary.trim()) throw Error('Add a description.');
+    if (entries.some(x => x.id === id || x.url.replace(/\/$/,'') === f.url.replace(/\/$/,''))) throw Error('This ID or URL is already listed.');
+    if (f.contributor && !/^[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,37}[a-zA-Z0-9])?$/.test(f.contributor)) throw Error('Invalid GitHub handle.');
+    const record = {id,type:f.type,domain:f.domain,name:f.name.trim(),summary:f.summary.trim(),url:f.url,source:f.source,tags,pricing:'unknown',reviewedAt:null};
+    if (f.contributor) record.contributor = f.contributor;
+    const button = document.createElement('button'); button.type = 'button'; button.className = 'text-button'; button.textContent = 'Download JSON';
+    button.onclick = () => downloadJson(record,id + '.json'); actions.append(button);
+    if (/^[\w.-]+\/[\w.-]+$/.test(config.repository || '')) {
+      const link = document.createElement('a'); link.className = 'text-button'; link.textContent = 'Open GitHub issue ↗'; link.target = '_blank'; link.rel = 'noopener noreferrer';
+      const u = new URL('https://github.com/' + config.repository + '/issues/new');
+      u.searchParams.set('title','Listing: ' + record.name); u.searchParams.set('body','Please review this resource:\n\n' + JSON.stringify(record,null,2));
+      link.href = u.href; actions.append(link);
+    }
+    message.textContent = 'Submission prepared. Download it and open a pull request or issue for review.';
+  } catch (error) { message.textContent = error.message; }
+});
+try {
+  const response = await fetch('./data/catalog.json');
+  if (!response.ok) throw Error('Catalog could not be loaded.');
+  entries = await response.json();
+  try { contributors = await (await fetch('./data/contributors.json')).json(); } catch {}
+  try { config = await (await fetch('./data/config.json')).json(); } catch {}
+  window.addEventListener('hashchange', renderRoute);
+  renderRoute();
+} catch (error) { $('#view').innerHTML = '<p class="empty">' + escapeHtml(error.message) + ' Run the build first.</p>'; }

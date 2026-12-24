@@ -1,0 +1,14 @@
+{
+  "id": "goose",
+  "type": "agent",
+  "name": "Goose",
+  "summary": "Extensible open-source AI agent for desktop and terminal.",
+  "url": "https://block.github.io/goose/",
+  "source": "https://block.github.io/goose/",
+  "tags": [
+    "terminal",
+    "automation"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

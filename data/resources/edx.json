@@ -1,0 +1,14 @@
+{
+  "id": "edx",
+  "type": "website",
+  "domain": "education",
+  "name": "edX",
+  "summary": "Online courses from universities and other institutions.",
+  "url": "https://www.edx.org",
+  "source": "https://www.edx.org",
+  "tags": [
+    "education"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

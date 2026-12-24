@@ -1,0 +1,14 @@
+{
+  "id": "coursera",
+  "type": "website",
+  "domain": "education",
+  "name": "Coursera",
+  "summary": "A catalog of online courses and credentials.",
+  "url": "https://www.coursera.org",
+  "source": "https://www.coursera.org",
+  "tags": [
+    "education"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "nptel",
+  "type": "course",
+  "domain": "education",
+  "name": "NPTEL",
+  "summary": "Technical courses from Indian institutions.",
+  "url": "https://nptel.ac.in",
+  "source": "https://nptel.ac.in",
+  "tags": [
+    "education"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

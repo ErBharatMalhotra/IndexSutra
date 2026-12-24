@@ -1,0 +1,14 @@
+{
+  "id": "owasp-foundation",
+  "type": "reference",
+  "domain": "security",
+  "name": "OWASP Foundation",
+  "summary": "Application security resources and projects.",
+  "url": "https://owasp.org",
+  "source": "https://owasp.org",
+  "tags": [
+    "security"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

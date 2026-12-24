@@ -1,0 +1,14 @@
+{
+  "id": "audacity",
+  "type": "software",
+  "domain": "media",
+  "name": "Audacity",
+  "summary": "An audio recording and editing application.",
+  "url": "https://www.audacityteam.org",
+  "source": "https://www.audacityteam.org",
+  "tags": [
+    "media"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

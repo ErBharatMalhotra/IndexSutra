@@ -1,0 +1,14 @@
+{
+  "id": "have-i-been-pwned",
+  "type": "website",
+  "domain": "security",
+  "name": "Have I Been Pwned",
+  "summary": "Check whether an email appears in known data breaches.",
+  "url": "https://haveibeenpwned.com",
+  "source": "https://haveibeenpwned.com",
+  "tags": [
+    "security"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

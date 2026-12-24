@@ -1,0 +1,14 @@
+{
+  "id": "freecodecamp",
+  "type": "course",
+  "domain": "development",
+  "name": "freeCodeCamp",
+  "summary": "Interactive programming lessons and certifications.",
+  "url": "https://www.freecodecamp.org",
+  "source": "https://www.freecodecamp.org",
+  "tags": [
+    "development"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

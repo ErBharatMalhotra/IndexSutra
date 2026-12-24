@@ -1,0 +1,14 @@
+{
+  "id": "figma-mcp-server",
+  "type": "mcp",
+  "name": "Figma MCP Server",
+  "summary": "Official Figma MCP integration documentation.",
+  "url": "https://developers.figma.com/docs/figma-mcp-server/",
+  "source": "https://developers.figma.com/docs/figma-mcp-server/",
+  "tags": [
+    "design",
+    "remote"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

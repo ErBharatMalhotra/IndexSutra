@@ -1,0 +1,14 @@
+{
+  "id": "wikipedia",
+  "type": "website",
+  "domain": "general",
+  "name": "Wikipedia",
+  "summary": "A collaboratively edited encyclopedia.",
+  "url": "https://www.wikipedia.org",
+  "source": "https://www.wikipedia.org",
+  "tags": [
+    "general"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

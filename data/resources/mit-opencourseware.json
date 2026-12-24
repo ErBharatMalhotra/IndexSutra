@@ -1,0 +1,14 @@
+{
+  "id": "mit-opencourseware",
+  "type": "course",
+  "domain": "education",
+  "name": "MIT OpenCourseWare",
+  "summary": "Published course materials from MIT.",
+  "url": "https://ocw.mit.edu",
+  "source": "https://ocw.mit.edu",
+  "tags": [
+    "education"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

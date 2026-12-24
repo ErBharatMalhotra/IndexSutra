@@ -1,0 +1,14 @@
+{
+  "id": "nasa-open-data",
+  "type": "website",
+  "domain": "science",
+  "name": "NASA Open Data",
+  "summary": "A catalog of NASA data resources.",
+  "url": "https://data.nasa.gov",
+  "source": "https://data.nasa.gov",
+  "tags": [
+    "science"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

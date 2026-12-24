@@ -1,0 +1,14 @@
+{
+  "id": "openstreetmap",
+  "type": "website",
+  "domain": "data",
+  "name": "OpenStreetMap",
+  "summary": "A community-maintained geographic database.",
+  "url": "https://www.openstreetmap.org",
+  "source": "https://www.openstreetmap.org",
+  "tags": [
+    "data"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

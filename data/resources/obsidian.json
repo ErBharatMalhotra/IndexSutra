@@ -1,0 +1,14 @@
+{
+  "id": "obsidian",
+  "type": "software",
+  "domain": "productivity",
+  "name": "Obsidian",
+  "summary": "A local-first Markdown knowledge workspace.",
+  "url": "https://obsidian.md",
+  "source": "https://obsidian.md",
+  "tags": [
+    "productivity"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

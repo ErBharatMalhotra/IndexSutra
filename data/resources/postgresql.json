@@ -1,0 +1,14 @@
+{
+  "id": "postgresql",
+  "type": "software",
+  "domain": "data",
+  "name": "PostgreSQL",
+  "summary": "A relational database system.",
+  "url": "https://www.postgresql.org",
+  "source": "https://www.postgresql.org",
+  "tags": [
+    "data"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

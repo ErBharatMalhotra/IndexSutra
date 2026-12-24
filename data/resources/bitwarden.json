@@ -1,0 +1,14 @@
+{
+  "id": "bitwarden",
+  "type": "software",
+  "domain": "security",
+  "name": "Bitwarden",
+  "summary": "A password management application.",
+  "url": "https://bitwarden.com",
+  "source": "https://bitwarden.com",
+  "tags": [
+    "security"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

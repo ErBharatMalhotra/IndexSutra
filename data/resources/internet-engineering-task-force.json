@@ -1,0 +1,14 @@
+{
+  "id": "internet-engineering-task-force",
+  "type": "community",
+  "domain": "general",
+  "name": "Internet Engineering Task Force",
+  "summary": "An open community developing internet standards.",
+  "url": "https://www.ietf.org",
+  "source": "https://www.ietf.org",
+  "tags": [
+    "general"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

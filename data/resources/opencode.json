@@ -1,0 +1,14 @@
+{
+  "id": "opencode",
+  "type": "tool",
+  "name": "OpenCode",
+  "summary": "Terminal-based AI coding agent.",
+  "url": "https://opencode.ai",
+  "source": "https://opencode.ai",
+  "tags": [
+    "coding",
+    "terminal"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

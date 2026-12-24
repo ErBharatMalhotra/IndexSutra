@@ -1,0 +1,15 @@
+{
+  "id": "awelist-index",
+  "type": "list",
+  "domain": "general",
+  "name": "Awelist Awesome",
+  "summary": "A community-maintained index of curated Awesome lists.",
+  "url": "https://github.com/awelist/awesome",
+  "source": "https://github.com/awelist/awesome",
+  "tags": [
+    "curated-list",
+    "general"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

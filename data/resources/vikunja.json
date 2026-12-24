@@ -1,0 +1,14 @@
+{
+  "id": "vikunja",
+  "type": "software",
+  "domain": "productivity",
+  "name": "Vikunja",
+  "summary": "A self-hostable task management application.",
+  "url": "https://vikunja.io",
+  "source": "https://vikunja.io",
+  "tags": [
+    "productivity"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "openstreetmap-travel",
+  "type": "reference",
+  "domain": "lifestyle",
+  "name": "OpenStreetMap Travel",
+  "summary": "Community mapping information for travel.",
+  "url": "https://wiki.openstreetmap.org/wiki/WikiProject_Travel",
+  "source": "https://wiki.openstreetmap.org/wiki/WikiProject_Travel",
+  "tags": [
+    "lifestyle"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

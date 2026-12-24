@@ -1,0 +1,14 @@
+{
+  "id": "squad",
+  "type": "dataset",
+  "name": "SQuAD",
+  "summary": "Reading comprehension question-answer dataset.",
+  "url": "https://huggingface.co/datasets/rajpurkar/squad",
+  "source": "https://huggingface.co/datasets/rajpurkar/squad",
+  "tags": [
+    "text",
+    "evaluation"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

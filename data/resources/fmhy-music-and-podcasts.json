@@ -1,0 +1,15 @@
+{
+  "id": "fmhy-music-and-podcasts",
+  "type": "list",
+  "domain": "media",
+  "name": "FMHY Music and Podcasts",
+  "summary": "A community-maintained FMHY index covering music and podcasts.",
+  "url": "https://fmhy.net/audio",
+  "source": "https://fmhy.net/audio",
+  "tags": [
+    "media"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null,
+  "via": "https://fmhy.net/"
+}

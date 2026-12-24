@@ -1,0 +1,144 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IndexSutra resource",
+  "type": "object",
+  "required": [
+    "id",
+    "type",
+    "name",
+    "summary",
+    "url",
+    "source",
+    "tags"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "type": {
+      "enum": [
+        "tool",
+        "agent",
+        "mcp",
+        "skill",
+        "api",
+        "model",
+        "dataset",
+        "framework",
+        "plugin",
+        "prompt",
+        "workflow",
+        "project",
+        "list",
+        "website",
+        "course",
+        "book",
+        "reference",
+        "community",
+        "software",
+        "service"
+      ]
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "source": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "tags": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$"
+      }
+    },
+    "pricing": {
+      "enum": [
+        "free",
+        "freemium",
+        "paid",
+        "unknown",
+        null
+      ]
+    },
+    "reviewedAt": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "contributor": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,37}[a-zA-Z0-9])?$"
+    },
+    "domain": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "ai",
+        "development",
+        "security",
+        "education",
+        "design",
+        "media",
+        "gaming",
+        "reading",
+        "productivity",
+        "data",
+        "science",
+        "business",
+        "infrastructure",
+        "mobile",
+        "lifestyle",
+        "general",
+        null
+      ]
+    },
+    "via": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "access": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "required": [
+        "auth",
+        "cors"
+      ],
+      "properties": {
+        "auth": {
+          "type": "string"
+        },
+        "cors": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

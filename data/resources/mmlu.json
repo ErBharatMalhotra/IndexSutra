@@ -1,0 +1,14 @@
+{
+  "id": "mmlu",
+  "type": "dataset",
+  "name": "MMLU",
+  "summary": "Question benchmark across academic subjects.",
+  "url": "https://huggingface.co/datasets/cais/mmlu",
+  "source": "https://huggingface.co/datasets/cais/mmlu",
+  "tags": [
+    "evaluation",
+    "reasoning"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

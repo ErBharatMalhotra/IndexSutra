@@ -1,0 +1,14 @@
+{
+  "id": "skill-creator",
+  "type": "skill",
+  "name": "Skill Creator",
+  "summary": "Guidance for authoring reusable agent skills.",
+  "url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+  "source": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+  "tags": [
+    "authoring",
+    "agent"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

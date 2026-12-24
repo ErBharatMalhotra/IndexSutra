@@ -1,0 +1,14 @@
+{
+  "id": "flowise",
+  "type": "tool",
+  "name": "Flowise",
+  "summary": "Visual builder for LLM applications and agents.",
+  "url": "https://flowiseai.com",
+  "source": "https://flowiseai.com",
+  "tags": [
+    "workflow",
+    "agent"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

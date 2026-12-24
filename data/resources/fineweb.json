@@ -1,0 +1,14 @@
+{
+  "id": "fineweb",
+  "type": "dataset",
+  "name": "FineWeb",
+  "summary": "Web text dataset for language model pretraining.",
+  "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb",
+  "source": "https://huggingface.co/datasets/HuggingFaceFW/fineweb",
+  "tags": [
+    "text",
+    "pretraining"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

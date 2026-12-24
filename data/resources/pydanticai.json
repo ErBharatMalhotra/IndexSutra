@@ -1,0 +1,14 @@
+{
+  "id": "pydanticai",
+  "type": "framework",
+  "name": "PydanticAI",
+  "summary": "Python framework for typed AI agents.",
+  "url": "https://ai.pydantic.dev",
+  "source": "https://ai.pydantic.dev",
+  "tags": [
+    "python",
+    "agent"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "coolors",
+  "type": "website",
+  "domain": "design",
+  "name": "Coolors",
+  "summary": "A color palette generator.",
+  "url": "https://coolors.co",
+  "source": "https://coolors.co",
+  "tags": [
+    "design"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

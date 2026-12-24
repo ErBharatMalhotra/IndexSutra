@@ -1,0 +1,14 @@
+{
+  "id": "android-developers",
+  "type": "reference",
+  "domain": "mobile",
+  "name": "Android Developers",
+  "summary": "Documentation and tools for Android development.",
+  "url": "https://developer.android.com",
+  "source": "https://developer.android.com",
+  "tags": [
+    "mobile"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "pdf-skill",
+  "type": "skill",
+  "name": "PDF Skill",
+  "summary": "Agent skill for working with PDF documents.",
+  "url": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+  "source": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+  "tags": [
+    "documents",
+    "pdf"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

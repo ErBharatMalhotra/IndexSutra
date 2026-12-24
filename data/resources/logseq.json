@@ -1,0 +1,14 @@
+{
+  "id": "logseq",
+  "type": "software",
+  "domain": "productivity",
+  "name": "Logseq",
+  "summary": "An outliner and linked-notes workspace.",
+  "url": "https://logseq.com",
+  "source": "https://logseq.com",
+  "tags": [
+    "productivity"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

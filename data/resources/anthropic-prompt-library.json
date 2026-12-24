@@ -1,0 +1,14 @@
+{
+  "id": "anthropic-prompt-library",
+  "type": "prompt",
+  "name": "Anthropic Prompt Library",
+  "summary": "Examples of prompts for common tasks.",
+  "url": "https://docs.anthropic.com/en/prompt-library/library",
+  "source": "https://docs.anthropic.com/en/prompt-library/library",
+  "tags": [
+    "prompt",
+    "examples"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

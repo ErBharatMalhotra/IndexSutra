@@ -1,0 +1,14 @@
+{
+  "id": "standard-ebooks",
+  "type": "website",
+  "domain": "reading",
+  "name": "Standard Ebooks",
+  "summary": "Carefully formatted public-domain ebooks.",
+  "url": "https://standardebooks.org",
+  "source": "https://standardebooks.org",
+  "tags": [
+    "reading"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

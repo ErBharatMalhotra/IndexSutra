@@ -1,0 +1,14 @@
+{
+  "id": "browser-use-project",
+  "type": "project",
+  "name": "browser-use",
+  "summary": "A Python project for building browser-operating AI agents.",
+  "url": "https://github.com/browser-use/browser-use",
+  "source": "https://github.com/browser-use/browser-use",
+  "tags": [
+    "browser",
+    "agents"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

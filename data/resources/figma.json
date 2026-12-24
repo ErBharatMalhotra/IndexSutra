@@ -1,0 +1,14 @@
+{
+  "id": "figma",
+  "type": "software",
+  "domain": "design",
+  "name": "Figma",
+  "summary": "Collaborative interface design and prototyping.",
+  "url": "https://www.figma.com",
+  "source": "https://www.figma.com",
+  "tags": [
+    "design"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

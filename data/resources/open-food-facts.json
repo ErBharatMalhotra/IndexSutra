@@ -1,0 +1,14 @@
+{
+  "id": "open-food-facts",
+  "type": "website",
+  "domain": "lifestyle",
+  "name": "Open Food Facts",
+  "summary": "A collaborative database of food product information.",
+  "url": "https://world.openfoodfacts.org",
+  "source": "https://world.openfoodfacts.org",
+  "tags": [
+    "lifestyle"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

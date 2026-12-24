@@ -1,0 +1,14 @@
+{
+  "id": "open-library",
+  "type": "website",
+  "domain": "reading",
+  "name": "Open Library",
+  "summary": "A collaborative catalog of books and lending information.",
+  "url": "https://openlibrary.org",
+  "source": "https://openlibrary.org",
+  "tags": [
+    "reading"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

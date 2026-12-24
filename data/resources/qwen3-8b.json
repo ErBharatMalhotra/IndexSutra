@@ -1,0 +1,14 @@
+{
+  "id": "qwen3-8b",
+  "type": "model",
+  "name": "Qwen3 8B",
+  "summary": "Language model in the Qwen3 family.",
+  "url": "https://huggingface.co/Qwen/Qwen3-8B",
+  "source": "https://huggingface.co/Qwen/Qwen3-8B",
+  "tags": [
+    "language",
+    "weights"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

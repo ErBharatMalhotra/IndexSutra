@@ -1,0 +1,14 @@
+{
+  "id": "khan-academy",
+  "type": "course",
+  "domain": "education",
+  "name": "Khan Academy",
+  "summary": "Lessons and practice across school subjects.",
+  "url": "https://www.khanacademy.org",
+  "source": "https://www.khanacademy.org",
+  "tags": [
+    "education"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

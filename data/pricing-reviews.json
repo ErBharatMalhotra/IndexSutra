@@ -1,0 +1,23 @@
+{
+  "gemini-api": {
+    "url": "https://ai.google.dev/gemini-api/docs",
+    "pricing": "freemium",
+    "source": "https://aistudio.google.com/docs/pricing",
+    "checkedAt": "2026-12-24",
+    "note": "Developer API offers limited free and paid tiers; availability varies by model."
+  },
+  "anthropic-api": {
+    "url": "https://docs.anthropic.com/en/api/overview",
+    "pricing": "paid",
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "checkedAt": "2026-12-24",
+    "note": "Claude API publishes usage-based model pricing."
+  },
+  "openrouter-api": {
+    "url": "https://openrouter.ai/docs",
+    "pricing": "freemium",
+    "source": "https://openrouter.ai/collections/free-models/",
+    "checkedAt": "2026-12-24",
+    "note": "Free model variants coexist with paid models; limits and provider terms apply."
+  }
+}

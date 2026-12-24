@@ -1,0 +1,14 @@
+{
+  "id": "product-hunt",
+  "type": "community",
+  "domain": "general",
+  "name": "Product Hunt",
+  "summary": "A community for discovering newly launched products.",
+  "url": "https://www.producthunt.com",
+  "source": "https://www.producthunt.com",
+  "tags": [
+    "general"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

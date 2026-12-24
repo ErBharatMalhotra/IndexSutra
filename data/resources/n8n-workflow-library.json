@@ -1,0 +1,14 @@
+{
+  "id": "n8n-workflow-library",
+  "type": "workflow",
+  "name": "n8n Workflow Library",
+  "summary": "Browse community automation workflow templates.",
+  "url": "https://n8n.io/workflows/",
+  "source": "https://n8n.io/workflows/",
+  "tags": [
+    "automation",
+    "templates"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

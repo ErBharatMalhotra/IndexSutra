@@ -1,0 +1,15 @@
+{
+  "id": "fmhy-books-and-reading",
+  "type": "list",
+  "domain": "reading",
+  "name": "FMHY Books and Reading",
+  "summary": "A community-maintained FMHY index covering books and reading.",
+  "url": "https://fmhy.net/reading",
+  "source": "https://fmhy.net/reading",
+  "tags": [
+    "reading"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null,
+  "via": "https://fmhy.net/"
+}

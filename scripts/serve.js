@@ -1,0 +1,67 @@
+import { spawn } from 'node:child_process';
+import { createServer } from 'node:http';
+import { readFile, stat } from 'node:fs/promises';
+import { join, resolve, extname, sep } from 'node:path';
+import { root, TYPES, LABELS, DOMAINS, searchCatalog } from '../src/catalog.js';
+const dist = resolve(root, 'dist');
+try { await stat(join(dist, 'index.html')); } catch {
+  console.error('Build first with npm run build.'); process.exit(1);
+}
+const entries = JSON.parse(await readFile(join(dist, 'data/catalog.json'), 'utf8'));
+const mime = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml' };
+const sendJson = (res, status, body) => {
+  res.writeHead(status, { 'Content-Type': mime['.json'], 'Access-Control-Allow-Origin': '*', 'X-Content-Type-Options': 'nosniff' });
+  res.end(JSON.stringify(body));
+};
+const server = createServer(async (req, res) => {
+  try {
+    if (!['GET', 'HEAD'].includes(req.method)) return sendJson(res, 405, { error: 'Method not allowed' });
+    const url = new URL(req.url, 'http://localhost');
+    if (url.pathname === '/api/v1/explorers/fmhy.json') {
+      try {
+        const data = JSON.parse(await readFile(join(root, '.cache', 'fmhy-index.json'), 'utf8'));
+        return sendJson(res, 200, data);
+      } catch (error) {
+        if (error.code === 'ENOENT') return sendJson(res, 404, { error: 'Run npm run refresh:fmhy locally' });
+        throw error;
+      }
+    }
+    if (url.pathname === '/api/v1/resources') {
+      const params = Object.fromEntries(url.searchParams);
+      if (params.domain && !Object.hasOwn(DOMAINS, params.domain)) return sendJson(res, 400, { error: 'Unknown domain' });
+      if (params.type && !TYPES.includes(params.type)) return sendJson(res, 400, { error: 'Unknown type' });
+      const limit = Math.min(100, Math.max(1, Number.parseInt(params.limit || '30', 10) || 30));
+      const offset = Math.max(0, Number.parseInt(params.offset || '0', 10) || 0);
+      const results = searchCatalog(entries, params);
+      return sendJson(res, 200, { total: results.length, limit, offset, resources: results.slice(offset, offset + limit) });
+    }
+    if (url.pathname === '/api/v1/domains') return sendJson(res, 200, Object.entries(DOMAINS).map(([domain, label]) => ({ domain, label, count: entries.filter(e => (e.domain || 'ai') === domain).length })));
+    if (url.pathname === '/api/v1/types') return sendJson(res, 200, TYPES.map(type => ({ type, label: LABELS[type], count: entries.filter(e => e.type === type).length })));
+    if (/^\/api\/v1\/resources\/[a-z0-9-]+$/.test(url.pathname)) {
+      const entry = entries.find(e => e.id === url.pathname.split('/').at(-1));
+      return sendJson(res, entry ? 200 : 404, entry || { error: 'Resource not found' });
+    }
+    const pathname = decodeURIComponent(url.pathname);
+    const target = resolve(dist, '.' + (pathname === '/' ? '/index.html' : pathname));
+    if (!target.startsWith(dist + sep)) return sendJson(res, 403, { error: 'Forbidden' });
+    const content = await readFile(target);
+    res.writeHead(200, { 'Content-Type': mime[extname(target)] || 'application/octet-stream', 'X-Content-Type-Options': 'nosniff', 'Access-Control-Allow-Origin': '*' });
+    res.end(req.method === 'HEAD' ? undefined : content);
+  } catch {
+    sendJson(res, 404, { error: 'Not found' });
+  }
+});
+if (process.env.INDEXSUTRA_FMHY_REFRESH === '1') {
+  let running = false;
+  const refresh = () => {
+    if (running) return;
+    running = true;
+    const child = spawn(process.execPath, ['scripts/refresh-fmhy.js'], { cwd:root, stdio:'ignore' });
+    child.on('error', () => { running = false; });
+    child.on('exit', code => { running = false; if (code) console.error('FMHY refresh failed; previous cache retained.'); });
+  };
+  refresh();
+  setInterval(refresh, 24 * 60 * 60 * 1000).unref();
+}
+const port = Number(process.env.PORT ?? 3000);
+server.listen(port, process.env.HOST || '127.0.0.1', () => console.log('IndexSutra running at http://localhost:' + server.address().port));

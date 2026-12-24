@@ -1,0 +1,14 @@
+{
+  "id": "playwright-mcp",
+  "type": "mcp",
+  "name": "Playwright MCP",
+  "summary": "Browser automation through the Model Context Protocol.",
+  "url": "https://github.com/microsoft/playwright-mcp",
+  "source": "https://github.com/microsoft/playwright-mcp",
+  "tags": [
+    "browser",
+    "testing"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

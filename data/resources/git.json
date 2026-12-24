@@ -1,0 +1,14 @@
+{
+  "id": "git",
+  "type": "software",
+  "domain": "development",
+  "name": "Git",
+  "summary": "Version control for tracking changes to files.",
+  "url": "https://git-scm.com",
+  "source": "https://git-scm.com",
+  "tags": [
+    "development"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

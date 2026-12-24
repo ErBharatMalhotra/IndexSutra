@@ -1,0 +1,15 @@
+{
+  "id": "fmhy-mobile",
+  "type": "list",
+  "domain": "mobile",
+  "name": "FMHY Mobile",
+  "summary": "A community-maintained FMHY index covering mobile.",
+  "url": "https://fmhy.net/mobile",
+  "source": "https://fmhy.net/mobile",
+  "tags": [
+    "mobile"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null,
+  "via": "https://fmhy.net/"
+}

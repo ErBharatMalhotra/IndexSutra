@@ -1,0 +1,14 @@
+{
+  "id": "openstax",
+  "type": "book",
+  "domain": "education",
+  "name": "OpenStax",
+  "summary": "Openly licensed textbooks across academic subjects.",
+  "url": "https://openstax.org",
+  "source": "https://openstax.org",
+  "tags": [
+    "education"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "github-mcp-server",
+  "type": "mcp",
+  "name": "GitHub MCP Server",
+  "summary": "MCP integration for GitHub repositories and workflows.",
+  "url": "https://github.com/github/github-mcp-server",
+  "source": "https://github.com/github/github-mcp-server",
+  "tags": [
+    "github",
+    "developer"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

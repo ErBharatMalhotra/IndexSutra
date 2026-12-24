@@ -1,0 +1,14 @@
+{
+  "id": "our-world-in-data",
+  "type": "website",
+  "domain": "lifestyle",
+  "name": "Our World in Data",
+  "summary": "Charts and research on global development topics.",
+  "url": "https://ourworldindata.org",
+  "source": "https://ourworldindata.org",
+  "tags": [
+    "lifestyle"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

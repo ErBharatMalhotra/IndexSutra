@@ -1,0 +1,14 @@
+{
+  "id": "godot-asset-library",
+  "type": "website",
+  "domain": "gaming",
+  "name": "Godot Asset Library",
+  "summary": "A catalog of community assets for Godot.",
+  "url": "https://godotengine.org/asset-library/asset",
+  "source": "https://godotengine.org/asset-library/asset",
+  "tags": [
+    "gaming"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "semantic-kernel",
+  "type": "framework",
+  "name": "Semantic Kernel",
+  "summary": "SDK for integrating AI models and tools into applications.",
+  "url": "https://github.com/microsoft/semantic-kernel",
+  "source": "https://github.com/microsoft/semantic-kernel",
+  "tags": [
+    "sdk",
+    "agent"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

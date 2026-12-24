@@ -1,0 +1,14 @@
+{
+  "id": "grafana",
+  "type": "software",
+  "domain": "infrastructure",
+  "name": "Grafana",
+  "summary": "A dashboard and observability platform.",
+  "url": "https://grafana.com",
+  "source": "https://grafana.com",
+  "tags": [
+    "infrastructure"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

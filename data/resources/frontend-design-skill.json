@@ -1,0 +1,14 @@
+{
+  "id": "frontend-design-skill",
+  "type": "skill",
+  "name": "Frontend Design Skill",
+  "summary": "Agent skill for designing frontend interfaces.",
+  "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+  "source": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+  "tags": [
+    "design",
+    "frontend"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

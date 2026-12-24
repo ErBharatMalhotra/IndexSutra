@@ -1,0 +1,14 @@
+{
+  "id": "prompt-engineering-guide",
+  "type": "prompt",
+  "name": "Prompt Engineering Guide",
+  "summary": "Collection of prompting techniques and examples.",
+  "url": "https://www.promptingguide.ai",
+  "source": "https://www.promptingguide.ai",
+  "tags": [
+    "prompt",
+    "learning"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

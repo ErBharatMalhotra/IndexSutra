@@ -1,0 +1,14 @@
+{
+  "id": "openalex",
+  "type": "website",
+  "domain": "science",
+  "name": "OpenAlex",
+  "summary": "An open catalog of scholarly works and institutions.",
+  "url": "https://openalex.org",
+  "source": "https://openalex.org",
+  "tags": [
+    "science"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

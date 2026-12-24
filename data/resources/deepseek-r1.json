@@ -1,0 +1,14 @@
+{
+  "id": "deepseek-r1",
+  "type": "model",
+  "name": "DeepSeek R1",
+  "summary": "Reasoning-focused model from DeepSeek.",
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
+  "source": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
+  "tags": [
+    "reasoning",
+    "language"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

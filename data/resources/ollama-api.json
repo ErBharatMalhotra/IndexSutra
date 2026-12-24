@@ -1,0 +1,14 @@
+{
+  "id": "ollama-api",
+  "type": "api",
+  "name": "Ollama API",
+  "summary": "HTTP API for local Ollama model runtime.",
+  "url": "https://docs.ollama.com/api",
+  "source": "https://docs.ollama.com/api",
+  "tags": [
+    "local",
+    "inference"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

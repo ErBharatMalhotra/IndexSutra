@@ -1,0 +1,14 @@
+{
+  "id": "open-webui",
+  "type": "tool",
+  "name": "Open WebUI",
+  "summary": "Self-hosted interface for language models.",
+  "url": "https://openwebui.com",
+  "source": "https://openwebui.com",
+  "tags": [
+    "local",
+    "chat"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

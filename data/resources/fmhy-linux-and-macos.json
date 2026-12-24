@@ -1,0 +1,15 @@
+{
+  "id": "fmhy-linux-and-macos",
+  "type": "list",
+  "domain": "development",
+  "name": "FMHY Linux and macOS",
+  "summary": "A community-maintained FMHY index covering linux and macos.",
+  "url": "https://fmhy.net/linux-macos",
+  "source": "https://fmhy.net/linux-macos",
+  "tags": [
+    "development"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null,
+  "via": "https://fmhy.net/"
+}

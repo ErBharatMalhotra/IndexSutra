@@ -1,0 +1,14 @@
+{
+  "id": "raspberry-pi-documentation",
+  "type": "reference",
+  "domain": "mobile",
+  "name": "Raspberry Pi Documentation",
+  "summary": "Guides for Raspberry Pi hardware and software.",
+  "url": "https://www.raspberrypi.com/documentation",
+  "source": "https://www.raspberrypi.com/documentation",
+  "tags": [
+    "mobile"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

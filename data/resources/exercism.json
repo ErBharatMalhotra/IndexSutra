@@ -1,0 +1,14 @@
+{
+  "id": "exercism",
+  "type": "website",
+  "domain": "development",
+  "name": "Exercism",
+  "summary": "Programming practice exercises and mentoring.",
+  "url": "https://exercism.org",
+  "source": "https://exercism.org",
+  "tags": [
+    "development"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "pubmed",
+  "type": "website",
+  "domain": "science",
+  "name": "PubMed",
+  "summary": "Search biomedical research literature.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov",
+  "source": "https://pubmed.ncbi.nlm.nih.gov",
+  "tags": [
+    "science"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

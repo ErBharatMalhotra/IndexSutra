@@ -1,0 +1,14 @@
+{
+  "id": "comfyui",
+  "type": "tool",
+  "name": "ComfyUI",
+  "summary": "Node-based interface for generative media workflows.",
+  "url": "https://www.comfy.org",
+  "source": "https://www.comfy.org",
+  "tags": [
+    "image",
+    "workflow"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

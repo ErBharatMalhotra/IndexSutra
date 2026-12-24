@@ -1,0 +1,14 @@
+{
+  "id": "aider",
+  "type": "tool",
+  "name": "Aider",
+  "summary": "Pair-program with language models in your terminal.",
+  "url": "https://aider.chat",
+  "source": "https://aider.chat",
+  "tags": [
+    "coding",
+    "terminal"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

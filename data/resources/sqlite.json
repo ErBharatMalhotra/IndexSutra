@@ -1,0 +1,14 @@
+{
+  "id": "sqlite",
+  "type": "software",
+  "domain": "data",
+  "name": "SQLite",
+  "summary": "An embedded relational database engine.",
+  "url": "https://www.sqlite.org",
+  "source": "https://www.sqlite.org",
+  "tags": [
+    "data"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

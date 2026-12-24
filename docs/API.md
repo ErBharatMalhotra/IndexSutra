@@ -1,0 +1,47 @@
+# Developer access
+
+## Static exports
+
+After building, serve `dist/` from any static host.
+
+| Path | Response |
+| --- | --- |
+| `/api/v1/resources.json` | Version, count and all resources |
+| `/api/v1/types.json` | Category labels and counts |
+| `/api/v1/domains/<domain>.json` | Resources for a topic |
+| `/api/v1/types/mcp.json` | Resources of one category |
+| `/api/v1/resources/<id>.json` | One resource |
+| `/badges/listed/<id>.svg` | Listed-project badge |
+
+For GitHub Pages, prefix paths with the repository base URL. Static files do not support server-side query parameters.
+
+## Local HTTP API
+
+Run `npm run dev` or build and run `npm start`.
+
+```text
+GET /api/v1/resources?q=coding&type=agent&limit=20&offset=0
+GET /api/v1/resources/opencode
+GET /api/v1/types
+```
+
+Search matches all whitespace-separated words across names, summaries, types and tags. Optional filters include `type`, `domain`, `tag` and `pricing`. Use `GET /api/v1/domains` for topic labels and counts. Limit defaults to 30 and is capped at 100. Responses include `total`, `limit`, `offset` and `resources`.
+
+The local server is read-only and binds to 127.0.0.1 by default. It is a development server, not a hardened public service.
+
+## MCP
+
+Run `node scripts/mcp.js` from the project directory. Configure your MCP client with the absolute path to that file.
+
+```json
+{
+  "mcpServers": {
+    "indexsutra": {
+      "command": "node",
+      "args": ["/absolute/path/to/IndexSutra/scripts/mcp.js"]
+    }
+  }
+}
+```
+
+Available tools are `search_resources`, `get_resource`, `list_categories` and `list_domains`. The server reads only the local catalog. On Windows, escape backslashes in JSON or use forward slashes in the path.

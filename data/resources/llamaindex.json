@@ -1,0 +1,14 @@
+{
+  "id": "llamaindex",
+  "type": "framework",
+  "name": "LlamaIndex",
+  "summary": "Data framework for LLM and retrieval applications.",
+  "url": "https://www.llamaindex.ai",
+  "source": "https://www.llamaindex.ai",
+  "tags": [
+    "rag",
+    "search"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

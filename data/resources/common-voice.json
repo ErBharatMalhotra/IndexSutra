@@ -1,0 +1,14 @@
+{
+  "id": "common-voice",
+  "type": "dataset",
+  "name": "Common Voice",
+  "summary": "Community-contributed multilingual speech datasets.",
+  "url": "https://commonvoice.mozilla.org/en/datasets",
+  "source": "https://commonvoice.mozilla.org/en/datasets",
+  "tags": [
+    "audio",
+    "speech"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

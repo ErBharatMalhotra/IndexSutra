@@ -1,0 +1,14 @@
+{
+  "id": "project-noah",
+  "type": "community",
+  "domain": "lifestyle",
+  "name": "Project Noah",
+  "summary": "A community for sharing wildlife observations.",
+  "url": "https://www.projectnoah.org",
+  "source": "https://www.projectnoah.org",
+  "tags": [
+    "lifestyle"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

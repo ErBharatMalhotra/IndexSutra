@@ -1,0 +1,14 @@
+{
+  "id": "google-fonts",
+  "type": "website",
+  "domain": "design",
+  "name": "Google Fonts",
+  "summary": "A catalog of web fonts.",
+  "url": "https://fonts.google.com",
+  "source": "https://fonts.google.com",
+  "tags": [
+    "design"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

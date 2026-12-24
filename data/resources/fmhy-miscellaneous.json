@@ -1,0 +1,15 @@
+{
+  "id": "fmhy-miscellaneous",
+  "type": "list",
+  "domain": "general",
+  "name": "FMHY Miscellaneous",
+  "summary": "A community-maintained FMHY index covering miscellaneous.",
+  "url": "https://fmhy.net/misc",
+  "source": "https://fmhy.net/misc",
+  "tags": [
+    "general"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null,
+  "via": "https://fmhy.net/"
+}

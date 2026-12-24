@@ -1,0 +1,14 @@
+{
+  "id": "joplin",
+  "type": "software",
+  "domain": "productivity",
+  "name": "Joplin",
+  "summary": "A notes and task application.",
+  "url": "https://joplinapp.org",
+  "source": "https://joplinapp.org",
+  "tags": [
+    "productivity"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

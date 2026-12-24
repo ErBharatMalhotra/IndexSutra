@@ -1,0 +1,14 @@
+{
+  "id": "gemini-cli",
+  "type": "agent",
+  "name": "Gemini CLI",
+  "summary": "Command-line AI agent for development tasks.",
+  "url": "https://github.com/google-gemini/gemini-cli",
+  "source": "https://github.com/google-gemini/gemini-cli",
+  "tags": [
+    "coding",
+    "terminal"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

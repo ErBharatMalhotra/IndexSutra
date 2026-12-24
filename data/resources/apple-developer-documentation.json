@@ -1,0 +1,14 @@
+{
+  "id": "apple-developer-documentation",
+  "type": "reference",
+  "domain": "mobile",
+  "name": "Apple Developer Documentation",
+  "summary": "Technical documentation for Apple platforms.",
+  "url": "https://developer.apple.com/documentation",
+  "source": "https://developer.apple.com/documentation",
+  "tags": [
+    "mobile"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

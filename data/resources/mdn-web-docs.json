@@ -1,0 +1,14 @@
+{
+  "id": "mdn-web-docs",
+  "type": "reference",
+  "domain": "development",
+  "name": "MDN Web Docs",
+  "summary": "Documentation for web standards and browser APIs.",
+  "url": "https://developer.mozilla.org",
+  "source": "https://developer.mozilla.org",
+  "tags": [
+    "development"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

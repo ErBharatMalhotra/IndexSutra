@@ -1,0 +1,14 @@
+{
+  "id": "blender",
+  "type": "software",
+  "domain": "media",
+  "name": "Blender",
+  "summary": "A 3D modeling and animation suite.",
+  "url": "https://www.blender.org",
+  "source": "https://www.blender.org",
+  "tags": [
+    "media"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

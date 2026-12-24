@@ -1,0 +1,14 @@
+{
+  "id": "penpot",
+  "type": "software",
+  "domain": "design",
+  "name": "Penpot",
+  "summary": "An open-source interface design platform.",
+  "url": "https://penpot.app",
+  "source": "https://penpot.app",
+  "tags": [
+    "design"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

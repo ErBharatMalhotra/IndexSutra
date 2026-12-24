@@ -1,0 +1,14 @@
+{
+  "id": "peertube",
+  "type": "software",
+  "domain": "media",
+  "name": "PeerTube",
+  "summary": "A federated video publishing platform.",
+  "url": "https://joinpeertube.org",
+  "source": "https://joinpeertube.org",
+  "tags": [
+    "media"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

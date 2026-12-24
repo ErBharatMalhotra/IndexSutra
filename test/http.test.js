@@ -1,0 +1,45 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { spawn, spawnSync } from 'node:child_process';
+import { once } from 'node:events';
+import { root, canonicalUrl, TYPES } from '../src/catalog.js';
+
+test('canonical URLs deduplicate GitHub repository variants', () => {
+  assert.equal(canonicalUrl('https://github.com/Owner/Repo.git/?tab=readme#top'), 'https://github.com/owner/repo');
+  assert.notEqual(canonicalUrl('https://example.org/?a=1'), canonicalUrl('https://example.org/?a=2'));
+});
+
+test('built site and read-only HTTP API serve the same catalog', async () => {
+  const build = spawnSync(process.execPath, ['scripts/build.js'], { cwd: root, encoding: 'utf8' });
+  assert.equal(build.status, 0, build.stderr);
+  const server = spawn(process.execPath, ['scripts/serve.js'], {
+    cwd: root, env: { ...process.env, PORT: '0', HOST: '127.0.0.1' }, stdio: ['ignore', 'pipe', 'pipe']
+  });
+  try {
+    const [output] = await once(server.stdout, 'data', { signal: AbortSignal.timeout(10000) });
+    const port = String(output).match(/localhost:(\d+)/)?.[1];
+    assert.ok(port, String(output));
+    const base = 'http://127.0.0.1:' + port;
+    const get = path => fetch(base + path);
+    assert.equal((await get('/')).status, 200);
+    const all = await (await get('/api/v1/resources.json')).json();
+    const filtered = await (await get('/api/v1/resources?type=project&limit=2')).json();
+    assert.ok(filtered.total > 0 && filtered.resources.length <= 2);
+    assert.ok(filtered.resources.every(r => r.type === 'project'));
+    assert.ok(all.resources.some(r => r.id === filtered.resources[0].id));
+    assert.equal((await get('/api/v1/resources?type=missing')).status, 400);
+    assert.equal((await get('/api/v1/resources?domain=missing')).status, 400);
+    const topic = await (await get('/api/v1/resources?domain=security&type=api&limit=5')).json();
+    assert.ok(topic.resources.length > 0 && topic.resources.every(r => r.domain === 'security' && r.type === 'api'));
+    assert.equal((await get('/api/v1/domains')).status, 200);
+    assert.equal((await get('/api/v1/domains/security.json')).status, 200);
+    assert.equal((await get('/api/v1/resources/missing')).status, 404);
+    assert.equal((await fetch(base + '/api/v1/resources', { method: 'POST' })).status, 405);
+    assert.equal((await get('/badges/listed/' + all.resources[0].id + '.svg')).status, 200);
+    const types = await (await get('/api/v1/types')).json();
+    assert.equal(types.length, TYPES.length);
+  } finally {
+    server.kill();
+    await once(server, 'exit').catch(() => {});
+  }
+});

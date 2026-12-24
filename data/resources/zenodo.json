@@ -1,0 +1,14 @@
+{
+  "id": "zenodo",
+  "type": "website",
+  "domain": "science",
+  "name": "Zenodo",
+  "summary": "A repository for research outputs and datasets.",
+  "url": "https://zenodo.org",
+  "source": "https://zenodo.org",
+  "tags": [
+    "science"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

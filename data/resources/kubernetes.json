@@ -1,0 +1,14 @@
+{
+  "id": "kubernetes",
+  "type": "software",
+  "domain": "infrastructure",
+  "name": "Kubernetes",
+  "summary": "A container orchestration platform.",
+  "url": "https://kubernetes.io",
+  "source": "https://kubernetes.io",
+  "tags": [
+    "infrastructure"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

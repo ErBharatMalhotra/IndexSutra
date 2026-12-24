@@ -1,0 +1,15 @@
+{
+  "id": "fmhy-gaming",
+  "type": "list",
+  "domain": "gaming",
+  "name": "FMHY Gaming",
+  "summary": "A community-maintained FMHY index covering gaming.",
+  "url": "https://fmhy.net/gaming",
+  "source": "https://fmhy.net/gaming",
+  "tags": [
+    "gaming"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null,
+  "via": "https://fmhy.net/"
+}

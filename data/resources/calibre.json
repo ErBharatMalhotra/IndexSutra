@@ -1,0 +1,14 @@
+{
+  "id": "calibre",
+  "type": "software",
+  "domain": "reading",
+  "name": "Calibre",
+  "summary": "A desktop ebook library manager.",
+  "url": "https://calibre-ebook.com",
+  "source": "https://calibre-ebook.com",
+  "tags": [
+    "reading"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

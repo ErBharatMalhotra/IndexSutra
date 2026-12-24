@@ -1,0 +1,14 @@
+{
+  "id": "continue",
+  "type": "tool",
+  "name": "Continue",
+  "summary": "AI coding assistance for editors and terminals.",
+  "url": "https://continue.dev",
+  "source": "https://continue.dev",
+  "tags": [
+    "coding",
+    "editor"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

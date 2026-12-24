@@ -1,0 +1,14 @@
+{
+  "id": "dify-marketplace",
+  "type": "workflow",
+  "name": "Dify Marketplace",
+  "summary": "Browse extensions and resources for Dify.",
+  "url": "https://marketplace.dify.ai",
+  "source": "https://marketplace.dify.ai",
+  "tags": [
+    "workflow",
+    "community"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

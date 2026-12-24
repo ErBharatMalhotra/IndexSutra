@@ -1,0 +1,14 @@
+{
+  "id": "steamdb",
+  "type": "website",
+  "domain": "gaming",
+  "name": "SteamDB",
+  "summary": "Public information about Steam games and updates.",
+  "url": "https://steamdb.info",
+  "source": "https://steamdb.info",
+  "tags": [
+    "gaming"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "standard-notes",
+  "type": "software",
+  "domain": "productivity",
+  "name": "Standard Notes",
+  "summary": "A notes application with encrypted sync.",
+  "url": "https://standardnotes.com",
+  "source": "https://standardnotes.com",
+  "tags": [
+    "productivity"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

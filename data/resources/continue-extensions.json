@@ -1,0 +1,14 @@
+{
+  "id": "continue-extensions",
+  "type": "plugin",
+  "name": "Continue Extensions",
+  "summary": "Source repository for Continue editor integrations.",
+  "url": "https://github.com/continuedev/continue",
+  "source": "https://github.com/continuedev/continue",
+  "tags": [
+    "editor",
+    "coding"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "godot-engine",
+  "type": "software",
+  "domain": "gaming",
+  "name": "Godot Engine",
+  "summary": "An open-source game development engine.",
+  "url": "https://godotengine.org",
+  "source": "https://godotengine.org",
+  "tags": [
+    "gaming"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

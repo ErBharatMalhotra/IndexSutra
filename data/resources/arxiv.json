@@ -1,0 +1,14 @@
+{
+  "id": "arxiv",
+  "type": "website",
+  "domain": "science",
+  "name": "arXiv",
+  "summary": "A repository of research preprints.",
+  "url": "https://arxiv.org",
+  "source": "https://arxiv.org",
+  "tags": [
+    "science"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

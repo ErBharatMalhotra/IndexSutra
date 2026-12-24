@@ -1,0 +1,14 @@
+{
+  "id": "anythingllm",
+  "type": "tool",
+  "name": "AnythingLLM",
+  "summary": "Workspace for working with documents and language models.",
+  "url": "https://anythingllm.com",
+  "source": "https://anythingllm.com",
+  "tags": [
+    "rag",
+    "chat"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "devdocs",
+  "type": "reference",
+  "domain": "development",
+  "name": "DevDocs",
+  "summary": "Searchable programming documentation.",
+  "url": "https://devdocs.io",
+  "source": "https://devdocs.io",
+  "tags": [
+    "development"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

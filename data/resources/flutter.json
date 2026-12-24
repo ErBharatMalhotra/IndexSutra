@@ -1,0 +1,14 @@
+{
+  "id": "flutter",
+  "type": "software",
+  "domain": "mobile",
+  "name": "Flutter",
+  "summary": "A toolkit for cross-platform applications.",
+  "url": "https://flutter.dev",
+  "source": "https://flutter.dev",
+  "tags": [
+    "mobile"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

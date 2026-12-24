@@ -1,0 +1,15 @@
+{
+  "id": "fmhy-artificial-intelligence",
+  "type": "list",
+  "domain": "ai",
+  "name": "FMHY Artificial Intelligence",
+  "summary": "A community-maintained FMHY index covering artificial intelligence.",
+  "url": "https://fmhy.net/ai",
+  "source": "https://fmhy.net/ai",
+  "tags": [
+    "ai"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null,
+  "via": "https://fmhy.net/"
+}

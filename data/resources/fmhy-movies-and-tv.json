@@ -1,0 +1,15 @@
+{
+  "id": "fmhy-movies-and-tv",
+  "type": "list",
+  "domain": "media",
+  "name": "FMHY Movies and TV",
+  "summary": "A community-maintained FMHY index covering movies and tv.",
+  "url": "https://fmhy.net/video",
+  "source": "https://fmhy.net/video",
+  "tags": [
+    "media"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null,
+  "via": "https://fmhy.net/"
+}

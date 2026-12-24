@@ -1,0 +1,14 @@
+{
+  "id": "wikivoyage",
+  "type": "reference",
+  "domain": "lifestyle",
+  "name": "Wikivoyage",
+  "summary": "A community-written travel guide.",
+  "url": "https://www.wikivoyage.org",
+  "source": "https://www.wikivoyage.org",
+  "tags": [
+    "lifestyle"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

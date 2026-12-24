@@ -1,0 +1,34 @@
+name: Prepare submitted resource
+on:
+  issues:
+    types: [labeled]
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  prepare:
+    if: github.event.label.name == 'catalog-review' && github.event.sender.login == github.repository_owner
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/issue-proposal.js && npm run validate
+      - name: Open draft for review
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          COMMIT_NAME: ${{ vars.CATALOG_COMMIT_NAME }}
+          COMMIT_EMAIL: ${{ vars.CATALOG_COMMIT_EMAIL }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          test -n "$COMMIT_NAME" && test -n "$COMMIT_EMAIL"
+          branch="automation/issue-$ISSUE_NUMBER"
+          git switch -c "$branch"
+          git add data/resources
+          git diff --cached --quiet && exit 0
+          git -c user.name="$COMMIT_NAME" -c user.email="$COMMIT_EMAIL" commit -m "Prepare resource submission #$ISSUE_NUMBER"
+          git push origin "$branch"
+          gh pr create --draft --head "$branch" --title "Review resource submission #$ISSUE_NUMBER" --body "Review the source, category and description before merging. Closes #$ISSUE_NUMBER."

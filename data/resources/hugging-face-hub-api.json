@@ -1,0 +1,14 @@
+{
+  "id": "hugging-face-hub-api",
+  "type": "api",
+  "name": "Hugging Face Hub API",
+  "summary": "API for interacting with Hub repositories and metadata.",
+  "url": "https://huggingface.co/docs/hub/api",
+  "source": "https://huggingface.co/docs/hub/api",
+  "tags": [
+    "models",
+    "datasets"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

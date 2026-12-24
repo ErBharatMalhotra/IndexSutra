@@ -1,0 +1,14 @@
+{
+  "id": "kdenlive",
+  "type": "software",
+  "domain": "media",
+  "name": "Kdenlive",
+  "summary": "A non-linear video editor.",
+  "url": "https://kdenlive.org",
+  "source": "https://kdenlive.org",
+  "tags": [
+    "media"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

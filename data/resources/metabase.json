@@ -1,0 +1,14 @@
+{
+  "id": "metabase",
+  "type": "software",
+  "domain": "business",
+  "name": "Metabase",
+  "summary": "A business intelligence and analytics application.",
+  "url": "https://www.metabase.com",
+  "source": "https://www.metabase.com",
+  "tags": [
+    "business"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

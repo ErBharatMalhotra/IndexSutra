@@ -1,0 +1,14 @@
+{
+  "id": "anthropic-api",
+  "type": "api",
+  "name": "Anthropic API",
+  "summary": "Developer API for Claude models.",
+  "url": "https://docs.anthropic.com/en/api/overview",
+  "source": "https://docs.anthropic.com/en/api/overview",
+  "tags": [
+    "inference",
+    "language"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

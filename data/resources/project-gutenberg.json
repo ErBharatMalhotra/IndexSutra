@@ -1,0 +1,14 @@
+{
+  "id": "project-gutenberg",
+  "type": "website",
+  "domain": "reading",
+  "name": "Project Gutenberg",
+  "summary": "A library of public-domain ebooks.",
+  "url": "https://www.gutenberg.org",
+  "source": "https://www.gutenberg.org",
+  "tags": [
+    "reading"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

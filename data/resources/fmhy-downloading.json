@@ -1,0 +1,15 @@
+{
+  "id": "fmhy-downloading",
+  "type": "list",
+  "domain": "general",
+  "name": "FMHY Downloading",
+  "summary": "A community-maintained FMHY index covering downloading.",
+  "url": "https://fmhy.net/downloading",
+  "source": "https://fmhy.net/downloading",
+  "tags": [
+    "general"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null,
+  "via": "https://fmhy.net/"
+}

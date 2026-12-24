@@ -1,0 +1,14 @@
+{
+  "id": "excalidraw",
+  "type": "software",
+  "domain": "design",
+  "name": "Excalidraw",
+  "summary": "A collaborative hand-drawn diagram editor.",
+  "url": "https://excalidraw.com",
+  "source": "https://excalidraw.com",
+  "tags": [
+    "design"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "dify",
+  "type": "tool",
+  "name": "Dify",
+  "summary": "Visual platform for building LLM applications.",
+  "url": "https://dify.ai",
+  "source": "https://dify.ai",
+  "tags": [
+    "workflow",
+    "rag"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

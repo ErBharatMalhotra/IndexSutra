@@ -1,0 +1,14 @@
+{
+  "id": "filesystem-mcp",
+  "type": "mcp",
+  "name": "Filesystem MCP",
+  "summary": "Reference MCP server for filesystem operations.",
+  "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+  "source": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+  "tags": [
+    "files",
+    "local"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}
