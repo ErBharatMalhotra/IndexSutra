@@ -25,6 +25,7 @@ Run `npm run stats` or inspect `/api/v1/coverage.json` on the built site. Counts
 The catalog includes licensed snapshots of Awesome lists, Public APIs and Awesome Selfhosted, selected curated sources, Wikidata official-website records and Crossref research metadata. Wikidata imports are capped at 500 query rows per configured class and Crossref at 500 per topic. Coverage is broad and uneven, and the source list is not exhaustive. Prices remain unknown unless evidence is recorded.
 
 See [Coverage and sources](docs/COVERAGE.md) for provenance, limits, refresh commands and quality checks.
+See [Competitive position](docs/POSITIONING.md) for comparable strengths and the limits of size rankings.
 
 ## Commands
 
