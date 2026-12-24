@@ -1,0 +1,3005 @@
+[
+  {
+    "id": "datacite-1d38854a62e689062b97",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Replication Package for \"What Do We Teach AI Agents? An Empirical Study of Knowledge in Scientific Workflow Skills\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25599650",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25599650",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25599650",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c7c6c52cb9fffa9129a4",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Data for: Analyst choices dominate satellite-derived land degradation estimates: a full-factorial sensitivity analysis and open workflow for SDG 15.3.1",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24020295",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24020295",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24020295",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-28d37617a62589c72f53",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Reproducibility materials for upstream workflow uncertainty in global Unionida biodiversity inference",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.0111e",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.0111e",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.0111e",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-0e097e966d790d9d88cd",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "WfAdaptBench: A Benchmark for Predicting the Impact of Scientific Workflow Adaptations",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25578575",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25578575",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25578575",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-304dfb9935665223a916",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "The data of the article \"An Effcient Deep Learning-Assisted Workflow for RCS Prediction of Coated Honeycomb Structures\"",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.41971",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.41971",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.41971",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-831693a3871f3f56cddd",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Database of Migration Barriers for Li/Na-containing Compounds by High-Throughput NEB Workflow",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00113.00321",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00113.00321",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00113.00321",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8b42959b63108809ee8c",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "A competitive colonization-based isolation workflow for recovering motile bacteria from marine plastisphere",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.41542",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.41542",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.41542",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-72a0c17706b8fea32036",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "An Ultrasensitive, Versatile Mass Spectrometry-Based Proteomics Workflow for Profiling and Relative Quantitation of Host Cell Proteins",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.29848",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.29848",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.29848",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-217e3c68bf2b305ac748",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "CLGOT reference workflow for classification-label-guided oversampling in peak cutting force prediction of conical picks",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25588749",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25588749",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25588749",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-627b5d5cf1fdc4b076c6",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "PIBB_HULF workflow",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.013o3",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.013o3",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.013o3",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d5771e867d575882351a",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "How Do You Automate a GSX Verification Workflow in 2026?",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25583691",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25583691",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25583691",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b36743476907886b4b45",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Data and code for \"Auditing synthetic training images for wildlife classifiers: A six-stage workflow and Philippine Eagle (Pithecophaga jefferyi) case study\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25561970",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25561970",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25561970",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-02d347676af9533c032e",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Living Evidence Map Workflow 08 final canonical dataset | run 51421105616",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25580367",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25580367",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25580367",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-15b3d55de0216779fa54",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Living Evidence Map Workflow 07 topic-coding state | run 51386284631",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25578254",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25578254",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25578254",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-107265ebbf0cdc985604",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Living Evidence Map Workflow 06 semantic geography-coding state | run 51368048971",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25574234",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25574234",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25574234",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-83e3961b050f46d7ba36",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Living Evidence Map Workflow 05 deterministic species-coding state | run 51368048971",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25573109",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25573109",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25573109",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9e518448504e1fe59da1",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Living Evidence Map Workflow 04 relevance-screening state | run 51351414399",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25572492",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25572492",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25572492",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f6a66657682999ac2cda",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Living Evidence Map Workflow 03 publication-status state | run 51340214611",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25569287",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25569287",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25569287",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4afd1c8ea6f744b35923",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Living Evidence Map post-Workflow 02 lean canonical checkpoint | source run 51331620989",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25567345",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25567345",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25567345",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-90c6f2b7fef26fb907ba",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Living Evidence Map Workflow 02 metadata enrichment state | run 51331620989",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25566797",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25566797",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25566797",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ca46d5930d26931efa5f",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Living Evidence Map Workflow 01 delta | run 51287768545",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25561316",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25561316",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25561316",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-71052b6e12f462b255f6",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Dataset 1 for: Small closure residuals do not guarantee port-power certification: a field-identity workflow for finite-budget photonic-crystal filters",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35344297.v2",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35344297.v2",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35344297.v2",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-011c9178bbc79aee9caf",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Additional new species of Grouvellinus Champion 1923 (Insectaı Coleopteraı Elmidae) discovered by citizen scientists and DNA barcoded in the field applying a novel MinIONbased workflow",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/dzmk",
+    "source": "https://api.datacite.org/dois/10.48580/dzmk",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/dzmk",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-2061d22805880abbb3c2",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Data, workflow, and results for \"Quantifying observational and model uncertainties in volume flux estimates derived from volcanic cloud spreading rates\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21103433",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21103433",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21103433",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ecbb401341adbb834f55",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Data for \"Ancient Reconstructed Proteins: A Workflow for Recovering and Modeling Protein Structures from Ancient Metagenomes\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22027759",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22027759",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22027759",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-92f254c43c3f19205cdc",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Data and Workflow for a Chemo-mechanical Strain Cluster Expansion for the Li–Ag System",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24294663",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24294663",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24294663",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-28efca913ea6b4eecfc0",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Asset Workflow Timing Data for Decision-Oriented Digital Twin Readiness Assessment in Buildings",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25534375",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25534375",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25534375",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5c7b85e2c40304444845",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Missed studies in systematic reviews: a language-model search workflow compared with the authors' own PubMed searches in 144 new reviews (data and code)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25530285",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25530285",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25530285",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fe6a22af03b730af0d57",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Supporting Experimental Data for QSetu: A Modular Architecture for Scientific Workflow Execution in Heterogeneous Quantum–HPC Environments",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/gzy24cc4ws.2",
+    "source": "https://api.datacite.org/dois/10.17632/gzy24cc4ws.2",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/gzy24cc4ws.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-bc09d3dfe3ac5988a590",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "LineTune: a performance-driven width-in-the-loop workflow for continuous extrusion width variation in additive manufacturing",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25511761",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25511761",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25511761",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-04025535bd6939fb3b2c",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Replication Package for \"Do AI Agent Skills Know When Things Go Wrong? Mining Validation and Error Recovery Practices in Scientific Workflow Development\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25517400",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25517400",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25517400",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a7d408b4eaac698d1df2",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Novel and open-source workflow for measuring surface area of complex marine invertebrates",
+    "summary": "Research dataset · Environmental Data Initiative (2026).",
+    "url": "https://doi.org/10.6073/pasta/d241ddca5fe8f1096abc09e33daa2ada",
+    "source": "https://api.datacite.org/dois/10.6073/pasta/d241ddca5fe8f1096abc09e33daa2ada",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6073/pasta/d241ddca5fe8f1096abc09e33daa2ada",
+      "year": 2026,
+      "publisher": "Environmental Data Initiative"
+    }
+  },
+  {
+    "id": "datacite-c3453b233c96ecea5494",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "EHK-SCCI /SCCI-2026 Archival Package v1: Local Reproducibility and Feasibility Artefact for Layer 1 Geometric Diagnostic Workflow",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24488303",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24488303",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24488303",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c8d9a675702b2f75d3e5",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Replication Package for \"Mining AI Agent Skills for Scientific Workflow Development and Maintenance\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25511671",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25511671",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25511671",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4121910860460478461a",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Benchmarks and solvers for the Workflow Satisfiability Problem",
+    "summary": "Research dataset · The University of Nottingham (2021).",
+    "url": "https://doi.org/10.17639/nott.7116",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7116",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7116",
+      "year": 2021,
+      "publisher": "The University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-b94034bf9ff00bfc3395",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Dataset and Python workflow for: Evidence-Governed Predictive Analytics and Intervention Readiness for Energy-Water Sustainability in Smart Campuses",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24483558",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24483558",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24483558",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7e007e95a9ab756d9dee",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Input and output files for \"OZAYED Studio: a checked, restartable workflow driver and graphical interface for Quantum ESPRESSO\" (version 2: hybrid band structures through Wannier functions; perovskites with spin–orbit coupling)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24869490",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24869490",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24869490",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3c0ab91a13de8518c95f",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Dataset for \"2DTo3D: An Automated Machine-Learning Workflow for Exploring Compression-Induced Transformations of Layered Materials\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25382651",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25382651",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25382651",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f142854a4e12098787f1",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Living Evidence Map Workflow 08 final canonical dataset | run 50854177023",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25500734",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25500734",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25500734",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-da61bac1ad404efd5826",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Living Evidence Map Workflow 07 topic-coding state | run 50826881560",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25497691",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25497691",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25497691",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-33ebbb6588cbfb8afa07",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Research dataset for \"A GIS-based automated workflow for district-scale urban energy modelling using CitySim: Application, sensitivity analysis and validation\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25497155",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25497155",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25497155",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c42d20a7665202c79183",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Living Evidence Map Workflow 06 semantic geography-coding state | run 50826881560",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25496710",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25496710",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25496710",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-977a259434d7eb37adbb",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Living Evidence Map Workflow 05 deterministic species-coding state | run 50826881560",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25495684",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25495684",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25495684",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5adfe20b38ccdff2177d",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Living Evidence Map Workflow 04 relevance-screening state | run 50756582913",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25494381",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25494381",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25494381",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-eb4686ddcc13db3cc489",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Data and G-code for: A printability-guided workflow for extrusion bioprinting of alginate–Aloe vera wound dressings",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25488199",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25488199",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25488199",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-31ac489bef4e44ec7fcb",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "CoastSat Workflow and Shoreline Dataset for Harbour-Induced Coastal Erosion at Palm Beach-Azur (Zéralda, Central Algeria)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21854991",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21854991",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21854991",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c920d4347736c0f7e2df",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Living Evidence Map Workflow 03 publication-status state | run 50752115903",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25477515",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25477515",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25477515",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-05da8c425e875922dac4",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Living Evidence Map post-Workflow 02 lean canonical checkpoint | source run 50745950630",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25476271",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25476271",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25476271",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3aacf3cf7d66165d26ce",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Living Evidence Map Workflow 02 metadata enrichment state | run 50745950630",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25475743",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25475743",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25475743",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-da0fc5cc28bccd1a0eb6",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Raw data: Fluorescent-cell recovery and junction PCR can overestimate successful HITI-based endogenous tagging – a sequence-level evaluation of an N57-assisted ORANGE workflow in HEK293 cells",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25465902",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25465902",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25465902",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-719e6943bfa4a055b2a7",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "From e-mail to ERP: data, code and preregistration of a language-model order-processing workflow",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25025723",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25025723",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25025723",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-87fff23e648df88214c2",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Living Evidence Map Workflow 01 delta | run 50632586452",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25457633",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25457633",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25457633",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cc18b8bea33d60935b5a",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Supporting material, part 1, for an independent transit search in TESS QLP light curves of K and M dwarfs: funnel counts, controls, completeness measurement, catalogue comparison and reproduction workflow",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25375753",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25375753",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25375753",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6e9a836834a12d513b5b",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Supplementary data and code of Manuscript title: An Integrated Docking, Reinforcement Learning and Machine Learning Workflow for Prioritising HIV-1 Protease Inhibitor Candidates",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25455816",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25455816",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25455816",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3b5b50b65e1f9d9655ad",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "DCC and Automated Calibration Workflow in the Vacuum Metrology Group of PTB",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.33825",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.33825",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.33825",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8a7ba47cab00490c6488",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Living Evidence Map Workflow 01 human-review checkpoint | run 50599989370",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25448819",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25448819",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25448819",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-34f149b2f9f6b23ffa09",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Proteome composition and temperature in hot springs: analysis workflow and revised protocol documentation",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25034807",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25034807",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25034807",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-592607fffaa299e11d52",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Organisation of virulence and resistance genes across Escherichia coli genomes: workflow, analysis code and input tables",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23496996",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23496996",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23496996",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-300bc4f3ff9ae3720190",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Supplementary Data S1: A reproducible sensitivity workflow for voxel-scale pore descriptors from segmented micro-CT images: a carbonate velocity case study",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25426237",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25426237",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25426237",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b3fac5b570d96533aabc",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "KOLA ENSO Methodology and Workflow Guide",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25419965",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25419965",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25419965",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a5272b94d70110647679",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Living Evidence Map search archive | monthly | Workflow 00 run 50501289208",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25420538",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25420538",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25420538",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4e08e8304c7771303de8",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Sorce Data for High-Precision Calibration Workflow Achieves Above 99.9% CZ Gate Fidelity on a Scalable Superconducting Processor",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25386612",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25386612",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25386612",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f730ebfb9c466aa4fc04",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "PaveFEA-AI replication archive for \"From generated scripts to solved models: auditing specification conformance in an LLM-assisted finite-element workflow for pavement structures\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22168586",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22168586",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22168586",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-711dfc127ee6685bd877",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Dataset and analysis code: Usability, acceptance and preliminary workflow feasibility of a mobile pediatric triage app in a Brazilian public emergency unit",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23561356",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23561356",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23561356",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fba68fcef676fb2d4e0d",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Data and code for A Simulation Workflow for Rough-Road Construction and Closed-Loop Evaluation of Speed Planners",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25361923",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25361923",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25361923",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-10f4ac57bc78ad483ba6",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "SurfPro2: a relational database, curation workflow and repository of surfactant physicochemical data",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21456551",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21456551",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21456551",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3f035cce4fbfa3b85bd9",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "A reproducible computational workflow for multi-objective selection among candidate drone-delivery routes",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35398510",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35398510",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35398510",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-9c33b9eb120ee830a5b2",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Simulation Preparation Workflow: study records and analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25376850",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25376850",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25376850",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4146ba1775e040c7aaf3",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Additional file 2 of Benchmarking a novel scalable Nanopore Amplicon Genotyping workflow against Sanger sequencing for accurate variant detection",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35385939.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35385939.v1",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35385939.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-b18abb593ee671002ce1",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Hourly inputs for cross-year battery storage dispatch: Germany (2021–2025) and an Alberta reconstruction workflow (2021–2024)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25337563",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25337563",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25337563",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cc269e766d16d234bd5e",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "An Integrated Workflow for Stereochemical Characterization and LC-MS/MS Quantification of",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35359963.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35359963.v1",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35359963.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-c0f40eca732fc2bb0be0",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Dataset for: Integrated SELEX Monitoring via a Normalized Enrichment Index: A Workflow-Based Proof-of-Concept Study",
+    "summary": "Research dataset · TÜBİTAK Aperta (2026).",
+    "url": "https://doi.org/10.48623/aperta.287598",
+    "source": "https://api.datacite.org/dois/10.48623/aperta.287598",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48623/aperta.287598",
+      "year": 2026,
+      "publisher": "TÜBİTAK Aperta"
+    }
+  },
+  {
+    "id": "datacite-678ac380a130cef12c63",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Trombley et al Histotaphonomy Data and R.Studio workflow",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22778512",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22778512",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22778512",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0f7e9dfaa7fbafdbbce0",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Phylogenetic species age across 17,000 teleost fishes: habitat, body size, and a reproducible TimeTree workflow",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23484355",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23484355",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23484355",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4fe7d1d6cd1042aa88c6",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Dependency-Aware Evidence Architecture Assessment for Software Workflow Assurance: Conditional Certification, Acquisition Costs, and Failure Boundaries — Reproducibility Dataset and Code",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25299535",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25299535",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25299535",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c42f66f2186de76f3c1f",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "ACTOR: An AI Coding Agent and Software Development Workflow Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25220027",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25220027",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25220027",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-436494db861bed30c1a8",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Generative AI and Structure-Based Workflow for the De Novo Design and Optimization of DprE1 Inhibitor Candidates",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20340949",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20340949",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20340949",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-59641d5f13d28718e237",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Geospatial model, data and workflow for prioritising conservation and restoration of potential karst bat habitat connectivity in Hatungun Sub-district, Meratus Geopark, South Kalimantan",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25276616",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25276616",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25276616",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e50d296c6e66f821a895",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Supplementary data for \"Haplotype-Aware In Silico Evaluation of a Two-Step Cytochrome b High-Resolution Melting Workflow for Management-Oriented Classification of Human-Infecting Plasmodium",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25271369",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25271369",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25271369",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cc41cd23684c8d1d4ed9",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Input layers of the Open LUCC workflow: unmodified copies of public data (CNUC, FUNAI, INCRA and IBGE)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25246455",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25246455",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25246455",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-29b0148698bbea1c5d0c",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Three-Dimensional Drone Delivery Routing in Rural Hilly Terrain: A Proposed Screening Workflow for Planner Selection with Guided Initialization",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25242704",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25242704",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25242704",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b33632b5fddd63026928",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Supplementary data and analysis code for a micro-Raman workflow uncertainty study using 10 µm polystyrene model particles",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21971416",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21971416",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21971416",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7849af97855746a7f8de",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Modelled outputs for \"A data derived workflow for reservoir operations (in global hydrologic models)\" (Steyaert et al., 2025)",
+    "summary": "Research dataset · Utrecht University - Yoda (2024).",
+    "url": "https://doi.org/10.24416/uu01-f2uo5h",
+    "source": "https://api.datacite.org/dois/10.24416/uu01-f2uo5h",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.24416/uu01-f2uo5h",
+      "year": 2024,
+      "publisher": "Utrecht University - Yoda"
+    }
+  },
+  {
+    "id": "datacite-ff05446efe1fdb8fd9d0",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Supplementary material to: A Transferable \"Interpolation First—Layered Extrapolation—Cross Validation\" Workflow for Seabed Surface Temperature Estimation under Systematically Shallow Effective Water Depth of Public Datasets: A Case Study in the Qiongzhou Strait",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25222375",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25222375",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25222375",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d466ace363960bbadcb7",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Data Control and Workflow Continuity in Self-Hosted Business Automation: WAPIServer Replication Package",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25194227",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25194227",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25194227",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d238f2123b76d8e256e0",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Reading occupants behind the meter - Synthetic data workflow",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25190047",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25190047",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25190047",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fed7dfaf4ff616f51a42",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "A characterised image-analysis workflow for bright-field Gram-stained smears: code, measurements, hand-drawn segmentation ground truth and manual reference counts",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25178808",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25178808",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25178808",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3de688eebdb8a43c03f4",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Data and code for: Quantifying Watershed Water Balances Anywhere with rWaSSI: Streamlining the Reproducible Workflow of Hydrological Modelling",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24968897",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24968897",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24968897",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c94cf9b3ea4de3f6e350",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Selected atomistic configurations and reconstruction workflow for Figure 8 of an Fe–Ni–Cr finite-track molecular dynamics study",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25157363",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25157363",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25157363",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3b9e3da77bfa47db8d8f",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "2027 B2B SDR & Lead-Gen Agency Bulk CSV Email Enrichment & Workflow Benchmark",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25144099",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25144099",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25144099",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9f389b5f388f1ad44312",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Replication dataset for: Kubernetes Version Lag in Continuous Integration: A Survival Analysis of Workflow Histories",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25110830",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25110830",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25110830",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b466fb284ef938514b4a",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Additional file 3 of AI-assisted preoperative anesthesia evaluation workflow versus conventional bedside evaluation: a randomized controlled non-inferiority trial",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35304319.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35304319.v1",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35304319.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-3722b16af04a57972d6d",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Additional file 1 of AI-assisted preoperative anesthesia evaluation workflow versus conventional bedside evaluation: a randomized controlled non-inferiority trial",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35304313",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35304313",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35304313",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-8c17b3a2c2fdd6e46318",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Multi-Frame Archival Reference Plates and Combine Photos Workflow for Reproducible Image-to-Video Generation",
+    "summary": "Research dataset · Free Image to Video Open Workflows (2026).",
+    "url": "https://doi.org/10.17613/ppsy6-fvy64",
+    "source": "https://api.datacite.org/dois/10.17613/ppsy6-fvy64",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17613/ppsy6-fvy64",
+      "year": 2026,
+      "publisher": "Free Image to Video Open Workflows"
+    }
+  },
+  {
+    "id": "datacite-99e472ed6b953e66cf6b",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "An accessible analytical flow based QTOF DDA parameters optimization workflow for preliminary protein identification and screening",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25005458",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25005458",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25005458",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a5a9a3972fbc84970e72",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "An End-to-End Workflow for Artificial Intelligence-Assisted Humanoid Character Production and Game Engine Rendering",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25085349",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25085349",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25085349",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2abbcae29b6f8fcb9478",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Replication Package: Under the Hood: Challenges, Resolution Dynamics, and Evolution of Scientific Workflow Components",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23627021",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23627021",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23627021",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-623639e6a9d4f9be40fc",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Autonomous Transaction Continuity and Exit Governance: A Reproducible Research Dataset of Contractual Rights, Agent Workflow States, Supplier Order Responses, and Commercial Handover Conditions (2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25070278",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25070278",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25070278",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-53f1c792ff372c889bb0",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Finite-element benchmarks and MATLAB workflow for crack-aware mixed-mode J-integral evaluation",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/96kbv8rf47.2",
+    "source": "https://api.datacite.org/dois/10.17632/96kbv8rf47.2",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/96kbv8rf47.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-0f0464790e13c65602e9",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "MATLAB computational workflow and external benchmarking for AI-server cooling-mode selection",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/zvhg76dmv6.2",
+    "source": "https://api.datacite.org/dois/10.17632/zvhg76dmv6.2",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/zvhg76dmv6.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-0ae9de984d05365b2957",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Dataset and Reproducible Workflow for: Fitness-for-use evaluation of a lake-storage reconstruction based on multi-mission satellite observations in eastern Central Asia (2003–2025)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25062671",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25062671",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25062671",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9a522e6b5bab2f5f1213",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Rice pile photographs, Python code, and Orange workflow for \"Data leakage in broken rice kernel classification with morphology and pretrained CNN features\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25042386",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25042386",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25042386",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-523bd1ded281bb3c5ae5",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Supplementary data for an ANI-guided Galaxy-based workflow for comparative genomic analysis of ESBL-producing Enterobacterales bloodstream isolates",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25016467",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25016467",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25016467",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2ae7ebc0c9269ba8cb7a",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Data and code for: Evaluating Small Soil-Cement Weirs from Space: A Registered Difference-in-Differences Workflow with Validated Pseudo-Weir Controls in Northeast Thailand",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25028255",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25028255",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25028255",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5bab35836a68880f292e",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Drill core photograph slices and labels for \"Automated classification of drill core photographs: a complete workflow for weakly supervised training\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25023667",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25023667",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25023667",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-43605bf86889cc97483c",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "GROMACS segmented simulation workflow runner for a chitin synthase–tapinarof study",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25008164",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25008164",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25008164",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-74d9ae5268d89065fb0d",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Data and results from the paper \"Controlling Movement in Iron Age and Early Roman Alto Alentejo? A Workflow for the Geospatial Study of Visual Control Potential over Mobility\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23039601",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23039601",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23039601",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-500fe25b5f4b93080e01",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "A characterised image-analysis workflow for bright-field Gram-stained smears: code, measurements and manual reference counts",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23062633",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23062633",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23062633",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b11be0c2606490b0fd72",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "fnirs-flow-evidence: Evidence and traceability archive for fNIRS workflow methods",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22044701",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22044701",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22044701",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ede285930bc65d412769",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Input and output files for \"OZAYED Studio: a checked, restartable workflow driver and graphical interface for Quantum ESPRESSO\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24869491",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24869491",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24869491",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-13abed880cc69e033d06",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Medicinal plant diversity in the Ukrainian steppe region: taxonomic inventories, species classification, and analytical workflow",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24983667",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24983667",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24983667",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-63515c1d950d1c36b2c2",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Photogrammetric documentation and virtual RTI workflow for the Casa del Corregidor inscription",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21254799",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21254799",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21254799",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b0730693a5053da0130a",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "A Forensic Timeline Workflow for Cross-Lingual Wikipedia Editing on Contested Cultural Heritage: Data and Code",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24931151",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24931151",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24931151",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-58e1836200bbe27e0788",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Development and Implementation of an AI-Assisted Workflow for Preliminary Hemoglobin Quantitation Interpretation",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/uhrr79",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/uhrr79",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/uhrr79",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-77624ad67a833437f065",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "An Integrated Computational Workflow for Systematic Identification of Epstein-Barr Virus Immunoevasins and Structural Prioritisation of Host Protein Interactions",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/dvsrtknwh5.3",
+    "source": "https://api.datacite.org/dois/10.17632/dvsrtknwh5.3",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/dvsrtknwh5.3",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-d0e7dc1150ed5a09694a",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "(rawfiles) A spatial mRNA profiling workflow using Rapid Amplified Multiplex FISH (RAMFISH)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24380183",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24380183",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24380183",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c4c8bdd536c9894c0a0a",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Partial Visibility of Clinical 3D Printing: Public Reporting at 100 Top-Ranked Hospitals. Census data, workflow profiles, methods and analysis code",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24922920",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24922920",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24922920",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-32281f3660421a401d41",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "P5A native reproducibility package: frozen RNA-seq workflow-release benchmark",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24638183",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24638183",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24638183",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e51898fc46551679ad38",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Root-bounded evidence reconstruction for software workflow assurance: fault injection, abstention, and failure boundaries — Reproducibility archive",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24918698",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24918698",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24918698",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2bccd6598c107c0cf728",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Replication dataset for: How Workflow Files Evolve: Action Pinning, Permission Narrowing, and Trigger Restriction in the Git History of Infrastructure Repositories",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24912967",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24912967",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24912967",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a29acff3fd50e5208efc",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Processed data for: A proxy-based workflow for seagrass above-ground carbon from satellite embeddings: accuracy declines with distance from field data",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24889004",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24889004",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24889004",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7338396b4d38b6220cd5",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Supplementary archive: Beyond Successful Jobs, a reliability audit of a computational chemistry workflow on JUPITER Booster",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24892200",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24892200",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24892200",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ebd8428694c538545352",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "EvalNutri Sport 1.0: verification package (simulated profiles, independent implementation, expert spreadsheet comparison and workflow analysis)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24883207",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24883207",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24883207",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-131887b3ed6ff8250fbe",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Cytosine base editing workflow for quality-controlled multiplex-knockout hiPSC lines - supplementary data. Kirschner et al., 2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19652562",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19652562",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19652562",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a39bf30b6427bbf34e99",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Data and code for a configuration-driven workflow for conservation-constrained urban design",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34789833.v2",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34789833.v2",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34789833.v2",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-773a4f59dafeb24a336a",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Machine learning workflow to model chirality-aware interactions in HPLC",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24827577",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24827577",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24827577",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7ce853b4a53a30b830fc",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Workflow for modelling exposure to the food environment",
+    "summary": "Research dataset · Recherche Data Gouv (2026).",
+    "url": "https://doi.org/10.57745/dritgu",
+    "source": "https://api.datacite.org/dois/10.57745/dritgu",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57745/dritgu",
+      "year": 2026,
+      "publisher": "Recherche Data Gouv"
+    }
+  },
+  {
+    "id": "datacite-058766fc579e67daa0d5",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Team governance, workflow enactment and perceived Teamwork Quality in student IT projects: Evidence from Botswana",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34971340.v3",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34971340.v3",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34971340.v3",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-7581387642e89d84ddd1",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Workflow-structured project learning and perceived Teamwork Quality in IT project management education in Botswana",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34971340.v2",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34971340.v2",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34971340.v2",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-cdf9de4119cae316181d",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Supplementary materials for \"Where Codified Design Vocabulary First Emerges in Text-Mediated Human-AI Collaboration: A Trace Analysis of Vocabulary Movement in a University Lecture-Slide Workflow\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24812042",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24812042",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24812042",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f7c211e94aade2221693",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "A flow-infusion mass spectrometry and spectral binning workflow for comparative metabolomic profiling of dry fruits",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.35856",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.35856",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.35856",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-83702d47b7d6a795a958",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Reproducible Workflow for Random Forest, Mixed-Effects Random Forest, SHAP Values, and Multilevel Modelling on International Large-Scale Assessment Data",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24787999",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24787999",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24787999",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d675ab22835fd667ef52",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Workflow recovery and review-call accounting: evidence and analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24788277",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24788277",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24788277",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-87d35d1b24179da6b45f",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "From member sizing to workshop drawings: Acceptance tests for an AI-assisted structural steel workflow in a building retrofit",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24442695",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24442695",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24442695",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-498d2e715c3b2254c592",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Supplmentary Collembola data for: PhyloAI: An Auditable, Recoverable, and AI-Assisted Workflow for Marker-Based Phylogenomics",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35200837",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35200837",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35200837",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-1941deada272f7f5d65a",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Workflow data for \"Rare-event estimation in crystal plasticity using delayed-acceptance subset simulation within an application-agnostic workflow framework\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24597060",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24597060",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24597060",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-57aaca0940ad0c7c38e2",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Reference data and container images for a portable, containerized GATK-based RNA-seq variant-calling workflow",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24636297",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24636297",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24636297",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d2d301f138c3dccffb1d",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "A Reproducible Dual-Database Workflow for Bibliometric Analysis of Rare Craniofacial Diseases: A Case Study of Psychosocial Research on Microtia",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24100848",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24100848",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24100848",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-92511a2459287637b325",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "PRISMA screening log — How heavy is the electronic health record inbox, and what reduces it? A systematic review of inbox burden and non-AI workflow interventions",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24742158",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24742158",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24742158",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-563343962eb7cc1f13a7",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Development of an integrated multi-omic targeted workflow for Gammarus fossarum: a proof-of-concept application to study endocrine disruption in environmental species",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34031329.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34031329.v1",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34031329.v1",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-a087f969090cd7519973",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "Python and R workflow for \"Digital Affordances and Consumer Emotions\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24722857",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24722857",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24722857",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fbea4bf4548f9880593a",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "MotionGraphics.tv: Motion Graphics AI Workflow Checklist (motiongraphics.tv)",
+    "summary": "Research dataset · MotionGraphicsTV (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24720677",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24720677",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24720677",
+      "year": 2026,
+      "publisher": "MotionGraphicsTV"
+    }
+  },
+  {
+    "id": "datacite-255cb0ba39f30dfd3f14",
+    "type": "dataset",
+    "domain": "productivity",
+    "name": "MotionControlAI: AI Motion Control Workflow Checklist (motion-control.co)",
+    "summary": "Research dataset · MotionControlAI (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24720465",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24720465",
+    "tags": [
+      "productivity",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24720465",
+      "year": 2026,
+      "publisher": "MotionControlAI"
+    }
+  }
+]

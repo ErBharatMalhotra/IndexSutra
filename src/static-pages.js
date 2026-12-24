@@ -16,6 +16,7 @@ export function resourcePage(entry, related, base = '') {
   const body = '<section class="panel"><p><a href="../topics/'+domain+'-1.html">'+html(DOMAINS[domain])+'</a></p>' +
     '<div class="overline">'+html(LABELS[entry.type])+'</div><h1>'+html(entry.name)+'</h1><p>'+html(entry.summary)+'</p>' +
     '<p>Pricing / access: '+html(entry.pricing || 'unknown')+'</p>' +
+    (entry.dataciteSource ? '<p>DataCite metadata · '+html(entry.dataciteSource.doi)+' · '+html(entry.dataciteSource.year)+'. Dataset access and licensing depend on the provider.</p>' : '') +
     (entry.repositoryHealth ? '<p>GitHub repository checked '+html(entry.repositoryHealth.checkedAt)+
       (entry.repositoryHealth.archived ? ' · Archived' : ' · Public, not archived')+'.</p>' : '') +
     (entry.linkHealth ? '<p>Link HEAD check '+html(entry.linkHealth.status)+' · '+html(entry.linkHealth.checkedAt)+'.</p>' : '') +

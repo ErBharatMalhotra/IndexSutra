@@ -1,0 +1,4412 @@
+[
+  {
+    "id": "datacite-0142ba2820f98dfa6498",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "data for \"SUSTAINABILITY, QUALITY OF LIFE &amp; WELLBEING\"",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.014qj",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.014qj",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.014qj",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-58cb985805d86b919806",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "The Mediating Role of Physical Exercise on Subjective Wellbeing in Older Adults'data",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.29459",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.29459",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.29459",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9aa08b73df7a2cf2490e",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Data from: Accessing support for co-occurring ADHD and trauma. A narrative analysis of adults’ healthcare experiences and their influence on identity and wellbeing",
+    "summary": "Research dataset · University of Nottingham (2026).",
+    "url": "https://doi.org/10.17639/nott.26156",
+    "source": "https://api.datacite.org/dois/10.17639/nott.26156",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.26156",
+      "year": 2026,
+      "publisher": "University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-22a1af31d8ab0aca4004",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Everyday Life and Wellbeing: Longitudinal wearable and diary data from Switzerland",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25528359",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25528359",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25528359",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7400559efa38ebc68d08",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Psychological detachment from work predicts mental wellbeing of working-age adults: findings from the ‘Wellbeing of the Workforce’ (WoW) prospective longitudinal cohort study",
+    "summary": "Research dataset · The University of Nottingham (2024).",
+    "url": "https://doi.org/10.17639/nott.7435",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7435",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7435",
+      "year": 2024,
+      "publisher": "The University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-c195aab589799e3bc647",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Autistic Veterinary Surgeon Mental Wellbeing and Psychosocial Working Conditions",
+    "summary": "Research dataset · The University of Nottingham (2023).",
+    "url": "https://doi.org/10.17639/nott.7280",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7280",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7280",
+      "year": 2023,
+      "publisher": "The University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-1c8114b93d3509fc146e",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Understanding and Supporting the Pathology Workforce – Qualitative interview dataset (Sections 1 and 2): contributors to work-related stress, burnout and wellbeing.",
+    "summary": "Research dataset · University of Manchester (2026).",
+    "url": "https://doi.org/10.48420/35449975",
+    "source": "https://api.datacite.org/dois/10.48420/35449975",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48420/35449975",
+      "year": 2026,
+      "publisher": "University of Manchester"
+    }
+  },
+  {
+    "id": "datacite-6719b73d8f9659471972",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Replication Package: Work Without Forfeiting Worship: Shift Design, Belonging and Wellbeing Among Faith-Community Employees in a Church-Hosted Service Enterprise",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25389857",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25389857",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25389857",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7afb19fbd7096d7a9b5e",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "The Effect of Resetting Instagram’s Recommender Algorithm on Young Women’s Body Image, Mental Health, and Wellbeing",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/nsk22njgcp.1",
+    "source": "https://api.datacite.org/dois/10.17632/nsk22njgcp.1",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/nsk22njgcp.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-074e0e2fea0176212e55",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Data & Code for the peer- review manuscript: When Art Enters the City (and You Don't Call It Out): A Between-participants Study of Urban Mural Impacts on Neighborhood Perceptions, Perceived Wellbeing, and Quality of Life",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25283900",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25283900",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25283900",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5628c852f252ea3e4c7a",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Q5-GSE Track 5: Educator &amp; Faculty AI-Innovation, Assessment Ethics &amp; Digital Wellbeing Bilingual Psychometric Battery (Q5-FTWS, Q5-TCEI, Q5-AAEI, Q5-IDPU)",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/cg23xjbzbg.1",
+    "source": "https://api.datacite.org/dois/10.17632/cg23xjbzbg.1",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/cg23xjbzbg.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-5f59ea3875a7692ea4fa",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Social Exclusion and Subjective Wellbeing Among Widowed Women in Khulna City, Bangladesh: A Cross-Sectional Study",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35316631.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35316631.v1",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35316631.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-de7e09264bb6a6bceb5c",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "One Nation/One Project: Relationships Between Arts Participation, Social Cohesion, and Wellbeing, United States, 2022-2025",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr39762",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr39762",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr39762",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-6ca7bcb85de34e6cdb8b",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Interoceptive awareness, somatic symptoms, and psychological wellbeing in university students: Dataset and analysis script",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25104300",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25104300",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25104300",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-584c023dc9a2ca2ccb8a",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Additional file 1 of From awareness to action: political economy lessons from country studies to advance adolescent mental health and wellbeing",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35286570.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35286570.v1",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35286570.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-bce609e70f55dd26df6c",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Supplementary information files for \"A longitudinal mixed methods investigation into young people’s collective environmental action, climate change distress, and wellbeing: The EnvironMental Action study\"",
+    "summary": "Research dataset · Loughborough University (2026).",
+    "url": "https://doi.org/10.17028/rd.lboro.35276899",
+    "source": "https://api.datacite.org/dois/10.17028/rd.lboro.35276899",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17028/rd.lboro.35276899",
+      "year": 2026,
+      "publisher": "Loughborough University"
+    }
+  },
+  {
+    "id": "datacite-43785d8b710e9e066f89",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Related Data for: Associations of physical activity with physical literacy and mental wellbeing in active adults: A mixed-methods study",
+    "summary": "Research dataset · NIE Data Repository (2026).",
+    "url": "https://doi.org/10.25340/r4/ltpggv",
+    "source": "https://api.datacite.org/dois/10.25340/r4/ltpggv",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25340/r4/ltpggv",
+      "year": 2026,
+      "publisher": "NIE Data Repository"
+    }
+  },
+  {
+    "id": "datacite-74002b40816f287025cc",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Wearable Technologies Support Athlete Psychological Wellbeing Yet Create Cognitive Risks When Utilized Excessively During Competition",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24993387",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24993387",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24993387",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6815686acd7bb212dcc5",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Satellite-Based Grid-Year Dataset for Border Accessibility, Local Economic Prosperity, and Spatial Wellbeing in Türkiye's European Frontier, 2014–2025",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22810098",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22810098",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22810098",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a7cb2f91501e279af499",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Dataset for: What smallholders want from conservation incentives: A Q-method study of wellbeing priorities in Peru and Kenya (2025)",
+    "summary": "Research dataset · International Potato Center (2026).",
+    "url": "https://doi.org/10.21223/p3/wutapz",
+    "source": "https://api.datacite.org/dois/10.21223/p3/wutapz",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.21223/p3/wutapz",
+      "year": 2026,
+      "publisher": "International Potato Center"
+    }
+  },
+  {
+    "id": "datacite-dd96acf1070881deabe6",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Nostalgia, Authenticity and Psychological Wellbeing Survey and Data",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24795705",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24795705",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24795705",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-763aa913aaf61645c529",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Gut health, postnatal wellbeing and attachment. Honours Thesis 2026",
+    "summary": "Research dataset · Federation University Australia (2026).",
+    "url": "https://doi.org/10.25955/32721675",
+    "source": "https://api.datacite.org/dois/10.25955/32721675",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25955/32721675",
+      "year": 2026,
+      "publisher": "Federation University Australia"
+    }
+  },
+  {
+    "id": "datacite-bd5a0bf4e4c960ee3a57",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Pre-outcome records and results release for the World Values Survey wave 7 analysis of moral strictness and wellbeing (OSF registration pt89k)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24643247",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24643247",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24643247",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4fece4dc5f7db97d38d5",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Supplementary Information workbook for \"Conditions and methods for creating composite indices of sustainable and inclusive wellbeing: a critical review\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24680727",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24680727",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24680727",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3e8445ca5bdbdf6d47d6",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Pre-outcome records for the World Values Survey wave 7 analysis of moral strictness and wellbeing (OSF registration pt89k)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24672164",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24672164",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24672164",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9a7cc3d9a56651b64612",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Analysis package for \"Climate variability, food security and wellbeing among women farmers in semi-arid South India: A qualitative study\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24651370",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24651370",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24651370",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-33bbbef3e068ca8939c2",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "\"CareContinuum: Synthetic Longitudinal Healthcare, Caregiver Coordination, Voice Metadata, and Wellbeing Dataset (v1.0)\"",
+    "summary": "Research dataset · IEEE DataPort (2026).",
+    "url": "https://doi.org/10.21227/2m4r-xk27",
+    "source": "https://api.datacite.org/dois/10.21227/2m4r-xk27",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.21227/2m4r-xk27",
+      "year": 2026,
+      "publisher": "IEEE DataPort"
+    }
+  },
+  {
+    "id": "datacite-c52a25c49ff9dca01c89",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Nature Journalling as a Pathway to Children's Wellbeing and Environmental Stewardship",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/8dsxdzcrct.1",
+    "source": "https://api.datacite.org/dois/10.17632/8dsxdzcrct.1",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/8dsxdzcrct.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-09ea21680bc533d92b2c",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Beyond Assistance: Positioning the Humanitarian Workers' Role and Its Implications for Care and Wellbeing in a Reception Centre for Unaccompanied Foreign Minors in Cyprus",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24540047",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24540047",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24540047",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e4d902f8a6e4738b37fc",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Data for: Perceived urban residential blue-space attributes and children's wellbeing: Activity, restoration and site-related variation in two inland settings",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23551668",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23551668",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23551668",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-663438d9629bc8440dfb",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "NordChild - The Nordic Study of Children’s Health and Wellbeing",
+    "summary": "Research dataset · University of Gothenburg (2019).",
+    "url": "https://doi.org/10.5878/d1e5-yk77",
+    "source": "https://api.datacite.org/dois/10.5878/d1e5-yk77",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5878/d1e5-yk77",
+      "year": 2019,
+      "publisher": "University of Gothenburg"
+    }
+  },
+  {
+    "id": "datacite-2fdeb429adfa1063def3",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Replication Data for: Levitats, Zellman, Fox (2026) Whose religion, whose wellbeing? Government support for religion and psychological outcomes in Christian-majority states",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/3fpsfk",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/3fpsfk",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/3fpsfk",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-29f6abf4d944e3aa22da",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Lucknow Work and Wellbeing Survey (LWWS): Companion Dataset for \"Statistics for Social Researchers",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24392675",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24392675",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24392675",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-56b5d0997c7b0957eb05",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "National Wellbeing Survey, United States, 2025",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr39974",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr39974",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr39974",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-e42b657fc420496ceb8c",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Dataset on VR experiences and wellbeing",
+    "summary": "Research dataset · European Commission, Joint Research Centre (2026).",
+    "url": "https://doi.org/10.2905/jrc.6kptyzr",
+    "source": "https://api.datacite.org/dois/10.2905/jrc.6kptyzr",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.2905/jrc.6kptyzr",
+      "year": 2026,
+      "publisher": "European Commission, Joint Research Centre"
+    }
+  },
+  {
+    "id": "datacite-f059f8f3da5720af2b3c",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Data from a randomized controlled trial examining a self-guided online intervention to promote parent/caregiver wellbeing and positive parenting following pediatric traumatic brain injury (2023-2025)",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr320625.v1",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr320625.v1",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr320625.v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-446ac303448c86ed77be",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Replication package for \"Efficient among peers, distant from the frontier: converting pro-poor growth and human capital into social safety and wellbeing\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24313122",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24313122",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24313122",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ac169162cab9d0614c30",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "What's Your Summit? Personality, Self-Regulation and Exercise Goal Commitment as Predictors of Eudaimonic Wellbeing in Adults Pursuing Exercise Goals",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24182790",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24182790",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24182790",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bd15b295f133f2bbc90b",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "National Wellbeing Survey, United States, 2024",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr39493",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr39493",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr39493",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-39cbf2fa0b2acf39d524",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "The Future of Families and Child Wellbeing Study (FFCWS), Public Use, United States, 1998-2024",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2011).",
+    "url": "https://doi.org/10.3886/icpsr31622.v6",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr31622.v6",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr31622.v6",
+      "year": 2011,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-083d99dc704ff27d4e1e",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "CLIMATE CHANGE ADAPTATION STRATEGIES EMPLOYED BY RURAL FEMALE FARMERS: IMPLICATIONS FOR WELLBEING SURVEY DATASET",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24056344",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24056344",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24056344",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b45897edcd7c8c34a84c",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Political wellbeing indicators",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/ucz86u",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/ucz86u",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/ucz86u",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-8c26caa672e033717750",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Replication Data for: POLITICAL WELLBEING INDICATORS",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/adgg4g",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/adgg4g",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/adgg4g",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-753705abbaf5523ee275",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Urban green space use and perceptions are associated with psychological wellbeing among adults in Dhaka Bangladesh",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/pr3yj69smr.1",
+    "source": "https://api.datacite.org/dois/10.17632/pr3yj69smr.1",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/pr3yj69smr.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-cdb7e19838645c394116",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Data set for qualitative exploration of wellbeing in psychological professional trainees",
+    "summary": "Research dataset · University of Leicester (2026).",
+    "url": "https://doi.org/10.25392/leicester.data.34886685",
+    "source": "https://api.datacite.org/dois/10.25392/leicester.data.34886685",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25392/leicester.data.34886685",
+      "year": 2026,
+      "publisher": "University of Leicester"
+    }
+  },
+  {
+    "id": "datacite-28c697bc9950b27941bd",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Metadata spreadsheet for selection of weightings used in Eco-wellbeing network tool",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e258736",
+    "source": "https://api.datacite.org/dois/10.3886/e258736",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e258736",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-38c4326b743afda39da7",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "BEYOND PROTECTION: SOCIAL SUPPORT, WELLBEING, AND SOCIAL INTEGRATION AMONG REFUGEES UNDER TEMPORARY AND INTERNATIONAL PROTECTION IN TURKEY",
+    "summary": "Research dataset · Zenodo (2025).",
+    "url": "https://doi.org/10.5281/zenodo.17603043",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.17603043",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.17603043",
+      "year": 2025,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fe0b32f57131468b6098",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "The Teachers' Occupational Wellbeing Study",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.13467024",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.13467024",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.13467024",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9d41462f712ec8ec510e",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Osrednjeslovenska (Ljubljana region): Survey on wellbeing impact of package-based vs. canteen-based food donation",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23660519",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23660519",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23660519",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d9e2facd83e56ed6f027",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Osona (ES): Survey on urban landscape and wellbeing quality",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23660317",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23660317",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23660317",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-228d2279039d28ac4051",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Generative AI, Learning Readiness, and Wellbeing: Survey Data from 412 Law Students in Bangladesh",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/f26fhdpw23.2",
+    "source": "https://api.datacite.org/dois/10.17632/f26fhdpw23.2",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/f26fhdpw23.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-9becdd28d89b9e4b1976",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Wellbeing, Identity &amp; Nutrition in Climbing (WIN-CLIMB): Anonymised Quantitative Survey Dataset",
+    "summary": "Research dataset · King's College London (2026).",
+    "url": "https://doi.org/10.18742/33972121",
+    "source": "https://api.datacite.org/dois/10.18742/33972121",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.18742/33972121",
+      "year": 2026,
+      "publisher": "King's College London"
+    }
+  },
+  {
+    "id": "datacite-7ce5575655dde8f92245",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "The effects of meaningfulness and loss of meaning on crew wellbeing during 100 day...",
+    "summary": "Research dataset · European Space Agency (2026).",
+    "url": "https://doi.org/10.57780/esa-200d9e7",
+    "source": "https://api.datacite.org/dois/10.57780/esa-200d9e7",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57780/esa-200d9e7",
+      "year": 2026,
+      "publisher": "European Space Agency"
+    }
+  },
+  {
+    "id": "datacite-dc28239f40e285478537",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Individual and Marital Wellbeing Study",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.18126448",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.18126448",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.18126448",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-45843c69b3e149262796",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Armed Forces Community demographic, referral, UCLA loneliness scale, WEMWBS wellbeing scale anonymised dataset",
+    "summary": "Research dataset · Northumbria University (2026).",
+    "url": "https://doi.org/10.25398/rd.northumbria.33270795",
+    "source": "https://api.datacite.org/dois/10.25398/rd.northumbria.33270795",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25398/rd.northumbria.33270795",
+      "year": 2026,
+      "publisher": "Northumbria University"
+    }
+  },
+  {
+    "id": "datacite-5dc3e289232e48cfdc93",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Annual Population Survey: Subjective Well-Being, April - September, 2011",
+    "summary": "Research dataset · UK Data Service (2012).",
+    "url": "https://doi.org/10.5255/ukda-sn-6994-1",
+    "source": "https://api.datacite.org/dois/10.5255/ukda-sn-6994-1",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5255/ukda-sn-6994-1",
+      "year": 2012,
+      "publisher": "UK Data Service"
+    }
+  },
+  {
+    "id": "datacite-9f202d5af39a99fae797",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Data repository - High wellbeing with lower energy consumption: scenarios for India's residential sector",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23599911",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23599911",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23599911",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-63cc50a411c831050325",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Compendium of Environmental Sustainability Indicator Collections: The Wellbeing of Nations",
+    "summary": "Research dataset · Harvard Dataverse (2025).",
+    "url": "https://doi.org/10.7910/dvn/waicio",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/waicio",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/waicio",
+      "year": 2025,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-0ab20be1f35db04e8ccf",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Language teacher identity, agency, and wellbeing: A bibliometric analysis of intellectual foundations and research connections",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23454961",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23454961",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23454961",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-822a1a8389f0dd7bef2e",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "digital wellbeing reviews",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23411356",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23411356",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23411356",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4c6ff809ca1404b7a987",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Adolescent family affects adult wellbeing in Japan and the U.S. (1976-2013)",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e100117",
+    "source": "https://api.datacite.org/dois/10.3886/e100117",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e100117",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-b6be0e66daa1863307ff",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Medical student' wellbeing and lifestyles",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e101228v1",
+    "source": "https://api.datacite.org/dois/10.3886/e101228v1",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e101228v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-aebc5c86cbe0caafc35c",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Wellbeing and Voting Shifts",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e101660v2",
+    "source": "https://api.datacite.org/dois/10.3886/e101660v2",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e101660v2",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-580ab4e761ce922d7acb",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Polish adaptation of the Warwick–Edinburgh Mental Wellbeing Scale",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e120071",
+    "source": "https://api.datacite.org/dois/10.3886/e120071",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e120071",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-de313998b79a7bd3d8de",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "The Effects of the COVID-19 Crisis on Resident Wellbeing in a Community Teaching Hospital",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e134681v1",
+    "source": "https://api.datacite.org/dois/10.3886/e134681v1",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e134681v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-1ae21761aa0989c9c9bb",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Data and code for Mental wellbeing and job loss during health crisis: International evidence",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e179521",
+    "source": "https://api.datacite.org/dois/10.3886/e179521",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e179521",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-e4710c2fa723672f0b8b",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Men's Wellbeing",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e247174v1",
+    "source": "https://api.datacite.org/dois/10.3886/e247174v1",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e247174v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-1413193e747107f80190",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Academic AI Practices and Student Wellbeing: A Survey Dataset of 412 Law Students in Bangladesh",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/gvrcgf2rz5",
+    "source": "https://api.datacite.org/dois/10.17632/gvrcgf2rz5",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/gvrcgf2rz5",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-19e93d38a54cf22a3c47",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Digital Wellbeing and Screen-Time Habits Survey Dataset",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/3bzfxjhdmg.1",
+    "source": "https://api.datacite.org/dois/10.17632/3bzfxjhdmg.1",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/3bzfxjhdmg.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-937e4cd6f607d950ef51",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Student Wellbeing and Digital Habits Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23262561",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23262561",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23262561",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-136603657995d6086bdd",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "California Safety and Wellbeing Survey, 2018",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e153263v1",
+    "source": "https://api.datacite.org/dois/10.3886/e153263v1",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e153263v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-567747753decacf30396",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Wellbeing Champion Study - Survey dataset",
+    "summary": "Research dataset · York St John University (2026).",
+    "url": "https://doi.org/10.25421/yorksj.34227840",
+    "source": "https://api.datacite.org/dois/10.25421/yorksj.34227840",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25421/yorksj.34227840",
+      "year": 2026,
+      "publisher": "York St John University"
+    }
+  },
+  {
+    "id": "datacite-66069fcd47f2b72a5716",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Additional file 7 of Epigenome-wide association study meta-analysis of wellbeing",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34212993",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34212993",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34212993",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-f369f5fe5a46a5ec49a9",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Additional file 6 of Epigenome-wide association study meta-analysis of wellbeing",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34212987.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34212987.v1",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34212987.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-0f3df33702ee70b3cf6f",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Additional file 5 of Epigenome-wide association study meta-analysis of wellbeing",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34212981.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34212981.v1",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34212981.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-456899e36d1a7dcbd0e5",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Data for Occupational stress, coping and wellbeing amongst registered psychologists working with people with intellectual disabilities during the COVID-19 pandemic in the United Kingdom",
+    "summary": "Research dataset · University of Warwick (2026).",
+    "url": "https://doi.org/10.82444/warw.34024701",
+    "source": "https://api.datacite.org/dois/10.82444/warw.34024701",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.82444/warw.34024701",
+      "year": 2026,
+      "publisher": "University of Warwick"
+    }
+  },
+  {
+    "id": "datacite-74f91df0db6f2d51dd98",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Tantra and Women's Wellbeing: A Scoping Review",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/r7zdhbh45z.1",
+    "source": "https://api.datacite.org/dois/10.17632/r7zdhbh45z.1",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/r7zdhbh45z.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-2d3845f6d4109ade5697",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Community Wellbeing and Entrepreneurial Intentions in Rural Jammu",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/pmjf3ymvj7.1",
+    "source": "https://api.datacite.org/dois/10.17632/pmjf3ymvj7.1",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/pmjf3ymvj7.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-d40bcf0a8a37329bc5f5",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Dataset on loneliness, social isolation, mental health, and wellbeing in older adults living in urban and rural Pyrenean areas of La Rioja, Spain",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22936645",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22936645",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22936645",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f338e8f91012d19110e8",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Interplay Between Momentary Wellbeing and Social Media Use",
+    "summary": "Research dataset · Radboud University (2022).",
+    "url": "https://doi.org/10.34973/yyc0-8588",
+    "source": "https://api.datacite.org/dois/10.34973/yyc0-8588",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34973/yyc0-8588",
+      "year": 2022,
+      "publisher": "Radboud University"
+    }
+  },
+  {
+    "id": "datacite-f0a1f699ae02dfa2b66e",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Digital parenting and children’s digital wellbeing outcomes: A systematic review",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.32101117.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32101117.v1",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.32101117.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-ddbe58a858d98617a468",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Enhancing the wellbeing of online doctoral researchers",
+    "summary": "Research dataset · Lancaster University (2026).",
+    "url": "https://doi.org/10.17635/lancaster/researchdata/754",
+    "source": "https://api.datacite.org/dois/10.17635/lancaster/researchdata/754",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17635/lancaster/researchdata/754",
+      "year": 2026,
+      "publisher": "Lancaster University"
+    }
+  },
+  {
+    "id": "datacite-bd8bc4da6a9b27afc5eb",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Data and Materials for \"Human–AI Interaction in Employment Decisions: A Systematic Evidence Map of Fairness, Trust, Wellbeing, and Human Oversight",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22849077",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22849077",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22849077",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-05353886d524e7db53f9",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Gallup Panel COVID-19 and Wellbeing Survey",
+    "summary": "Research dataset · Redivis (2026).",
+    "url": "https://doi.org/10.57761/3c41-z664",
+    "source": "https://api.datacite.org/dois/10.57761/3c41-z664",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57761/3c41-z664",
+      "year": 2026,
+      "publisher": "Redivis"
+    }
+  },
+  {
+    "id": "datacite-99d68a6bdfb2dbb52a4a",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Anonymised Survey Dataset: Student Perceptions of Wellbeing and Structural Civic Agency in Higher Education — Beyond Active Citizenship (CSE-26-0013)",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.32414913",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32414913",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.32414913",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-5399f9a2e00afc6d5080",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "World Risk Poll 2026 Report: A resilient life: How wellbeing shapes the capacity to cope",
+    "summary": "Research dataset · Lloyd's Register Foundation (2026).",
+    "url": "https://doi.org/10.60743/sbwn-m411",
+    "source": "https://api.datacite.org/dois/10.60743/sbwn-m411",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.60743/sbwn-m411",
+      "year": 2026,
+      "publisher": "Lloyd's Register Foundation"
+    }
+  },
+  {
+    "id": "datacite-ff691cc4db109a42fdf9",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "From Mental Wellbeing to Sustainable Action: The Role of Burnout and Systems Thinking in Shaping University Entrepreneurs — A PLS-SEM Approach.",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20598717",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20598717",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20598717",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-03b777c135b1cb80edde",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Freirean Pedagogy for Equitable Assessment, Decolonial Governance, and Cognitive Wellbeing in the Age of Artificial Intelligence: A Systematic Review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22667957",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22667957",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22667957",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4c30a5417dfab200b3fc",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Data extraction and supplementary materials for: Digital Occupational Health and Wellbeing Interventions for Emergency, Public Safety, and High-Stress Workforces: A Scoping Review of Design, Engagement, Outcomes, and Implementation",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21481655",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21481655",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21481655",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b517bfaf57185ae6935f",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "UntitleDataset for a Meta-Analysis of Teacher Wellbeing and Turnover Intention During Educational Restructuring in China (2021–2026)",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33456787",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33456787",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33456787",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-4170e7f76cb1e1a1074a",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Survey on the Effects of COVID-19 on the Wellbeing of Mexico City Households (ENCOVID- 19 CDMX – DECEMBER 2020)",
+    "summary": "Research dataset · Zenodo (2022).",
+    "url": "https://doi.org/10.5281/zenodo.6972789",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.6972789",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.6972789",
+      "year": 2022,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b12bfc6c83d97621ff43",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Data supporting 'A One Health Sustainability framework for nature-based wellbeing': environmental, health, and wellbeing measurements",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.18891398",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.18891398",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.18891398",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-518818f87e781fc87ac4",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "DIGITAL ALPHABETISATION AND INFORMATION PROCESSING IN THE CONTEXT OF HEALTH-RELATED INDIVIDUAL WELLBEING",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19689641",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19689641",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19689641",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5232370608fed2d06b5b",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Disease, downturns, and wellbeing: Economic history and the long-run impacts of COVID-19",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e125441v1",
+    "source": "https://api.datacite.org/dois/10.3886/e125441v1",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e125441v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-4e2f7d8a99dfbc35e75f",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Robust Governance During Turbulence. Data from 35 Case Studies on Children's Wellbeing During COVID-19",
+    "summary": "Research dataset · Zenodo (2025).",
+    "url": "https://doi.org/10.5281/zenodo.14989122",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.14989122",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.14989122",
+      "year": 2025,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7fa713aff549e5dcecb9",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Wellbeing Multi-Instrument Comparison (W-MIC) Study Dataset",
+    "summary": "Research dataset · DANS Data Station Social Sciences and Humanities (2026).",
+    "url": "https://doi.org/10.17026/ss/5ieopc",
+    "source": "https://api.datacite.org/dois/10.17026/ss/5ieopc",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17026/ss/5ieopc",
+      "year": 2026,
+      "publisher": "DANS Data Station Social Sciences and Humanities"
+    }
+  },
+  {
+    "id": "datacite-8946f28177637160e0cd",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Normative Modernization, Social Integration, and Collective Wellbeing: Evidence from a Cross-National Dynamic Panel Study",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21453853",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21453853",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21453853",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-526a22f8d91e1ca431f3",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Music Education, Classroom Wellbeing, and Student Engagement: Music Teachers' Emotion Regulation, Psychological Capital, and Innovative Teaching Behavior",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21281083",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21281083",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21281083",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e2e5817347283a8bbf86",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Replication Data for: A four-cohort study testing the relative impact of take-home and in-class examination on students’ academic performance and wellbeing",
+    "summary": "Research dataset · DANS Data Station Social Sciences and Humanities (2023).",
+    "url": "https://doi.org/10.17026/ss/zb1gou",
+    "source": "https://api.datacite.org/dois/10.17026/ss/zb1gou",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17026/ss/zb1gou",
+      "year": 2023,
+      "publisher": "DANS Data Station Social Sciences and Humanities"
+    }
+  },
+  {
+    "id": "datacite-20f7df375e4ca74c9efc",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Wellbeing In Malaysian Adults with ADHD: The Role of Attachment and Emotion Regulation",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22125402",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22125402",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22125402",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-af221dbf246f3f89ddd0",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Replication Data for Intelligent Semantic Adaptation Framework for Indonesian Wellbeing-Sensitive Academic Mobile Interfaces",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.18478176",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.18478176",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.18478176",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-489a6b91dfdf65d6b7f8",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Exploring biophilic building designs to promote wellbeing and stimulate inspiration: PANAS data",
+    "summary": "Research dataset · Nottingham Trent University (2026).",
+    "url": "https://doi.org/10.17631/n046-0k90",
+    "source": "https://api.datacite.org/dois/10.17631/n046-0k90",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17631/n046-0k90",
+      "year": 2026,
+      "publisher": "Nottingham Trent University"
+    }
+  },
+  {
+    "id": "datacite-cf1a59aa17af519b39e3",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Psychological Wellbeing in Older-Adult University Learning: A Pilot Study and Simulation-Based Planning Analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21652406",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21652406",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21652406",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9307ba84f5d639737fd7",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Data and code from \"'It's a good reason to get up every morning!’: Perspectives on how feeding and observing birds affects people’s wellbeing\"",
+    "summary": "Research dataset · University Libraries, Virginia Tech (2026).",
+    "url": "https://doi.org/10.7294/33317805.v1",
+    "source": "https://api.datacite.org/dois/10.7294/33317805.v1",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7294/33317805.v1",
+      "year": 2026,
+      "publisher": "University Libraries, Virginia Tech"
+    }
+  },
+  {
+    "id": "datacite-c0a19fcbb72a9c3f4ea0",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Global Digital Wellbeing Index (DWI) 2023: Analytic Subset for \"Artificial Intelligence and Anxiety Across 35 Countries: The Role of National Optimism, Governance, and Culture\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22083505",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22083505",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22083505",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-021ccbcc74ee2ff195b9",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Dataset Title: \"Pathways to Teacher Wellbeing in Vietnam: Dataset on Organizational Support, Professional Agency, Organizational Commitment, and Teacher Wellbeing among Teachers across Different School Contexts\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20838215",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20838215",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20838215",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-04d42a45aca6e981d2c8",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Data extraction and supplementary materials for: Digital Wellbeing Technologies for High-Stress Workforces: A Scoping Review of Acceptability, Engagement, and Sustained Use.",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21829006",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21829006",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21829006",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f9dc7f27a79807068140",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "What Growth Cannot Pledge: The Political Economy of Energy, Wellbeing, and Sustainable Flourishing within Ecological Limits",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21609344",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21609344",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21609344",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7ca4a822d3bf3bf8ade7",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Minimum wages and worker wellbeing: What a staggered adoption design can and cannot detect",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22064029",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22064029",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22064029",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-dd42506845882a471326",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "The Impact of AI Use for Reflective Venting on Psychological Wellbeing",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19880035",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19880035",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19880035",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-94c67a131ff40f7876a6",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Dataset : Trade Uncertainty and Economic Wellbeing in India",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33313407",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33313407",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33313407",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-a6db3388bdeaf3677a2e",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Social Skills and Psychological Wellbeing",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20234589",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20234589",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20234589",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3581b878d3bb602050e3",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "The Whole-Child Assessment Toolkit- Evidence-Based Strategies for Competency, Wellbeing, and Growth in Schools",
+    "summary": "Research dataset · Unpublished (2026).",
+    "url": "https://doi.org/10.13140/rg.2.2.24436.31364/1",
+    "source": "https://api.datacite.org/dois/10.13140/rg.2.2.24436.31364/1",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.13140/rg.2.2.24436.31364/1",
+      "year": 2026,
+      "publisher": "Unpublished"
+    }
+  },
+  {
+    "id": "datacite-e3818ccf70338f1f3bd8",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Association between psychological wellbeing and the COVID-19-related outcomes in Europeans aged ≥ 50 years old: The SHARE study",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33277168.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33277168.v1",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33277168.v1",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-db40bfbcd865400e992c",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "The role of identification and loneliness in parasocial relationships with Harry Potter and the effect of parasocial breakup with JK Rowling on wellbeing",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21979870",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21979870",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21979870",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-df3b97d45bffa7019142",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Supplementary information files for \"Early formal childcare and adolescent psychological wellbeing in the millennium cohort study: the role of socio economic position\"",
+    "summary": "Research dataset · Loughborough University (2026).",
+    "url": "https://doi.org/10.17028/rd.lboro.33268923",
+    "source": "https://api.datacite.org/dois/10.17028/rd.lboro.33268923",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17028/rd.lboro.33268923",
+      "year": 2026,
+      "publisher": "Loughborough University"
+    }
+  },
+  {
+    "id": "datacite-285311a45d9c8a48676b",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Supplementary Material: Mapping Wellbeing, Distress, and Spirituality in Yoga Practitioners: A Network Analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20734656",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20734656",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20734656",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ae1f46d6dd2161eb403f",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Functional Requirements for Wellbeing Aware Resource Allocation in Industry 5.0 BPM Systems - Supplementary Technical Documentation",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19595284",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19595284",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19595284",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9c683c1362434d4e672d",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Student Wellbeing, Social Networks & School Life",
+    "summary": "Research dataset · Kaggle (2026).",
+    "url": "https://doi.org/10.34740/kaggle/dsv/18981265",
+    "source": "https://api.datacite.org/dois/10.34740/kaggle/dsv/18981265",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34740/kaggle/dsv/18981265",
+      "year": 2026,
+      "publisher": "Kaggle"
+    }
+  },
+  {
+    "id": "datacite-c0967018281c001a1914",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Who decides the renovation? Decision-making autonomy, home modification, and psychological wellbeing among older adults: longitudinal evidence from China",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21620998",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21620998",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21620998",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1dd25ec44434cffe7d6a",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Mental Health and Wellbeing: A Practical- Theological Investigation of the Impact of Traditional Healing Processes on Mental Health Patients in the Nongoma District of KZN, South Africa.",
+    "summary": "Research dataset · SUNScholarData (2026).",
+    "url": "https://doi.org/10.25413/sun.30217717.v1",
+    "source": "https://api.datacite.org/dois/10.25413/sun.30217717.v1",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25413/sun.30217717.v1",
+      "year": 2026,
+      "publisher": "SUNScholarData"
+    }
+  },
+  {
+    "id": "datacite-09359cca6934e44c661a",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Dataset for: Development and validation of a tool using the COM-B model of behaviour change and Theoretical Domains Framework to assess farmers’ mindsets in relation to animal welfare, environmental conservation, and their subjective wellbeing.",
+    "summary": "Research dataset · Leibniz Institute for Psychology (ZPID) (2024).",
+    "url": "https://doi.org/10.23668/psycharchives.15453",
+    "source": "https://api.datacite.org/dois/10.23668/psycharchives.15453",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23668/psycharchives.15453",
+      "year": 2024,
+      "publisher": "Leibniz Institute for Psychology (ZPID)"
+    }
+  },
+  {
+    "id": "datacite-685ebe3ab4544cdc1e96",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Dataset for: Mindfulness-based Interventions for Psychological Wellbeing and Quality of Life in Men with Prostate Cancer: A Systematic Review.",
+    "summary": "Research dataset · Leibniz Institute for Psychology (ZPID) (2021).",
+    "url": "https://doi.org/10.23668/psycharchives.4762",
+    "source": "https://api.datacite.org/dois/10.23668/psycharchives.4762",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23668/psycharchives.4762",
+      "year": 2021,
+      "publisher": "Leibniz Institute for Psychology (ZPID)"
+    }
+  },
+  {
+    "id": "datacite-72af000105679a51b04d",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Crime, fear of crime, environment, and mental health and wellbeing [Tombstone Record]",
+    "summary": "Research dataset · University of Glasgow (2026).",
+    "url": "https://doi.org/10.5525/gla.researchdata.2264",
+    "source": "https://api.datacite.org/dois/10.5525/gla.researchdata.2264",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5525/gla.researchdata.2264",
+      "year": 2026,
+      "publisher": "University of Glasgow"
+    }
+  },
+  {
+    "id": "datacite-d7d991f1b03a8b1b6c5e",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Education and Subjective Wellbeing in Ghana",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/jt0yxc",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/jt0yxc",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/jt0yxc",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-480bea43514ee8abee68",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Replication Data for: Wellbeing, Race, Rurality and SES",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/tg1gya",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/tg1gya",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/tg1gya",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-ad9844619dd7e6cdbd66",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Search strategies for: \"Climate action for health and wellbeing in cities: a protocol for the systematic development of a database of peer-reviewed studies using machine learning methods\"",
+    "summary": "Research dataset · London School of Hygiene & Tropical Medicine (2021).",
+    "url": "https://doi.org/10.17037/data.00002094",
+    "source": "https://api.datacite.org/dois/10.17037/data.00002094",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17037/data.00002094",
+      "year": 2021,
+      "publisher": "London School of Hygiene & Tropical Medicine"
+    }
+  },
+  {
+    "id": "datacite-aec58b7db712788635b2",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Survey data on wellbeing and nature connectedness before and after taking part in nature-based activities in 2020, UK",
+    "summary": "Research dataset · NERC EDS Environmental Information Data Centre (2022).",
+    "url": "https://doi.org/10.5285/56d4b055-c66b-42b9-8962-a47dfcf3b8b0",
+    "source": "https://api.datacite.org/dois/10.5285/56d4b055-c66b-42b9-8962-a47dfcf3b8b0",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5285/56d4b055-c66b-42b9-8962-a47dfcf3b8b0",
+      "year": 2022,
+      "publisher": "NERC EDS Environmental Information Data Centre"
+    }
+  },
+  {
+    "id": "datacite-d1192874c191ee3d3a7c",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Data and calculations for RECONSTRUCTING THE WELLBEING CONCEPT THROUGH AN INTEGRATIVE APPROACH",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33084674",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33084674",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33084674",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-a28d4835fb286be81673",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "De-identified data file: Puppies Assisting Wellbeing for Students and Staff (PAWSS) study",
+    "summary": "Research dataset · La Trobe (2025).",
+    "url": "https://doi.org/10.26181/28269620",
+    "source": "https://api.datacite.org/dois/10.26181/28269620",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.26181/28269620",
+      "year": 2025,
+      "publisher": "La Trobe"
+    }
+  },
+  {
+    "id": "datacite-c7863f5a0417838b7f20",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Data File - Psychological Wellbeing and Endometriosis/Adenomyosis",
+    "summary": "Research dataset · La Trobe (2024).",
+    "url": "https://doi.org/10.26181/26953450",
+    "source": "https://api.datacite.org/dois/10.26181/26953450",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.26181/26953450",
+      "year": 2024,
+      "publisher": "La Trobe"
+    }
+  },
+  {
+    "id": "datacite-14f42256bac043900724",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Gallup Panel COVID-19 and Wellbeing Survey",
+    "summary": "Research dataset · Redivis (2025).",
+    "url": "https://doi.org/10.57761/sz9e-3z49",
+    "source": "https://api.datacite.org/dois/10.57761/sz9e-3z49",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57761/sz9e-3z49",
+      "year": 2025,
+      "publisher": "Redivis"
+    }
+  },
+  {
+    "id": "datacite-1a5180b299d1967918be",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Gallup Panel COVID-19 and Wellbeing Survey",
+    "summary": "Research dataset · Redivis (2024).",
+    "url": "https://doi.org/10.57761/43ek-k578",
+    "source": "https://api.datacite.org/dois/10.57761/43ek-k578",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57761/43ek-k578",
+      "year": 2024,
+      "publisher": "Redivis"
+    }
+  },
+  {
+    "id": "datacite-c8e4962a5111cc7c546d",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Gallup Panel COVID-19 and Wellbeing Survey",
+    "summary": "Research dataset · Redivis (2023).",
+    "url": "https://doi.org/10.57761/nv9c-kd06",
+    "source": "https://api.datacite.org/dois/10.57761/nv9c-kd06",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57761/nv9c-kd06",
+      "year": 2023,
+      "publisher": "Redivis"
+    }
+  },
+  {
+    "id": "datacite-cca5996a6b50791571a1",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Gallup Panel COVID-19 and Wellbeing Survey",
+    "summary": "Research dataset · Redivis (2022).",
+    "url": "https://doi.org/10.57761/jye9-fs68",
+    "source": "https://api.datacite.org/dois/10.57761/jye9-fs68",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57761/jye9-fs68",
+      "year": 2022,
+      "publisher": "Redivis"
+    }
+  },
+  {
+    "id": "datacite-428200287350e730670d",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Assessment of the validity of the capability wellbeing measure for children and young people aged 11-15",
+    "summary": "Research dataset · University of Bristol (2026).",
+    "url": "https://doi.org/10.5523/bris.um38bdc7ymhd2otyhi8xpvydg",
+    "source": "https://api.datacite.org/dois/10.5523/bris.um38bdc7ymhd2otyhi8xpvydg",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5523/bris.um38bdc7ymhd2otyhi8xpvydg",
+      "year": 2026,
+      "publisher": "University of Bristol"
+    }
+  },
+  {
+    "id": "datacite-d53600042c07673a8473",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Effects of a Content-Area Reading and Writing Intervention With Embedded Mental Health Literacy on Academic and Wellbeing Outcomes [dataset]",
+    "summary": "Research dataset · Durham University (2026).",
+    "url": "https://doi.org/10.15128/r23r074v04x",
+    "source": "https://api.datacite.org/dois/10.15128/r23r074v04x",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15128/r23r074v04x",
+      "year": 2026,
+      "publisher": "Durham University"
+    }
+  },
+  {
+    "id": "datacite-384522940103569d4689",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "RISE-Resilience and Wellbeing Preliminary Survey 2021. A cross-comparison dataset in three cities in Indonesia",
+    "summary": "Research dataset · DANS Data Station Social Sciences and Humanities (2022).",
+    "url": "https://doi.org/10.17026/dans-z5q-d3ae",
+    "source": "https://api.datacite.org/dois/10.17026/dans-z5q-d3ae",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17026/dans-z5q-d3ae",
+      "year": 2022,
+      "publisher": "DANS Data Station Social Sciences and Humanities"
+    }
+  },
+  {
+    "id": "datacite-4e08e9533520afdf9a87",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Compendium of Environmental Sustainability Indicator Collections: The Wellbeing of Nations",
+    "summary": "Research dataset · Palisades, NY: NASA Socioeconomic Data and Applications Center (SEDAC) (2001).",
+    "url": "https://doi.org/10.7927/h4ms3qnt",
+    "source": "https://api.datacite.org/dois/10.7927/h4ms3qnt",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7927/h4ms3qnt",
+      "year": 2001,
+      "publisher": "Palisades, NY: NASA Socioeconomic Data and Applications Center (SEDAC)"
+    }
+  },
+  {
+    "id": "datacite-046a67278977a991061c",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Data for: \"Feedback, emotion, and wellbeing: informing inclusive practice in psychology education\"",
+    "summary": "Research dataset · University of Strathclyde (2026).",
+    "url": "https://doi.org/10.15129/bdd44b76-79f6-47a3-a0a1-251892f5650a",
+    "source": "https://api.datacite.org/dois/10.15129/bdd44b76-79f6-47a3-a0a1-251892f5650a",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15129/bdd44b76-79f6-47a3-a0a1-251892f5650a",
+      "year": 2026,
+      "publisher": "University of Strathclyde"
+    }
+  },
+  {
+    "id": "datacite-cd8f8a84df72d86236d1",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "[Dataset] Evaluation of an artificial intelligence enhanced application for student wellbeing : pilot randomised trial of the Mind Tutor",
+    "summary": "Research dataset · Oxford Brookes University (2023).",
+    "url": "https://doi.org/10.24384/421a-7n16",
+    "source": "https://api.datacite.org/dois/10.24384/421a-7n16",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.24384/421a-7n16",
+      "year": 2023,
+      "publisher": "Oxford Brookes University"
+    }
+  },
+  {
+    "id": "datacite-41f3be8787aa1515c64f",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Racial and Economic Disparities in Coastal Access and Engagement Mediate the Ocean’s Contribution to Human Wellbeing",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.29664890",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.29664890",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.29664890",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-22893dcedf03a587fd08",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "A Poetic Wellbeing Education and Self-Reflection Resource.pdf",
+    "summary": "Research dataset · Unpublished (2026).",
+    "url": "https://doi.org/10.13140/rg.2.2.25551.44965",
+    "source": "https://api.datacite.org/dois/10.13140/rg.2.2.25551.44965",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.13140/rg.2.2.25551.44965",
+      "year": 2026,
+      "publisher": "Unpublished"
+    }
+  },
+  {
+    "id": "datacite-ff9faf66c36ffea6ed1d",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Datasets relating to Studies 1 and 2 reported in the paper, The Development and Psychometric Properties of a Scalable Digital Measure of Social and Emotional Wellbeing for Middle Childhood",
+    "summary": "Research dataset · Griffith University (2022).",
+    "url": "https://doi.org/10.25904/1912/4453",
+    "source": "https://api.datacite.org/dois/10.25904/1912/4453",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25904/1912/4453",
+      "year": 2022,
+      "publisher": "Griffith University"
+    }
+  },
+  {
+    "id": "datacite-f6593378ccab7c6a8b3f",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Rumble’s Quest dataset for LP170100480 ARC Linkage Project Creating Pathways to Child Wellbeing in Disadvantaged Communities (2019-2020)",
+    "summary": "Research dataset · Griffith University (2021).",
+    "url": "https://doi.org/10.25904/1912/4392",
+    "source": "https://api.datacite.org/dois/10.25904/1912/4392",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25904/1912/4392",
+      "year": 2021,
+      "publisher": "Griffith University"
+    }
+  },
+  {
+    "id": "datacite-5a7ff736b39a48761aa4",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Research Focus - Workforce Wellbeing, Professional Competence, and Institutional Reliability.pdf",
+    "summary": "Research dataset · Unpublished (2026).",
+    "url": "https://doi.org/10.13140/rg.2.2.23916.32640",
+    "source": "https://api.datacite.org/dois/10.13140/rg.2.2.23916.32640",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.13140/rg.2.2.23916.32640",
+      "year": 2026,
+      "publisher": "Unpublished"
+    }
+  },
+  {
+    "id": "datacite-a571c6e2e0ee043d12c5",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Partners for Pain & Wellbeing Equity: A Randomized Trial of Community Supported Complementary and Integrative Health Self-management for Back Pain",
+    "summary": "Research dataset · Vivli (2024).",
+    "url": "https://doi.org/10.25934/pr00010928",
+    "source": "https://api.datacite.org/dois/10.25934/pr00010928",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25934/pr00010928",
+      "year": 2024,
+      "publisher": "Vivli"
+    }
+  },
+  {
+    "id": "datacite-9ed1f3f9c3d03c3eab56",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Creating Connection: Music and Arts Interventions for Belonging and Wellbeing Across the Lifespan",
+    "summary": "Research dataset · University of Southern California Digital Library (USC.DL) (2021).",
+    "url": "https://doi.org/10.25549/usctheses-ouc11399ny7g",
+    "source": "https://api.datacite.org/dois/10.25549/usctheses-ouc11399ny7g",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25549/usctheses-ouc11399ny7g",
+      "year": 2021,
+      "publisher": "University of Southern California Digital Library (USC.DL)"
+    }
+  },
+  {
+    "id": "datacite-764e96185537d983ddc7",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Predicting late middle-aged people's psychological wellbeing: The heaviness of the incompetent metastereotype",
+    "summary": "Research dataset · University of Salento (2024).",
+    "url": "https://doi.org/10.1285/i24212113v10i1p133",
+    "source": "https://api.datacite.org/dois/10.1285/i24212113v10i1p133",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.1285/i24212113v10i1p133",
+      "year": 2024,
+      "publisher": "University of Salento"
+    }
+  },
+  {
+    "id": "datacite-6e866d73b6b601dc60e7",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Multiple sense of community, identity and wellbeing in a context of multi culture: A mediation model",
+    "summary": "Research dataset · University of Salento (2015).",
+    "url": "https://doi.org/10.1285/i24212113v1i2p40",
+    "source": "https://api.datacite.org/dois/10.1285/i24212113v1i2p40",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.1285/i24212113v1i2p40",
+      "year": 2015,
+      "publisher": "University of Salento"
+    }
+  },
+  {
+    "id": "datacite-a84eac5e460a4602c823",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Wellbeing effects from family literacy education: An ecological study",
+    "summary": "Research dataset · University of Salento (2017).",
+    "url": "https://doi.org/10.1285/i24212113v3i2p22",
+    "source": "https://api.datacite.org/dois/10.1285/i24212113v3i2p22",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.1285/i24212113v3i2p22",
+      "year": 2017,
+      "publisher": "University of Salento"
+    }
+  },
+  {
+    "id": "datacite-b1cbdbe703e4ae1fc74f",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "The Cost of Caring: Understanding Key Influences on Unpaid Carers’ Financial Wellbeing Across a Life Course: Metadata and Documentation, 2023",
+    "summary": "Research dataset · UK Data Service (2026).",
+    "url": "https://doi.org/10.5255/ukda-sn-858505",
+    "source": "https://api.datacite.org/dois/10.5255/ukda-sn-858505",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5255/ukda-sn-858505",
+      "year": 2026,
+      "publisher": "UK Data Service"
+    }
+  },
+  {
+    "id": "datacite-c35ffcfd3810b3c4a8cd",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Participation in a Nationwide Workplace Step Count Competition is Associated with Improved Physical Fitness and Mental Wellbeing: A Repeated-Measures Analysis (dataset)",
+    "summary": "Research dataset · University of St Andrews (2025).",
+    "url": "https://doi.org/10.17630/7462a34b-647c-44c5-91b7-77022a82a21d",
+    "source": "https://api.datacite.org/dois/10.17630/7462a34b-647c-44c5-91b7-77022a82a21d",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17630/7462a34b-647c-44c5-91b7-77022a82a21d",
+      "year": 2025,
+      "publisher": "University of St Andrews"
+    }
+  },
+  {
+    "id": "datacite-e7822f467cd4350dc4fd",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Financial Literacy and Wellbeing",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/kbndrc3yf8",
+    "source": "https://api.datacite.org/dois/10.17632/kbndrc3yf8",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/kbndrc3yf8",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-c5f891077a45d6a02ff3",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Dataset for “Exercise and workforce wellbeing: A workplace pilot study among healthcare professionals with and without chronic pain”.",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.30279148.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.30279148.v1",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.30279148.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-d3cc496d6ba308ffb399",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Anonymised dataset for study of an evaluation of an intervention to promote the health, wellbeing and economic developments of marginalised people in rural communities in Nepal: a prospective, mixed-methods, cluster-based, controlled cohort study.",
+    "summary": "Research dataset · University of Birmingham (2026).",
+    "url": "https://doi.org/10.25500/edata.bham.00001668",
+    "source": "https://api.datacite.org/dois/10.25500/edata.bham.00001668",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25500/edata.bham.00001668",
+      "year": 2026,
+      "publisher": "University of Birmingham"
+    }
+  },
+  {
+    "id": "datacite-18f604f5b315427302b9",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "2025 Regional Wellbeing Survey data tables",
+    "summary": "Research dataset · Unpublished (2026).",
+    "url": "https://doi.org/10.13140/rg.2.2.12418.85449/2",
+    "source": "https://api.datacite.org/dois/10.13140/rg.2.2.12418.85449/2",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.13140/rg.2.2.12418.85449/2",
+      "year": 2026,
+      "publisher": "Unpublished"
+    }
+  },
+  {
+    "id": "datacite-a6619f480a61de41f629",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "2024 Regional Wellbeing Survey data tables",
+    "summary": "Research dataset · Unpublished (2025).",
+    "url": "https://doi.org/10.13140/rg.2.2.14627.92960/4",
+    "source": "https://api.datacite.org/dois/10.13140/rg.2.2.14627.92960/4",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.13140/rg.2.2.14627.92960/4",
+      "year": 2025,
+      "publisher": "Unpublished"
+    }
+  },
+  {
+    "id": "datacite-8c0ce4be6d469d77f4fc",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Stress, Lifestyle, and Holistic Wellbeing: A Regenerative Systems Thinking Analysis for Textile Workers",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/x5w5df386p",
+    "source": "https://api.datacite.org/dois/10.17632/x5w5df386p",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/x5w5df386p",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-9f404a36663aed787c7c",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Income--Wellbeing nexus",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/mt4nb49hyx.2",
+    "source": "https://api.datacite.org/dois/10.17632/mt4nb49hyx.2",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/mt4nb49hyx.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-01a3cbe3096da27f9ded",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Supplementary Material for: Location of neurostimulation affects short-term emotional wellbeing outcomes in Parkinson’s disease patients",
+    "summary": "Research dataset · Karger Publishers (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.32630187",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32630187",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.32630187",
+      "year": 2026,
+      "publisher": "Karger Publishers"
+    }
+  },
+  {
+    "id": "datacite-fb865e6fa9b8ccc3c505",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Social Wellbeing in Autistic Adults: a Delphi Study",
+    "summary": "Research dataset · University of Glasgow (2026).",
+    "url": "https://doi.org/10.5525/gla.researchdata.2285",
+    "source": "https://api.datacite.org/dois/10.5525/gla.researchdata.2285",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5525/gla.researchdata.2285",
+      "year": 2026,
+      "publisher": "University of Glasgow"
+    }
+  },
+  {
+    "id": "datacite-d98f64fa3affbf5896b8",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "SRD-17-0118 – Supplemental material for Predicting GPA at Age 15 in the Fragile Families and Child Wellbeing Study",
+    "summary": "Research dataset · SAGE Journals (2019).",
+    "url": "https://doi.org/10.25384/sage.9805115",
+    "source": "https://api.datacite.org/dois/10.25384/sage.9805115",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25384/sage.9805115",
+      "year": 2019,
+      "publisher": "SAGE Journals"
+    }
+  },
+  {
+    "id": "datacite-b0daa7d919b6738d6a3c",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "sj-7z-1-sjp-10.1177_14034948221111263 – for Election promises on children’s wellbeing and health 2015 to 2021 – a study of Finnish voting advice applications database",
+    "summary": "Research dataset · SAGE Journals (2022).",
+    "url": "https://doi.org/10.25384/sage.20406778",
+    "source": "https://api.datacite.org/dois/10.25384/sage.20406778",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25384/sage.20406778",
+      "year": 2022,
+      "publisher": "SAGE Journals"
+    }
+  },
+  {
+    "id": "datacite-06be037f82e4cc8fb7f0",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "sj-spv-3-hpq-10.1177_13591053231177254 – Supplemental material for Dysmenorrhea and psychological wellbeing among females with attention deficit hyperactivity disorder",
+    "summary": "Research dataset · SAGE Journals (2023).",
+    "url": "https://doi.org/10.25384/sage.23291891",
+    "source": "https://api.datacite.org/dois/10.25384/sage.23291891",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25384/sage.23291891",
+      "year": 2023,
+      "publisher": "SAGE Journals"
+    }
+  },
+  {
+    "id": "datacite-92f775976826b80b62f3",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "sj-sps-2-hpq-10.1177_13591053231177254 – Supplemental material for Dysmenorrhea and psychological wellbeing among females with attention deficit hyperactivity disorder",
+    "summary": "Research dataset · SAGE Journals (2023).",
+    "url": "https://doi.org/10.25384/sage.23291888",
+    "source": "https://api.datacite.org/dois/10.25384/sage.23291888",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25384/sage.23291888",
+      "year": 2023,
+      "publisher": "SAGE Journals"
+    }
+  },
+  {
+    "id": "datacite-830095ba355cb65ca5d6",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "sj-sav-4-hpq-10.1177_13591053231177254 – Supplemental material for Dysmenorrhea and psychological wellbeing among females with attention deficit hyperactivity disorder",
+    "summary": "Research dataset · SAGE Journals (2023).",
+    "url": "https://doi.org/10.25384/sage.23291885",
+    "source": "https://api.datacite.org/dois/10.25384/sage.23291885",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25384/sage.23291885",
+      "year": 2023,
+      "publisher": "SAGE Journals"
+    }
+  },
+  {
+    "id": "datacite-d5e50204a6cce253de64",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "sj-sps-2-hpq-10.1177_1359105321999710 – A cross-sectional study of physical activity behaviour and associations with wellbeing during the UK coronavirus lockdown",
+    "summary": "Research dataset · SAGE Journals (2021).",
+    "url": "https://doi.org/10.25384/sage.14170321",
+    "source": "https://api.datacite.org/dois/10.25384/sage.14170321",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25384/sage.14170321",
+      "year": 2021,
+      "publisher": "SAGE Journals"
+    }
+  },
+  {
+    "id": "datacite-73136b19924fc0a27f36",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "sj-spv-3-hpq-10.1177_1359105321995962 – Acute impact of a national lockdown during the COVID-19 pandemic on wellbeing outcomes among individuals with chronic pain",
+    "summary": "Research dataset · SAGE Journals (2021).",
+    "url": "https://doi.org/10.25384/sage.14067547",
+    "source": "https://api.datacite.org/dois/10.25384/sage.14067547",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25384/sage.14067547",
+      "year": 2021,
+      "publisher": "SAGE Journals"
+    }
+  },
+  {
+    "id": "datacite-7c4d3a3ab39da9ef3396",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "sj-sav-2-hpq-10.1177_1359105321995962 – Acute impact of a national lockdown during the COVID-19 pandemic on wellbeing outcomes among individuals with chronic pain",
+    "summary": "Research dataset · SAGE Journals (2021).",
+    "url": "https://doi.org/10.25384/sage.14067544",
+    "source": "https://api.datacite.org/dois/10.25384/sage.14067544",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25384/sage.14067544",
+      "year": 2021,
+      "publisher": "SAGE Journals"
+    }
+  },
+  {
+    "id": "datacite-48d45403639a8a7dddc9",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Exploring mechanisms of change in elite athlete mental wellbeing through the mindfulness for wellbeing program: a qualitative study",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.32388074",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32388074",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.32388074",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-1d3aee324dc39faa30bb",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Supporting Data for \"Aestheticized Communication, Affective Experience, and Digital Wellbeing in Live Streaming Commerce: A Systematic Literature Review\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20355297",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20355297",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20355297",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ca01486e2bd43a1d83fb",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "The efficacy of music for emotional wellbeing during the COVID-19 lockdown in Spain: An Analysis of Personal and Context-Related variables. Dataset.",
+    "summary": "Research dataset · e-cienciaDatos (2025).",
+    "url": "https://doi.org/10.21950/pb00bb",
+    "source": "https://api.datacite.org/dois/10.21950/pb00bb",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.21950/pb00bb",
+      "year": 2025,
+      "publisher": "e-cienciaDatos"
+    }
+  },
+  {
+    "id": "datacite-917934f2870972d84fab",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "SERNA Checklist SC223 v1.0 — Online Wellbeing and Digital Minimalism (SC-OWB)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19403947",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19403947",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19403947",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7be512a843691023f434",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "SERNA Checklist SC177 v1.0 — Burnout and Wellbeing in Humanitarian Aid (SC-BWH)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19403227",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19403227",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19403227",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f1518238755d460cdf0b",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "SERNA Checklist SC123 v1.0 — Online Wellbeing and Social Comparison (SC-OWB)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19403645",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19403645",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19403645",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9fd2447d46eb3c2b63f0",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "SERNA Checklist SC262 v1.0 — Intimate Partner Attachment and Wellbeing (SC-IPA)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19404063",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19404063",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19404063",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6284cdd30b08b6045197",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "SERNA Checklist SC256 v1.0 — Stress and Wellbeing in Cybersecurity Work (SC-SWC)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19404047",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19404047",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19404047",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c7466ec8d6c76bffc242",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "SERNA Checklist SC38 v1.0 — Grief and Wellbeing in the Digital Age",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19400498",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19400498",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19400498",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a050171fa5a126f6703c",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "SERNA Checklist SC156 v1.0 — Stress and Wellbeing in Cybersecurity Roles (SC-SWC)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19403760",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19403760",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19403760",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-04c388c28f560610e5fd",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "SERNA Checklist SC114 v1.0 — Digital Relationship Infidelity and Wellbeing (SC-DRI)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19403577",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19403577",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19403577",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9675f3c9acd2fee87684",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "SERNA Checklist SC23 v1.0 — Work-Family Conflict and Wellbeing",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19399864",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19399864",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19399864",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-084425100a2969fb89e8",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "SERNA Checklist SC56 v1.0 — Stress and Wellbeing in Remote Work",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19400561",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19400561",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19400561",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f9b436919fa0989ac721",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Job activity and wellbeing of PhD holders beyond academia: a person-centred approach",
+    "summary": "Research dataset · Taylor & Francis (2025).",
+    "url": "https://doi.org/10.6084/m9.figshare.29071102.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.29071102.v1",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.29071102.v1",
+      "year": 2025,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-f3c14fa7dff88282ee87",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Wellbeing, lifestyle and demographics, Malta, 2018-2024 (summary statistics)",
+    "summary": "Research dataset · University of Malta (2026).",
+    "url": "https://doi.org/10.60809/drum.30920516",
+    "source": "https://api.datacite.org/dois/10.60809/drum.30920516",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.60809/drum.30920516",
+      "year": 2026,
+      "publisher": "University of Malta"
+    }
+  },
+  {
+    "id": "datacite-897c21f50f5d6d1334c7",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "\"You need to have a break\": Exploring young people's experiences of wellbeing, leisure and creativity in the school holidays. (‘Wellbeing in the School Holidays Study’)",
+    "summary": "Research dataset · University of Glasgow (2026).",
+    "url": "https://doi.org/10.5525/gla.researchdata.2233",
+    "source": "https://api.datacite.org/dois/10.5525/gla.researchdata.2233",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5525/gla.researchdata.2233",
+      "year": 2026,
+      "publisher": "University of Glasgow"
+    }
+  },
+  {
+    "id": "datacite-27e2d065c11fa67fbe13",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Shade Mapping for UBC Vancouver Neighbourhood Climate Adaptation and Community Wellbeing",
+    "summary": "Research dataset · The University of British Columbia (2024).",
+    "url": "https://doi.org/10.14288/1.0445433",
+    "source": "https://api.datacite.org/dois/10.14288/1.0445433",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.14288/1.0445433",
+      "year": 2024,
+      "publisher": "The University of British Columbia"
+    }
+  },
+  {
+    "id": "datacite-24b3bdb08f0a92516b30",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Wellstart 1.0.1 Mental Wellbeing for College Students - SUNY Open & Free 2022",
+    "summary": "Research dataset · DataShop (2022).",
+    "url": "https://doi.org/10.60710/dataset-5385",
+    "source": "https://api.datacite.org/dois/10.60710/dataset-5385",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.60710/dataset-5385",
+      "year": 2022,
+      "publisher": "DataShop"
+    }
+  },
+  {
+    "id": "datacite-e015ef160aea67970aa3",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "FSD4020 INVEST Longitudinal Study on Wellbeing 2024",
+    "summary": "Research dataset · Finnish Social Science Data Archive (FSD) (2026).",
+    "url": "https://doi.org/10.60686/t-fsd4020",
+    "source": "https://api.datacite.org/dois/10.60686/t-fsd4020",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.60686/t-fsd4020",
+      "year": 2026,
+      "publisher": "Finnish Social Science Data Archive (FSD)"
+    }
+  },
+  {
+    "id": "datacite-9bbfb1caa942dc917d88",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Wellbeing by Neighborhood in Bogota, Colombia 2021",
+    "summary": "Research dataset · Harvard Dataverse (2025).",
+    "url": "https://doi.org/10.7910/dvn/zlnmvt",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/zlnmvt",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/zlnmvt",
+      "year": 2025,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-fc2d16cc0e9f7e5691b8",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Territorial Dynamics and Wellbeing Household Survey - Colombia: Socioeconomic Data from rural-urban territories in Colombia, obtained in 2017-2018",
+    "summary": "Research dataset · Harvard Dataverse (2020).",
+    "url": "https://doi.org/10.7910/dvn/yz7z73",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/yz7z73",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/yz7z73",
+      "year": 2020,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-02f4c69522ceaed29d6e",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Replication Data for: The Neural Substrate of Self- and Other-Concerned Wellbeing: an fMRI study",
+    "summary": "Research dataset · Harvard Dataverse (2019).",
+    "url": "https://doi.org/10.7910/dvn/xajdet",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/xajdet",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/xajdet",
+      "year": 2019,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-f261d2a8ca0498759aae",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Replication Data for: Was It Worth the Trouble? Limited Competition and Citizen Wellbeing under Authoritarian Rule",
+    "summary": "Research dataset · Harvard Dataverse (2016).",
+    "url": "https://doi.org/10.7910/dvn/twa4nm",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/twa4nm",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/twa4nm",
+      "year": 2016,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-de6411dd48e5800c8edb",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Boats and Tides and “Trickle Down” Theories: What Economists Presume about Wellbeing when they Employ Stochastic Process Theory in Modeling Behavior [Dataset]",
+    "summary": "Research dataset · Harvard Dataverse (2012).",
+    "url": "https://doi.org/10.7910/dvn/szrmad",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/szrmad",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/szrmad",
+      "year": 2012,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-543fc0b31444fbbdea8c",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Territorial Dynamics and Wellbeing Household Survey - Mexico: Socioeconomic Data from rural-urban territories in Mexico, obtained in 2017-2018",
+    "summary": "Research dataset · Harvard Dataverse (2021).",
+    "url": "https://doi.org/10.7910/dvn/ss5ves",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/ss5ves",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/ss5ves",
+      "year": 2021,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-f8c763528f7411e326d5",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Replication Data for: \"Implications of crime reports in media on public trust and social support: a conceptual analysis of individual psychological wellbeing\"",
+    "summary": "Research dataset · Harvard Dataverse (2024).",
+    "url": "https://doi.org/10.7910/dvn/pupex4",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/pupex4",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/pupex4",
+      "year": 2024,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-5fed67f29259a5f28b69",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Changes in children’s wellbeing in Bradford during COVID-19: The Born in Bradford COVID-19 longitudinal research study",
+    "summary": "Research dataset · Harvard Dataverse (2022).",
+    "url": "https://doi.org/10.7910/dvn/m8aebt",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/m8aebt",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/m8aebt",
+      "year": 2022,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-b643d95fe995536c68d7",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Self-Reported Wellbeing in Barranquilla, Colombia, 2023",
+    "summary": "Research dataset · Harvard Dataverse (2025).",
+    "url": "https://doi.org/10.7910/dvn/kmsnbu",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/kmsnbu",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/kmsnbu",
+      "year": 2025,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-ec55d83b4081d2a1ed37",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Replication Data for Democracy at Work: Moving Beyond Elections to Improve Wellbeing",
+    "summary": "Research dataset · Harvard Dataverse (2017).",
+    "url": "https://doi.org/10.7910/dvn/kdsf60",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/kdsf60",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/kdsf60",
+      "year": 2017,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-f02a065f0ce6565a9ad6",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "IMLS HHI &amp; Indicators Workbook &amp; Public Needs &amp; Social Wellbeing Report",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e219021v2",
+    "source": "https://api.datacite.org/dois/10.3886/e219021v2",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e219021v2",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-643da3ac7c7505fdef72",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Replication Data for: A systematic literature review of strategies implemented in Outside Hours School Care settings to address children’s mental health and wellbeing",
+    "summary": "Research dataset · Harvard Dataverse (2023).",
+    "url": "https://doi.org/10.7910/dvn/j6evbb",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/j6evbb",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/j6evbb",
+      "year": 2023,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-849beb78ac5daa78ae76",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Social Dynamics of Short-Term Variability in Key Measures of Household and Community Wellbeing in Rural Bangladesh",
+    "summary": "Research dataset · Harvard Dataverse (2018).",
+    "url": "https://doi.org/10.7910/dvn/hbqqve",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/hbqqve",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/hbqqve",
+      "year": 2018,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-c7bd0afdf0f8a732c2b1",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Territorial Dynamics and Wellbeing Household Survey - Chile: Socioeconomic Data from rural-urban territories in Chile, obtained in 2017-2018",
+    "summary": "Research dataset · Harvard Dataverse (2021).",
+    "url": "https://doi.org/10.7910/dvn/g9ende",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/g9ende",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/g9ende",
+      "year": 2021,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-1965c72014a18931a93b",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Dataset on Physical Activity, Health Risk Factors, and Mental Wellbeing of University Students in ASEAN (Association of South East Asian Nations) University Network – Health Promotion Network",
+    "summary": "Research dataset · Harvard Dataverse (2025).",
+    "url": "https://doi.org/10.7910/dvn/ewho0o",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/ewho0o",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/ewho0o",
+      "year": 2025,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-a7730f4609c463c1d1b4",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "A systematic literature review of strategies implemented in Outside Hours School Care settings to address children's mental health and wellbeing",
+    "summary": "Research dataset · Harvard Dataverse (2024).",
+    "url": "https://doi.org/10.7910/dvn/6w79dk",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/6w79dk",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/6w79dk",
+      "year": 2024,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-b08271b70215e606ef83",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "AI Agency: A Research Project on AI-Enabled Skills, Productivity, and Wellbeing",
+    "summary": "Research dataset · Merja Drake (2026).",
+    "url": "https://doi.org/10.23729/fd-19a09619-3895-335d-a5f1-fdd087dbb787",
+    "source": "https://api.datacite.org/dois/10.23729/fd-19a09619-3895-335d-a5f1-fdd087dbb787",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23729/fd-19a09619-3895-335d-a5f1-fdd087dbb787",
+      "year": 2026,
+      "publisher": "Merja Drake"
+    }
+  },
+  {
+    "id": "datacite-ac0904de1d0d53726617",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "IMLS HHI &amp; Indicators Workbook &amp; Public Needs &amp; Social Wellbeing Report",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2025).",
+    "url": "https://doi.org/10.3886/e219021v1-201454",
+    "source": "https://api.datacite.org/dois/10.3886/e219021v1-201454",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e219021v1-201454",
+      "year": 2025,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-89a187a60d511128eadd",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Embedding Sexual Wellbeing As An Ambition For Scotland: An Agenda Setting And Capacity Building Project",
+    "summary": "Research dataset · University of Glasgow (2026).",
+    "url": "https://doi.org/10.5525/gla.researchdata.2000",
+    "source": "https://api.datacite.org/dois/10.5525/gla.researchdata.2000",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5525/gla.researchdata.2000",
+      "year": 2026,
+      "publisher": "University of Glasgow"
+    }
+  },
+  {
+    "id": "datacite-836bfa07571e5dbc039a",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Monitor what matters: a scoping review of child wellbeing indicators across OECD countries - Dataset",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/433zv5szbn",
+    "source": "https://api.datacite.org/dois/10.17632/433zv5szbn",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/433zv5szbn",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-e20fd84e4c47694518a3",
+    "type": "dataset",
+    "domain": "lifestyle",
+    "name": "Social Media in Student Wellbeing and Adjustment",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19352061",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19352061",
+    "tags": [
+      "lifestyle",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19352061",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  }
+]

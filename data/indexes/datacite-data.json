@@ -1,0 +1,3509 @@
+[
+  {
+    "id": "datacite-916854ccc5a517a7d9f5",
+    "type": "dataset",
+    "domain": "data",
+    "name": "The global landscape of research on oxidative stress and inflammation in diabetic neuropathy: a dual-database bibliometric analysis, 2011–2026",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35489470.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35489470.v1",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35489470.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-c4e473577dba779fe033",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Dataset: A harmonized database of biosphere–atmosphere ammonia flux measurements across ecosystems and pollution regimes",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19943768",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19943768",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19943768",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-24b11dc964665f904704",
+    "type": "dataset",
+    "domain": "data",
+    "name": "database of irAEs",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.01770",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.01770",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.01770",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-70f11c7544f5badf21e8",
+    "type": "dataset",
+    "domain": "data",
+    "name": "2022 HfO2-Al2O3 Mixture-Based Mirror Picosecond Laser-Induced Damage Database",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.02249",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.02249",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.02249",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e2a068d9906198875d35",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Database of Multi Organ Functional Trait Associations for Woody Legumes Across Mycorrhizal Types",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00231.0002x",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00231.0002x",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00231.0002x",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-96202856eb4490bcb8a0",
+    "type": "dataset",
+    "domain": "data",
+    "name": "A Q-markers Database based on Endophytes from Chinese Herb",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.18208",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.18208",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.18208",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e6bfaf40165085937483",
+    "type": "dataset",
+    "domain": "data",
+    "name": "XDA28090104 Index System and Database for Evaluating the Suitability of Conservation Tillage Technology in Liaoning Province",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.01217",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.01217",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.01217",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ab2e7cd407e4d0e6afce",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Nigeria Terrorism Database (NTB)",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.02656",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.02656",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.02656",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8b059feb37b70190a90e",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Structured International Comparison Database of Calibration and Measurement Capabilities (CMC) Based on the BIPM API KCDB",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00001.001p0",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00001.001p0",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00001.001p0",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e4a707820f438ba811e2",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Solar Activity AI Forecaster Database",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.space.02978",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.space.02978",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.space.02978",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-6398eb853c3c6f3b9aea",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Lottery Atlas — Global Historical, Economic, Governance and Draw-Distribution Database of National Lotteries (Zenodo Core v1.0.0)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25602275",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25602275",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25602275",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a279e78e2eea8f2c3e08",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Database on the yield of α-pinene oxidation to form secondary organic aerosols in an oxidation flow reactor",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.j00001.00686",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00001.00686",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00001.00686",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-cf9b4b14febe3bfa6e0d",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Natural Source Small Molecule Characterization Database Based on HMBC Coupling Patterns",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.35582",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.35582",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.35582",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-1d3626531ce86c6f5ad3",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Global Navigation Satellite System - Total Electron Content (GNSS-TEC) database （2022.9.1））",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.space.02925",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.space.02925",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.space.02925",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-938c9ceb5484586c62ad",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Future Global Aridity Index and PET Database (CMIP_6)",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.nbsdc.00086",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.nbsdc.00086",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.nbsdc.00086",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-163ad8f9e91481767fa1",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Uncertain input parameter sample combinations database",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.hjs.00510",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.hjs.00510",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.hjs.00510",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-41ee5b0fda977d1d5bf7",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Exhaled breath condensate proteome analysis: technological advances, clinical perspectives, and a database of identified proteins",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35458818.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35458818.v1",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35458818.v1",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-875121d6c4352ee872ea",
+    "type": "dataset",
+    "domain": "data",
+    "name": "A Database of Glacier Inventory and Glacier Changes in the Gongga Mountain National Nature Reserve (1990-2020)",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.j00001.00985",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00001.00985",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00001.00985",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-cee278cdd1939b4742c0",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Long non-coding RNA transcriptome database of Malus sieversii infected with Valsa mali",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.31349",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.31349",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.31349",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-7029a66f7fce6c1805db",
+    "type": "dataset",
+    "domain": "data",
+    "name": "A database of Identification of compounds targeting porcine reproductive and respiratory syndrome virus nsp3 and evaluation of their antiviral efficacy",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.20486",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.20486",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.20486",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9fa1839155ce8766dc55",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Analysis of Adverse Reactions of Pembrolizumab in Ovarian Cancer Treatment: A Pharmacovigilance Study Based on the FAERS Database",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.j00217.07542",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00217.07542",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00217.07542",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-038b13b20759eaaf5400",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Antifungal Compounds Database (ACD)",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.21514",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.21514",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.21514",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-682f77be1258f05ee0e7",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Database of the Ukrainian Comics Market, 1991–2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25600664",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25600664",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25600664",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2ad8ac89f53825e642bc",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Database of Black Soil Health",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.0018m",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.0018m",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.0018m",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ec03a828a7b3b42e1898",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Supplementary Material for \"FAST Pulsar Database IV. Spike subpulses and quasi-periodic subpulses of 25 pulsars observed by FAST\"",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.011r2",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.011r2",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.011r2",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ef9284bbc097aec646be",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Species inventories Natur an Ëmwelt, Recorder-Lux database",
+    "summary": "Research dataset · National Museum of Natural History Luxembourg (2026).",
+    "url": "https://doi.org/10.15468/bbswxx",
+    "source": "https://api.datacite.org/dois/10.15468/bbswxx",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/bbswxx",
+      "year": 2026,
+      "publisher": "National Museum of Natural History Luxembourg"
+    }
+  },
+  {
+    "id": "datacite-71359bb86b81247d9b7a",
+    "type": "dataset",
+    "domain": "data",
+    "name": "LDEO Database (Version 2012): Global Ocean Surface Water Partial Pressure of CO2 Database: Measurements Performed During 1957-2013 (NCEI Accession 0059946)",
+    "summary": "Research dataset · NOAA National Centers for Environmental Information (2009).",
+    "url": "https://doi.org/10.25921/6rkh-cf75",
+    "source": "https://api.datacite.org/dois/10.25921/6rkh-cf75",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25921/6rkh-cf75",
+      "year": 2009,
+      "publisher": "NOAA National Centers for Environmental Information"
+    }
+  },
+  {
+    "id": "datacite-a28984ade534e120f4be",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Antioxidant and neuroprotective Peptide Sequence Custom Database",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.37618",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.37618",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.37618",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-120b48fb70cba5443175",
+    "type": "dataset",
+    "domain": "data",
+    "name": "ichorbio Biosimilar Reference Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25599444",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25599444",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25599444",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fbcf276535bd14f880d6",
+    "type": "dataset",
+    "domain": "data",
+    "name": "NTCdb: single-cell transcriptome database of human inflammatory disease",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.10365",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10365",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10365",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-68f17d3a0e6c06afbf0d",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Data Mining of Primary Sclerosing Cholangitis in the GEO Database",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.j00217.03668",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00217.03668",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00217.03668",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-30c9496a443a92c9eb78",
+    "type": "dataset",
+    "domain": "data",
+    "name": "A Curated Gas Separation Membrane Database for Open Research and Data-Driven Materials Discovery",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.37674",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.37674",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.37674",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-6e9a66aaa7bae69fad44",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Mapping Visualization Analysis of Cardiac Rehabilitation of Myocardial Infarction Research data in 2000-2023 on the Web of Science database with Vosviewer",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.07417",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.07417",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.07417",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-0d28f63b0620ccbf42e8",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Database of development of the iron-based superconducting coils for high magnetic field application",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.07433",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.07433",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.07433",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2d884ae4f43a250be7ff",
+    "type": "dataset",
+    "domain": "data",
+    "name": "SIMPOD: Simulated Powder X-ray diffraction Open Database",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.09755",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.09755",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.09755",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ef10e01f4b642fb42d76",
+    "type": "dataset",
+    "domain": "data",
+    "name": "The database of the spatial resolution and image processing for X-ray fluorescence imaging with a pinhole camera",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.j00186.00020",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00186.00020",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00186.00020",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-c8cc6d03407e2a59cab5",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Hardware Trojan Database",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.18459",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.18459",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.18459",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e4085ebd54979117e0e1",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Identification of the core genes to endoplasmic reticulum stress in chronic obstructive pulmonary disease based on multi-chip integrated analysis of GEO database and experimental validation.",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.j00217.00914",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00217.00914",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00217.00914",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-dcef001f6e5067ebe643",
+    "type": "dataset",
+    "domain": "data",
+    "name": "A visualized bibliometric analysis of myxoid liposarcoma based on the Web of Science database",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.34661",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.34661",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.34661",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e0d092bcfdc10f60d185",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Vanillin Derivatives Database (VDD)",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.22781",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.22781",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.22781",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f79d89aab3ccc59fca8a",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Highly divergent mesnidoviruses found in TSA database",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.20042",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.20042",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.20042",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-81947602cfbac45249a5",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Database of CO oxidation over single-atom doped CeO2 catalysts",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.35455",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.35455",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.35455",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8769b29fdf71b8687224",
+    "type": "dataset",
+    "domain": "data",
+    "name": "The First Chinese Normative Database for Photoreceptor Cell Metrics Derived from Adaptive Optics Fundus Imaging: A Multi-Center Clinical Study",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.46208",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.46208",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.46208",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-34155b7483fabc5435ef",
+    "type": "dataset",
+    "domain": "data",
+    "name": "AE Source Database",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.34035",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.34035",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.34035",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e2e3a17d8909f421c47c",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Environmental database of SCCAL",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.20986",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.20986",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.20986",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-69b9705baabb04753230",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Global lake water quality database",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.40742",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.40742",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.40742",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-39d0704731411c9dd2fc",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Seamless surface water dynamic database (15-days and 10m) for East Africa in 2017-2023",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.20097",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.20097",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.20097",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8fa6921b9c97f3fe3f5c",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Antibacterial activity of natural products: a database / Actividad antibacteriana de productos naturales: base de datos",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25580263",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25580263",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25580263",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f72509dfa897b3f0b512",
+    "type": "dataset",
+    "domain": "data",
+    "name": "SHELTER: A Multidimensional, Multimodal Longitudinal Resource Platform and Database for High-Risk Inpatients",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.dmh.0013p",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.dmh.0013p",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.dmh.0013p",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-634890a0580f65c5e5b8",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Pelvic Malignancy Data (SEER Database 1975-2016)",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.j00150.00017",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00150.00017",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00150.00017",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-0be18918b861a723f714",
+    "type": "dataset",
+    "domain": "data",
+    "name": "TNF_LLS_CrossDB: Cross-Database Pharmacovigilance Code and Aggregate Results for Lupus-Like Syndrome with Infliximab and Adalimumab in IBD (FAERS and Canada Vigilance)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25596160",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25596160",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25596160",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e6c36b3930204b71ff8a",
+    "type": "dataset",
+    "domain": "data",
+    "name": "AUSpeech: An Audio-Ultrasound Synchronized Database of Tongue Movement for Mandarin speech",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.18722",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.18722",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.18722",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f229ef284f20ec4a6c32",
+    "type": "dataset",
+    "domain": "data",
+    "name": "MetaSPR-SimDB-70K: A Physics-Aware Full-Wave Simulation Database for MetaSPR Nanophotonic Sensors",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.37386",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.37386",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.37386",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2337d9f6b653f55d7959",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Hydrogel Database(HD)",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.21463",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.21463",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.21463",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d87990d79c15560c5d2a",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Data, code and results for \"Barium deficiency in dwarf spheroidal galaxies survives study-to-study offsets in the SAGA database\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24652858",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24652858",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24652858",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-91b86deec656313ad085",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Database of Ternary Amorphous Alloys Based on Machine Learning",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.13096",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.13096",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.13096",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-336e7547f9177de0a0f5",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Northeast Asian Old Tree Database",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.22552",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.22552",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.22552",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-cc72786e9508bb5681c3",
+    "type": "dataset",
+    "domain": "data",
+    "name": "CODCv2 Global Ocean Temperature and Salinity Profile Database",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.oceanandclimate.00006",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.oceanandclimate.00006",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.oceanandclimate.00006",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d2b68bd6aa0bc1accf6c",
+    "type": "dataset",
+    "domain": "data",
+    "name": "A fungal communities database associated with different mycorrhizal tropical tree-roots",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.37125",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.37125",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.37125",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-23fcc922fe9dc27e33f4",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Kinship boarding influences pupils' sharing behavior: Alternate roles between share awareness and empathy——database",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.j00052.00045",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00052.00045",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00052.00045",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a9de72523d4af9c9efc4",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Diabetic Foot Tongue Image Database",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.17163",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.17163",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.17163",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-005a84e67edf7da6a06f",
+    "type": "dataset",
+    "domain": "data",
+    "name": "2022.09-2023.07 battery database",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.15582",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.15582",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.15582",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-1dd2a897cee57b681366",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Population database of Trichodina hypsilepis",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.012es",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.012es",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.012es",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-11b61e86ef08a600bf30",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Probiotics Nutritional Factor Database (PNFD)",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.22833",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.22833",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.22833",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-c22e06cac5020dc54b1a",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Global Mammal Recovery and Dispersal Database (GMRDD)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25220414",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25220414",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25220414",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-acb0071f24f6f445c8a4",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Bend-resistant high-resolution imaging optical fiber database",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.02589",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.02589",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.02589",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d184b7e048f5eb40e807",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Analysis plans, code and result files for: Left-censored values and tabulated medians in the European database of pesticide processing factors",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25591167",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25591167",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25591167",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-436f607acb35ae85ea21",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Camptothecin Derivatives Antitumor Database",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.17286",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.17286",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.17286",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8b9ded09158ee33d5202",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Database: Stomatal complexes reported in Mimosa",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.32377",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.32377",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.32377",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-fa7df1f4cc2245e393d6",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Soil microbial resources limitation database in sloping farmland in central Yunnan Province, China",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.27962",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.27962",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.27962",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-19b5f50fa279d84c4e84",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Visual Analysis of Global Intelligent Sports Research Based on Web of Science Database",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.08927",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.08927",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.08927",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-586be8df5a4af5a9b536",
+    "type": "dataset",
+    "domain": "data",
+    "name": "tokamak disruption database",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.06211",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.06211",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.06211",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-13a67b637516e968812e",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Serofluid dish Microbiome Database (SMD)",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.22778",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.22778",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.22778",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d4d8256df41ac9c2a36c",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Microbiota-derived anti-cancer natural products database (MANP)",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.11925",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.11925",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.11925",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8d46365ee1f064f88a14",
+    "type": "dataset",
+    "domain": "data",
+    "name": "dynamic euquation modeling within moderation database",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.46359",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.46359",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.46359",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-948a76dd6fb7472c7f4a",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Efficiency calibration of HPGe detector without standard source based on surface point detection efficiency database",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.19147",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.19147",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.19147",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-1201c3b570100a49d99e",
+    "type": "dataset",
+    "domain": "data",
+    "name": "database of paper",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.09171",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.09171",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.09171",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-29e9c9e176ad81ab95db",
+    "type": "dataset",
+    "domain": "data",
+    "name": "[Code]NTCdb: single-cell transcriptome database of human inflammatory disease",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.12054",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.12054",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.12054",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9d6d9ec0aebceadbe364",
+    "type": "dataset",
+    "domain": "data",
+    "name": "BEPCII upgrade operation database d",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.016mj",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.016mj",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.016mj",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e2714b4c849f6f055748",
+    "type": "dataset",
+    "domain": "data",
+    "name": "The database on rural children’s mental health and its influencing factors",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.j00001.00464",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00001.00464",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00001.00464",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-41b90fa0b246f23ca146",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Spatial Database of Cropland Soil Organic Carbon Dynamics and Sequestration Potential in Henan Province, China (1980s–2019)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.38460",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.38460",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.38460",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-c36e99374c9f003542b9",
+    "type": "dataset",
+    "domain": "data",
+    "name": "The database of tropospheric delay calculated by MFs and WVR observations on 4 VLBI stations",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.o00009.00441",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.o00009.00441",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.o00009.00441",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-64e5cdcce5db2501c3bd",
+    "type": "dataset",
+    "domain": "data",
+    "name": "MS/MS spectrum database search analysis summary",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.33096",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.33096",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.33096",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-6a4461a9e9e93460e853",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Virus protein-related documents from NCBI Reference Sequence Database and ICTV.",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.12215",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.12215",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.12215",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-aa7d5922d0eea4c148bb",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Source-traceable database of reported electrical performance of transition metal dichalcogenide transistors from 925 open-access articles (v1.1)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25588623",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25588623",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25588623",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-75c27da079e7d0892da3",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Medicinal Plant Microbiome Database",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.17282",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.17282",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.17282",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9683efb61b3005196dc8",
+    "type": "dataset",
+    "domain": "data",
+    "name": "World Countries, States & Cities Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25588603",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25588603",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25588603",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2d320da3bbb98a27b8f1",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Anti-Pathogenic Bacterium Factor Database (APBFD)",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.22831",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.22831",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.22831",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-aa7c7c405bf2a8815bdd",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Xinjiang Victims Database Web Archive SHA-256 Manifest",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21889192",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21889192",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21889192",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0ae7c2316d8a24721cff",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Inorganic Solid Electrolyte Materials Database",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.j00213.00172",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00213.00172",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00213.00172",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-90780a5afb161c397cf4",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Database of the article \"Status and Development of Spent Mushroom Substrate Recycling: A Review\".",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.10470",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10470",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10470",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-0a377b3283e02d09476f",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Multi‑source Heterogeneous Database and Cloud Storage Service Platform",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.001do",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.001do",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.001do",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d0c99ea40e3cfed6cf12",
+    "type": "dataset",
+    "domain": "data",
+    "name": "A Database of Underwater Radiated Noise from Small Vessels in the Coastal Area",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.13099",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.13099",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.13099",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-14724dfb68a4db94adf7",
+    "type": "dataset",
+    "domain": "data",
+    "name": "wave plate imitating database",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.07648",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.07648",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.07648",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e365405e4f84b1a51bee",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Antilipemic Agents Database (AAD)",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.21476",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.21476",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.21476",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-58ebd1dbad8b9a628f9b",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Database of Plasma acceleration and boundary compression in the magnetosheath of Mars under low-Alfvén-Mach-number solar wind",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.space.03520",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.space.03520",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.space.03520",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9d6922825bc595a8dc5d",
+    "type": "dataset",
+    "domain": "data",
+    "name": "FACT: A Corporate Filing and Financial Performance Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25552457",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25552457",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25552457",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-758a19e45fba77ce322c",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Database of NH3-SCR over CeO2-based catalysts",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.35473",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.35473",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.35473",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ed12fbe9ed7a4de2f017",
+    "type": "dataset",
+    "domain": "data",
+    "name": "MORTAR: A US Mortgage Application and Lending Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25552411",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25552411",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25552411",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c9ba1216930a02621d73",
+    "type": "dataset",
+    "domain": "data",
+    "name": "RULE: A Banking Structure and Financial Regulation Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25552407",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25552407",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25552407",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7c8f1a24547dd636207b",
+    "type": "dataset",
+    "domain": "data",
+    "name": "RESTORE: A Financial Service Reliability and Operational Incident Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25552389",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25552389",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25552389",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9a6290e17a3de2e16c3c",
+    "type": "dataset",
+    "domain": "data",
+    "name": "CARE: A US Financial Service Complaint and Response Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25552368",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25552368",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25552368",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2e05b6834b2481293e29",
+    "type": "dataset",
+    "domain": "data",
+    "name": "OASIS: A UK and Brazilian Open Finance Performance Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25552358",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25552358",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25552358",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-50ecfa12e85d11b92a26",
+    "type": "dataset",
+    "domain": "data",
+    "name": "FIRM: A Financial Entity, Licensing, and Payment Routing Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25552356",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25552356",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25552356",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cd6ad65b12e04a8f5e71",
+    "type": "dataset",
+    "domain": "data",
+    "name": "REMIT: An International Cross-Border Remittance Pricing Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25552210",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25552210",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25552210",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-33205c920b670077c902",
+    "type": "dataset",
+    "domain": "data",
+    "name": "PULSE: An International Digital Payment and Payment System Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25552102",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25552102",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25552102",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ff2d0eb1f1983af02a8f",
+    "type": "dataset",
+    "domain": "data",
+    "name": "AIDE: An International Financial Access and Inclusion Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25552045",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25552045",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25552045",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e2e1f56a14faf5616eb9",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Open science deposit for cross-database RA-OXPHOS coupling meta-analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25586435",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25586435",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25586435",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1608b140fc8390726ed8",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Reaction Network Database for Fast Pyrolysis of Vanillyl Alcohol Based on Molecular Wavefunction Descriptors",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00124.00456",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00124.00456",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00124.00456",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a6805a65768ec93f47c6",
+    "type": "dataset",
+    "domain": "data",
+    "name": "SoilDB-ID v1.0: Soil database for SWAT and HEC-HMS in Indonesia",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25583905",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25583905",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25583905",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-60fbe0537265d21672f6",
+    "type": "dataset",
+    "domain": "data",
+    "name": "HH-suite database built from Pfam 39",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25551489",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25551489",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25551489",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-958a0a0053b572c81f4f",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Supporting Data and Analytical Code for Inflammatory Adverse Event Reporting Signals in Taxane-Containing Breast Cancer Regimens: A Multi-Database Pharmacovigilance Analysis (Revision 3)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25583131",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25583131",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25583131",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bd59606bebf275da4c31",
+    "type": "dataset",
+    "domain": "data",
+    "name": "State Corequisite and Math Pathways Policy Database (SCMP-DB), version 0.1",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24096571",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24096571",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24096571",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f76610f99f1eac594629",
+    "type": "dataset",
+    "domain": "data",
+    "name": "San Francisco Bay Area Network Northern Spotted Owl Monitoring Database 1997-2026",
+    "summary": "Research dataset · San Francisco Bay Area Network (2026).",
+    "url": "https://doi.org/10.57830/2322110",
+    "source": "https://api.datacite.org/dois/10.57830/2322110",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57830/2322110",
+      "year": 2026,
+      "publisher": "San Francisco Bay Area Network"
+    }
+  },
+  {
+    "id": "datacite-ed8dc898492f8577c177",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Cultura Database V4",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24110594",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24110594",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24110594",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bbf2c56447572c8047e6",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Cross-Turkic Digital Database of Case Governance",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25572354",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25572354",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25572354",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0bf64eea63e0beeb0100",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Investment Performance Database (vc-value): Private rounds, IPOs, M&A, post-IPO performance, and institutional holdings",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23455286",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23455286",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23455286",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-245c62f384b651005ef2",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Database Snapshot, December 05, 2026",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35480395.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35480395.v1",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35480395.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-67cd3c12bfe0880c3bd0",
+    "type": "dataset",
+    "domain": "data",
+    "name": "HOPS: A Hydraulic Equipment Condition Monitoring Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25471754",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25471754",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25471754",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9c5cf5bdc6282e3ee7c2",
+    "type": "dataset",
+    "domain": "data",
+    "name": "LENS: A High-Performance Computing System Event and Alert Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25471470",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25471470",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25471470",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-611e62f609976e402ad2",
+    "type": "dataset",
+    "domain": "data",
+    "name": "FILER: A US Corporate Financial Filing Index Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25470617",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25470617",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25470617",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-80095a79ecd0e423543f",
+    "type": "dataset",
+    "domain": "data",
+    "name": "REEL: A Short-Video Recommendation and Viewer Engagement Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25471265",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25471265",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25471265",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-eb6b147d50c84f6c1588",
+    "type": "dataset",
+    "domain": "data",
+    "name": "DIAL: An AI Conversation Activity and Language Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25471190",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25471190",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25471190",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a55bc4b15c390adb81b2",
+    "type": "dataset",
+    "domain": "data",
+    "name": "MOBI: A Mobile Device and Battery Monitoring Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25471657",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25471657",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25471657",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cac7a816d879dac1b82e",
+    "type": "dataset",
+    "domain": "data",
+    "name": "FORGE: An Integrated Manufacturing and Industrial Systems Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25495986",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25495986",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25495986",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-10a7c89079d735c2836f",
+    "type": "dataset",
+    "domain": "data",
+    "name": "BEAM: A Building Electricity Consumption and Weather Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25470986",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25470986",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25470986",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c735a331a1666d6625aa",
+    "type": "dataset",
+    "domain": "data",
+    "name": "QUEST: A Serverless Database Query and Workload Performance Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25470835",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25470835",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25470835",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1efbbadab81a2c8981da",
+    "type": "dataset",
+    "domain": "data",
+    "name": "EPIC: A European Patent Publication Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25470606",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25470606",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25470606",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-30e23712820ae16ee70d",
+    "type": "dataset",
+    "domain": "data",
+    "name": "MILL: An Industrial Electricity and Machine Power Monitoring Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25471727",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25471727",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25471727",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7a9bd71d9a5cb5c4bbe7",
+    "type": "dataset",
+    "domain": "data",
+    "name": "MATS: A Materials Structure and Mechanical Strength Benchmark Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25471913",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25471913",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25471913",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-86a55ce24278d880df3e",
+    "type": "dataset",
+    "domain": "data",
+    "name": "BITE: A Browser Interoperability and Web Platform Testing Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25471397",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25471397",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25471397",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-43206dc36e9acdae5ab8",
+    "type": "dataset",
+    "domain": "data",
+    "name": "CRAWL: A Web Capture and Content Recurrence Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25471607",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25471607",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25471607",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0c6d8335b1005608d613",
+    "type": "dataset",
+    "domain": "data",
+    "name": "CIVIC: A Municipal Service Request and Urban Operations Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25471236",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25471236",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25471236",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f47522a527e450132f84",
+    "type": "dataset",
+    "domain": "data",
+    "name": "CELL: A Battery Aging and Cycle-Level Performance Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25471857",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25471857",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25471857",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3670cae95d4d127edc64",
+    "type": "dataset",
+    "domain": "data",
+    "name": "EDIT: An Afar Wikipedia Collaborative Editing and Activity Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25471561",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25471561",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25471561",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-761f2251f1dbf65be874",
+    "type": "dataset",
+    "domain": "data",
+    "name": "LOAD: A Web Loading Performance and Benchmarking Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25471206",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25471206",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25471206",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0387eeef6fa8115845a5",
+    "type": "dataset",
+    "domain": "data",
+    "name": "THERM: A High-Performance Computing Thermal and Power Monitoring Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25470624",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25470624",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25470624",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-eeee336b9bb8d9ac3692",
+    "type": "dataset",
+    "domain": "data",
+    "name": "MOSAIC: A Digital Platform Content Moderation Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25470846",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25470846",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25470846",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-edd3ecdb2aac4c591602",
+    "type": "dataset",
+    "domain": "data",
+    "name": "WAGE: A US Food Manufacturing Employment and Wages Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25471872",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25471872",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25471872",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7ec4804f95c2a9ba58d4",
+    "type": "dataset",
+    "domain": "data",
+    "name": "FAIR: A UK Insurance Complaints and Ombudsman Outcomes Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25470579",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25470579",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25470579",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5ee6f9810a9671e0dee0",
+    "type": "dataset",
+    "domain": "data",
+    "name": "TRACE: A Loan Application and Business Process Event Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25471382",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25471382",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25471382",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3de0d6ecc24a5e42b37c",
+    "type": "dataset",
+    "domain": "data",
+    "name": "ADAPT: A Digital Advertising and Conversion Attribution Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25471693",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25471693",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25471693",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f06045c52f7dd10a8e45",
+    "type": "dataset",
+    "domain": "data",
+    "name": "LEAD — Leaders' Visits & Agreements Database (1990–2025)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22247789",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22247789",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22247789",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6f1e7de5cabdbda3f60d",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Data for \"Machine-learned electron densities enable quantum crystallographic refinement at database scale\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25560841",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25560841",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25560841",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-27f8f14fdca9d284d204",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Match-up database of Sentinel-1 wave mode and SWOT KaRIn: wave heights and other parameters",
+    "summary": "Research dataset · SEANOE (2026).",
+    "url": "https://doi.org/10.17882/122685",
+    "source": "https://api.datacite.org/dois/10.17882/122685",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17882/122685",
+      "year": 2026,
+      "publisher": "SEANOE"
+    }
+  },
+  {
+    "id": "datacite-020f2c00bd6ca1295cb2",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Cell-Hub Database (Cell-HubDB) 2.1.2: a multi-species ligand–receptor interaction resource",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24283592",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24283592",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24283592",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9cc74ad7cf42a729d4d8",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Dataset for: Characterization database of native potatoes from waru waru systems in Acora, Puno, Peru",
+    "summary": "Research dataset · International Potato Center (2026).",
+    "url": "https://doi.org/10.21223/p3/6ar3yn",
+    "source": "https://api.datacite.org/dois/10.21223/p3/6ar3yn",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.21223/p3/6ar3yn",
+      "year": 2026,
+      "publisher": "International Potato Center"
+    }
+  },
+  {
+    "id": "datacite-fe593caddda174631940",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Keyed Values: a real-world corpus of fixed cache-key bugs from the GitHub Advisory Database (2022 to 2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25568028",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25568028",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25568028",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d2cc3658a7353d8450c2",
+    "type": "dataset",
+    "domain": "data",
+    "name": "GTB Borehole Database",
+    "summary": "Research dataset · ETH Zürich (2026).",
+    "url": "https://doi.org/10.3929/ethz-c-000811712",
+    "source": "https://api.datacite.org/dois/10.3929/ethz-c-000811712",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3929/ethz-c-000811712",
+      "year": 2026,
+      "publisher": "ETH Zürich"
+    }
+  },
+  {
+    "id": "datacite-79b6caff4123c81ff8f9",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Becoming an Economist: A Database of French Economics PhDs",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.14541426",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.14541426",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.14541426",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4985557f066548cc016f",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Multispecies conifer sapwood taper, sapwood volume, and leaf area database and equations",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24418459",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24418459",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24418459",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c32a00b58837f5a59d87",
+    "type": "dataset",
+    "domain": "data",
+    "name": "ncORFdb: A central database and benchmarking framework for human non-canonical ORFs",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25463438",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25463438",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25463438",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-029ee710fb96e2a642d6",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Slip PSD database and Gorkha 2015 synthetic seismograms for \"A conditional Wasserstein GAN for earthquake slip spectra\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24866719",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24866719",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24866719",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9a238332f314e9e8d73d",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Dataverse deposit of Diapotheque: the database for storing actual slide metadata of LTC.",
+    "summary": "Research dataset · CIRAD Dataverse (2024).",
+    "url": "https://doi.org/10.18167/dvn1/gloy78",
+    "source": "https://api.datacite.org/dois/10.18167/dvn1/gloy78",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.18167/dvn1/gloy78",
+      "year": 2024,
+      "publisher": "CIRAD Dataverse"
+    }
+  },
+  {
+    "id": "datacite-c01ba8931f7188955db6",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Deposit of Nouvelle, the database that stored the data compiled by the LTC’s SISTER platform.",
+    "summary": "Research dataset · CIRAD Dataverse (2024).",
+    "url": "https://doi.org/10.18167/dvn1/4gx9qi",
+    "source": "https://api.datacite.org/dois/10.18167/dvn1/4gx9qi",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.18167/dvn1/4gx9qi",
+      "year": 2024,
+      "publisher": "CIRAD Dataverse"
+    }
+  },
+  {
+    "id": "datacite-4b4c08221927ad5bdd23",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Database of results from Cirad research projects on stickiness of cotton fibers and from the ITMF-ICCTM round-tests participating laboratories",
+    "summary": "Research dataset · CIRAD Dataverse (2024).",
+    "url": "https://doi.org/10.18167/dvn1/rukj1x",
+    "source": "https://api.datacite.org/dois/10.18167/dvn1/rukj1x",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.18167/dvn1/rukj1x",
+      "year": 2024,
+      "publisher": "CIRAD Dataverse"
+    }
+  },
+  {
+    "id": "datacite-5843be4dc3c4c5d11ee8",
+    "type": "dataset",
+    "domain": "data",
+    "name": "VPI (Vitae Patrum Iconography): Cadmus database and cataloguing data of the woodcut illustrations in the vernacular printed editions of the Vite dei Santi Padri (1491-1501)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25560284",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25560284",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25560284",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-23215290e723f7eda62f",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Database of Byzantine Book Epigrams - Archive",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19435533",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19435533",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19435533",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7e4fa2a10cabe22f2fb4",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Data supporting: Historical greenhouse gas trends and country rankings can depend on database release",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25558048",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25558048",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25558048",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-885ab6e9bbc8dda65eb3",
+    "type": "dataset",
+    "domain": "data",
+    "name": "INVGuild: the invertebrate trophic guild database",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.32089065.v3",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32089065.v3",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.32089065.v3",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-5e853ced7a10c65c55d6",
+    "type": "dataset",
+    "domain": "data",
+    "name": "CONCEPT-COSTS. Compendium of Healthcare Costs in Spain (CONCEPT-COSTS Database)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.7966744",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.7966744",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.7966744",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d25404b9ff97c1cdcf12",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Integrated data from Global taxonomic database of Tineidae (NHM) and Global Lepidoptera Index)",
+    "summary": "Research dataset · ChecklistBank (2022).",
+    "url": "https://doi.org/10.48580/db7yy",
+    "source": "https://api.datacite.org/dois/10.48580/db7yy",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/db7yy",
+      "year": 2022,
+      "publisher": "ChecklistBank"
+    }
+  },
+  {
+    "id": "datacite-41a99c96c863039014ef",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Digital Archives of Taiwan Malacofauna Database - Nomenclatural Checklist",
+    "summary": "Research dataset · ChecklistBank (2022).",
+    "url": "https://doi.org/10.48580/d9jf6",
+    "source": "https://api.datacite.org/dois/10.48580/d9jf6",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d9jf6",
+      "year": 2022,
+      "publisher": "ChecklistBank"
+    }
+  },
+  {
+    "id": "datacite-fd07666120698cbc0428",
+    "type": "dataset",
+    "domain": "data",
+    "name": "The InBIO Barcoding Initiative Database: contribution to the knowledge on DNA barcodes of cuckoo wasps, with the description of new species from the Iberian Peninsula (Hymenoptera, Chrysididae)",
+    "summary": "Research dataset · ChecklistBank (2023).",
+    "url": "https://doi.org/10.48580/d4fl2.v19",
+    "source": "https://api.datacite.org/dois/10.48580/d4fl2.v19",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d4fl2.v19",
+      "year": 2023,
+      "publisher": "ChecklistBank"
+    }
+  },
+  {
+    "id": "datacite-23969294571c4a248331",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Making future taxonomy of Niphargus (Crustacea: Amphipoda: Niphargidae) in the Middle East easier: DELTA database of Middle East species with description of four new species from Iran",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3nbs",
+    "source": "https://api.datacite.org/dois/10.48580/d3nbs",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3nbs",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-e7b15c0bd39e215ec2e0",
+    "type": "dataset",
+    "domain": "data",
+    "name": "A charismatic new species of green lacewing discovered in Malaysia (Neuroptera, Chrysopidae): the confluence of citizen scientist, online image database and cybertaxonomy",
+    "summary": "Research dataset · Pensoft via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3h7y.v80",
+    "source": "https://api.datacite.org/dois/10.48580/d3h7y.v80",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3h7y.v80",
+      "year": 2025,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-c68ee67423a550f51bcf",
+    "type": "dataset",
+    "domain": "data",
+    "name": "Historical review, catalog of type specimens and online database of the ichthyology collection of the Instituto de Ciencias Naturales of the Universidad Nacional de Colombia (ICN-MHN)",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2026).",
+    "url": "https://doi.org/10.48580/d37qv",
+    "source": "https://api.datacite.org/dois/10.48580/d37qv",
+    "tags": [
+      "data",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d37qv",
+      "year": 2026,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  }
+]

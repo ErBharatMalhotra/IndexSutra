@@ -1,0 +1,3131 @@
+[
+  {
+    "id": "datacite-6cb069e15cd991157c0a",
+    "type": "dataset",
+    "domain": "government",
+    "name": "UAE public holidays, as announced: federal government and private sector, with sources",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25604635",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25604635",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25604635",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a9f7bfc679386f46bfab",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Government Subsidies and Opening Strategies for Community Elderly Canteens",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.19282",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.19282",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.19282",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-4e85019709f9fe763d2c",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Research on the Mechanisms and Effects of Open Government Data Empowering Enterprises’ Digital Transformation",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00289.00203",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00289.00203",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00289.00203",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-1896aef550f4311c6196",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Public Data Resources and Corporate Sustainable Development: A Quasi-Natural Experiment Based on Government Data Openness",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.j00214.00066",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00214.00066",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00214.00066",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-5d98f2a279c0456b16a2",
+    "type": "dataset",
+    "domain": "government",
+    "name": "How does public data access affect the firm's total factor productivity?-- A quasi-natural experiment of government data platform access in China",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.08415",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.08415",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.08415",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-7f80dfae4465a9eab1dd",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Private Credit Defaults and Government Contract Disruption at Large Multinational Groups (DD-OMEGA-AUTO-023) [DD-OMEGA-AUTO-023]",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25591664",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25591664",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25591664",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3718c66958fd1d9b687c",
+    "type": "dataset",
+    "domain": "government",
+    "name": "The Mechanism of Government Digital Attention in Empowering the Improvement of Enterprise Total Factor Productivity",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.31811",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.31811",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.31811",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-09dc7e3af510eee0882d",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Study on the Innovation Promotion Effects of Government Subsidies for Corporate Postdoctoral Programs: Appendix",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00289.00283",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00289.00283",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00289.00283",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3e9c1f30b3e06c85d34a",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Open Government Data and Entrepreneurship: Evidence from Chinese Cities",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.12818",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.12818",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.12818",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2325e7ec4459a94887d1",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Dataset: Government Procurement and Key Core Technology Innovation of \"Little Giant\" Enterprises",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00289.00247",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00289.00247",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00289.00247",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-645c3a62fd9195d91f2b",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Research on the Impact of Government Data Openness on the Digital Transformation of Enterprises",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.31351",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.31351",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.31351",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-617cc2e25f85a65177de",
+    "type": "dataset",
+    "domain": "government",
+    "name": "China's intercity government digital procurement networks",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00100.0002d",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00100.0002d",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00100.0002d",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2d6c86d2d064b9940249",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Digital Government Construction；Regional Innovation",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.34375",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.34375",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.34375",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8f384ec95a765c395601",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Government guiding fund efficiency, operational environment, and coupling coordination data",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.j00214.00048",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00214.00048",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00214.00048",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-7ae04933c3a364336f1f",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Dataset of Government Website Administrative Texts and Annual Neologisms in the Amdo Region of China",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.34612",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.34612",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.34612",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-05947388ec54ad45c7e8",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Replication package for \"Insurance That Pays Out: Government Dollar Positions and Global Risk-Off\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24490038",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24490038",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24490038",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e06beafa5f541bd9bba7",
+    "type": "dataset",
+    "domain": "government",
+    "name": "U.S. government foreclosure lawsuits in federal court — counts by district, state, agency and fiscal year (Jan 2025–Sep 2026; FY2005–FY2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25486053",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25486053",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25486053",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7bd51fc7c1e6d0f4f306",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Anonymised dataset and analysis code: healthcare workers' perceptions of management support and infection prevention and control implementation, Bo Government Hospital, Sierra Leone",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25539198",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25539198",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25539198",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9d894c55f2a78a8362f6",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Government Subsidies and Financing Efficiency of AI Enterprises: Evidence from China's A‑share Market Based on the SBM‑DEA Model",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24844667",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24844667",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24844667",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9059ceedeaf0649bb6b4",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Plants of Omakuru and Obite Sacred Groove, Etche Local Government, Rivers, Nigeria",
+    "summary": "Research dataset · ChecklistBank (2023).",
+    "url": "https://doi.org/10.48580/dcygd",
+    "source": "https://api.datacite.org/dois/10.48580/dcygd",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/dcygd",
+      "year": 2023,
+      "publisher": "ChecklistBank"
+    }
+  },
+  {
+    "id": "datacite-5c8f33dc2145eac3e4f4",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Plants of Omakuru and Obite Sacred Groove, Etche Local Government, Rivers, Nigeria",
+    "summary": "Research dataset · University of Lagos (2023).",
+    "url": "https://doi.org/10.15468/yh8xrw",
+    "source": "https://api.datacite.org/dois/10.15468/yh8xrw",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/yh8xrw",
+      "year": 2023,
+      "publisher": "University of Lagos"
+    }
+  },
+  {
+    "id": "datacite-44697a0f04401a5f6ca2",
+    "type": "dataset",
+    "domain": "government",
+    "name": "A Checklist of plants in Coastal Environments within Emohua Local Government Area, Rivers State, Nigeria",
+    "summary": "Research dataset · ChecklistBank (2022).",
+    "url": "https://doi.org/10.48580/d7xx9",
+    "source": "https://api.datacite.org/dois/10.48580/d7xx9",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d7xx9",
+      "year": 2022,
+      "publisher": "ChecklistBank"
+    }
+  },
+  {
+    "id": "datacite-e4af6e3d0c59bd511693",
+    "type": "dataset",
+    "domain": "government",
+    "name": "A Checklist of plants in Coastal Environments within Emohua Local Government Area, Rivers State, Nigeria",
+    "summary": "Research dataset · University of Calabar (2022).",
+    "url": "https://doi.org/10.15468/apmdvw",
+    "source": "https://api.datacite.org/dois/10.15468/apmdvw",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/apmdvw",
+      "year": 2022,
+      "publisher": "University of Calabar"
+    }
+  },
+  {
+    "id": "datacite-b742bd0411ef4917efa5",
+    "type": "dataset",
+    "domain": "government",
+    "name": "A checklist of flora and fauna of Onne Local Government Area, Rivers State, Nigeria",
+    "summary": "Research dataset · ChecklistBank (2022).",
+    "url": "https://doi.org/10.48580/d699s",
+    "source": "https://api.datacite.org/dois/10.48580/d699s",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d699s",
+      "year": 2022,
+      "publisher": "ChecklistBank"
+    }
+  },
+  {
+    "id": "datacite-fde392eddc74328422fd",
+    "type": "dataset",
+    "domain": "government",
+    "name": "A checklist of flora and fauna of Onne Local Government Area, Rivers State, Nigeria",
+    "summary": "Research dataset · University of Calabar (2022).",
+    "url": "https://doi.org/10.15468/66jfhs",
+    "source": "https://api.datacite.org/dois/10.15468/66jfhs",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/66jfhs",
+      "year": 2022,
+      "publisher": "University of Calabar"
+    }
+  },
+  {
+    "id": "datacite-f4dc370db9a210892501",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Billions and billions sold: Pet-feeder crickets (Orthoptera: Gryllidae), commercial cricket farms, an epizootic densovirus, and government regulations make for a potential disaster",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3tpn",
+    "source": "https://api.datacite.org/dois/10.48580/d3tpn",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3tpn",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-bfcfdc99b3061d2cff34",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Government contracts for laboratory services in the US and Europe: ending within a year, open and awarded",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25548335",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25548335",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25548335",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-65544bd9553527fac17a",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Obligacje skarbowe detaliczne w 195 państwach świata / Government savings bonds for individuals in 195 countries",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23638786",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23638786",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23638786",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8119d0797e3b4c737de6",
+    "type": "dataset",
+    "domain": "government",
+    "name": "What If Government Paid for the Products, Not the Care? Reproducibility package",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25466649",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25466649",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25466649",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cf06e3f6fa5145768322",
+    "type": "dataset",
+    "domain": "government",
+    "name": "2026 U.S. Higher-Ed and Government Public PDF Accessibility Study (v2.0): veraPDF 1.30.4 Audit of 461 .edu and .gov Documents",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24771826",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24771826",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24771826",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e3c3da2fcfbf54d65100",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Two Real Yields on One Sovereign: Indexed and Nominal Turkish Government Bonds since 2018",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/jcc9756xcj.2",
+    "source": "https://api.datacite.org/dois/10.17632/jcc9756xcj.2",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/jcc9756xcj.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-2f5f03286151fec28aca",
+    "type": "dataset",
+    "domain": "government",
+    "name": "All-India Local Government Directory (LGD Dec 2026) Village & Gram Panchayat Reference Dataset (v1.0)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25528660",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25528660",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25528660",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2de853bf63dac85f8cd3",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Harmonised DJPK local government budget and realisation dataset, Indonesia 2006–2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24217236",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24217236",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24217236",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cefec12f4441b494e019",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Sada českých národních proměnných k modulu Role of Government VI (ISSP 2026)",
+    "summary": "Research dataset · CSDA (2026).",
+    "url": "https://doi.org/10.14473/csda/ys3cae",
+    "source": "https://api.datacite.org/dois/10.14473/csda/ys3cae",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.14473/csda/ys3cae",
+      "year": 2026,
+      "publisher": "CSDA"
+    }
+  },
+  {
+    "id": "datacite-d534fe621f47a48ec59a",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Determinants of local government access to federal funding for policing",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/etdty0",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/etdty0",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/etdty0",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-defca15e428fee658e3e",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Data, code and procedure: government ideology, declared funding and evaluation thresholds in Spanish competitive funding (AEI 2021-2024; Scopus Communication journals 2015-2024)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25102028",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25102028",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25102028",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4c53b163cb3f01f1ef8e",
+    "type": "dataset",
+    "domain": "government",
+    "name": "GovDataHub — Open Government Dataset Catalogs",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23308617",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23308617",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23308617",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-27917c2dd74c8cbe293a",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Authority- and evidence-constrained selective generation for government service question answering: reproducibility package (AR-EvSel)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25475698",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25475698",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25475698",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-aebab986fb3d84730c42",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Bicameral riksdag: Government official investigations",
+    "summary": "Research dataset · Språkbanken (2024).",
+    "url": "https://doi.org/10.23695/jzn6-c404",
+    "source": "https://api.datacite.org/dois/10.23695/jzn6-c404",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23695/jzn6-c404",
+      "year": 2024,
+      "publisher": "Språkbanken"
+    }
+  },
+  {
+    "id": "datacite-811e3cb4811e0075f9f7",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Segregation texts: Riksdag's open data: Swedish Government Official Reports (SOU series)",
+    "summary": "Research dataset · Språkbanken (2025).",
+    "url": "https://doi.org/10.23695/ksp6-j384",
+    "source": "https://api.datacite.org/dois/10.23695/ksp6-j384",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23695/ksp6-j384",
+      "year": 2025,
+      "publisher": "Språkbanken"
+    }
+  },
+  {
+    "id": "datacite-86c005b2c1aa69ff0c1f",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Segregation texts: Riksdag's open data: Government bills",
+    "summary": "Research dataset · Språkbanken (2025).",
+    "url": "https://doi.org/10.23695/kjpk-jc17",
+    "source": "https://api.datacite.org/dois/10.23695/kjpk-jc17",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23695/kjpk-jc17",
+      "year": 2025,
+      "publisher": "Språkbanken"
+    }
+  },
+  {
+    "id": "datacite-c732d7dd335f89945f60",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Replication package for \"The analogue electorate: Digital-by-default government, older citizens' electoral exit and party silence in Europe\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25460694",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25460694",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25460694",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1ad6921556a9fb6e75bd",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Enterprise Architecture in Government: Source-linked Evidence Register, Appraisal and Sensitivity Reproduction Files",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23928505",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23928505",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23928505",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-90e12d51e1999d563548",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Interest earned on cash by Polish local government units, 2024-2025 (Odsetki samorządów od gotówki 2024-2025)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25447697",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25447697",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25447697",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-62928ae93d4b1e6efd97",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Supplementary File S1: Search strategy, screening log and coding matrix for the AI Maturity Framework for Smart Government Services in Saudi Arabia",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25449689",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25449689",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25449689",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-04e6dba38728bb7720cd",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Linked collectors and determiners for: Collection of Indian Opiliones of the Government Museum of Madras by Roewer.",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25448040",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25448040",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25448040",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5281071e695d90924539",
+    "type": "dataset",
+    "domain": "government",
+    "name": "The Price of Duration in China's Local Government Bond Market",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25422396",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25422396",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25422396",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bf5d0cd5d8c736eb05d7",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Replication data and code: trust, government expenditure, revenue and social protection in 113 countries, 1981-2023",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25417323",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25417323",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25417323",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-dd6cd243538e4f8c8a5c",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Renewable Electricity Government Effectiveness and Climate Vulnerability in Sub Saharan Africa 2002 to 2023",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25417012",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25417012",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25417012",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9380a031055a1e81fbfa",
+    "type": "dataset",
+    "domain": "government",
+    "name": "2021-2025 China Local Government DEBT -refinance",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25340145",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25340145",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25340145",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8ae6f64d52994c2639d5",
+    "type": "dataset",
+    "domain": "government",
+    "name": "The US Government UFO Files (war.gov/ufo), analyzed",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25401800",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25401800",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25401800",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6e667e2c128b3eb69b0d",
+    "type": "dataset",
+    "domain": "government",
+    "name": "MARINe/PISCO: Intertidal: site temperature data: Government Point, California (IGVPXX)",
+    "summary": "Research dataset · PISCO MN (2026).",
+    "url": "https://doi.org/10.6085/aa/igvpxx_xxxix03xmsr01_20241210.50.1",
+    "source": "https://api.datacite.org/dois/10.6085/aa/igvpxx_xxxix03xmsr01_20241210.50.1",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6085/aa/igvpxx_xxxix03xmsr01_20241210.50.1",
+      "year": 2026,
+      "publisher": "PISCO MN"
+    }
+  },
+  {
+    "id": "datacite-90818544ce2ed011cec3",
+    "type": "dataset",
+    "domain": "government",
+    "name": "BIR-D-26-02254-Two Real Yields on One Sovereign: Indexed and Nominal Turkish Government Bonds since 2018",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/jcc9756xcj.1",
+    "source": "https://api.datacite.org/dois/10.17632/jcc9756xcj.1",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/jcc9756xcj.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-f6f396d11210854542e4",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Raw Data_The Impact of Local Government Debt Expansion on Corporate Financing Costs",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/3x2x2n33ms.1",
+    "source": "https://api.datacite.org/dois/10.17632/3x2x2n33ms.1",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/3x2x2n33ms.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-28d6c8c20bec63f11f4b",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Replication Data for: Reassessing Government Satisfaction in China Period Effects and Generational Replacement",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/w0oq6z",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/w0oq6z",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/w0oq6z",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-a3c707a7cb4e11eb407e",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Supplementary data and code for \"Workforce Strategies on Paper and in Practice: Digital-Skills Programmes and the Use of AI and Other Disruptive Technologies in Government, With the Generative-AI Exposure of Public Jobs in Three Gulf States\"",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35392816.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35392816.v1",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35392816.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-255686242ef215ae1724",
+    "type": "dataset",
+    "domain": "government",
+    "name": "How Does Digital Government Enable the Sustained Application of Digital Technologies in Enterprises: A Mechanism Study（Appendix）",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.013u9",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.013u9",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.013u9",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9b44675fab1ffc5d5911",
+    "type": "dataset",
+    "domain": "government",
+    "name": "How Does Digital Government Enable the Sustained Application of Digital Technologies in Enterprises: A Mechanism Study (dataset)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.012tq",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.012tq",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.012tq",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ab186b468007d3bc0b96",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Replication files: Who Challenges Misleading Climate Claims? Claimants, Courts and Constraints on Government Powers",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24514555",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24514555",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24514555",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b6c586db375c711ff503",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Replication Data for: When Connected to the Mandarin: Government Misconduct and High-Speed Rail",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/frwopv",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/frwopv",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/frwopv",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-8bf859f1931af6e64f8c",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Prioritizing AI-Supported Managerial Decision-Making in Government: A Socio-Technical Delphi Study of an Indonesian Coordinating Ministry",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25312727",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25312727",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25312727",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3a626146dfd4e1a9b148",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Australian Local Government Development Assessment Transport, Parking & Waste Instrument Index (2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25295309",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25295309",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25295309",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f6e7c55ec1373966966e",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Supplementary Material for \"Mapping Dependence and Data Justice in Data-Driven Local Government: A Systematic Review of Open-Access Research, 2020-2024\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24846845",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24846845",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24846845",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c1f034e9c8f4a16032a8",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Common trends, not digital transformation: specification-curve evidence on the productivity dividend claimed for provincial digital government in Viet Nam, 2020-2024 - replication data and code",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25262944",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25262944",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25262944",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cd0284755dcb23f5976f",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Contrasting Patterns of Cholera, Dengue, and Measles in Yemen's Government-Controlled Reporting Areas, 2024–2025: A Comparative Surveillance Analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25255396",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25255396",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25255396",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-252cdb32eb7db85aa405",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Protected Rents in Government Contracting",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/4crp2y3nws.1",
+    "source": "https://api.datacite.org/dois/10.17632/4crp2y3nws.1",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/4crp2y3nws.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-962e0f45c281392f1887",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Philippine Local Government Fiscal Dataset, 1992–2025",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25218070",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25218070",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25218070",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-85aa13857edf5f56c3f3",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Open Government Data Use in One-Person Businesses and Startups in the Republic of Korea",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr326895",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr326895",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr326895",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-49cf3c80652c805bfae8",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Open Government Data Provision across Public-Sector Organizations in the Republic of Korea",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr326862.v1",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr326862.v1",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr326862.v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-e73309e82b33cd9036d6",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Replication Data for: Derisking Pathways: A Configurational Analysis of Government Intervention in OECD Investment Screening Mechanisms",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/hsjg2d",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/hsjg2d",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/hsjg2d",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-7263cfd4f24565151606",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Dataset: Inequality and inclusion in online public services: a comparison of digital divides and digital government usage by demographics in the Netherlands and EU",
+    "summary": "Research dataset · DataverseNL (2026).",
+    "url": "https://doi.org/10.34894/tkntlw",
+    "source": "https://api.datacite.org/dois/10.34894/tkntlw",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34894/tkntlw",
+      "year": 2026,
+      "publisher": "DataverseNL"
+    }
+  },
+  {
+    "id": "datacite-1b44f92c020ffd1bd269",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Long-Term Government Bond Yield",
+    "summary": "Research dataset · DataverseNL (2026).",
+    "url": "https://doi.org/10.34894/139glm",
+    "source": "https://api.datacite.org/dois/10.34894/139glm",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34894/139glm",
+      "year": 2026,
+      "publisher": "DataverseNL"
+    }
+  },
+  {
+    "id": "datacite-9f5e4180a2ccd621c7db",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Total Gross Central Government Debt as a Percentage of GDP",
+    "summary": "Research dataset · DataverseNL (2026).",
+    "url": "https://doi.org/10.34894/1vzhby",
+    "source": "https://api.datacite.org/dois/10.34894/1vzhby",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34894/1vzhby",
+      "year": 2026,
+      "publisher": "DataverseNL"
+    }
+  },
+  {
+    "id": "datacite-2e15dd1e82e22b9d815f",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Philippines & Singapore Official Emergency, Bank & Government Hotlines Reference Dataset (2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25160895",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25160895",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25160895",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2edbd4aa4ecef0310985",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Data and code: local government budgets after the 2023 earthquakes in Türkiye",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25159539",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25159539",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25159539",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b0a5160a8c7a097ec031",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Government AI Readiness, Labour Productivity and Economic Growth in Central Asia",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25156548",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25156548",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25156548",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-155e38f80e8691dd51da",
+    "type": "dataset",
+    "domain": "government",
+    "name": "State AI writing rules: which states require disclosure, labels and human checks when government uses AI",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25143592",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25143592",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25143592",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-53181e3879748c176c6e",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Measurement-informed techno-economic assessment of rooftop PV, micro-wind and storage under a no-export-credit regime: Evidence from an Indonesian government office",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24357661",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24357661",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24357661",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c2150c648e4e626a0322",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Bidscope - Discover and Win More Government Contracts",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25146787",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25146787",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25146787",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-138572e107bf429b2a97",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Data files for Beyond the service count: catalogue inflation and service availability in two Arab national e-government portals",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25133235",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25133235",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25133235",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5d0181cebf149a65a49c",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Replication Data for: Reform Drift: How Incumbent Protection Undermines Descriptive Representation in Local Government",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/tfvcvh",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/tfvcvh",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/tfvcvh",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-b4f95565f846d455810b",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Replication Package for “Local Government Debt Control Through Limit Allocation: A Theoretical Model and Empirical Study Based on Risk, Efficiency”",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/t5cjzynjyb.1",
+    "source": "https://api.datacite.org/dois/10.17632/t5cjzynjyb.1",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/t5cjzynjyb.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-6619456f1308a420ca77",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Data and Code: Strict certificate validation and false phishing alarms on government websites (Bangladesh and 48 countries)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25094039",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25094039",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25094039",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9e0fbdf99d82e0a9148c",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Pakistan Government and Private Job Ads Dataset (SkillzDunya), December 2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25090083",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25090083",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25090083",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f71af78b03cd6398d766",
+    "type": "dataset",
+    "domain": "government",
+    "name": "China Government Employee Dataset-Qing Jinshenlu (CGED-Q JSL) Public Release",
+    "summary": "Research dataset · Harvard Dataverse (2021).",
+    "url": "https://doi.org/10.7910/dvn/gmqwvz",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/gmqwvz",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/gmqwvz",
+      "year": 2021,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-dea97a5c782fbb81c6b0",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Analytical Workbook for research strand \"Interpreting Digital Transformation in Local Government\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25083878",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25083878",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25083878",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-73631b14e22bd27acb29",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Dataset on Government Data Openness and Cross-Regional Collaborative Innovation in China",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00289.000em",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00289.000em",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00289.000em",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-55bea0de4423e2a727ca",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Nebulocracy Aetherarchy: The Supreme Constitution & 3.3M-Word AI Governance, Ethics & Sovereign Law Corpus | Most Advanced Government System in the World (Omnium v2)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24415084",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24415084",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24415084",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-82432b84b121b3cb382b",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Public Attribution and Revision Histories in Multilateral Diplomatic Statements: UK Government Update Notices, Cross-Issuer Evidence, and Documentary Research Data (2025–2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25070493",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25070493",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25070493",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9332215710227fee3c49",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Local Government Financial Independence in Indonesia: Panel Dataset 2020–2025",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25061233",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25061233",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25061233",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-db1e6c09533930de1064",
+    "type": "dataset",
+    "domain": "government",
+    "name": "20261208_Supplemental Materials for: From Local Government–Private Sector Collusion to Sustained Cooperation in Public–Private Partnership Projects: Roles of Central Regulation and Public Whistleblowing",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/gphg4xc2yn.1",
+    "source": "https://api.datacite.org/dois/10.17632/gphg4xc2yn.1",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/gphg4xc2yn.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-a95c3d847993fbd2dad2",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Orchestrating Local Digital Government Transformation: Leadership, Policy Frameworks, and Interoperability in Indonesia",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35276269.v3",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35276269.v3",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35276269.v3",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-ec3500f67d64a9e892be",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Orchestrating Local Digital Government Transformation",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35276269.v2",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35276269.v2",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35276269.v2",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-709775dfabe481ec9ceb",
+    "type": "dataset",
+    "domain": "government",
+    "name": "A Geocoded Spatial Dataset of Government Health Facilities in Kerala",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25035179",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25035179",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25035179",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9c51498d46ad948b2131",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Director Networks and the Distribution of Returns to Government AI Procurement",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25031436",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25031436",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25031436",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e939b6b6f63ae58fe852",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Buying the Future: Can Government Procurement Design Certify AI Entrants?",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24026284",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24026284",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24026284",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b1542710c2103941fb53",
+    "type": "dataset",
+    "domain": "government",
+    "name": "U.S. Government Lawsuits Challenging State Statutes — Cases by Presidential Term, Fiscal Year and State (FY2000–June 2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24930961",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24930961",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24930961",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-dbaa65a68b94e1790bd2",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Replication data and code for \"Dynamic responses of CO₂ emissions to economic growth, renewable energy, trade openness and government action\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24733954",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24733954",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24733954",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-911e5cba1cfa922d210e",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Citizen participation and institutional traceability in Spain's Fifth Open Government Action Plan (2025–2029): Replication dataset and Python code",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25019765",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25019765",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25019765",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f09f0d29a9b4ee766fe1",
+    "type": "dataset",
+    "domain": "government",
+    "name": "2021-2025 China Local Government DEBT",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25017152",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25017152",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25017152",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7441e70ef6b22c939010",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Government Health Financing Volatility and Under-Five Mortality in Sub-Saharan Africa: Evidence from a Panel Data Analysis",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/swnqdj",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/swnqdj",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/swnqdj",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-c36fd7d2dfd3586d992f",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Replication Package for: Government Intervention in the Financial Market",
+    "summary": "Research dataset · Harvard Dataverse (2025).",
+    "url": "https://doi.org/10.7910/dvn/0in1zz",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/0in1zz",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/0in1zz",
+      "year": 2025,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-aa7e9252f208896597d4",
+    "type": "dataset",
+    "domain": "government",
+    "name": "UK Government Major Projects Portfolio (GMPP) Project-Year Panel, 2012–2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24991904",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24991904",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24991904",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c44ed1d578db2d4405ab",
+    "type": "dataset",
+    "domain": "government",
+    "name": "From digital foundations to public value? GovTech maturity, government AI readiness, institutions, and the Sustainable Development Goals across 149 countries",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24990544",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24990544",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24990544",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-20fddf63c7464b0ef78c",
+    "type": "dataset",
+    "domain": "government",
+    "name": "FleetBid Government Vehicle Auction Price Index",
+    "summary": "Research dataset · FleetBid (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24989576",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24989576",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24989576",
+      "year": 2026,
+      "publisher": "FleetBid"
+    }
+  },
+  {
+    "id": "datacite-1e9bf9bd4eb3b6835b7d",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Data for \"Sound tracks of government-released videos of unidentified anomalous phenomena reveal how the videos were recorded, copied, and processed\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24983819",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24983819",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24983819",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b96e590a0e740cf6e3ba",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Supporting Data for “Does Government Policy Enable or Constrain Organizational Innovation? A Systematic Literature Review of Regulated Industries”",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35249665",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35249665",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35249665",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-e9f9942b0ad9bc5af7f3",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Government of Alberta long-term lakes and reservoirs monitoring programs",
+    "summary": "Research dataset · DataStream (2026).",
+    "url": "https://doi.org/10.25976/tq67-i084",
+    "source": "https://api.datacite.org/dois/10.25976/tq67-i084",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25976/tq67-i084",
+      "year": 2026,
+      "publisher": "DataStream"
+    }
+  },
+  {
+    "id": "datacite-e894b93e1cf5d1eb966a",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Class actions against the U.S. government in federal court — filings by period, suit type and district (July 2005–June 2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24930913",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24930913",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24930913",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cbd9c143d7f96d060f56",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Eastern borders of Poland and relation with USSR in documents of Polish Government in Emigration 1939-1945",
+    "summary": "Research dataset · Uniwersytet Wrocławski (2026).",
+    "url": "https://doi.org/10.34616/q1n1j1",
+    "source": "https://api.datacite.org/dois/10.34616/q1n1j1",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34616/q1n1j1",
+      "year": 2026,
+      "publisher": "Uniwersytet Wrocławski"
+    }
+  },
+  {
+    "id": "datacite-16a11ffd3db3c5d856dc",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Danish government nature monitoring portal \"Danmarks Miljøportals Naturdatabase\"",
+    "summary": "Research dataset · Styrelsen for Grøn Arealomlægning og Vandmiljø/The Danish Agency for Green Land Use and Aquatic Environment (SGAV) (2020).",
+    "url": "https://doi.org/10.15468/ku2f82",
+    "source": "https://api.datacite.org/dois/10.15468/ku2f82",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/ku2f82",
+      "year": 2020,
+      "publisher": "Styrelsen for Grøn Arealomlægning og Vandmiljø/The Danish Agency for Green Land Use and Aquatic Environment (SGAV)"
+    }
+  },
+  {
+    "id": "datacite-1a78b8e1c80dd3add8bd",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Anonymised interview transcript: a community anti-drug social worker on government anti-drug media campaigns (Kishoreganj, Bangladesh, 2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24919693",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24919693",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24919693",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2aa61307b22fbd240680",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Local Government Dataset",
+    "summary": "Research dataset · Handelshøyskolen BI (2018).",
+    "url": "https://doi.org/10.21341/7r64zzy4",
+    "source": "https://api.datacite.org/dois/10.21341/7r64zzy4",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.21341/7r64zzy4",
+      "year": 2018,
+      "publisher": "Handelshøyskolen BI"
+    }
+  },
+  {
+    "id": "datacite-c038710031ded7305355",
+    "type": "dataset",
+    "domain": "government",
+    "name": "SpecStream US Federal Expiring Government Contracts Datasets: Verified Market Slice Release 90",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24919356",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24919356",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24919356",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4536a07537f81c66e200",
+    "type": "dataset",
+    "domain": "government",
+    "name": "SpecStream US Federal Expiring Government Contracts Datasets: Commercial Directory Index Release 60",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24919275",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24919275",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24919275",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0775fd6c357ec272bbb6",
+    "type": "dataset",
+    "domain": "government",
+    "name": "SpecStream US Federal Expiring Government Contracts Datasets: Enterprise Registry Schema Release 30",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24919194",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24919194",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24919194",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c54a39c51d8e1b57cf70",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Global Government Agencies and Municipalities GovWin Alternative Zenodo 2026 Wave 21",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24916990",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24916990",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24916990",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-df7b6634dcdae3426c27",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Global Government Agencies Public Sector Institutions Wave 20 Open Research Sample 2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24916131",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24916131",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24916131",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3e67743cd8923ec476bb",
+    "type": "dataset",
+    "domain": "government",
+    "name": "California GSA Federal Government Contractors 2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24911837",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24911837",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24911837",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fe67e1fb3a876d5bb8fa",
+    "type": "dataset",
+    "domain": "government",
+    "name": "UK Venture Commitment Evidence Dataset: Raw Company Registration, Beneficial Ownership, Historical Financial Accounts, Public Procurement and Contract Awards, Government Grants, Innovation, Patents, Insolvency and Regulatory Records",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23873243",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23873243",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23873243",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c24e29f4929bbc14c2b3",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Bardin content analysis of interviews with experienced federal government lawyers on the use of generative AI at Brazil's Office of the Attorney General of the Union (AGU): anonymised coding workbook (E1–E7)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24906625",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24906625",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24906625",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9e26a22c37842d597ef4",
+    "type": "dataset",
+    "domain": "government",
+    "name": "US Federal Government Contract Awards USASpending 2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24898666",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24898666",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24898666",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-291537ff06edbb7233e4",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Replication Data for: Trusting an Authoritarian Government withoutWomen? Gender Representation and Regime Legitimacy in China",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/lhf3jd",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/lhf3jd",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/lhf3jd",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-59c69cb6d457efdd9ae2",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Must-Be Quality in Low-Exit Digital Public Services: A Penalty–Reward Analysis of Saudi m-Government App Reviews",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24877119",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24877119",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24877119",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-295316708d240f5053ba",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Debt and cash of Polish local government units, 2014-2026 (Dług i gotówka samorządów 2014-2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24424470",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24424470",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24424470",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-efc06ab1fd5a01f1c1db",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Tlicho Community Government of Gameti",
+    "summary": "Research dataset · DataStream (2026).",
+    "url": "https://doi.org/10.25976/73oe-7367",
+    "source": "https://api.datacite.org/dois/10.25976/73oe-7367",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25976/73oe-7367",
+      "year": 2026,
+      "publisher": "DataStream"
+    }
+  },
+  {
+    "id": "datacite-76085ca594e9b0432d88",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Tlicho Community Government of Whati",
+    "summary": "Research dataset · DataStream (2026).",
+    "url": "https://doi.org/10.25976/gm02-fx80",
+    "source": "https://api.datacite.org/dois/10.25976/gm02-fx80",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25976/gm02-fx80",
+      "year": 2026,
+      "publisher": "DataStream"
+    }
+  },
+  {
+    "id": "datacite-8047a54a33f73eb0efb6",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Tlicho Community Government of Wekweeti Surveillance Network Program Data",
+    "summary": "Research dataset · DataStream (2026).",
+    "url": "https://doi.org/10.25976/ur9n-sx48",
+    "source": "https://api.datacite.org/dois/10.25976/ur9n-sx48",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25976/ur9n-sx48",
+      "year": 2026,
+      "publisher": "DataStream"
+    }
+  },
+  {
+    "id": "datacite-14dd318258d88611314e",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Tlicho Community Government of Behchoko",
+    "summary": "Research dataset · DataStream (2026).",
+    "url": "https://doi.org/10.25976/6n0i-8291",
+    "source": "https://api.datacite.org/dois/10.25976/6n0i-8291",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25976/6n0i-8291",
+      "year": 2026,
+      "publisher": "DataStream"
+    }
+  },
+  {
+    "id": "datacite-f2e898fb4f1f57f822ce",
+    "type": "dataset",
+    "domain": "government",
+    "name": "A Study on the Pathways and Mechanisms of Government-Led Generic Technology R&amp;D in Overcoming the Technological Bottleneck Dilemma: Evidence from Chinese Listed Firms",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/j40uhv",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/j40uhv",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/j40uhv",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-e7af9ed3b2fc67d82bd9",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Property Rights, Government Expropriation, and Incentives to Innovate",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/hh6nczm2th.2",
+    "source": "https://api.datacite.org/dois/10.17632/hh6nczm2th.2",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/hh6nczm2th.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-72a6d9b35eb6464fd7a5",
+    "type": "dataset",
+    "domain": "government",
+    "name": "A Study on the Pathways and Mechanisms of Government-Led Generic Technology R&amp;D in Overcoming the Technological Bottleneck Dilemma: Evidence from Chinese Listed Firms",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35214079.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35214079.v1",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35214079.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-cee15bff18581abc282c",
+    "type": "dataset",
+    "domain": "government",
+    "name": "New Zealand Government Trawling Expedition, 1907 (leg 2)",
+    "summary": "Research dataset · Southwestern Pacific Ocean Biogeographic Information System (OBIS) Node (2025).",
+    "url": "https://doi.org/10.15468/fkrfyr",
+    "source": "https://api.datacite.org/dois/10.15468/fkrfyr",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/fkrfyr",
+      "year": 2025,
+      "publisher": "Southwestern Pacific Ocean Biogeographic Information System (OBIS) Node"
+    }
+  },
+  {
+    "id": "datacite-117c4cb537b346e0b8d2",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Scientific Results of the New Zealand Government Trawling Expedition, 1907",
+    "summary": "Research dataset · Southwestern Pacific Ocean Biogeographic Information System (OBIS) Node (2018).",
+    "url": "https://doi.org/10.15468/ho2n74",
+    "source": "https://api.datacite.org/dois/10.15468/ho2n74",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/ho2n74",
+      "year": 2018,
+      "publisher": "Southwestern Pacific Ocean Biogeographic Information System (OBIS) Node"
+    }
+  },
+  {
+    "id": "datacite-60b53cd2bd8a18cf48ac",
+    "type": "dataset",
+    "domain": "government",
+    "name": "The Aquatic Ecological Survey of Regular Monitoring Stations at the Rivers Administered by the Central Government of Taiwan",
+    "summary": "Research dataset · Water Resources Agency,Ministry of Economic Affairs (2025).",
+    "url": "https://doi.org/10.15468/qrfz8g",
+    "source": "https://api.datacite.org/dois/10.15468/qrfz8g",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/qrfz8g",
+      "year": 2025,
+      "publisher": "Water Resources Agency,Ministry of Economic Affairs"
+    }
+  },
+  {
+    "id": "datacite-720b9f3b8b66e5d0ec92",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Phantom Tonnes: pre-registration package (v2) for \"What Do Coal-Exit Payments Buy? A Pre-Registered Audit of Paid Coal Closures, Government Claims and Payment Timing Worldwide\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24821239",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24821239",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24821239",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-28bf3512217267077dea",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Green Government Contracts",
+    "summary": "Research dataset · Dewey Data (2026).",
+    "url": "https://doi.org/10.82551/nvcg-np77",
+    "source": "https://api.datacite.org/dois/10.82551/nvcg-np77",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.82551/nvcg-np77",
+      "year": 2026,
+      "publisher": "Dewey Data"
+    }
+  },
+  {
+    "id": "datacite-bcb43fa033a14b406daf",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Unified Government Contract Awards",
+    "summary": "Research dataset · Dewey Data (2026).",
+    "url": "https://doi.org/10.82551/g70y-wt08",
+    "source": "https://api.datacite.org/dois/10.82551/g70y-wt08",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.82551/g70y-wt08",
+      "year": 2026,
+      "publisher": "Dewey Data"
+    }
+  },
+  {
+    "id": "datacite-fb64b4723ea50ff1d3fa",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Daily Macro Government Contracting",
+    "summary": "Research dataset · Dewey Data (2026).",
+    "url": "https://doi.org/10.82551/6xgx-qn06",
+    "source": "https://api.datacite.org/dois/10.82551/6xgx-qn06",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.82551/6xgx-qn06",
+      "year": 2026,
+      "publisher": "Dewey Data"
+    }
+  },
+  {
+    "id": "datacite-5f676870085eabe98f11",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Public Debt around the World: A New Dataset of Central Government Debt: 1970-2005",
+    "summary": "Research dataset · Inter-American Development Bank (2015).",
+    "url": "https://doi.org/10.60966/0p2k3j0u",
+    "source": "https://api.datacite.org/dois/10.60966/0p2k3j0u",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.60966/0p2k3j0u",
+      "year": 2015,
+      "publisher": "Inter-American Development Bank"
+    }
+  },
+  {
+    "id": "datacite-64594d78370393ee6ba5",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Citizen Survey on Government Transactions and Equity, 2023-2024",
+    "summary": "Research dataset · Inter-American Development Bank (2025).",
+    "url": "https://doi.org/10.60966/vgjju86h",
+    "source": "https://api.datacite.org/dois/10.60966/vgjju86h",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.60966/vgjju86h",
+      "year": 2025,
+      "publisher": "Inter-American Development Bank"
+    }
+  },
+  {
+    "id": "datacite-4f3788968ae89d00aece",
+    "type": "dataset",
+    "domain": "government",
+    "name": "User Survey on Government Transactions and Equity, 2023-2024",
+    "summary": "Research dataset · Inter-American Development Bank (2025).",
+    "url": "https://doi.org/10.60966/xecnrk2u",
+    "source": "https://api.datacite.org/dois/10.60966/xecnrk2u",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.60966/xecnrk2u",
+      "year": 2025,
+      "publisher": "Inter-American Development Bank"
+    }
+  },
+  {
+    "id": "datacite-dea69251ba6641b5b696",
+    "type": "dataset",
+    "domain": "government",
+    "name": "The Shout and the Echo: data and code for the analysis of Colombian national government YouTube channels (2008–2025)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24118663",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24118663",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24118663",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4e2389e69c3dda85ee46",
+    "type": "dataset",
+    "domain": "government",
+    "name": "A dataset of knowledge graph construction for data applications in the open government data domain",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.012vg",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.012vg",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.012vg",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-4b42fdb64d5c9b80bd80",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Most Sued Cities and Counties — Federal Other Civil Rights Lawsuits Naming a Local Government First (FY2016–FY2025)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24681667",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24681667",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24681667",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-33c10c108aa90c03ca70",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Replication for: TAN parties and Europe: Does government participation moderat?",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/uwia7n",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/uwia7n",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/uwia7n",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-a5350dfb88f1ccb06990",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Replication Data for: From Ballot Box to Cabinet Table: Electoral Trajectories and Government Participation in Multiparty Democracies",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/u78amn",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/u78amn",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/u78amn",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-67bd0fd43a5fe0cab71d",
+    "type": "dataset",
+    "domain": "government",
+    "name": "U.S. Government Surplus Fleet, Federal/SLED Procurement RFP & Asset Dataset (8,111 Normalized Records — DPO SIC-7370)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24754895",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24754895",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24754895",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e109491b55756985bb60",
+    "type": "dataset",
+    "domain": "government",
+    "name": "Facebook and Citizen Engagement in Indonesia: Government-Citizen Interaction",
+    "summary": "Research dataset · Zenodo (2018).",
+    "url": "https://doi.org/10.5281/zenodo.24749098",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24749098",
+    "tags": [
+      "government",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24749098",
+      "year": 2018,
+      "publisher": "Zenodo"
+    }
+  }
+]

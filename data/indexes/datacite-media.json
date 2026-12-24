@@ -1,0 +1,4097 @@
+[
+  {
+    "id": "datacite-44e289a93ee4afd9fdd1",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Different Channels to Transmit Information in Scattering Media",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.07422",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.07422",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.07422",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8cab5ff436e62e63303a",
+    "type": "dataset",
+    "domain": "media",
+    "name": "ECRG4 IN ACUTE OTITIS MEDIA",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.01953",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.01953",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.01953",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-fa9c0c18e50b0189c8c2",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Audience Media Trust in the Online Context",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.11850",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.11850",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.11850",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d712180f81548a2a0272",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Monte Carlo simulations of light propagation in complex media 33",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.10546",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10546",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10546",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-615ccdb6cd84638fa184",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Monte Carlo simulations of light propagation in complex media 31",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.10544",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10544",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10544",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-497a7922d2894fb3ecb5",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Monte Carlo simulations of light propagation in complex media 24",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.10534",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10534",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10534",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-55b1fb51112fd7e91610",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Monte Carlo simulations of light propagation in complex media 38",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.10551",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10551",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10551",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ab5b9c990ee2bb9ad100",
+    "type": "dataset",
+    "domain": "media",
+    "name": "The Impact of Negative Media Coverage on Innovation in High-Tech Firms_Dataset",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00289.00253",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00289.00253",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00289.00253",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-05038ca6773b1232704c",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Monte Carlo simulations of light propagation in complex media 17",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.10512",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10512",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10512",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f3d2568e1f8ff8f590fb",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Data of A Person-Centered Analysis of Attachment Profiles and Social Media Sharing Motives in Chinese College Students",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.12434",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.12434",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.12434",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e778dca1fa54a267e689",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Mediating Role of Technostress in Relationship Between Problematic Social Media Use and Academic Burnout",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.18908",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.18908",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.18908",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a5e2f07cb3883a53ad23",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Does happiness come from wealth? A 11-year panel data analysis on socio-economic and social media",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.psych.00152",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.psych.00152",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.psych.00152",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3dd75d256905a3135833",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Dataset and Source Code for \"Source-aware three-dimensional Darcy–thermal boundary elements and reduced-order reconstruction in anisotropic porous media\"",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35489152.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35489152.v1",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35489152.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-9bb40a9d9751bceb4bd8",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Monte Carlo simulations of light propagation in complex media 58",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.10613",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10613",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10613",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8d973c08fb0ae772c8c6",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Monte Carlo simulations of light propagation in complex media 14",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.10509",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10509",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10509",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ec459c10b11b1092cc0f",
+    "type": "dataset",
+    "domain": "media",
+    "name": "A Study on Social Media False Information Detection Method Incorporating Semantic Enhancement",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.05190",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.05190",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.05190",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a09d0a92db15d74ade52",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Linking Perceptions, Emotions, and Actions: How Psychological Distance, Media Framing, and Guilt About Climate Crisis Promote Communication and Pro environmental Behavior",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.20820",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.20820",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.20820",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-075447968d3683653cbf",
+    "type": "dataset",
+    "domain": "media",
+    "name": "IQTISODIYOTNI RIVOJLANTIRISHDA ZAMONAVIY MEDIA TEXNOLOGIYALARNING O'RNI",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25599689",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25599689",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25599689",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3b837bf37d604a3a37a6",
+    "type": "dataset",
+    "domain": "media",
+    "name": "XDA28010501 Dataset on the Migration and Transformation Process of Soil Herbicides and the Dynamic Changes at Multi-media Interfaces (New)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.001gc",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.001gc",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.001gc",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-4ab2725bbed5bfca3a4a",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Monte Carlo simulations of light propagation in complex media 16",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.10511",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10511",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10511",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e1627cd0894654ace747",
+    "type": "dataset",
+    "domain": "media",
+    "name": "The comments on \"Apollo Go\" from Chinese social media",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.21650",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.21650",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.21650",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-711f99702be39531edaa",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Monte Carlo simulations of light propagation in complex media 61",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.10616",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10616",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10616",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-036db2cf9083a0884d89",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Research on the corrosion mechanism of aluminum borosilicate glass in acidic media",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.14688",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.14688",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.14688",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-eac7c176d7388de138cc",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Monte Carlo simulations of light propagation in complex media 15",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.10510",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10510",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10510",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-dcfabba4729b76adcb55",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Dataset for infinite stochastic media by Monte Carlo simulation",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.j00186.00412",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00186.00412",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00186.00412",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a8dac90a52bba2298051",
+    "type": "dataset",
+    "domain": "media",
+    "name": "scattering image through dense dynamic scattering media",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.15404",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.15404",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.15404",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-16e50e102927984cff2c",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Replication Data for Politicizing Environmental Controversy: Transnational Social Media Narratives on Fukushima Wastewater",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.15587",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.15587",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.15587",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ea9d5c5ff872086ce8d1",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Prototype Analysis of Online Prosocial Behaviors on Social Media: Conceptual Representation from the Perspective of University Students",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.psych.00752",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.psych.00752",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.psych.00752",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-334d83e0e69a4ec3abd6",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Monte Carlo simulations of light propagation in complex media 4",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.10499",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10499",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10499",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a8e0ff6e4ab9ba4ae819",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Monte Carlo simulations of light propagation in complex media 69",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.10625",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10625",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10625",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-fe9a7fe3b490223f3a79",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Social media rumor detection dataset",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.j00133.00564",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00133.00564",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00133.00564",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-5dbe6dbe41bdb364195b",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Mediating Role of Problematic Social Media Use in Relationship Between Perceived Social Support and Academic Procrastination",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.18905",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.18905",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.18905",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-af15be0a1643b70e96d9",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Perceived Ethnic Inequality and social comparison, experience of inequality, media, and contact with other ethnic groups in Iranian Turks and Kurds",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.12225",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.12225",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.12225",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f041300cf4c58ecc212f",
+    "type": "dataset",
+    "domain": "media",
+    "name": "China Elementary Students' Health Literatcy and Media Consumption Data",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.12619",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.12619",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.12619",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ee2cd81f9f3c2f3b96dd",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Perceived Psychological Safety in Synchronous and Social Media Learning Interactions: A Mixed-Methods Study of Agile Practitioner Communities",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.15767147",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.15767147",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.15767147",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-08c1e522900b697ec955",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Geotagged Social Media Data and Environmental Features of Urban Attractions in Beijing, 2023",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.35670",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.35670",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.35670",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3b835bc5cd3c578d17bc",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Monte Carlo simulations of light propagation in complex media 51",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.10606",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10606",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10606",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9a0fcd143ddd388d474d",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Dataset of Tweets by Chinese and US Mainstream Media before 2023",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.09845",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.09845",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.09845",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a233e1030e5727fd18fb",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Monte Carlo simulations of light propagation in complex media 57",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.10612",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10612",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10612",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-fe1accf65bb127122350",
+    "type": "dataset",
+    "domain": "media",
+    "name": "A Survey Dataset on the Associations between Social Media Use Behaviors and Mental Health among Adolescents and Young Adults",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.38218",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.38218",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.38218",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-eb9e373c4891380b40e7",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Questionnaire Respondent Is Exposure Enough (How AI-Generated Social Media Content Shapes Brand Trust and Purchase Decisions Among Indonesian Gen Z in the Fashion and Beauty Industries)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21859474",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21859474",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21859474",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9da5793adc5ac53fc3ac",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Tribology Behavior and Lubrication Mechanism of Diamond-LikeCarbon Films and Copper Balls in Different Media Environments",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.01541",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.01541",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.01541",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3b86ad0af67bb76f3195",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Nigerian Social Media Pharmacovigilance Dataset (NSMPD) for Clinical NLP",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25591784",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25591784",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25591784",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f9bda56a1bcfaf042624",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Monte Carlo simulations of light propagation in complex media 59",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.10614",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10614",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10614",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-bd317757d92056ea57af",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Market Sentiment, Investment Factor and Asset Pricing: Comparative Analysis Based on News and Social Media",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.17831",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.17831",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.17831",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b9b29278caa50ba30b09",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Study on the Chemical Stability and Degradation Kinetics of β-Diketone Extractants in Alkaline Media",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.29578",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.29578",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.29578",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-5b98c07937a3b9d43938",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Media reports on waste import and export ban",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.015cf",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.015cf",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.015cf",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9046da168b2584382e38",
+    "type": "dataset",
+    "domain": "media",
+    "name": "The data of the article \"Study of the Permeability Model of Anisotropic Porous Media by Lattice Boltzmann Method\"",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00213.00231",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00213.00231",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00213.00231",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-909aec03fdf294a1e88d",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Monte Carlo simulations of light propagation in complex media 25",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.10536",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10536",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10536",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-706439ff2491964ce0a2",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Monte Carlo simulations of light propagation in complex media 29",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.10541",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10541",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10541",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2e54469b3570c298780a",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Monte Carlo simulations of light propagation in complex media 34",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.10547",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10547",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10547",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-664bd8e66bd88405b899",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Monte Carlo simulations of light propagation in complex media 52",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.10607",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10607",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10607",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-cecd6fe1fc48077e4834",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Monte Carlo simulations of light propagation in complex media 77",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.10633",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10633",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10633",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-be9daeee0e26cf146918",
+    "type": "dataset",
+    "domain": "media",
+    "name": "The physical origin and boundary of scalable imaging through scattering media: a deep learning-based exploration",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.07928",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.07928",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.07928",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-6e9cb2a0d6ea6a90eb2b",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Social media rumor detection datasets, Twitter15, Twitter16, PHEME",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.j00133.00417",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00133.00417",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00133.00417",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-80ce9c1f72381ef6adc6",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Datasets for Academic Paper entitled \"Analyzing Chiang Mai’s Tourism Destination Image through Chinese Social Media: A Comparative Study of Xiaohongshu and Zhihu\"",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.34852",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.34852",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.34852",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a77175ae5df72a604a83",
+    "type": "dataset",
+    "domain": "media",
+    "name": "the dataset of the paper \"Pore structure governs permeability: a prediction framework targeting distinct mechanisms in porous media\"",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.43977",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.43977",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.43977",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-116de967bc37257b5862",
+    "type": "dataset",
+    "domain": "media",
+    "name": "The raw social media text data for autism support group",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.30428",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.30428",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.30428",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-10683cabd90f5c325641",
+    "type": "dataset",
+    "domain": "media",
+    "name": "A Zhihu-based Dataset for Public Archival Demand on Social Media",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.39727",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.39727",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.39727",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e6e9d93e478d09bfe491",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Physics-Guided Dataset Homogeneity Unlocks Universal Deep Learning Generalization in Scattering Media Imaging",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.31812",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.31812",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.31812",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-1149385acd26e08793c5",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Fe, Co and Ni Nanoparticle Formation in Polyol Media: Computational Data and Reproducibility Package",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34894077.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34894077.v1",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34894077.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-bb96d6f11d2990049da3",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Monte Carlo simulations of light propagation in complex media 35",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.10548",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10548",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10548",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-49b1e1a62d0bb7e53209",
+    "type": "dataset",
+    "domain": "media",
+    "name": "The Effects of Social Media Usage on Vicarious Traumatization and the Mediation Role of Recommendation Systems Usage and Peer Communication in China After the Aircraft Flight Accident",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.09812",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.09812",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.09812",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a042074ac746d89ab269",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Replication data and code for: Keeping Up with Gatsby: Experimental Evidence on Luxury Media and Income Aspirations",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25587095",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25587095",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25587095",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3fc354aaf3fe787514c1",
+    "type": "dataset",
+    "domain": "media",
+    "name": "THE EFFECT OF CROSS-LINGUISTIC INTERFERENCE ON THE INTERPRETATION OF NEOLOGISMS IN SOCIAL MEDIA DISCOURSE OF ENGLISH- AND RUSSIAN-SPEAKING STUDENTS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25580655",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25580655",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25580655",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-534cf91f6eff8dafcfc6",
+    "type": "dataset",
+    "domain": "media",
+    "name": "The Impact of Positive and Negative Cognitive Focus on Smartphone Addiction and Social Media Use Among High School Students",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.15492621",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.15492621",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.15492621",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fb8b4ee3c867764d3797",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Sovereign Media Asset Dataset: Global News Television (Global News TW) Official Investigative Report on Dr. Francis C. Yu's Cross-Disciplinary TCM and Zhang Daqian Material Forensics",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23027426",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23027426",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23027426",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e9c557b2513bab87850b",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Sovereign Media Asset Dataset: Sing Tao Daily Special Investigative Print Chronicles on Dr. Francis C. Yu's Cross-Disciplinary Dunhuang Exhibition and Material Forensics (Part 2)2",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23224068",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23224068",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23224068",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2f314f3b139d0bdcb473",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Sovereign Media Asset Dataset: Sing Tao Daily Special Investigative Print Chronicles on Dr. Francis C. Yu's Cross-Disciplinary Dunhuang Exhibition and Material Forensics",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23211774",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23211774",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23211774",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6bef4986c75480d4740e",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Social Media Use and Perceived Lack of Companionship among Older Adults in Chile (ENCAVI 2023–2024): Analysis Code and Aggregate Results",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25574128",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25574128",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25574128",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0e2fed73d0c6fcf95e68",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Media tone and financial markets in crises (2008-2026): coded effect sizes, screening log and code for a systematic review and meta-analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25576370",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25576370",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25576370",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2ad57f9842c7e5a7c6e5",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Social Media Users’ Perceptions of Health Misinformation in Saudi Arabia.",
+    "summary": "Research dataset · BORDaR: Bournemouth Online Research Data Repository (2026).",
+    "url": "https://doi.org/10.18746/bmth.data.00000607",
+    "source": "https://api.datacite.org/dois/10.18746/bmth.data.00000607",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.18746/bmth.data.00000607",
+      "year": 2026,
+      "publisher": "BORDaR: Bournemouth Online Research Data Repository"
+    }
+  },
+  {
+    "id": "datacite-feb4d396c9ca1ae31cf4",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Rekapitulasi Jawaban Evaluasi Media Publikasi Rumah Anak Alfatihah",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24995177",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24995177",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24995177",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-dd0f1b90fc843d90486e",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Single-vesicle Analysis Reveals Leukocyte–Platelet Integrin Signatures in Extracellular Vesicles in Middle Ear Mucus from Pediatric Perforated Acute Otitis Media",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25568853",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25568853",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25568853",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-984fbfce23541e051dcd",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Supporting data for \"Advances in Remote Sensing Technologies for Monitoring Pollutants in Multi-Media Environments\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25567333",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25567333",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25567333",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2c480198bdd231dcaa9c",
+    "type": "dataset",
+    "domain": "media",
+    "name": "USING NEWSPAPERS AND ONLINE MEDIA TO DEVELOP STUDENTS' INTERCULTURAL AWARENESS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25567866",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25567866",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25567866",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4ad6279334e27e2767d2",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Climate-Conditioned Modeling of Perceptual Color Systems in Visual Media",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35477443.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35477443.v1",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35477443.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-9882613d89002ed5008e",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Code and run records for \"Underestimation of effective conductivity by mixed physics-informed neural networks in facies-type media: a variational explanation and computable bounds\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23965897",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23965897",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23965897",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-75e3d7c24f44593b7f2c",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Nepal Gen-Z Movement Social Media Corpus",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25271820",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25271820",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25271820",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2e58c36f24d4bc1d494c",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Reproducibility materials for Single-Particle Transport through Multilayer Media with Multiple Stochastic Gates",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25292903",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25292903",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25292903",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a589074797dcf5808905",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Especies de aves asociadas a los naidizales de la cuenca media del río Atrato. 2016",
+    "summary": "Research dataset · ChecklistBank (2023).",
+    "url": "https://doi.org/10.48580/db4wq",
+    "source": "https://api.datacite.org/dois/10.48580/db4wq",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/db4wq",
+      "year": 2023,
+      "publisher": "ChecklistBank"
+    }
+  },
+  {
+    "id": "datacite-01fc23b95aec967a61a1",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Further insights into the Stellaria media aggregate (Caryophyllaceae, Alsinoideae, Alsineae) in Africa: first reports of S. ruderalis in North Africa and S. cupaniana in Tunisia, with nomenclatural notes on the name Alsine cupaniana",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/d4c7t",
+    "source": "https://api.datacite.org/dois/10.48580/d4c7t",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d4c7t",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-efd9a439471883c80e9f",
+    "type": "dataset",
+    "domain": "media",
+    "name": "A new threatened New Caledonian Leichhardtia (Apocynaceae, Asclepiadoideae, Marsdenieae) species discovered from a TV programme and social media",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/d4c5n",
+    "source": "https://api.datacite.org/dois/10.48580/d4c5n",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d4c5n",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-15649f82ec286924bb4f",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Sovereign Media Dataset of Traditional Chinese Medicine Diagnostics and Calligraphic Neurology: Epoch Times Report on Daqian Monkey Calendar and Beihong Peak Zodiac (2015-11-21)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23210831",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23210831",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23210831",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2c44b2a7524d89268576",
+    "type": "dataset",
+    "domain": "media",
+    "name": "A new threatened New Caledonian Leichhardtia (Apocynaceae, Asclepiadoideae, Marsdenieae) species discovered from a TV programme and social media",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/q84mpr",
+    "source": "https://api.datacite.org/dois/10.15468/q84mpr",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/q84mpr",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-2fef76552895e19ebc25",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Meeting Students on Their Turf: An Exploration of Attitudes Towards Using Social Media to Activate Student Engagement and Community While Promoting Accessibility and Skills Development - Dataset",
+    "summary": "Research dataset · University of New England (2025).",
+    "url": "https://doi.org/10.25952/ed1d-kk89",
+    "source": "https://api.datacite.org/dois/10.25952/ed1d-kk89",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25952/ed1d-kk89",
+      "year": 2025,
+      "publisher": "University of New England"
+    }
+  },
+  {
+    "id": "datacite-b9f82f4cce95c6d89faa",
+    "type": "dataset",
+    "domain": "media",
+    "name": "A new species of Haliclona (Demospongiae: Haplosclerida) living in association with Geodia media Bowerbank (Mexican Pacific coast)",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d43qb",
+    "source": "https://api.datacite.org/dois/10.48580/d43qb",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d43qb",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-15e088a72780d74b293c",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Data and code for: Beyond Discounts: Economic Orientation, Social Media Influence, and Customer Loyalty in E-Commerce",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25549473",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25549473",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25549473",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0945893a020d4f396b31",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Open Hobbies, Crafts, Collectibles, Media, Digital Plans &amp; Learning Datasets (Snapshot 2026-12-23)",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35471404.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35471404.v1",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35471404.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-84b0abb77380d648629c",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Flood mapping samples, social media reference locations, and four-dimensional metro flood risk profiles for Shenzhen, China",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25549314",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25549314",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25549314",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fbbfd41bf101196947d3",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Exploring the role of digital media for parents in diverse family groups",
+    "summary": "Research dataset · The University of Nottingham (2022).",
+    "url": "https://doi.org/10.17639/nott.7210",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7210",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7210",
+      "year": 2022,
+      "publisher": "The University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-accef697f5351b05f066",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Traditional and confocal descriptions of a new genus and two new species of deep water Cerviniinae Sars, 1903 from the Southern Atlantic and the Norwegian Sea: with a discussion on the use of digital media in taxonomy (Copepoda, Harpacticoida, Aegisthidae)",
+    "summary": "Research dataset · Pensoft via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d38lm.v88",
+    "source": "https://api.datacite.org/dois/10.48580/d38lm.v88",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d38lm.v88",
+      "year": 2025,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-eda8c8a3fdc2b4cb32cc",
+    "type": "dataset",
+    "domain": "media",
+    "name": "New morphological and molecular data on the little-known pontellid Calanopia media Gurney, 1927 (Crustacea, Copepoda, Calanoida) from the Red Sea, with notes on its diel vertical distribution",
+    "summary": "Research dataset · Pensoft via Plazi (2025).",
+    "url": "https://doi.org/10.48580/dysb",
+    "source": "https://api.datacite.org/dois/10.48580/dysb",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/dysb",
+      "year": 2025,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-3e3189da465bc45be861",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Lista de taxones de flora vascular y no vascular: expedición Cuenca Media del río Chicamocha - Proyecto Boyacá BIO UPTC",
+    "summary": "Research dataset · ChecklistBank (2021).",
+    "url": "https://doi.org/10.48580/dxcb",
+    "source": "https://api.datacite.org/dois/10.48580/dxcb",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/dxcb",
+      "year": 2021,
+      "publisher": "ChecklistBank"
+    }
+  },
+  {
+    "id": "datacite-02ef9b736dbb9cdc8ef8",
+    "type": "dataset",
+    "domain": "media",
+    "name": "The first Laboulbeniales (Ascomycota, Laboulbeniomycetes) from an American millipede, discovered through social media",
+    "summary": "Research dataset · Pensoft via Plazi (2025).",
+    "url": "https://doi.org/10.48580/dxbp",
+    "source": "https://api.datacite.org/dois/10.48580/dxbp",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/dxbp",
+      "year": 2025,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-16443fac23ec6336afe8",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Lista de especies de anfibios y reptiles: expedición Cuenca Media del río Chicamocha - Proyecto Boyacá BIO UPTC",
+    "summary": "Research dataset · ChecklistBank (2021).",
+    "url": "https://doi.org/10.48580/dxgf.v13",
+    "source": "https://api.datacite.org/dois/10.48580/dxgf.v13",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/dxgf.v13",
+      "year": 2021,
+      "publisher": "ChecklistBank"
+    }
+  },
+  {
+    "id": "datacite-27a391b31d86b558a799",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Directed hostility on social media: Reliability and early-warning value",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24867690",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24867690",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24867690",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d9acedfa685e5f547890",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Do Readers Believe AI Disclosure Labels? An Experiment on AI-Generated Content and eWOM in Tourism Social Media",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25542173",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25542173",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25542173",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5422170955dea262b6c6",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Forensic Connoisseurship and Dual-Exhibition Archive of Zhang Daqian's 1944 Masterpiece \"Lotus Picking\" (93 x 173 cm): Financial Patron Geopolitics, Multi-Media Provenance and the Acupuncture \"De-Qi\" Aesthetic Singularity(中和堂典藏張大千1944年盛年巔峰約15平尺工細重彩《採蓮圖》橫軸鉅作獨立科學鑑定檔案:兼論仕女採蓮點與中醫針灸運針得氣剎那定格之幾何心理學推論)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21366378",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21366378",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21366378",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3faaba498c01edbe5517",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Data and code for: Breaking bad habits – a one-week social media detox produces enduring reductions in use and automaticity",
+    "summary": "Research dataset · University of Amsterdam / Amsterdam University of Applied Sciences (2026).",
+    "url": "https://doi.org/10.21942/uva.35463136",
+    "source": "https://api.datacite.org/dois/10.21942/uva.35463136",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.21942/uva.35463136",
+      "year": 2026,
+      "publisher": "University of Amsterdam / Amsterdam University of Applied Sciences"
+    }
+  },
+  {
+    "id": "datacite-3281df0074830ea3f358",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Eustachian tube dimensions in chronic otitis media: a systematic review and meta-analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25522263",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25522263",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25522263",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3a3dfe90aeb3377d4829",
+    "type": "dataset",
+    "domain": "media",
+    "name": "References to Mental Health and Mental Well-Being in DSA Social Media Risk Assessments",
+    "summary": "Research dataset · Jagiellonian University in Kraków (2026).",
+    "url": "https://doi.org/10.57903/uj/orevdh",
+    "source": "https://api.datacite.org/dois/10.57903/uj/orevdh",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57903/uj/orevdh",
+      "year": 2026,
+      "publisher": "Jagiellonian University in Kraków"
+    }
+  },
+  {
+    "id": "datacite-417e33a2bdb10101937c",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Media files for the CLDF dataset derived from Tryon's \"New Hebrides Languages\" from 1976",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25525363",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25525363",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25525363",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a2d1253181acd2c434b6",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Data for: Coupling Between Water Dynamics and Gas Transport in Heterogeneous Porous Media Under Evaporative Conditions",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25523879",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25523879",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25523879",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f5dadfbeadab9acd528b",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Aeromonas media Allen et al. 1983",
+    "summary": "Research dataset · DSMZ (2026).",
+    "url": "https://doi.org/10.13145/bacdive169151.20261215.12",
+    "source": "https://api.datacite.org/dois/10.13145/bacdive169151.20261215.12",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.13145/bacdive169151.20261215.12",
+      "year": 2026,
+      "publisher": "DSMZ"
+    }
+  },
+  {
+    "id": "datacite-b8221ef7ee1cbb57e92d",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Constructing a Causal Investor Sentiment Indicator from Financial Social Media for Short-Term Stock Return Analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25521917",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25521917",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25521917",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8bdb2c73a27b0b378f97",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Everyday Experiences of Young People with Potentially Harmful User Generated Content on Social Media Platforms",
+    "summary": "Research dataset · The University of Nottingham (2025).",
+    "url": "https://doi.org/10.17639/nott.7627",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7627",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7627",
+      "year": 2025,
+      "publisher": "The University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-b608c533b32e79d26147",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Research Data for DiscourseDash: A Tool for Analysing Social Media Discourses",
+    "summary": "Research dataset · The University of Nottingham (2025).",
+    "url": "https://doi.org/10.17639/nott.7564",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7564",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7564",
+      "year": 2025,
+      "publisher": "The University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-4a53f19eb8cc644a20c5",
+    "type": "dataset",
+    "domain": "media",
+    "name": "FDTD optical response of gold nanocylinders on silica in homogeneous media of refractive index 1.00-1.10 and 1.36-1.46",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25503437",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25503437",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25503437",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d1e964fa175dfc43911e",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Between Trust and Suspicion: Affective Framing and Informal Protectionism Toward Korean and Chinese Technology Firms in Korean Media",
+    "summary": "Research dataset · Harvard Dataverse (2025).",
+    "url": "https://doi.org/10.7910/dvn/zf09eg",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/zf09eg",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/zf09eg",
+      "year": 2025,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-31f9e15a8f2892681ef1",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Media Respondents",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25493503",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25493503",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25493503",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6578dd5f73708bcf1dba",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Media files for Nen dictionary",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21626815",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21626815",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21626815",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8012dac7db4160e406a4",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Media files of Guarayu. A revised dictionary by Alfred Hoeller",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25480882",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25480882",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25480882",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6c08b287c3980e15ee44",
+    "type": "dataset",
+    "domain": "media",
+    "name": "DIGITAL LANGUAGE IMMERSION: HOW SOCIAL MEDIA INFLUENCES SECOND LANGUAGE ACQUISITION, LANGUAGE OUTPUT AND LEARNER IDENTITY",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25480512",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25480512",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25480512",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5225fbb35d6c9fad3960",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Media files for La Ventosa Diidxazá Lexico-Botanical Dictionary",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21512759",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21512759",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21512759",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-59ad1eb9ed4a10c44b90",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Tsammalex - media files",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22842772",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22842772",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22842772",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3e87dbacbd613b92b782",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Confocal microtopography of experimental and archaeological cut marks (Kalavan 2, Armenia): experimental session media",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24454749",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24454749",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24454749",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-90580dcb44644daaaa97",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Flashback: Culture & Media",
+    "summary": "Research dataset · Språkbanken (2024).",
+    "url": "https://doi.org/10.23695/e1x7-a218",
+    "source": "https://api.datacite.org/dois/10.23695/e1x7-a218",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23695/e1x7-a218",
+      "year": 2024,
+      "publisher": "Språkbanken"
+    }
+  },
+  {
+    "id": "datacite-9434ff5b1c5cd4cebfd3",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Segregation texts: Media: Municipal newsletter",
+    "summary": "Research dataset · Språkbanken (2025).",
+    "url": "https://doi.org/10.23695/rxxb-jp38",
+    "source": "https://api.datacite.org/dois/10.23695/rxxb-jp38",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23695/rxxb-jp38",
+      "year": 2025,
+      "publisher": "Språkbanken"
+    }
+  },
+  {
+    "id": "datacite-4de9d5f40e260d6bfa94",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Media content about suicide and suicide deaths: data and code for a systematic review and three-level meta-analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25448388",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25448388",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25448388",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b091330eb05c75ba7304",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Attitudes of physicians and medical students towards sharing images of war-affected children on social media in Türkiye: survey data, analysis code and questionnaire",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25462045",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25462045",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25462045",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-059657442d38a361e4ea",
+    "type": "dataset",
+    "domain": "media",
+    "name": "PROSPECTS FOR IMPROVING THE EFFECTIVE COMMUNICATIVE MODEL OF NEW UZBEKISTAN'S MEDIA DIPLOMACY",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25463747",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25463747",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25463747",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-304bb23172df0c655616",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Virginia Data Center Media Register, June to November 2026 (dataset)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25397506",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25397506",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25397506",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-20f562deb3987b340312",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Data for \"Does social media use show established neurocognitive signatures of addiction?\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25127061",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25127061",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25127061",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bdf4cbc3aca2b1029037",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Replication Data and Code for: Zero-Shot Large Language Model Assessment of Narrative Agency and Communion for Predicting Severe Psychological Stress in Social Media",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.32923121.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32923121.v1",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.32923121.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-f52c7982be23256c8e29",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Replication Data and Code for: Zero-Shot Large Language Model Assessment of Narrative Agency and Communion in Social Media Stress Texts",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.32923121.v2",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32923121.v2",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.32923121.v2",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-b1f9a812b8ab9a8b9f80",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Unstructured interviews and survey responses of Dutch voters: their views, issues, and media diet",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/kot9xx",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/kot9xx",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/kot9xx",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-fa249ea1de9421ef3b52",
+    "type": "dataset",
+    "domain": "media",
+    "name": "How Quality Pays Off: User Satisfaction and the Net Benefits of AI-Powered Social Media",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25442057",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25442057",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25442057",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2a7f7911828896d3de8c",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Social Media Integration, Self-Esteem, and Multidimensional Career Stress Among University Students",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25318866",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25318866",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25318866",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4cf580a8f54c1b596086",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Linked collectors and determiners for: Babilla del Apaporis (Caiman crocodilus apaporiensis) en la cuenca media del río Apaporis, municipio de Pacoa.",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25435140",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25435140",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25435140",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-98bb7c96a9c458cdefca",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Supplemental Table S1: List of reagents and media used in this study",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35443114",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35443114",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35443114",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-5b0191d6e7750c6be38c",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Linked collectors and determiners for: Estado actual, identificación de riesgos y propuestas para el manejo de las especies invasoras presentes en las regiones hidrológicas prioritarias, confluencia de las Huastecas, Media Luna y Cabecera del río de La Laja.",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.10504280",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.10504280",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.10504280",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fb90efec6c715a94cd81",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Data and code for: Transverse structural reorganization drives non-monotonic concentration variance in porous media",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25368344",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25368344",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25368344",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7148d44d159a740c8e24",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Social media and the efficacy of collective action",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35442328.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35442328.v1",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35442328.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-54c7df687527b51f1b10",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Dogon and Bangime Linguistics - media files",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22796235",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22796235",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22796235",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-97aa258cf66543c1474d",
+    "type": "dataset",
+    "domain": "media",
+    "name": "BO'LAJAK INGLIZ TILI O'QITUVCHILARINING MEDIA-AXBOROT XAVFSIZLIGI KOMPETENSIYASINI SHAKLLANTIRISH",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25416063",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25416063",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25416063",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-79a200d6dddf04f5e120",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Vanuatu Voices - media files",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23015979",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23015979",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23015979",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d994c0479a25b0c46af8",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Mixe-Zoquean Voices Media Files",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25411928",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25411928",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25411928",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b7c5cc1815effc9568d2",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Evaluating What Is Said and Who Says It: The Role of Plausibility, Credibility, and Reading Ability in Social Media Reading",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25290855",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25290855",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25290855",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f549b13d68ae9028cd1a",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Media Coverage Dataset of Iran–United States–Israel Conflict, February–March 2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25403061",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25403061",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25403061",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1a42cb134d2c9e2404f2",
+    "type": "dataset",
+    "domain": "media",
+    "name": "CIEXPO-Media: Chemical Insights Exposure Portfolio: Media Occurrence Database",
+    "summary": "Research dataset · UL Research Institutes (2026).",
+    "url": "https://doi.org/10.60752/102376.34439610.v2",
+    "source": "https://api.datacite.org/dois/10.60752/102376.34439610.v2",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.60752/102376.34439610.v2",
+      "year": 2026,
+      "publisher": "UL Research Institutes"
+    }
+  },
+  {
+    "id": "datacite-b85aa138e4fcc9d6d679",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Dataset for \"Quantifying information gaps and the joint dynamics of media and public agendas on social networks\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25382117",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25382117",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25382117",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-48f0a6b4b0336759bdd0",
+    "type": "dataset",
+    "domain": "media",
+    "name": "An analysis of media-politics relations through major events in Bangladesh (2009-2024) in the context of framing theory",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/rcp7kzk6t2.2",
+    "source": "https://api.datacite.org/dois/10.17632/rcp7kzk6t2.2",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/rcp7kzk6t2.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-b0b82027cacaae5bd001",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Online Media Attention on Children’s Drawing Research",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/pj4jcbbyj4.2",
+    "source": "https://api.datacite.org/dois/10.17632/pj4jcbbyj4.2",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/pj4jcbbyj4.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-34c365962fd1ddf35a28",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Supplementary Research Materials for \"Beyond the Lone Hero: Moral Ambiguity, Civic Authority, and Critical Media Literacy in Star Wars\" — Analytical Matrix and HERO-CIVIC Protocols",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25391296",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25391296",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25391296",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-57c9d2cfc5fd42f2ec8c",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Open Hobbies, Crafts, Collectibles, Media, Digital Plans & Learning Datasets (Snapshot 2026-12-18)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25383698",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25383698",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25383698",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0ed17289a8604e64d09d",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Chinese Stock Market Social Media Database: East Money Guba (2019–2024)",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35330821.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35330821.v1",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35330821.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-15d863ad07556ce8d871",
+    "type": "dataset",
+    "domain": "media",
+    "name": "MEDIA COMPETENCE OF PHILOLOGY STUDENTS: A FIVE-COMPONENT MODEL BASED ON AN INTEGRATIVE APPROACH",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25381941",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25381941",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25381941",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5e9854ef8315dd84d36e",
+    "type": "dataset",
+    "domain": "media",
+    "name": "European Parliament Election Study, Longitudinal Media Study 1999, 2004, 2009",
+    "summary": "Research dataset · Newcastle University (2026).",
+    "url": "https://doi.org/10.25405/ncl.35397607.v1",
+    "source": "https://api.datacite.org/dois/10.25405/ncl.35397607.v1",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25405/ncl.35397607.v1",
+      "year": 2026,
+      "publisher": "Newcastle University"
+    }
+  },
+  {
+    "id": "datacite-99554fe5f9695d1b13c4",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Approval-Based Contingent Self-Worth as a Mechanism Linking Problematic Social Media Use and Mental Health in University Students",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25380825",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25380825",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25380825",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3163ea467d12f1e3a1b0",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Dataset of Shifting baseline syndrome in the media: Evidence from Pacific saury, a commercially exploited fish in Japan",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33101822.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33101822.v1",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33101822.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-8a68faadb8fa83b1fc76",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Replication package: Platform presence without public attention — state and non-state news media on YouTube in Central Asia",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25203517",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25203517",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25203517",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cad0611754393d3f55bd",
+    "type": "dataset",
+    "domain": "media",
+    "name": "THE LINGUISTIC STATUS OF FOOTBALL MEDIA DISCOURSE AND ITS TERMINOLOGICAL BOUNDARIES",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25375318",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25375318",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25375318",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-149ec473b9d20bd64017",
+    "type": "dataset",
+    "domain": "media",
+    "name": "A Pore-Scale Deformation Partitioning Framework for Multi-Phase Geological Porous Media",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21022339",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21022339",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21022339",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-395a0f8468dad23e7b7d",
+    "type": "dataset",
+    "domain": "media",
+    "name": "XORIJIY TIL FANI O'QITUVCHILARINING MEDIA AXBOROTIDAN FOYDALANISH KO'NIKMALARI",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25368803",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25368803",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25368803",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8f26e27564d56eef4c5c",
+    "type": "dataset",
+    "domain": "media",
+    "name": "SOCIAL MEDIA AS A TOOL FOR IMPROVING ENGLISH LANGUAGE SKILLS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25366684",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25366684",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25366684",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-67df6977dd8b6a7f3d47",
+    "type": "dataset",
+    "domain": "media",
+    "name": "MEDIA DISKURSI ORQALI INGLIZ TILIDA TANQIDIY FIKRLASH KO'NIKMALARINI RIVOJLANTIRISH",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25366443",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25366443",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25366443",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4e7c5de7b2edd71af202",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Survey data on perceived social media harms, feelings of victimhood, political distrust, and attitudes toward political violence in the United States",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/jkkjn0",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/jkkjn0",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/jkkjn0",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-d97648b257726e768a3b",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Code and data for: Why heterogeneity accelerates dilution: a Fisher-information budget for solute mixing in heterogeneous porous media",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25344240",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25344240",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25344240",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3d7ee76a9980af8640b8",
+    "type": "dataset",
+    "domain": "media",
+    "name": "“POV: You’re a scientist on TikTok”: Towards a multi-modal approach to examining scientists’ construction of social perceptions on social media",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35375833",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35375833",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35375833",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-7f19c0e010485b7173c5",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Media competence and biology learning: anonymized survey data (n = 238)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25338190",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25338190",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25338190",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c1103051e30c6ab2a394",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Replication Data for: More Than Words. The Visual Rhetoric of Radical Right Populism on Social Media",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/udlo1l",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/udlo1l",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/udlo1l",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-e42efcebf133ab78c9f6",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Problematic Social Media Use, Insomnia, and Cognitive Flexibility among First- and Second-Year University Students in Saudi Arabia",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/hcpxdkm7hj.1",
+    "source": "https://api.datacite.org/dois/10.17632/hcpxdkm7hj.1",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/hcpxdkm7hj.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-c1bf1226770397b1c03c",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Platform-specific social media use and adolescent mental health",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/k95orw",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/k95orw",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/k95orw",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-24dda981b4fe88b7f18f",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Corpus_Analyzed_Videos_Digital Storytelling as Peacebuilding Practice in Polarised Social Media",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25334684",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25334684",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25334684",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-778ca08ccbe328f1db3b",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Soybean growth, seed yield, and composition in peat-based media amended with switchgrass and miscanthus biochar under different fertigation regimes",
+    "summary": "Research dataset · Borealis (2026).",
+    "url": "https://doi.org/10.5683/sp4/bygspm",
+    "source": "https://api.datacite.org/dois/10.5683/sp4/bygspm",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5683/sp4/bygspm",
+      "year": 2026,
+      "publisher": "Borealis"
+    }
+  },
+  {
+    "id": "datacite-430e2bb68337cf812231",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Suggestibility, Social Media Influence on Eating and Food Addiction Symptoms Dataset",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25278994",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25278994",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25278994",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cd39a1eb83a7db749b6a",
+    "type": "dataset",
+    "domain": "media",
+    "name": "AIGC on Social Media",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.30866243",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.30866243",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.30866243",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-e3d8bb98e66b42680d8f",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Spatial Position and the Interpretation of Environmental Risk: National and Local Media Framing of Nuclear Energy in South Korea",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/irny7f",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/irny7f",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/irny7f",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-29298f11ac561ca412d3",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Raw Social Media Dataset for the #KaburAjaDulu Phenomenon on X (Twitter) and Threads (January 2025 – October 2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25139393",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25139393",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25139393",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-77d409f9ffab28c64180",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Digital Intensity and Well-Being: Evidence from a Composite Social Media Usage Index",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23576869",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23576869",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23576869",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b86f95f7f2e0ee1710cb",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Social Media Addiction, Phubbing and Academic Procrastination Among Secondary School Students: Mediating Effects and Latent Profile Analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25305991",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25305991",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25305991",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-eb551fd11367a5f64b2e",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Data, analysis code, and supplementary materials for \"How reliable is exercise information on social media? A systematic review and meta-analysis of misinformation and content quality across non-clinical populations\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24848220",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24848220",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24848220",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e0725ee75ab99c602484",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Microbiology and antimicrobial resistance of chronic suppurative otitis media in African children: a meta-analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25303908",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25303908",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25303908",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1d9d21be80b59b84ef60",
+    "type": "dataset",
+    "domain": "media",
+    "name": "FEMINITIVES IN CONTEMPORARY RUSSIAN: SOCIAL FACTORS, GRAMMATICAL GENDER AND THE ROLE OF THE MEDIA",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25303849",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25303849",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25303849",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-10276a19784b93dbf200",
+    "type": "dataset",
+    "domain": "media",
+    "name": "A PEDAGOGICAL MODEL FOR DEVELOPING MEDIA LITERACY AND ITS INTEGRATION INTO THE EDUCATIONAL PROCESS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25302415",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25302415",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25302415",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8c6656e66f010f2990cb",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Résultats analysés Social Media Loneliness MHRC - Légaré, Poliquin, Berbiche 2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25301739",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25301739",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25301739",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d359771e13fdc984dea6",
+    "type": "dataset",
+    "domain": "media",
+    "name": "The Grievance Marketplace: How Social Media Converts Gender Conflict into Consumer Demand",
+    "summary": "Research dataset · Zenodo (2025).",
+    "url": "https://doi.org/10.5281/zenodo.25299268",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25299268",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25299268",
+      "year": 2025,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3beec89ab70998214f24",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Dataset for project \"Student belonging in the digital age: Exploring practice and preferences for social media tools\"",
+    "summary": "Research dataset · The Open University Scholarship Exchange (2026).",
+    "url": "https://doi.org/10.21954/ou.se.34055841",
+    "source": "https://api.datacite.org/dois/10.21954/ou.se.34055841",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.21954/ou.se.34055841",
+      "year": 2026,
+      "publisher": "The Open University Scholarship Exchange"
+    }
+  },
+  {
+    "id": "datacite-34c1b7e3d66ca922dfa4",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Integration of Augmented Reality into Print Promotional Media to Enhance Users' Information Experience",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/hg586s34zn.1",
+    "source": "https://api.datacite.org/dois/10.17632/hg586s34zn.1",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/hg586s34zn.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-c2063f79dc2bb6f494b3",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Dataset and code for Rumor Source Identification Techniques in Social Media Networks",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/3gy7prc79n.2",
+    "source": "https://api.datacite.org/dois/10.17632/3gy7prc79n.2",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/3gy7prc79n.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-f141753a1d3b9a21c365",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Perfectionism as a moderator of the association between social media fitness and diet content and muscularity-oriented disordered eating",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/gbstmybwpn.2",
+    "source": "https://api.datacite.org/dois/10.17632/gbstmybwpn.2",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/gbstmybwpn.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-af40551ed739a7233320",
+    "type": "dataset",
+    "domain": "media",
+    "name": "BOSHLANG'ICH SINF DARSLARIDA RAQAMLI MEDIA VOSITALARIDAN SAMARALI FOYDALANISH IMKONIYATLARI",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25293150",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25293150",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25293150",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-15f9cf4a7b780361e532",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Code and derived data for \"Peers, not influencers, align the attention of social media users\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25283143",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25283143",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25283143",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-04f9acead82e0d04f316",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Code and retained experimental artifacts for \"PDE-Shaped Finite-Relaxation Neural Media for Resolution-Stable Spatial Binding\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25259030",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25259030",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25259030",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8a2a4ff5c5a5f12d3fb0",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Scientific Communication on Social Media Trough Insetoland Improves Public Perception of Insects: A Path to Saving Them",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25291515",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25291515",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25291515",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4926fef479a6b56a4245",
+    "type": "dataset",
+    "domain": "media",
+    "name": "BOSHLANG'ICH SINFLARDA MEDIA MATNLARNI TAHLIL QILISH KO'NIKMALARINI RIVOJLANTIRISH METODIKASI",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25284030",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25284030",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25284030",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fa419aa40d520f332f85",
+    "type": "dataset",
+    "domain": "media",
+    "name": "RAQAMLI TA'LIM MUHITIDA BOSHLANG'ICH SINF O'QITUVCHISINING MEDIA KOMPETENTLIGINI RIVOJLANTIRISH",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25284025",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25284025",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25284025",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-aeb2df8d2d8d41a7de8c",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Social Media Engagement Research Data",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35342125.v3",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35342125.v3",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35342125.v3",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-373e420a4df0e101d385",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Biophobia and Social Media",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23500034",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23500034",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23500034",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fa47e21489c82ec0b2f2",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Social Media Engagement with Hanbok Content and Cultural Pride",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35342125.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35342125.v1",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35342125.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-117a68fd6ccbde02b13e",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Annotated Dataset for User Review Classification in the Privacy Domain for Social Media Applications",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25272491",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25272491",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25272491",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-34cdbed3a54340915d11",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Big Five Personality from Weibo Social Media",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25273404",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25273404",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25273404",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0e8c9d6a6f8d3f111ead",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Data Set for Social Media Addiction",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35336935.v2",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35336935.v2",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35336935.v2",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-709545202722bd603a2a",
+    "type": "dataset",
+    "domain": "media",
+    "name": "Social Media Marketing in the Farrer By-Election, 9 May 2026—A Data Set",
+    "summary": "Research dataset · Charles Sturt University (2026).",
+    "url": "https://doi.org/10.26189/1954636c-5365-45e8-9bf7-d719991e871d",
+    "source": "https://api.datacite.org/dois/10.26189/1954636c-5365-45e8-9bf7-d719991e871d",
+    "tags": [
+      "media",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.26189/1954636c-5365-45e8-9bf7-d719991e871d",
+      "year": 2026,
+      "publisher": "Charles Sturt University"
+    }
+  }
+]

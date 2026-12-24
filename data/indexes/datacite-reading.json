@@ -1,0 +1,3341 @@
+[
+  {
+    "id": "datacite-c67def0e8d1b6a22e3d4",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Acute lymphoblastic leukemia with central nervous system Aspergillus infection: a case report and literature review",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.09620",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.09620",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.09620",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-1f0b1f2fe1bb6c78dd7b",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "SDG12 literature data exported from Web of Science",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35489254.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35489254.v1",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35489254.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-ee2c6a7a9294845a795b",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Academic Literature Recommendation Experimental Dataset",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.35373",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.35373",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.35373",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-65cfebe94c646bb8ca00",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Analysis of adverse drug reactions induced by camrelizumab in our hospital and literature review",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.12518",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.12518",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.12518",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-527bd6c0348491067325",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Literature collection of Interdisciplinary Topic Identification",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.j00133.00115",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00133.00115",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00133.00115",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ea5fdec0d1d976fd4efe",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Literature data set of open government data research at domestic and abroad up to 2022",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.14702",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.14702",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.14702",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-05eb2e145ba6aab40de9",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Literature collection of Text Data Augmentation",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.j00133.00356",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00133.00356",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00133.00356",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b1666de6f1607da0a333",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Supporting Data the Multi-task Learning for Ancient Ritual Literature Etiquette Entity Recognition",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.12240",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.12240",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.12240",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a8df9f9dce44e94beb39",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Dataset of Microcystis colony size in Lake Taihu from published literature",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.26772",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.26772",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.26772",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b9cedb99d5fabfc825e7",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Keyword Co-Occurrence Network and Search Technique for Literature from Four Bay Area",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.j00053.00042",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00053.00042",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00053.00042",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-70fe611ce8d04dded0e7",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "A Case of Refractory Hypoxemia Caused by Anterior Leaflet Cleft of the Tricuspid Valve in a Neonate: A Case Report and Literature ReviewYang Meilin, Song Wenjing, Zhou Wenli Department of Neonatology, The First Hospital of Jilin University, Jilin 130021, China",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.zhwcyxzz.00724",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.zhwcyxzz.00724",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.zhwcyxzz.00724",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-4643a94a6906ee7738f1",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Theory Value in Science Literature",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.24095",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.24095",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.24095",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-052ab435729025919c24",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Data and code for \"Creation yields of NV, SiV, GeV and SnV centres in ion-implanted diamond: a literature database, damage descriptors and a leakage-free test of quantum-kernel learning\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25594418",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25594418",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25594418",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-913a4d9d514863634cf1",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Experimental Dataset of Index Gases during Coal Spontaneous Combustion across Different Ranks (Reconstructed via Literature Mining)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.33898",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.33898",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.33898",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9cefcdf9d755ca9dea74",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Large Language Models Research Literature Dataset",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.45022",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.45022",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.45022",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-42f6ffaded7b0dfffb3d",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Literature Database and Highlighted PDF Collection for the Review on Myeloid cell Trogocytosis",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.014ah",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.014ah",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.014ah",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-00f6a9415f9176135c91",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Literature dataset in the field of brain computer interface",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.17692",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.17692",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.17692",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3044065161c21ae9119e",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Optimizing the growth of vertically aligned carbon nanotubes by literature mining and high-throughput experiments",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.j00125.00056",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00125.00056",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00125.00056",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b3291b54923e705e95b3",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Collection of literature and basic information data on miRNA and PTSD",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.psych.00957",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.psych.00957",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.psych.00957",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b36882a0200322b00222",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "ESDC: An Earth Science Data Corpus to Support Literature Information Extraction",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.10436",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10436",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10436",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-4e7891dd96fcd81a1d62",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Marabugal Open Tamil Literature and Proverbs Corpus",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25590946",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25590946",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25590946",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c39894315942b2cf68ac",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "A auto-extracted corpus of CO2 Electrocatalytic Reduction Process from the scientific literature",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.07139",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.07139",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.07139",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-201210dfe0b018b86b1a",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "WOS database \"Supply chain resilience\" research literature data from 2000 to 2021",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.04500",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.04500",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.04500",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-6fc8ea84abfa939f4284",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "SarcoSynth: a synthetic dataset of 350,495 sarcoma diagnoses generated from open-access literature",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25591179",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25591179",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25591179",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e63b99a23fa4b3d58169",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Literature List and Collection of Textual Sentiment Research in Financial Markets",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.07650",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.07650",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.07650",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-7a486bfc8cf3b61edfda",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Particle size distribution and dam characteristics of landslide dams obtained based on literature and field investigations",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.22760",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.22760",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.22760",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3ae1d2f1f9d38006a4b1",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Knowledge Transfer Techniques Empowering Knowledge Discovery: Research Framework, Applications, and Future Directions List of Literature Records as the Subject of Concluding Analysis",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.43288",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.43288",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.43288",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b80a1ba296dfbe0d2a62",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Tribology Literature Experimental Dataset",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.20299",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.20299",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.20299",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-106f75880d1881ec4844",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Literature list of research reviews on identifying potential knowledge discovery methods based on the association of scientific papers and technology patents",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.j00133.00194",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00133.00194",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00133.00194",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a200f99a71aa439b49e1",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "A Systematic Literature Review: Business Intelligence in Civil Construction",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.31937",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.31937",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.31937",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-7eaeaef4fd2e32e1bd62",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Literature on Logistics Outsourcing in Africa",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.04730",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.04730",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.04730",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-174fbbcc526963c8b8ef",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "A Knowledge Graph Dataset for Research on Chinese Scientific and Technical Literature",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00133.00652",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00133.00652",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00133.00652",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3119dc82fdd902c0e676",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Plastic reconstruction of Peripheral odontogenic fibroma with free gingival graft: A case report and a systematic review of the literature.",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.09163",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.09163",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.09163",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-adc9c6bf1a526f977ad9",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Systematic Literature Review on Evaluation of English Language Textbook in: A Decade of Research",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.18234",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.18234",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.18234",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-c0114341e3112125f652",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "OHISI Meta-Analysis List of Literature Titles",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.06436",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.06436",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.06436",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e7789b7c18bd924e2b81",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "A smart water quality monitoring dataset for interdisciplinary literature recognition",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.j00133.00503",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00133.00503",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00133.00503",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-111897ec825790bb9dfe",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Erythroderma combined with deeper dermal dermatophytosis due to Trichophyton rubrum in a patient with myasthenia gravis: first case report and literature review",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.11620",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.11620",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.11620",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3b8ec5daa345dd6c6586",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Literature on Applications of Satellite Earth Observation",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.19939",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.19939",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.19939",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9616f5af8cef38485acd",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Regional Bathymetric Screening of the Mexican Caribbean (0–35 m) and a Literature-Informed Preliminary Verification Checklist to Support Acropora Restoration Assessments",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25232255",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25232255",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25232255",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-aa07ebc41edf8f2bb6e4",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Spectra-Expert: A Literature-Derived Structured FTIR Knowledge Base for Materials Science Built with Large Language Models",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24487360",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24487360",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24487360",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-79b85cedc41e5afc772e",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Data and code for \"Intelligent Operations: A Definition, a Bibliometric Map of the Industry 4.0 Literature, and the Gap Between Informing and Acting\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25584705",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25584705",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25584705",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f9e2f4b8a5428ba4366b",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Literature Dataset of Identified Studies for a Scoping Review of Physics-Informed Machine Learning for Wave Propagation Modeling in Seismology",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21017941",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21017941",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21017941",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a674c2f41cb2791c9b14",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Literature Dataset of Selected Studies for a Scoping Review of Physics-Informed Machine Learning for Wave Propagation Modeling in Seismology",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25575036",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25575036",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25575036",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b3a79a2a1a7cc8ea27b1",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Expert annotations and model predictions for materials literature extraction (HEA, perovskite, sodium layered oxides)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25546780",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25546780",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25546780",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4e5e265bee0c62ab148f",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "PEC Performance Measures from Literature Reports",
+    "summary": "Research dataset · Lawrence Berkeley National Laboratory (LBNL), Berkeley, CA (United States) (2024).",
+    "url": "https://doi.org/10.17025/2328086",
+    "source": "https://api.datacite.org/dois/10.17025/2328086",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17025/2328086",
+      "year": 2024,
+      "publisher": "Lawrence Berkeley National Laboratory (LBNL), Berkeley, CA (United States)"
+    }
+  },
+  {
+    "id": "datacite-45c0b12ad370683faf6c",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "SPReAD: evidence-grounded QA benchmark suite, SFT training data, and number-audit chain (aquaculture-nutrition literature)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25558214",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25558214",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25558214",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-dc269a2e5834ae6397e8",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "THE ARTISTIC REPRESENTATION OF NATIONAL IDENTITY AND THE STRUGGLE FOR FREEDOM IN AMERICAN AND UZBEK JADID LITERATURE",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25569560",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25569560",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25569560",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2aa3defddb15a3a1115b",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "IgA Vasculitis with necrotizing arteritis: a multicenter retrospective study from the French Vasculitis Study Group and systematic review of the literature",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.32413811.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32413811.v1",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.32413811.v1",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-a0793c6b4e761da36658",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Supplementary data for: From Failure to Fix: A Systematic Literature Review of Language Models for Test Failure Triage, Diagnosis, Attribution, and Repair",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25563109",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25563109",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25563109",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3c101bba97fb77a671bb",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Dataset, analysis code and results for: Function-Oriented Selection of Hard-Turning Parameters for 100Cr6 Bearing Steel Using Literature-Informed Surface Topography Criteria and Machine Learning",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24590117",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24590117",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24590117",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-702960bfd0ae3e404cd8",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Data Extraction Form and Data Table of a Systematic Literature Review on Simulation in the Context of Product-Service Systems",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25329809",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25329809",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25329809",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7c135f991592ae66e065",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Groundwater discharge to lakes: a global literature-derived dataset",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25557650",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25557650",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25557650",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bc4a133e986ad3bfae2a",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Supplementary Research Data for \"Reinforcement Learning for Decision-Making in Autonomous Vehicles: A Systematic Literature Review\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25499115",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25499115",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25499115",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d941526f4d7b47c57232",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Case studies and literature on scaling dynamics, behavioural change and deliberation. NEUROCLIMA",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25497927",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25497927",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25497927",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0bc7eac9a5b14acaeebd",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Reptile Database with literature",
+    "summary": "Research dataset · ChecklistBank (2023).",
+    "url": "https://doi.org/10.48580/dc79b",
+    "source": "https://api.datacite.org/dois/10.48580/dc79b",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/dc79b",
+      "year": 2023,
+      "publisher": "ChecklistBank"
+    }
+  },
+  {
+    "id": "datacite-2b91829e399eaffae40c",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Transcranial direct current stimulation for auditory verbal hallucinations in schizophrenia: literature search, screening decisions and scripts of a narrative review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25504583",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25504583",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25504583",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bcb9bf1cb9028b71df6b",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Research Dataset for SkelFuseRAG: Mechanism-Aware Hybrid Retrieval-Augmented Generation for Nitrogen Fixation Literature",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.01fwx",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.01fwx",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.01fwx",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ee5dc2a10c512b87aa5d",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "International Plant Names Index with Literature",
+    "summary": "Research dataset · ChecklistBank (2024).",
+    "url": "https://doi.org/10.48580/d8r97",
+    "source": "https://api.datacite.org/dois/10.48580/d8r97",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d8r97",
+      "year": 2024,
+      "publisher": "ChecklistBank"
+    }
+  },
+  {
+    "id": "datacite-0ea9423bc15689a012ef",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Redescription of Chelidoperca barazeri, with a revised key and literature review to species of Chelidoperca in Taiwan (Perciformes: Serranidae)",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d8byh",
+    "source": "https://api.datacite.org/dois/10.48580/d8byh",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d8byh",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-057a37b3ae371456f491",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Redescription of Chelidoperca barazeri, with a revised key and literature review to species of Chelidoperca in Taiwan (Perciformes: Serranidae)",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/bjg9kh",
+    "source": "https://api.datacite.org/dois/10.15468/bjg9kh",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/bjg9kh",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-4bca855be18a51bac954",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Rubus neohunanensis, a new name for a bramble taxon misidentified as R. hunanensis in previous Chinese taxonomic literature",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/d7q2b",
+    "source": "https://api.datacite.org/dois/10.48580/d7q2b",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d7q2b",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-5820aad55dddfb820369",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "BioNames Literature",
+    "summary": "Research dataset · ChecklistBank (2022).",
+    "url": "https://doi.org/10.48580/d79q5",
+    "source": "https://api.datacite.org/dois/10.48580/d79q5",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d79q5",
+      "year": 2022,
+      "publisher": "ChecklistBank"
+    }
+  },
+  {
+    "id": "datacite-f868d120a48ae0299d56",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Rubus neohunanensis, a new name for a bramble taxon misidentified as R. hunanensis in previous Chinese taxonomic literature",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/55evde",
+    "source": "https://api.datacite.org/dois/10.15468/55evde",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/55evde",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-3208691e66c7ca87306b",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Index Fungorum with Literature",
+    "summary": "Research dataset · ChecklistBank (2024).",
+    "url": "https://doi.org/10.48580/d7c72",
+    "source": "https://api.datacite.org/dois/10.48580/d7c72",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d7c72",
+      "year": 2024,
+      "publisher": "ChecklistBank"
+    }
+  },
+  {
+    "id": "datacite-e25e55a8f062b356d8c7",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Supplemental Table 1 Genotypic and phenotypic characteristics of patients with CNKSR2 gene mutation causing MRXHG as reported in previous literature",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.xbyxb.00101",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.xbyxb.00101",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.xbyxb.00101",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d7e0173831228fac98f7",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Medusozoans from the Mexican Pacific: a review based on historical literature and recent observations",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/d4j7t",
+    "source": "https://api.datacite.org/dois/10.48580/d4j7t",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d4j7t",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-f2d295564b9a9e66996a",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Medusozoans from the Mexican Pacific: a review based on historical literature and recent observations",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/nnyejf",
+    "source": "https://api.datacite.org/dois/10.15468/nnyejf",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/nnyejf",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-3cf59ab3619c507cae59",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Literature review of the systematics, biology and role in malaria transmission of species in the Afrotropical Anopheles subgenus Anopheles (Diptera: Culicidae)",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d4b8q",
+    "source": "https://api.datacite.org/dois/10.48580/d4b8q",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d4b8q",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-ee67b56ac6e9b4dd3fb2",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Literature review of the systematics, biology and role in malaria transmission of species in the Afrotropical Anopheles subgenus Anopheles (Diptera: Culicidae)",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/3bq9e2",
+    "source": "https://api.datacite.org/dois/10.15468/3bq9e2",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/3bq9e2",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-7fba6e5c155ad487a5df",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Metavermilia ogasawaraensis sp. nov. (Serpulidae: Sabellida: Polychaeta: Annelida) from deep-sea locations off Ogasawara Island, Japan with a literature overview of the genus",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d43bc",
+    "source": "https://api.datacite.org/dois/10.48580/d43bc",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d43bc",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-76442d095fcbba231444",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "A new species of Cyrtodactylus Gray, 1827 (Squamata: Gekkonidae) from Malaysia including a literature survey of mensural and meristic data in the genus",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d439q",
+    "source": "https://api.datacite.org/dois/10.48580/d439q",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d439q",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-1814128acc014b3120e4",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Reinstatement of Sigambra hanaokai (Kitamori, 1960) (Polychaeta, Pilargidae), with an overview of the literature on the genus",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3ztt",
+    "source": "https://api.datacite.org/dois/10.48580/d3ztt",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3ztt",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-e42e1678f936ff44a694",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "A literature review of the sponge-dwelling gobiid fishes of the genus Elacatinus from the western Atlantic, with description of two new Caribbean species",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3pm3",
+    "source": "https://api.datacite.org/dois/10.48580/d3pm3",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3pm3",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-8ad48cb57b5d4c80027c",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "A review of the biology and literature of the Gulf Coast Toad (Incilius nebulifer), native to Mexico and the United States",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3np6",
+    "source": "https://api.datacite.org/dois/10.48580/d3np6",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3np6",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-4b8cadfcaa20298752fa",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Dataset for: Mapping Landscape Suitability for Apis cerana Beekeeping in Kavrepalanchowk District, Nepal: Literature-Pooled Weights, Land-Cover Scoring, and Foraging-Scale Sensitivity.",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23490044",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23490044",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23490044",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c93bc8a8e9123c3dd433",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "A key to the genera and species of the transversely-dividing Flabellidae (Anthozoa, Scleractinia, Flabellidae), with a guide to the literature, and the description of two new species",
+    "summary": "Research dataset · Pensoft via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3g5p",
+    "source": "https://api.datacite.org/dois/10.48580/d3g5p",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3g5p",
+      "year": 2025,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-8f131d1809b54b512716",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Species data of Freshwater Snails (Gastropoda and Bivalvia) mobilized from the Zoological Collection of National Museums of Kenya, and Literature",
+    "summary": "Research dataset · ChecklistBank (2018).",
+    "url": "https://doi.org/10.48580/d3c9v",
+    "source": "https://api.datacite.org/dois/10.48580/d3c9v",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3c9v",
+      "year": 2018,
+      "publisher": "ChecklistBank"
+    }
+  },
+  {
+    "id": "datacite-2a09118bbc28ad84fd9a",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Species data of Freshwater Snails (Gastropoda and Bivalvia) mobilized from the Zoological Collection of National Museums of Kenya, and Literature",
+    "summary": "Research dataset · National Museums of Kenya (2018).",
+    "url": "https://doi.org/10.15468/xt7aah",
+    "source": "https://api.datacite.org/dois/10.15468/xt7aah",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/xt7aah",
+      "year": 2018,
+      "publisher": "National Museums of Kenya"
+    }
+  },
+  {
+    "id": "datacite-55d2929a1d81f59eff77",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Anormogomphus kiritshenkoi Bartenev, 1913 (Odonata: Gomphidae): a literature review of the variable spelling of the species epithet, choice of the correct spelling and notes on the type locality of the species",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d39w7",
+    "source": "https://api.datacite.org/dois/10.48580/d39w7",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d39w7",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-6f41c1392cafe88c074a",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Behavioral Economics and Consumer Decision Making: A Systematic Literature Review and Bibliometric Analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25528622",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25528622",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25528622",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fbc89e245aeb9cf4d56d",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Checklist of recorded insects from literature associated with non-crop plants growing in organic field of Mauritius",
+    "summary": "Research dataset · ChecklistBank (2018).",
+    "url": "https://doi.org/10.48580/d37dn",
+    "source": "https://api.datacite.org/dois/10.48580/d37dn",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d37dn",
+      "year": 2018,
+      "publisher": "ChecklistBank"
+    }
+  },
+  {
+    "id": "datacite-3704e3f10c857d9fa531",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Checklist of recorded insects from literature associated with non-crop plants growing in organic field of Mauritius",
+    "summary": "Research dataset · The Mauritius Herbarium (2018).",
+    "url": "https://doi.org/10.15468/9hczsd",
+    "source": "https://api.datacite.org/dois/10.15468/9hczsd",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/9hczsd",
+      "year": 2018,
+      "publisher": "The Mauritius Herbarium"
+    }
+  },
+  {
+    "id": "datacite-ad3f9065d932dfc68bf8",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Reliable Quantitative Reasoning with Large Language Models and Scientific Machine Learning: Literature Map, Evidence Workbook, Verification Framework, and Bibliometric Data",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25546996",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25546996",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25546996",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c58d679f7ea5d35ea1e9",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Dataset and analysis code for \"SSRIs barely change cortical 5-HT2A receptor number: a reanalysis of the binding literature and its implications for psychedelic therapy\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25400405",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25400405",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25400405",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b1748b38b11d85abccf9",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "The Plant List with literature",
+    "summary": "Research dataset · ChecklistBank (2019).",
+    "url": "https://doi.org/10.48580/d4gc",
+    "source": "https://api.datacite.org/dois/10.48580/d4gc",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d4gc",
+      "year": 2019,
+      "publisher": "ChecklistBank"
+    }
+  },
+  {
+    "id": "datacite-4b327b2066c47b4aed30",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Teaching competencies and holistic development of university teachers: A systematic literature review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25412911",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25412911",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25412911",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e8e63352fadc58b041b4",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Mosquito Intelligence Atlas: open data on mosquito vectors, mosquito-borne disease surveillance and research literature (release 2026-12-22)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25535091",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25535091",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25535091",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6c1c3b9b0f585ee21d23",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Results of systematic literature review on hydro-powered water pump, as part of the DARE-TU PhD project",
+    "summary": "Research dataset · DataverseNL (2019).",
+    "url": "https://doi.org/10.34894/ltzpai",
+    "source": "https://api.datacite.org/dois/10.34894/ltzpai",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34894/ltzpai",
+      "year": 2019,
+      "publisher": "DataverseNL"
+    }
+  },
+  {
+    "id": "datacite-3fb6febeb6523bd2d5da",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "OptoMatKG: A Literature-Derived Knowledge Graph for Optoelectronic Materials Science",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35452144.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35452144.v1",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35452144.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-5368347f2474e7abf374",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Results of semi-systematic literature review on the application of Q-methodology in the rural Global South, as part of the DARE-TU PhD project",
+    "summary": "Research dataset · DataverseNL (2024).",
+    "url": "https://doi.org/10.34894/k252kb",
+    "source": "https://api.datacite.org/dois/10.34894/k252kb",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34894/k252kb",
+      "year": 2024,
+      "publisher": "DataverseNL"
+    }
+  },
+  {
+    "id": "datacite-75eec3d8f3a3f1d3fab2",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Prompt-based Adversarial Attacks From The Lens of Coding-Related Tasks: A Literature Review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24928336",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24928336",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24928336",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d2bdb75bf4e374e7d84c",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Supplementary data for: Advances in Social Accounting Matrix–Computable General Equilibrium Modelling for Income Inequality Analysis: A Systematic Literature Review.",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25498767",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25498767",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25498767",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9144764fb2c192a36fd6",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Before the Financing Choice: How SMEs Identify, Screen and Use Financing Routes. Screening, decision and coding data of the systematic literature review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25526340",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25526340",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25526340",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-33240a5f10b21e96a43f",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Researchers' View of Using LLMs in Systematic Literature Reviews - Replication Package",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21628174",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21628174",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21628174",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3dd07b54eae760f11488",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Lampiran Data: Daftar 62 Artikel yang Dianalisis (S01–S62) pada Peran Metakognisi dan Regulasi Diri dalam Pemecahan Masalah Matematis: Systematic Literature Review Berdasarkan Proses Kognitif, Faktor Afektif, dan Jenjang Pendidikan",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25524696",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25524696",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25524696",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-10a2fa00b8372c77648f",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "A Systematic Literature Review of AI-Mediated Cultural Heritage Interaction in HCI: Research Trends and Future Opportunities",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25519333",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25519333",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25519333",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c25cf4b2a18be3043efc",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Non-invasive brain stimulation combined with cognitive remediation and cognitive training in schizophrenia: literature search, screening decisions, extracted data and scripts of a narrative review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25518360",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25518360",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25518360",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-240e3f5ae705bc198957",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Occurrences of Phoenicopterus roseus in Northern Eurasia based on literature sources",
+    "summary": "Research dataset · Karaganda National Research University named after academician Ye.A. Buketov (2026).",
+    "url": "https://doi.org/10.15468/fr797t",
+    "source": "https://api.datacite.org/dois/10.15468/fr797t",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/fr797t",
+      "year": 2026,
+      "publisher": "Karaganda National Research University named after academician Ye.A. Buketov"
+    }
+  },
+  {
+    "id": "datacite-b88585eefdaf26ffff7b",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "A literature-derived database of high-temperature creep in metallic materials",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35323009.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35323009.v1",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35323009.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-dc41bc8610d403428667",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Cam–follower rocking bed for a neonatal incubator: literature-search records, screening data, bibliometric results",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/fynyrzmk4g.1",
+    "source": "https://api.datacite.org/dois/10.17632/fynyrzmk4g.1",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/fynyrzmk4g.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-6efec304e436fca373a5",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Screening log for \"State of the Art in Malware Evasion: A Systematic Literature Review on Fileless Attacks, AI-Assisted Threats, and Dynamic Analysis as Ground Truth for Windows Telemetry\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25449073",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25449073",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25449073",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7a6b8f3fc43cac5a35c4",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Literature-Based Shear Test Databases for Reinforced Concrete (RC) and Steel Fiber-Reinforced Concrete (SFRC)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25509284",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25509284",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25509284",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9f773b34cd849921a0cf",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Extracellular vesicles in inflammatory bowel disease: an exploratory scoping evidence map of the research literature and the clinical translational gap: supporting data and code",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24931726",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24931726",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24931726",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4311f9b73dfaf21e4a0e",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "THE OZAN TRADITION IN TURKISH LITERATURE",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25503894",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25503894",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25503894",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7badd2a4b0e71d487e82",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Basis Data Representasi Konsep Astronomi dalam Film Fiksi Ilmiah: Systematic Literature Review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25404256",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25404256",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25404256",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-420dd589b66b8eb1968f",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Literature-derived functional traits of kelp forest macroalgae in the Santa Barbara Channel, California",
+    "summary": "Research dataset · Dryad (2026).",
+    "url": "https://doi.org/10.5061/dryad.sj3tx96n5",
+    "source": "https://api.datacite.org/dois/10.5061/dryad.sj3tx96n5",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5061/dryad.sj3tx96n5",
+      "year": 2026,
+      "publisher": "Dryad"
+    }
+  },
+  {
+    "id": "datacite-67cc054aea227c9b3987",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Data extraction matrix for \"A Systematic Literature Review of Student Engagement Analytics in the Internet of Behaviors\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24420215",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24420215",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24420215",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-57edce7526493d5b9776",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Coding of Reviewed Literature on Agentic AI in GIS",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34862859",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34862859",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34862859",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-4744261cb28505af8cf1",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "How reliable are Tauc-derived optical band gaps of metal oxides? A reproducibility analysis of the 2000–2020 literature",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25494336",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25494336",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25494336",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9338051a0fb7bef84f87",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "What can we expect from newly built or improved cycling infrastructure? – A structured literature review",
+    "summary": "Research dataset · Zenodo (2025).",
+    "url": "https://doi.org/10.5281/zenodo.14779049",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.14779049",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.14779049",
+      "year": 2025,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-81d203905651d6c31f3e",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Gas Seep Literature Permeability Compilation",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35450686.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35450686.v1",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35450686.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-5a4d499987cf156e74b8",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Virtual Reality in Manual Order Picking - Systematic Literature Review Data",
+    "summary": "Research dataset · Technische Universität Darmstadt (2020).",
+    "url": "https://doi.org/10.25534/tudatalib-311.3",
+    "source": "https://api.datacite.org/dois/10.25534/tudatalib-311.3",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25534/tudatalib-311.3",
+      "year": 2020,
+      "publisher": "Technische Universität Darmstadt"
+    }
+  },
+  {
+    "id": "datacite-1055d4c845419570628d",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Botany Literature",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25490130",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25490130",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25490130",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-249d2a79e70256f36398",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Data extraction and quality assessment records for \"Event Detection and Prediction in Co-simulation of Hybrid Systems: A Systematic Literature Review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22127226",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22127226",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22127226",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a14ec6231835be6f3165",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Systematic literature search and extracted dataset for the review In vitro propagation in the Ericaceae family: current protocols and perspectives",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25434047",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25434047",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25434047",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a61cd799f3c6a99a6f69",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "[Supplementary Data] - Constructed Wetlands as Nature-Based Solutions for Mitigating Antimicrobial Resistance and Microplastic Pollution in Wastewater Systems: A Bibliometric Analysis and Literature Review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25486826",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25486826",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25486826",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-188ebe9cdff1e026530c",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Bibliography of Enhanced Weathering literature",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.15797187",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.15797187",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.15797187",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-053b93bcb511ffbcd1ea",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Targeted map of the literature on AI workloads on volunteer, institutional and non-dedicated resources",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24469105",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24469105",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24469105",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5a9d3bc3534e54f6143a",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "IndiNeuroMitoDB: Literature-Curated Indian Neuro-Mitochondrial DNA Variant Database (v0.9)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25473316",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25473316",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25473316",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e448bbc41b46fb28c6d1",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Pramāṇa: Indian literature and primary sources — open data release (build of 2026-12-20)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24408373",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24408373",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24408373",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-91342538f707453aa6c9",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Swedish Diachronic corpus: children's literature, fairytales, fables",
+    "summary": "Research dataset · Språkbanken (2026).",
+    "url": "https://doi.org/10.23695/jjf6-cy30",
+    "source": "https://api.datacite.org/dois/10.23695/jjf6-cy30",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23695/jjf6-cy30",
+      "year": 2026,
+      "publisher": "Språkbanken"
+    }
+  },
+  {
+    "id": "datacite-93564c31194a8144d2f1",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Swedish Diachronic corpus: children's literature, fairytales, fables (1800s)",
+    "summary": "Research dataset · Språkbanken (2026).",
+    "url": "https://doi.org/10.23695/f61f-6p69",
+    "source": "https://api.datacite.org/dois/10.23695/f61f-6p69",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23695/f61f-6p69",
+      "year": 2026,
+      "publisher": "Språkbanken"
+    }
+  },
+  {
+    "id": "datacite-84bac1dadcb6f9bc2743",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Finland Swedish: Youth Literature 1992–2012",
+    "summary": "Research dataset · Språkbanken (2024).",
+    "url": "https://doi.org/10.23695/95b9-f474",
+    "source": "https://api.datacite.org/dois/10.23695/95b9-f474",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23695/95b9-f474",
+      "year": 2024,
+      "publisher": "Språkbanken"
+    }
+  },
+  {
+    "id": "datacite-7d2b21c5d03969dd3dd3",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Finland Swedish: Essayistic literature 1963–2013",
+    "summary": "Research dataset · Språkbanken (2024).",
+    "url": "https://doi.org/10.23695/sc2g-zb68",
+    "source": "https://api.datacite.org/dois/10.23695/sc2g-zb68",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23695/sc2g-zb68",
+      "year": 2024,
+      "publisher": "Språkbanken"
+    }
+  },
+  {
+    "id": "datacite-4e36865f1f9fae1f6464",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Finland Swedish: Children's literature 1988–2012",
+    "summary": "Research dataset · Språkbanken (2024).",
+    "url": "https://doi.org/10.23695/fsxv-2n70",
+    "source": "https://api.datacite.org/dois/10.23695/fsxv-2n70",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23695/fsxv-2n70",
+      "year": 2024,
+      "publisher": "Språkbanken"
+    }
+  },
+  {
+    "id": "datacite-afc8076593926de2b5b6",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Replication package for \"The detection-to-response gap in AI-based mitigation approaches against sensitive data exfiltration: a systematic literature review\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25205555",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25205555",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25205555",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-030f999b1b05c18bfaa2",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "PNEUMONIA IN CHILDREN: A REVIEW OF THE RECENT LITERATURE",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25462459",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25462459",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25462459",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-eff0ee977d1fdfd11d29",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "THE SYNERGY OF VISUAL AND VERBAL HUMOR IN CHILDREN'S LITERATURE AND THE CHALLENGES OF TRANSLATING IRONY: A COMPARATIVE STUDY OF DIARY OF A WIMPY KID AND THE WORKS OF ANVAR OBIDJON",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25461718",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25461718",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25461718",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bd10a83e5dc92f2e60bf",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Multivocal Literature Review Workbook: Authentication Context in Identity Protocols",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25461577",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25461577",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25461577",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-68fb0ef36b1d9b116f28",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Distribution of Testate Amoebae in Ukraine: A Checklist of Species and Subspecies Based on Literature Records and Original Research",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25458966",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25458966",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25458966",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2df403b795f142376939",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Supplementary material - How do public agencies govern their participation in public service platform ecosystems? A theoretical literature review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.18225847",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.18225847",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.18225847",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d8a6c4b67a1d8ef41caa",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "FIELD-As: literature-constrained inventory of arsenic-bearing Cu-Au smelter residues, Master Data and code for arsenic footprint and recovery-pathway screening (WM-26-3888)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25456410",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25456410",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25456410",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-28bfd9b91ec3e8273c18",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Linked collectors and determiners for: Spider (Arachnida, Araneae) fauna of the lowland part of the Balkhash-Alakol basin (SE Kazakhstan). Part 1: Literature data.",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25449339",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25449339",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25449339",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7acccbdc4a884021b33d",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Supplementary materials for: The Impact of Digital Technology on Hospital Efficiency and Performance: A Literature Review with Narrative Synthesis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25447760",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25447760",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25447760",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-59ea6452e40a78e99f8d",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Linked collectors and determiners for: Floristic literature of the Netherlands.",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.18127947",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.18127947",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.18127947",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1e8dc230e6f37eaf810c",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Linked collectors and determiners for: Mammal observations from Ukrainian scientific literature.",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.10509325",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.10509325",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.10509325",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2a110e48e3d440ee6c4d",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Linked collectors and determiners for: Rubus neohunanensis, a new name for a bramble taxon misidentified as R. hunanensis in previous Chinese taxonomic literature.",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25438406",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25438406",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25438406",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4baa4c2721086fb1a801",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Supplemental Materials for \"Dispute Escalation and Prevention in EPC Projects: A Systematic Literature Review\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24780701",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24780701",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24780701",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b870ef41429dbf2c4300",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Linked collectors and determiners for: ASEAN Fish Occurrences Literature.",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.10503012",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.10503012",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.10503012",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-174c64bf8d2b2729a1a3",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Linked collectors and determiners for: Corvids Literature Database.",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25427114",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25427114",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25427114",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5dc54fc310c25f803012",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "A systematic literature review of blue carbon projects and supporting technologies: lifecycle requirements, research gaps, and future directions",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35441737.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35441737.v1",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35441737.v1",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-9d1eaaeedba8cc5ee782",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "LitProbio: a literature-curated database of probiotic characteristics and disease associations",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22914609",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22914609",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22914609",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-590ba6b86f45c0615196",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Dataset for \"Literature-Grounded LLM Workflow for Hypothesis Generation in Flow Battery Research\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19674381",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19674381",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19674381",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ff8c4b4251c7c7d0ead1",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "The Contribution of Foreign Literature to Cultural Diversity and National Identity Development",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25408067",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25408067",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25408067",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-617f164f0f4db41537ab",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Companion Archive with Open Observatory Runs (B1-B2) & Literature Schema Checks (B3-B4) for Law 49 Extensions (v4.0)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25406622",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25406622",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25406622",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-635f01f1eb1cc665b8d5",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Supplementary Data Repository: Systematic Literature Review on LLM-Based Natural Language to Structured Data Transformation (2022–2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25403215",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25403215",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25403215",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b90d3831ba578f4bdc18",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Extended data: Motives, benefits and risks of digital wallet adoption by street vendors and informal market traders: A systematic literature review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25403039",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25403039",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25403039",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-25b02bd49b12a46e4ba7",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Underlying data: Motives, benefits and risks of digital wallet adoption by street vendors and informal market traders: A systematic literature review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25402951",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25402951",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25402951",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-109e6d7453948ded067a",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Supplementary material – Pilot multivocal literature review on generative AI, agentic AI and the design–development handoff",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25214086",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25214086",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25214086",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-910e7635e2a91d589a17",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "IMPROVEMENT OF SELECTED AGROTECHNICAL ELEMENTS FOR POTATO CULTIVATION FROM MINITUBERS UNDER NETHOUSE CONDITIONS (LITERATURE REVIEW)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25394770",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25394770",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25394770",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e1465915a80130131fe3",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Activity Data of PHA-degrading enzymes, and other related esterases described in the literature",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/zsvdtrptby.1",
+    "source": "https://api.datacite.org/dois/10.17632/zsvdtrptby.1",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/zsvdtrptby.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-cf599b96de640a0e2bd3",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Replication Package: Trust, Agency, and Disclosure: A Systematic Literature Synthesis of Affiliate Consumer Protection in Emerging Digital Markets",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25296217",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25296217",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25296217",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4f67341ebe9002220571",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Replication Package: Affiliate Marketing as a Micro-Entrepreneurship Pathway for Nigerian Youth: A Literature and Policy Synthesis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25389720",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25389720",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25389720",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2b9cb4ccb902dee898da",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Experimental Dataset for Zero-Shot Agent Screening Medical Literature",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25388092",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25388092",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25388092",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2aa88dfdfa6f09148cd3",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Replication data and online Appendix for: Poetry and Distant Places: How Tang and Song Literature Shapes China’s Modern Tourism Economy",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/cy75c3jjdb.3",
+    "source": "https://api.datacite.org/dois/10.17632/cy75c3jjdb.3",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/cy75c3jjdb.3",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-755c43d3a4a028d2b6dd",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "CuproHub v1.0: A Copper Metabolism and Cuproptosis Literature Dataset (snapshot 2026-12-18)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25387939",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25387939",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25387939",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e37fcf10d7e54cd9c71e",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Systematic Literature Review Data: High-Speed Rail and Regional Innovation Mechanisms",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/x896jfjhn8.2",
+    "source": "https://api.datacite.org/dois/10.17632/x896jfjhn8.2",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/x896jfjhn8.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-e092df73c355a0081d6c",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Supplementary file 1: Coding framework, reconciliation notes, and literature search protocol for \"Istri Pertama Bersuara\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25387221",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25387221",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25387221",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-92e7e9850ef601365d98",
+    "type": "dataset",
+    "domain": "reading",
+    "name": "Da Yitong (大一统) as Structural Horizon: A Coded Dataset of Unification Themes in Chinese Canonical Texts, Literature, Myth and Scholarship",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/yc9vty7jb7.1",
+    "source": "https://api.datacite.org/dois/10.17632/yc9vty7jb7.1",
+    "tags": [
+      "reading",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/yc9vty7jb7.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  }
+]

@@ -1,0 +1,2774 @@
+[
+  {
+    "id": "datacite-4be8983652ee5f792865",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Malaysia Financial Phrase Bank for financial sentiment analysis",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.31362",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.31362",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.31362",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-0b7ad971497992e3e6c9",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Real or digital humans? Effects of short video ad type on consumers’ financial product usage intention",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.36243",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.36243",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.36243",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-5be3d5028f855ff7038b",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Relative Income, Liquidity Reserves, and Prospective Emergency Funding Choices: An Econometric Analysis of Financial Resilience",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25601797",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25601797",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25601797",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-905c1ef8bab0d1900c40",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "A Financial Risk Dataset for Chinese Companies from 2008 to 2020",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00001.01784",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00001.01784",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00001.01784",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a4dbf7e9f450d49ac96d",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Appendix for Text Analysis and Trading Strategies with Multi-Source Financial Large Language Models",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00214.00180",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00214.00180",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00214.00180",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-13cd230e5288587064c1",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication data and materials for \"From Academic Achievement to Financial Competence: Predictive Modeling and Cross-Country Assessment of Financial Literacy\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25567275",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25567275",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25567275",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-75c32318cce777cca5b3",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "\"The War and the Transmission of Geopolitical Risk to Financial Markets: Regional Evidence from Ukraine's Neighbors and Global Benchmarks\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25569574",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25569574",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25569574",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e09ca09424828a649c5c",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Weekly Log Returns of Financial Institutions and Institutional Characteristic Variables",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.42286",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.42286",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.42286",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-c4f6f1b803938be007a2",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication Dataset: Non-Financial Interventions Targeting Clinician Behavior: Meta-Analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24928308",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24928308",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24928308",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-95521a68bc0022a81c25",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Data on Financial Inclusion and Financial Stability",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.08539",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.08539",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.08539",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-04da5ff9a16c2c4cb17b",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Data set of Does Diversification Lead to Financial Stability and Efficiency of Commercial Banks in Ethiopia: A Simultaneous Equation Approach",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.15603",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.15603",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.15603",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ee650c890fda7e97d0cb",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Financial Phrase Bank for financial sentiment analysis",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.31385",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.31385",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.31385",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-1a21da7f530e9c89000c",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Multi-label classification of financial news",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.31390",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.31390",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.31390",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-4a2dd6b3c6486e5888ac",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Data for \"Promotion or Hindrance? The Impact of Managers’ Climate Risk Perception Bias on the Quality of Corporate Green Technological Innovation — Evidence from Non-Financial A-Share Listed Firms in China\"",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00289.00360",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00289.00360",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00289.00360",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e53527aa4a8d0af0c54b",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Research on Multi-scale Risk Contagion Effects Among Chinese New Energy Market, Chinese Financial Market and International Crude Oil Market",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.j00214.00040",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00214.00040",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00214.00040",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3c84e7c3c5b3d2672ab5",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "FinDailyKG: GDELT-Based Financial News & Mentions",
+    "summary": "Research dataset · Kaggle (2026).",
+    "url": "https://doi.org/10.34740/kaggle/dsv/24924912",
+    "source": "https://api.datacite.org/dois/10.34740/kaggle/dsv/24924912",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34740/kaggle/dsv/24924912",
+      "year": 2026,
+      "publisher": "Kaggle"
+    }
+  },
+  {
+    "id": "datacite-7c2de2de26f19aba6b84",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Data set of daily stock returns for 4 major financial sectors",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.11978",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.11978",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.11978",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3597f45136e82629f4ff",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "A dataset summarizing 206 articles that discuss the topic of non-financial conflict of interest",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.18058",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.18058",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.18058",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-451e9a25fe0a8f10a209",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Data for the journal article - The Paradox of Unconditional Cash Transfers to Women: Financial Agency, Productive Investment, Welfare Paternalism and Electoral Politics in India",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25593531",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25593531",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25593531",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5f50728615aa000c513a",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "The Impact of Digital financial Inclusion on Residents' Subjective well-being: Micro-evidence from Chinese households (data)",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.j00214.00060",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00214.00060",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00214.00060",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2e8b9b9ee6bdeae730a6",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Research on Financial Distress Prediction of Listed Companies Based on Unbalanced Data Processing and Multivariable Screening Methods",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.j00214.00026",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00214.00026",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00214.00026",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2a075d16b803e3a17f2b",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "BLEU Score Dataset of Chinese-English Financial News Translation by 3 Domestic Large Language Models (Reasoning &amp; Non-Reasoning Dual Modes, Context Isolation Environment)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.33488",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.33488",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.33488",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9375f3550292d733ea92",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Generation of summaries for financial news in Thai",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.31339",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.31339",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.31339",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-41a78626fac1252dd34a",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "AI model empowers quantitative investment in financial market: research based on alternative data and traditional financial data",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.j00214.00068",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00214.00068",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00214.00068",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-1ebd01f92a08bfc2808f",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Transparency and Accountability Decoupling in Indonesia's Merah Putih Cooperatives: Governance Gaps and Public Financial Risks",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25554619",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25554619",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25554619",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c6865e790b9b2c2acfe3",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "The impact of digital yellow diamond on financial resilience2014-2023",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.18846",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.18846",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.18846",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-58452b7cab3c229c65ff",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Financial research report abstract dataset",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00133.00616",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00133.00616",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00133.00616",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-7b006ba4f7b333bf0536",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication package: Data quality of open financial statements and machine learning prediction of corporate financial distress (Uzbekistan, openinfo.uz, 2015–2025)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25590186",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25590186",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25590186",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-533bcb5f6e61ae434efd",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Financial stock prediction in Filipino",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.31357",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.31357",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.31357",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-11d38a00353b48eff716",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Dataset for Forecasting Financial Distress of Public Enterprises",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.16582",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.16582",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.16582",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-c14fd4e6d165e4cbfd8c",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Financial stock prediction by Twitter and historical stock price data",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.31383",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.31383",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.31383",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2b7b3a503cc4655bcf23",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Return and Risk Data of Chinese Listed Financial Institutions from 2017 to 2023",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.j00214.00105",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00214.00105",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00214.00105",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-7a121a50ea85722c7ded",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Financial inclusion, economic growth and institutional quality in SSA",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.31727",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.31727",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.31727",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-90ff3a5a239f3f17b4ce",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Carbon emission data, digital transformation and corporate financial data of listed construction companies from 2000 to 2023",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.19398",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.19398",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.19398",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d7bdbbc74e8eccb71b51",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "The Impact of Financial Technology Development on China's Common Prosperity: From the Perspective of Promoting Domestic Circulation",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.j00214.00015",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00214.00015",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00214.00015",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8309ea5afa8b76a335ce",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "CSI300 Financial News Dataset",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.j00133.00227",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00133.00227",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00133.00227",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2641981e7db4bac60d0e",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Financial News Sentiment vs Market 2020 - Present",
+    "summary": "Research dataset · Kaggle (2026).",
+    "url": "https://doi.org/10.34740/kaggle/dsv/24875237",
+    "source": "https://api.datacite.org/dois/10.34740/kaggle/dsv/24875237",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34740/kaggle/dsv/24875237",
+      "year": 2026,
+      "publisher": "Kaggle"
+    }
+  },
+  {
+    "id": "datacite-e3b1a65da0c6b582bdd4",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Global Financial Markets Dataset (2000-Present)",
+    "summary": "Research dataset · Kaggle (2026).",
+    "url": "https://doi.org/10.34740/kaggle/dsv/24873737",
+    "source": "https://api.datacite.org/dois/10.34740/kaggle/dsv/24873737",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34740/kaggle/dsv/24873737",
+      "year": 2026,
+      "publisher": "Kaggle"
+    }
+  },
+  {
+    "id": "datacite-3d2d24b8289159bbf90c",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Personnel management and financial performance in Slovenian SMEs: Anonymized dataset",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25576575",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25576575",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25576575",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4f4c010e499a1ef5aca8",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Technological Innovation, Resource Rents, Financial Risk and Economic Sustainability in GCC Panel Data",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35481313.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35481313.v1",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35481313.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-2057b543f2980f9dc3be",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Football Transfer Records and Club Revenue Reference Dataset 2026, with a classroom pack on financial literacy through football",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25568121",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25568121",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25568121",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ee9e0de632dce198c675",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Research on Security Crisis Warning for Enterprise Financial Management Based on Nonlinear Numerical Simulation",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25561423",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25561423",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25561423",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6a7af8087c04f4cdbb81",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication package for \"Expectation Composition and the International Transmission of Financial Shocks\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25542371",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25542371",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25542371",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-678a3c89333543387123",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "FinVouch: Replication Data for Evidence Retention and Source-Bound Reasoning for Financial Claim Verification",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25219843",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25219843",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25219843",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ca7bc7760b15211b6b97",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Source Code for Corporate Financial Distress Classification Using Semantic Machine Learning and SHAP",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.01fz6",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.01fz6",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.01fz6",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-48e5ecb58f030f0f9ac4",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Evidence-based lineage of financial facts in SEC filings, 2020–2025: dataset and code",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25554989",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25554989",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25554989",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-990bc7806570614a2b6f",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Environmental Information Disclosure, Market Competition and Financial Performance: Evidence from Chinese Heavily Polluting Listed Companies",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.10260",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10260",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10260",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3ed76759834d7cfb2d7d",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication data for: The cost of belonging: traditional toi celebrations, reciprocal gift economies, and the politics of household financial strain in Kyrgyzstan",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20688842",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20688842",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20688842",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c30f7e896cf680f8920f",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "The Impact of FinTech on the Market-Oriented Transformation of Financial Structure（Online Appendix）",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00214.0007p",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00214.0007p",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00214.0007p",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8e64b1516483589a29e4",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication package for: Financial Inclusion and Fiscal Capacity in Africa: Evidence from Access, Usage, and Tax Composition",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25547040",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25547040",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25547040",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5e07e9e7aaa496f59d69",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication Data and Code for: Digital Financial Inclusion and Renewable Energy Shares: Cross-National Evidence from Global Findex and World Development Indicators",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25446176",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25446176",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25446176",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4e52ca5b98d555acceff",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication package: Eurostat income, deprivation and financial strain indicators for 31 European countries, 2014-2025",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22777909",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22777909",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22777909",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-018f1be0d7e56124803e",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "IMPROVING THE FINANCIAL PLANNING SYSTEM OF ENTERPRISES: COMBINING THE ANNUAL BUDGET WITH ROLLING FORECASTS AND LIQUIDITY CONTROL",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25541588",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25541588",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25541588",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-125dabd095c35e252690",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Credit Constraint Persistence, Financial Recovery Risk and Financing Reallocation in Euro-Area SMEs: Research Data and Econometric Replication Package",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35465605.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35465605.v1",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35465605.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-2e0e1488ec31e54a08da",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication package: Measurement invariance of the OECD/INFE subjective financial well-being items in CAF Financial Capability Surveys (Latin America, 2019-2023)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25526400",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25526400",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25526400",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-19f978df28eceb4fc91b",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Global Cloud Financial Planning and Analysis Solution Market 2025 – 2034",
+    "summary": "Research dataset · Custom Market Insights (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25535143",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25535143",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25535143",
+      "year": 2026,
+      "publisher": "Custom Market Insights"
+    }
+  },
+  {
+    "id": "datacite-a05287da1021bbad6b5b",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication data and code: political events, financial markets and private investment in Peru, 2011–2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25533790",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25533790",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25533790",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-770f20ad4232f8c06737",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "US Financial Markets Holidays and Early Closes",
+    "summary": "Research dataset · Dewey Data (2026).",
+    "url": "https://doi.org/10.82551/9x44-hx98",
+    "source": "https://api.datacite.org/dois/10.82551/9x44-hx98",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.82551/9x44-hx98",
+      "year": 2026,
+      "publisher": "Dewey Data"
+    }
+  },
+  {
+    "id": "datacite-7d3381ec5717d0e029e9",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Estimation of Financial Asset Volatility with Endogenous Price Staleness-Appendix",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00214.0007m",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00214.0007m",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00214.0007m",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-18df7e855bad028f6923",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Analysis of financial structure, transparency and accountability in the care market in England",
+    "summary": "Research dataset · The University of Nottingham (2024).",
+    "url": "https://doi.org/10.17639/nott.7496",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7496",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7496",
+      "year": 2024,
+      "publisher": "The University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-45af90e457be8ee6ef1f",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "United Kingdom QR value per 4* output or impact case study returned to REF in the 2023-2024 financial year",
+    "summary": "Research dataset · The University of Nottingham (2024).",
+    "url": "https://doi.org/10.17639/nott.7391",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7391",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7391",
+      "year": 2024,
+      "publisher": "The University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-119ee5473f7da6be0e97",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "MEASURING AND PREVENTING RISKS IN THE BANKING AND FINANCIAL SYSTEM: CREDIT VALUE-AT-RISK, STRESS TESTING AND EVIDENCE FROM UZBEKISTAN",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25501775",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25501775",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25501775",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c3cb6d5284549ac57765",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Derived Data and Code for Financial Risk Mapping and Market Monitoring in the New Energy Sector Using Multilayer Networks and Explainable Machine Learning",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/ysgystw9sx.3",
+    "source": "https://api.datacite.org/dois/10.17632/ysgystw9sx.3",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/ysgystw9sx.3",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-3889dd58e592f257f53f",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Research data and replication materials for “Who benefits from algorithmic financial advice? A systematic review and a model of selective decision support",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35453755",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35453755",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35453755",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-dde2f8df2bb6ecc9406b",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Forecasting Financial Tail Risk across Volatility Regimes-Comparative Evidence from South Africa, Germany, USA and Canada",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25489218",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25489218",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25489218",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7dec7a7252b759e2e7d6",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication data for: A Brazilian dataset for financial sentiment analysis: an active learning-based annotation framework",
+    "summary": "Research dataset · Repositório de Dados de Pesquisa da Unicamp (2026).",
+    "url": "https://doi.org/10.25824/redu/huqpyk",
+    "source": "https://api.datacite.org/dois/10.25824/redu/huqpyk",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25824/redu/huqpyk",
+      "year": 2026,
+      "publisher": "Repositório de Dados de Pesquisa da Unicamp"
+    }
+  },
+  {
+    "id": "datacite-d42ea97aad4e56653f84",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "2026 Sub-Second (0.9s) Financial Video Inbound Webhook Telemetry, HMAC-SHA256 Payload Integrity, and SHA-256 Deduplication Dataset",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35443960",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35443960",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35443960",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-228fbd9fdbb0deb3bea3",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Stata code for gender differences in financial inclusion paper",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25466643",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25466643",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25466643",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fe6e9a63e5f2115f35ae",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "IMPROVING THE MECHANISM FOR MANAGING FINANCIAL RISKS IN THE IMPLEMENTATION OF FOREIGN INVESTMENT PROJECTS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25459748",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25459748",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25459748",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2ad745655077371a8855",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "IMPROVING MECHANISMS FOR ENSURING FINANCIAL STABILITY IN ATTRACTING FOREIGN DIRECT INVESTMENT",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25459476",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25459476",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25459476",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5296b8525f95f5191fdb",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication data and code for: Deep markets, heavy footprints: Financial market depth and the carbon footprint of the top 1%",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25453078",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25453078",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25453078",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b811645fa6191f8cbb7c",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "2026 Korean Financial Inbound Lead CPCC, Effective CPA &amp; Break-Even ROAS Benchmark Dataset and PIPA Compliance Report",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35443549",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35443549",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35443549",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-6141be6dd63bf2229e98",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Aggregate reproduction data for Financial information and digital technology disclosure in asset-turnover risk screening for Chinese listed manufacturers",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25371315",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25371315",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25371315",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3d137b514fd3d0d03273",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Fear, Threat and Coping Appraisals in Information Security Policy Compliance: Data and Replication Materials from India’s Financial Sector",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35443132.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35443132.v1",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35443132.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-1a1c7257e1f80c36fcae",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "DEVELOPING COMPREHENSIVE APPROACHES TO IMPROVING THE COMPANY MANAGEMENT SYSTEM: FINANCIAL STRATEGY AND HUMAN RESOURCE MANAGEMENT",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25430128",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25430128",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25430128",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-84ef71322971d37f226f",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Corporate financial distress and capacity utilization: Evidence from China's biomass power sector",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35441902",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35441902",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35441902",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-703908dfe5fc4195b3de",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "The Parish Development Model in Uganda: Financial Accountability, Beneficiary Selection and Household Economic Outcomes",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25419771",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25419771",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25419771",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d1f0e80fef5bd4c51b5a",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Climate-Related Financial Risks and Portfolio Diversification: Monthly Financial and Climate-Related Data",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25418114",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25418114",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25418114",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bf503ab8f7f66846788b",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Financial and regulatory impact simulator",
+    "summary": "Research dataset · Kaggle (2026).",
+    "url": "https://doi.org/10.34740/kaggle/dsv/24537966",
+    "source": "https://api.datacite.org/dois/10.34740/kaggle/dsv/24537966",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34740/kaggle/dsv/24537966",
+      "year": 2026,
+      "publisher": "Kaggle"
+    }
+  },
+  {
+    "id": "datacite-5138cf131d7145d2654c",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication package for: Financial Analytics Across Market Regimes",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25408596",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25408596",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25408596",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-dd736b3eee7536c87cef",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication data for \"Who Audits Riskier Clients? Client Financial Risk and the Division of Audit Work in Global Audit Networks\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25382940",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25382940",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25382940",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8e15f52b137c04f4e2ac",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Blue Chip Financial Forecasts Historical Data",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/mnhr6n",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/mnhr6n",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/mnhr6n",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-a29c9f720a9d594eee54",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Data, code and term lists for \"The changing technological composition of financial inclusion research: a bibliometric analysis and revised taxonomy\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25383623",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25383623",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25383623",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5813649bc40424597e0d",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Lista ostrzeżeń publicznych KNF jako plik / Public warning list of the Polish Financial Supervision Authority (KNF) as a file",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25384557",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25384557",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25384557",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3e8810d298c0e3001e7d",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication Package: Affiliate Models for Faith-Based Digital Creators: An Ecclesiastical Governance Framework for Financial Integrity and Transparency",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25389634",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25389634",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25389634",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-03431063def9d11e18d2",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Financial strain and interpersonal aggression: A systematic review — data and materials",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25388966",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25388966",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25388966",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b4a8c749a123c10fd55a",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Municipal Budget Governance Indicators Database – São Paulo (BIGOM-SP): alignment between targets and outputs and match between physical results and financial resources in São Paulo municipalities, 2014–2024",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25013205",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25013205",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25013205",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0af6b13e893ad0a8cf6b",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication data and code for \"Diminishing Returns to Finance in Asia? Financial Development and Sustained Growth\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25367593",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25367593",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25367593",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fe14d020a45237f7947c",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Government financial support for micro, small and medium enterprises in Africa: a systematic review and bibliometric analysis of impacts on unemployment, poverty and inequality",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35390567",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35390567",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35390567",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-b1884d50c6a441910124",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Minimal Anonymized Evaluation Data and Replication Code for Financial Fraud Detection through Multi-Dimensional Feature Fusion",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22942224",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22942224",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22942224",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a98e27fb8ae773b05aa9",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "SAPAL cost-recovery series 2008–2024 and stochastic financial simulation pipeline",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25366098",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25366098",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25366098",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0186959c1af7b815eb8c",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Benevolent Sexism And Personal And Relationship Well Being In The Face Of Financial Strain",
+    "summary": "Research dataset · Zenodo (2022).",
+    "url": "https://doi.org/10.5281/zenodo.25344174",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25344174",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25344174",
+      "year": 2022,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bb307ae097e8ece8a49f",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication Data and Code for: Trade Intermediaries as an Absorber of Unanticipated Financial Shocks: The Case of Export Rebate Delays in China",
+    "summary": "Research dataset · Borealis (2026).",
+    "url": "https://doi.org/10.5683/sp4/caepdl",
+    "source": "https://api.datacite.org/dois/10.5683/sp4/caepdl",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5683/sp4/caepdl",
+      "year": 2026,
+      "publisher": "Borealis"
+    }
+  },
+  {
+    "id": "datacite-86901cdbbe73fc28cfab",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Accos M, Tamir O, Troen AM. (2026). Mapping Israel’s Philanthropic Food-Aid Network, 2023 — Organizational, Financial, Geographic and Sectoral Characteristics of 2,289 Food-Aid NGOs.",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/y5sddxmgpt.1",
+    "source": "https://api.datacite.org/dois/10.17632/y5sddxmgpt.1",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/y5sddxmgpt.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-fc4af4af3740784b2bc0",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication Package for: How Financial Markets Create Superstars",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/jlir4y",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/jlir4y",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/jlir4y",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-b6b2941199d39df92dc8",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication Package for: Proud to Not Own Stocks: How Identity Shapes Financial Decisions",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/fpeqgk",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/fpeqgk",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/fpeqgk",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-2dae1d8a69c9f9b9304f",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication Package for: Financial Intermediaries and the Yield Curve",
+    "summary": "Research dataset · Harvard Dataverse (2025).",
+    "url": "https://doi.org/10.7910/dvn/4isth5",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/4isth5",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/4isth5",
+      "year": 2025,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-9b68e0cfe5b3a1c5040d",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "TRANSITION TO INTERNATIONAL FINANCIAL REPORTING STANDARDS IN UZBEKISTAN: LEGAL FRAMEWORK, INSTITUTIONAL MECHANISMS AND IMPLEMENTATION RESULTS (2020–2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25318692",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25318692",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25318692",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-201717d2d85749f0f995",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Supplementary Data: Financial feasibility of group-based beef cattle breeding under collective management and manure utilization in Tabalong Regency, Indonesia",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22981519",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22981519",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22981519",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1f0c9bd73086c9cef2a3",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Financial Inclusion",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35353153.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35353153.v1",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35353153.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-06dba9f16aeda5cb9362",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Beyond Knowing and Doing:The Mediating Role of Financial Attitude in the Investment Behaviour of Working Women in Karnataka",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25315494",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25315494",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25315494",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8b6af03e20ef40b9c9cb",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Data for: A Human-Centric Intelligent Decision Support System for Enterprise Financial Risk Control: VAE–Isolation Forest Anomaly Detection with DeepSeek-R1 Explainable Reasoning",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25044011",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25044011",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25044011",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-041db683e1e4499ca6ff",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication package: student financial support at entry and STEM degree completion in Chilean CRUCH universities (cohorts 2012–2014)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25309890",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25309890",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25309890",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f2b20f2ff35f25919ace",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication package for: Gain and loss of money in a choice experiment. The impact of financial loss aversion and risk preferences on willingness to pay to avoid renewable energy externalities",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25309729",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25309729",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25309729",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4e1d84e9be3d081c9b78",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication Data for: Keeping It Simple: Financial Literacy and Rules of Thumb",
+    "summary": "Research dataset · Harvard Dataverse (2018).",
+    "url": "https://doi.org/10.7910/dvn/qwknbi",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/qwknbi",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/qwknbi",
+      "year": 2018,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-4214a3bf9beb2ec89548",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Research Data and Code for Managing Hospital Capacity Recovery: Financial Constraints, Resource Complementarity, and Performance Targets",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25296436",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25296436",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25296436",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a86fa095c579d830e0e1",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Regulatory announcements and stock market reactions: evidence from Indian banks and non-banking financial companies in the digital finance era",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35344261",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35344261",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35344261",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-c00e77699bb3daf704f9",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication Package for A Frequency-Decomposed Time-Varying Connectedness Algorithm for Systemic Risk Spillover Estimation in Financial Return Networks",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25292761",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25292761",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25292761",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c15a36339f0fcff4ec66",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication Package for: Corporate Financial Constraints, Minimum Wage Policies, and Employment",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/bliijh",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/bliijh",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/bliijh",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-42bb52b78ac96c69d642",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Structure of non-financial corporate groups from the Central Balance Sheet Data Office (GRP)",
+    "summary": "Research dataset · Banco de España (2026).",
+    "url": "https://doi.org/10.48719/belab.grp2025_01",
+    "source": "https://api.datacite.org/dois/10.48719/belab.grp2025_01",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48719/belab.grp2025_01",
+      "year": 2026,
+      "publisher": "Banco de España"
+    }
+  },
+  {
+    "id": "datacite-6c83468b13c1a1fd5ac8",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Financial Statement Fraud Prediction under Partial Observability: Systematic Review Dataset and Analytical Materials",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25279684",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25279684",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25279684",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-06b165f5742757082d75",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Digital Transformation and SME Innovation Performance: Examining the Roles of Financial Inclusion and Financial Health",
+    "summary": "Research dataset · Green Publications Services Private Limited. (2026).",
+    "url": "https://doi.org/10.82471/w1b2f-06g72",
+    "source": "https://api.datacite.org/dois/10.82471/w1b2f-06g72",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.82471/w1b2f-06g72",
+      "year": 2026,
+      "publisher": "Green Publications Services Private Limited."
+    }
+  },
+  {
+    "id": "datacite-94b02ddc10614d7f76c1",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Predicting Corporate Financial Distress Using Financial Ratios and Explainable Machine Learning: Evidence from Listed Companies",
+    "summary": "Research dataset · Green Publications Services Private Limited. (2026).",
+    "url": "https://doi.org/10.82471/ss8g4-1j511",
+    "source": "https://api.datacite.org/dois/10.82471/ss8g4-1j511",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.82471/ss8g4-1j511",
+      "year": 2026,
+      "publisher": "Green Publications Services Private Limited."
+    }
+  },
+  {
+    "id": "datacite-4d73a5a07b6da02d5225",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Financial Literacy, Psychological Biases, and Financial Decision-Making Among Millennial Working Professionals in Bengaluru: An Empirical Analysis",
+    "summary": "Research dataset · Green Publications Services Private Limited. (2026).",
+    "url": "https://doi.org/10.82471/hc8q0-5gk97",
+    "source": "https://api.datacite.org/dois/10.82471/hc8q0-5gk97",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.82471/hc8q0-5gk97",
+      "year": 2026,
+      "publisher": "Green Publications Services Private Limited."
+    }
+  },
+  {
+    "id": "datacite-e41e5762530abd9746fe",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Predicting Accounting Transaction Outcomes Using Financial Performance Indicators: A Machine Learning Approach",
+    "summary": "Research dataset · Green Publications Services Private Limited. (2026).",
+    "url": "https://doi.org/10.82471/ezchn-2r031",
+    "source": "https://api.datacite.org/dois/10.82471/ezchn-2r031",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.82471/ezchn-2r031",
+      "year": 2026,
+      "publisher": "Green Publications Services Private Limited."
+    }
+  },
+  {
+    "id": "datacite-c98137b4355fd207e651",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Data and coding instrument for \"Do financial services AI governance regimes remain coherent for agentic systems?",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23104795",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23104795",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23104795",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0bfbd8fb6316836ffc72",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication package for: Asymmetric tail dependence and systemic risk transmission among Indonesian and global financial assets: a vine-copula CoVaR approach",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25266711",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25266711",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25266711",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-067579af0fc69db4fd99",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Financial Shocks, Productivity, and Prices",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23674654",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23674654",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23674654",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b494a3865b2a6b7ad48d",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Regulation of Crypto-Assets within the European Union's Restrictive Measures Framework: The Twenty-First Sanctions Package, FATF Standards and the Allocation of Duties in Cross-Border Financial Transactions",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25251925",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25251925",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25251925",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-14bb4d0b78e3358b2f25",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Money Helps: Financial Incentives for Smoking Cessation Among People Experiencing Homelessness",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.32587347.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32587347.v1",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.32587347.v1",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-f2e98a536652529d64b0",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Global Financial Regulatory Enforcement & Unlicensed-Entity Panel",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25169886",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25169886",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25169886",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-894965200f99830b5953",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Energy Vulnerability, Bank Credit Standards and Financial Stability in the Euro Area",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25236248",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25236248",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25236248",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-204d0bf6a2b5fd7c29e3",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Public financial transparency and institutional resilience: Evidence from developing economies",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25237682",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25237682",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25237682",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c475b6465fe39dd9c2fa",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Financial impact projection of an alternative health financing mechanism for breast cancer pharmacotherapy in Malaysia",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35326449.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35326449.v1",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35326449.v1",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-a3043caf3ca48f4ad0b9",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "National regulations and guidelines governing financial participation schemes in the wind energy sector",
+    "summary": "Research dataset · Utrecht University - Yoda (2026).",
+    "url": "https://doi.org/10.24416/uu01-jeiahw",
+    "source": "https://api.datacite.org/dois/10.24416/uu01-jeiahw",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.24416/uu01-jeiahw",
+      "year": 2026,
+      "publisher": "Utrecht University - Yoda"
+    }
+  },
+  {
+    "id": "datacite-74eb75e7f69c9c466d99",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "National regulations and guidelines governing financial participation schemes in the wind energy sector",
+    "summary": "Research dataset · Utrecht University - Yoda (2025).",
+    "url": "https://doi.org/10.24416/uu01-j2iivr",
+    "source": "https://api.datacite.org/dois/10.24416/uu01-j2iivr",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.24416/uu01-j2iivr",
+      "year": 2025,
+      "publisher": "Utrecht University - Yoda"
+    }
+  },
+  {
+    "id": "datacite-436c9780d1eb5d341070",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Data description and analysis materials for \"How Should Digital Humans and Humans Work Together? The Effect of Collaboration Structure on Trust and User Satisfaction in Financial Services\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23015952",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23015952",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23015952",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3fffa2d605bb6c8321d9",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Replication Data for: Disposition Behavior across Large Language Models in Financial Markets",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/e1hhqn",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/e1hhqn",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/e1hhqn",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-bf1d4f89fc8c99a44505",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Saved source copies for \"When Authentication Is Not Authorization: An Empirical Study of Cross-Organizational Authorization Failures Across Financial Interoperability Infrastructures (1985–2026)\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25206158",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25206158",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25206158",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4ae623f164c9ff9f136b",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Research artifact for \"When Authentication Is Not Authorization: An Empirical Study of Cross-Organizational Authorization Failures Across Financial Interoperability Infrastructures (1985–2026)\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25206037",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25206037",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25206037",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cc8ba657ca39ada2902e",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Sharing carbon revenues for just cooking transitions: Financial modelling, input data, calculations and scenario results",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/t8db83dx5c.1",
+    "source": "https://api.datacite.org/dois/10.17632/t8db83dx5c.1",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/t8db83dx5c.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-a62a2e3423295ce53d74",
+    "type": "dataset",
+    "domain": "finance",
+    "name": "Carbon Taxes, Financial Frictions, and the Inflation–Output Trade-off in the Low-Carbon Transition",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/tymjd742hc.2",
+    "source": "https://api.datacite.org/dois/10.17632/tymjd742hc.2",
+    "tags": [
+      "finance",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/tymjd742hc.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  }
+]

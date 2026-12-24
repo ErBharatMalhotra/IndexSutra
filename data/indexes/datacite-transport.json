@@ -1,0 +1,3278 @@
+[
+  {
+    "id": "datacite-412db0278652af20688a",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Levitation Bearing Characteristics of Linear Transportation System Based on Coupling of Acoustic Field and Flow Field",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.39833",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.39833",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.39833",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-75f72c901058452294de",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Sensitivity analysis of rod rearrangement in criticality safety for PWR fuel assemblies under transportation accidents",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.j00186.00840",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00186.00840",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00186.00840",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-1513412cd8b9255917f4",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "From Narrative Transportation to Algorithmic Cultivation: The Impact of Exposure to Wealth-Flaunting Short Videos on Materialism in Emerging Adulthood and Interventions",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.psych.00871",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.psych.00871",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.psych.00871",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-4df70b354601be3d7b7a",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Real-Time Mobility Informatics: Information Reliability, Data Integrity and Spatiotemporal Analytics in Intelligent Transportation Systems",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35484280.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35484280.v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35484280.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-d04b1446cad55666b577",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Transportation Insecurity Analysis Tool (TIAT) Transportation Cost Burden Data, United States Census Tracts, 2021 (Archived Copy)",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e262185v1",
+    "source": "https://api.datacite.org/dois/10.3886/e262185v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e262185v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-fa5b6810e8c850cea3f2",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Machine-Learning Vocabulary Trends and Automated Abstract-Level Validation Reporting in Transportation Research: Reproducibility Package",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25525225",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25525225",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25525225",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-982ecc1137c6a5d1147e",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "PUDL Raw NREL Annual Technology Baseline (ATB) for Electricity and Transportation",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24244202",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24244202",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24244202",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6596ed5436e93c1cc7a7",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "MOVE: A Global Transportation and Mobility Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25392666",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25392666",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25392666",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-276044b7156e9f267919",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Data and code for Dual degeneracy and certified learned starting solutions for transportation problems on road networks: reproducibility package",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24987278",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24987278",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24987278",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d5d4e961fc1528219937",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Agreement and internal consistency of large language models measuring apical transportation: a laboratory study",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25294918",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25294918",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25294918",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b96f110b8ba10e76709d",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Effects of Emotional Valence in Audio Public Service Announcements on Narrative Transportation and Behavioral Intentions: Research Dataset",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25255352",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25255352",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25255352",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a396101564e8e7030ef0",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Eyes on Transit: Disparities in Accessing Eye Care by Public Transportation in Virginia",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34589166",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34589166",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34589166",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-37b56a712dc7d7500ab2",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Oligopolies in Trade and Transportation: Implications for the Gains from Trade",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/42ryjj734n.1",
+    "source": "https://api.datacite.org/dois/10.17632/42ryjj734n.1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/42ryjj734n.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-8754481f328a842847b1",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Replication Package for Beyond Critical Mass: Modeling Minimum Viable Networks in Spatially Embedded Digital Transportation Hubs",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25099473",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25099473",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25099473",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ebe64e289794d9f9f708",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "1987/88 Metropolitan Washington Council of Governments/National Capital Region Transportation Planning Board Home Interview Survey",
+    "summary": "Research dataset · National Renewable Energy Laboratory (2026).",
+    "url": "https://doi.org/10.15483/1924777",
+    "source": "https://api.datacite.org/dois/10.15483/1924777",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15483/1924777",
+      "year": 2026,
+      "publisher": "National Renewable Energy Laboratory"
+    }
+  },
+  {
+    "id": "datacite-d0cb2dcfff67ae672e9e",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "1968 Metropolitan Washington Council of Governments/National Capital Region Transportation Planning Board Home Interview Survey",
+    "summary": "Research dataset · National Renewable Energy Laboratory (2026).",
+    "url": "https://doi.org/10.15483/1924776",
+    "source": "https://api.datacite.org/dois/10.15483/1924776",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15483/1924776",
+      "year": 2026,
+      "publisher": "National Renewable Energy Laboratory"
+    }
+  },
+  {
+    "id": "datacite-3c7427fc44564552e36e",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "The 1990 San Francisco Bay Area Metropolitan Transportation Commission Household Survey",
+    "summary": "Research dataset · National Renewable Energy Laboratory (2026).",
+    "url": "https://doi.org/10.15483/1924755",
+    "source": "https://api.datacite.org/dois/10.15483/1924755",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15483/1924755",
+      "year": 2026,
+      "publisher": "National Renewable Energy Laboratory"
+    }
+  },
+  {
+    "id": "datacite-dc25086c577160ac712b",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "1965 Bay Area Transportation Study Commission Travel Survey",
+    "summary": "Research dataset · National Renewable Energy Laboratory (2026).",
+    "url": "https://doi.org/10.15483/1924753",
+    "source": "https://api.datacite.org/dois/10.15483/1924753",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15483/1924753",
+      "year": 2026,
+      "publisher": "National Renewable Energy Laboratory"
+    }
+  },
+  {
+    "id": "datacite-3c8c67006f11a99eca2a",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "1981 Bay Area Metropolitan Transportation Commission Household Survey",
+    "summary": "Research dataset · National Renewable Energy Laboratory (2026).",
+    "url": "https://doi.org/10.15483/1924754",
+    "source": "https://api.datacite.org/dois/10.15483/1924754",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15483/1924754",
+      "year": 2026,
+      "publisher": "National Renewable Energy Laboratory"
+    }
+  },
+  {
+    "id": "datacite-1c147a845f0500580d92",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "2002 Treasure Valley Transportation Survey",
+    "summary": "Research dataset · National Renewable Energy Laboratory (2026).",
+    "url": "https://doi.org/10.15483/1924733",
+    "source": "https://api.datacite.org/dois/10.15483/1924733",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15483/1924733",
+      "year": 2026,
+      "publisher": "National Renewable Energy Laboratory"
+    }
+  },
+  {
+    "id": "datacite-ca9ab280213ea085018e",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "2002 Champaign-Urbana Urbanized Area Transportation Study",
+    "summary": "Research dataset · National Renewable Energy Laboratory (2026).",
+    "url": "https://doi.org/10.15483/1924720",
+    "source": "https://api.datacite.org/dois/10.15483/1924720",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15483/1924720",
+      "year": 2026,
+      "publisher": "National Renewable Energy Laboratory"
+    }
+  },
+  {
+    "id": "datacite-de9fa09e36636bc5b4fe",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "2014 Madison County, Indiana, Heartland in Motion Transportation Study",
+    "summary": "Research dataset · National Renewable Energy Laboratory (2026).",
+    "url": "https://doi.org/10.15483/1924693",
+    "source": "https://api.datacite.org/dois/10.15483/1924693",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15483/1924693",
+      "year": 2026,
+      "publisher": "National Renewable Energy Laboratory"
+    }
+  },
+  {
+    "id": "datacite-e272bee1f8d535f8226e",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "2013-2014 Greater Fairbanks, Alaska, Transportation Survey",
+    "summary": "Research dataset · National Renewable Energy Laboratory (2026).",
+    "url": "https://doi.org/10.15483/1924691",
+    "source": "https://api.datacite.org/dois/10.15483/1924691",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15483/1924691",
+      "year": 2026,
+      "publisher": "National Renewable Energy Laboratory"
+    }
+  },
+  {
+    "id": "datacite-e08f1bd73e6572f6115e",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Open-Source Data for MAC-POSTS: Mobility Data Analytics Center - Prediction, Optimization, and Simulation Toolkit for Transportation Systems",
+    "summary": "Research dataset · National Renewable Energy Laboratory (2026).",
+    "url": "https://doi.org/10.15483/3006212",
+    "source": "https://api.datacite.org/dois/10.15483/3006212",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15483/3006212",
+      "year": 2026,
+      "publisher": "National Renewable Energy Laboratory"
+    }
+  },
+  {
+    "id": "datacite-e0c0b9712e47ec448999",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "THE SAFETY PREMIUM IN URBAN MOBILITY: Measuring the Additional Transportation Cost Incurred by Women in Dhaka",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24874754",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24874754",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24874754",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-175fd57826ac54804708",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Design and Development of a Low-Cost Portable Product Transportation System Using a Four-Bar Kinematic Chain Mechanism",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23068225",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23068225",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23068225",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-451c6bea3f4f33086a5b",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Supplemented material to: \"Model-driven set of decision attributes for disaster recovery planning of transportation networks\"",
+    "summary": "Research dataset · Technische Universität Berlin (2020).",
+    "url": "https://doi.org/10.14279/depositonce-10019",
+    "source": "https://api.datacite.org/dois/10.14279/depositonce-10019",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.14279/depositonce-10019",
+      "year": 2020,
+      "publisher": "Technische Universität Berlin"
+    }
+  },
+  {
+    "id": "datacite-d1bcfabf6998f80f09dc",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Frozen analysis package for \"What a field lets us see: platform-level abstract availability and scarce data disclosure in fifteen transportation journals, 2010-2024\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24703323",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24703323",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24703323",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-54fab9ba74c25312c805",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Dataset for \"Applications of unmanned aerial vehicles in the maritime transportation industry: a scoping review\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24085353",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24085353",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24085353",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-657dafcfd36910155298",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Quantum Computing for Intelligent Transportation Systems: Review Package (Search, Screening, Extraction Data and Analysis Code)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23675767",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23675767",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23675767",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b203219731aa018338e9",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "CCAP Case Study: Transportation",
+    "summary": "Research dataset · Data Hub @ UL Lafayette (2026).",
+    "url": "https://doi.org/10.17632/46hdzw5tr8.1",
+    "source": "https://api.datacite.org/dois/10.17632/46hdzw5tr8.1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/46hdzw5tr8.1",
+      "year": 2026,
+      "publisher": "Data Hub @ UL Lafayette"
+    }
+  },
+  {
+    "id": "datacite-c17424f131ab852bf512",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "The Future of the Louisiana Waterways Transportation System: A System Analysis and Plan to Move Commerce by Water",
+    "summary": "Research dataset · Data Hub @ UL Lafayette (2026).",
+    "url": "https://doi.org/10.17632/2x9mvn4pww.1",
+    "source": "https://api.datacite.org/dois/10.17632/2x9mvn4pww.1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/2x9mvn4pww.1",
+      "year": 2026,
+      "publisher": "Data Hub @ UL Lafayette"
+    }
+  },
+  {
+    "id": "datacite-ac2b5f29562425304608",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Data and code for: Bridge Building: First-mile transportation infrastructure yields disproportionate gains for isolated communities in Rwanda",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24762347",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24762347",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24762347",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-aedc218dafac1b3165ad",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Building and transportation infrastructure footprints in Germany (2019)",
+    "summary": "Research dataset · ioerDATA (2026).",
+    "url": "https://doi.org/10.71830/ouwffw",
+    "source": "https://api.datacite.org/dois/10.71830/ouwffw",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.71830/ouwffw",
+      "year": 2026,
+      "publisher": "ioerDATA"
+    }
+  },
+  {
+    "id": "datacite-3b9a4584436f9b1e086e",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "A robust optimisation approach of train timetabling for freight transportation using high-speed railway",
+    "summary": "Research dataset · Taylor & Francis (2024).",
+    "url": "https://doi.org/10.6084/m9.figshare.26513367",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.26513367",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.26513367",
+      "year": 2024,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-45b9cbb601bf97d9704f",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Public Transportation Services With Autonomous Vehicles",
+    "summary": "Research dataset · DR-NTU (Data) (2023).",
+    "url": "https://doi.org/10.21979/n9/oxnzf7",
+    "source": "https://api.datacite.org/dois/10.21979/n9/oxnzf7",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.21979/n9/oxnzf7",
+      "year": 2023,
+      "publisher": "DR-NTU (Data)"
+    }
+  },
+  {
+    "id": "datacite-b4829872921677a0d593",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Road vibration energy can power off-grid intelligent transportation infrastructure worldwide: data",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21239476",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21239476",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21239476",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-571bdd3b17f9cb539188",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Resilience-Oriented Critical Component Identification Framework for Coupled Transportation-Power Systems under Extreme Disasters",
+    "summary": "Research dataset · Mendeley Data (2027).",
+    "url": "https://doi.org/10.17632/gr76n93jzx.1",
+    "source": "https://api.datacite.org/dois/10.17632/gr76n93jzx.1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/gr76n93jzx.1",
+      "year": 2027,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-c7880c02db93dae28f0c",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Democratization of public transportation since 1820",
+    "summary": "Research dataset · University of Gothenburg (2013).",
+    "url": "https://doi.org/10.5878/000019",
+    "source": "https://api.datacite.org/dois/10.5878/000019",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5878/000019",
+      "year": 2013,
+      "publisher": "University of Gothenburg"
+    }
+  },
+  {
+    "id": "datacite-99840b67c51fc5cc7fe6",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Democratization of public transportation since 1820",
+    "summary": "Research dataset · University of Gothenburg (1983).",
+    "url": "https://doi.org/10.5878/001592",
+    "source": "https://api.datacite.org/dois/10.5878/001592",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5878/001592",
+      "year": 1983,
+      "publisher": "University of Gothenburg"
+    }
+  },
+  {
+    "id": "datacite-e7b607c82fda20a3417b",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Peer Supported Transportation Interventions for People with Serious Mental Illness",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr323661.v1",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr323661.v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr323661.v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-1caa19576eedf154ed19",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Dynamic Reconstruction-Matched Mass–Energy Transportation Process: Asymmetric Single-Atom Sites for Robust and Energy-Efficient Plasma Oxidation",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24488003",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24488003",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24488003",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5be3eaec27c313ff01d4",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Transportation Services Index, Canada level, unadjusted and seasonally adjusted, monthly",
+    "summary": "Research dataset · Government of Canada (2026).",
+    "url": "https://doi.org/10.25318/1810029301-eng",
+    "source": "https://api.datacite.org/dois/10.25318/1810029301-eng",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25318/1810029301-eng",
+      "year": 2026,
+      "publisher": "Government of Canada"
+    }
+  },
+  {
+    "id": "datacite-bf0600a0ef9e49695904",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Understanding sickle cell disease, its role in oxygen transportation and its genetic cure from the dynamics of haemoglobin",
+    "summary": "Research dataset · Institut Laue-Langevin (ILL) (2021).",
+    "url": "https://doi.org/10.5291/ill-data.8-04-858",
+    "source": "https://api.datacite.org/dois/10.5291/ill-data.8-04-858",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5291/ill-data.8-04-858",
+      "year": 2021,
+      "publisher": "Institut Laue-Langevin (ILL)"
+    }
+  },
+  {
+    "id": "datacite-ca3b5ca564e5dfc2189f",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "FAF-FCTPBench: FAF-derived benchmark instances for fixed-charge transportation problems",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23425977",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23425977",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23425977",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6e51052e92a369f98c58",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Re-entry Emission Assessment Database (READ) - Global Space Transportation Re-entry Emission Inventory 2019 - 2025",
+    "summary": "Research dataset · University of Stuttgart, Institute of Space Systems (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24190512",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24190512",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24190512",
+      "year": 2026,
+      "publisher": "University of Stuttgart, Institute of Space Systems"
+    }
+  },
+  {
+    "id": "datacite-2d0260001205ad9615ad",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Launch Emission Assessment Database (LEAD) - Global Space Transportation Launch and Recovery Emission Inventory 2019 - 2025",
+    "summary": "Research dataset · University of Stuttgart, Institute of Space Systems (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21455377",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21455377",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21455377",
+      "year": 2026,
+      "publisher": "University of Stuttgart, Institute of Space Systems"
+    }
+  },
+  {
+    "id": "datacite-5ff23d89f277a5d61d47",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "The “Malaysia transport costs” dataset: transportation distances, truck tonnages and costs in Ringgit Malaysia (MYR)",
+    "summary": "Research dataset · CIRAD Dataverse (2020).",
+    "url": "https://doi.org/10.18167/dvn1/tb6buk",
+    "source": "https://api.datacite.org/dois/10.18167/dvn1/tb6buk",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.18167/dvn1/tb6buk",
+      "year": 2020,
+      "publisher": "CIRAD Dataverse"
+    }
+  },
+  {
+    "id": "datacite-9a4a42d3a27dd571aeb1",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "ID-TRANSPORT-COMPLAINT: A Synthetic Indonesian Dataset of Public Transportation Service Complaints",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/yj3tybmjdv.1",
+    "source": "https://api.datacite.org/dois/10.17632/yj3tybmjdv.1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/yj3tybmjdv.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-3b9819aba1bf8c7ddbd0",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Simulation Dataset of 8,640 Runs from a 3³ Factorial Design of Experiments for Operational Improvements in the Juárez Bus Public Transportation System, Mexico",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/rvwk59nvkh.2",
+    "source": "https://api.datacite.org/dois/10.17632/rvwk59nvkh.2",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/rvwk59nvkh.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-b67b113408603698339a",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Python-Based Geographic Information System for Spatial Accessibility Analysis and Evaluation of Public Transportation Improvement Proposals in Ciudad Juárez, Mexico",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/32n4753rzh.1",
+    "source": "https://api.datacite.org/dois/10.17632/32n4753rzh.1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/32n4753rzh.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-745975b7d95e2a5db278",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Python-Based Discrete-Event Simulation and 3³ Factorial Design of Experiments for Evaluating Operational Improvements in the JuárezBus Public Transportation System, Mexico",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/cndprv2x24.1",
+    "source": "https://api.datacite.org/dois/10.17632/cndprv2x24.1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/cndprv2x24.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-e5c1505f7f6b08308ea0",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Data set for the paper \"PITS: an Intelligent Transportation System in Pandemic Times\"",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/tmfkmr9wgn.2",
+    "source": "https://api.datacite.org/dois/10.17632/tmfkmr9wgn.2",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/tmfkmr9wgn.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-c2a355f2e27f3e567528",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Reproduction dataset for \"LLM-Based Assessment of Net-Zero Commitments in Transportation-Sector ESG Disclosures\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24136132",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24136132",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24136132",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-49781ba336cb0b7ad263",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "LH2CRAFT - Safe and Efficient Marine Transportation of Liquid Hydrogen",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20704193",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20704193",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20704193",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e96275fbbdaa1b91328c",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Transported: The Convict Ships to Australia, 1788 to 1868, and the Wider World of Penal Transportation",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24134593",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24134593",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24134593",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fab261ec265bc0df4fc5",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Excess Demand Method Transportation Problem Matrix Datasets",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24097214",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24097214",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24097214",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ed4aee344e7d8faac571",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "CAR INTEX-B Level 1C Long-range Pollution Transportation",
+    "summary": "Research dataset · NASA Goddard Earth Sciences Data and Information Services Center (2017).",
+    "url": "https://doi.org/10.5067/car/data106",
+    "source": "https://api.datacite.org/dois/10.5067/car/data106",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5067/car/data106",
+      "year": 2017,
+      "publisher": "NASA Goddard Earth Sciences Data and Information Services Center"
+    }
+  },
+  {
+    "id": "datacite-cd567a887035c116d876",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Thailand Transportation Network Data: Multi-Modal Origin-Destination Matrices Across Spatial Scales",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24085927",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24085927",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24085927",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-06182f6a91fd019ae050",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Data: Impact of energy transportation tension on European value chains",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/k2x4xk87jb.2",
+    "source": "https://api.datacite.org/dois/10.17632/k2x4xk87jb.2",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/k2x4xk87jb.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-8db0db384304318c5785",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Data set for integrated location-inventory-transportation problem under demand uncertainty",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/9r4s3776hd.1",
+    "source": "https://api.datacite.org/dois/10.17632/9r4s3776hd.1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/9r4s3776hd.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-ca1072c79af80b4f11c6",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Electric Transportation Dataset",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/ssw4bz7tts.1",
+    "source": "https://api.datacite.org/dois/10.17632/ssw4bz7tts.1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/ssw4bz7tts.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-8a96f663db609a2801d4",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Trip data from 9 routes in Jaguariúna, São Paulo and Dublin using different transportation modes",
+    "summary": "Research dataset · Repositório de Dados de Pesquisa da Unicamp (2026).",
+    "url": "https://doi.org/10.25824/redu/wsplyq",
+    "source": "https://api.datacite.org/dois/10.25824/redu/wsplyq",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25824/redu/wsplyq",
+      "year": 2026,
+      "publisher": "Repositório de Dados de Pesquisa da Unicamp"
+    }
+  },
+  {
+    "id": "datacite-7c99cc295e3410b1145a",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Dataset for the optimization of chartered bus transportation at Unicamp",
+    "summary": "Research dataset · Repositório de Dados de Pesquisa da Unicamp (2025).",
+    "url": "https://doi.org/10.25824/redu/tt8p5h",
+    "source": "https://api.datacite.org/dois/10.25824/redu/tt8p5h",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25824/redu/tt8p5h",
+      "year": 2025,
+      "publisher": "Repositório de Dados de Pesquisa da Unicamp"
+    }
+  },
+  {
+    "id": "datacite-817d448bc823134722fb",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Transportation emissions scenarios for New York City under different carbon intensities of electricity and electric vehicle adoption rates",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e259932v1",
+    "source": "https://api.datacite.org/dois/10.3886/e259932v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e259932v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-f445f890cecd6efa03f7",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Understanding Technology Acceptance of Artificial Intelligence in Smart Transportation Systems Among Students",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23957508",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23957508",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23957508",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-78f97e52b065b77389f1",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Dataset for \"Co-evolution and Interlayer Interaction of Urban Transportation–Enterprise Multilayer Networks: An Analysis Based on the Stochastic Actor-Oriented Model\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23951013",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23951013",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23951013",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c64f4e438268155b3f95",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "MoOrp-mediated PtdIns4P transportation is essential for autophagy and pathogenicity in magnaporthe oryzae",
+    "summary": "Research dataset · Taylor & Francis (2025).",
+    "url": "https://doi.org/10.6084/m9.figshare.29499285.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.29499285.v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.29499285.v1",
+      "year": 2025,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-efa87399b58bd5f99b0d",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Predicting Real-time Population Behavior during Hurricanes Synthesizing Data from Transportation Systems and Social Media",
+    "summary": "Research dataset · Designsafe-CI (2023).",
+    "url": "https://doi.org/10.17603/ds2-mfm1-de61",
+    "source": "https://api.datacite.org/dois/10.17603/ds2-mfm1-de61",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17603/ds2-mfm1-de61",
+      "year": 2023,
+      "publisher": "Designsafe-CI"
+    }
+  },
+  {
+    "id": "datacite-8301ff051d5586031428",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Land transportation and tourism efficiency",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/2wtc3bzsck.1",
+    "source": "https://api.datacite.org/dois/10.17632/2wtc3bzsck.1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/2wtc3bzsck.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-d065877415ac120bb3ca",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Data from: Strong and weak environmental perturbations cause contrasting restructure of ant transportation networks",
+    "summary": "Research dataset · Dryad (2025).",
+    "url": "https://doi.org/10.5061/dryad.g4f4qrfxn",
+    "source": "https://api.datacite.org/dois/10.5061/dryad.g4f4qrfxn",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5061/dryad.g4f4qrfxn",
+      "year": 2025,
+      "publisher": "Dryad"
+    }
+  },
+  {
+    "id": "datacite-b74c3b1be59d66417572",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Data for: “Infrastructure element synergy and supply–demand coupling in urban low-altitude transportation across multiple application scenarios”",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/3nhpxzbkdd.1",
+    "source": "https://api.datacite.org/dois/10.17632/3nhpxzbkdd.1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/3nhpxzbkdd.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-9451e71a1ab81840809b",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Data for: Interacting multi-agent learning with reliability-weighted experience replay for optimal dispatch of a nonlinear electricity–hydrogen–transportation coupling system",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/72jbky2vby.2",
+    "source": "https://api.datacite.org/dois/10.17632/72jbky2vby.2",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/72jbky2vby.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-7f90d9b78a7d40118c60",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Jiading Local Line Multimodal Transportation Simulation Dataset",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23834825",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23834825",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23834825",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-eba9d5138dcc8bbe5c75",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Data set for Analysis of PM2.5, black carbon, and trace metals measurements from the Kansas City Transportation and Local-Scale Air Quality Study (KC-TRAQS)",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e259048v1",
+    "source": "https://api.datacite.org/dois/10.3886/e259048v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e259048v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-6652901e489b3de3520d",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Data used in \"Insights from adding transportation sector detail into an economy-wide model — The case of the ADAGE CGE model\"",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e258340v1",
+    "source": "https://api.datacite.org/dois/10.3886/e258340v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e258340v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-adf42b3a5552ceb98bf4",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Role of Power Electronics in Sustainable Transportation Systems",
+    "summary": "Research dataset · Unpublished (2026).",
+    "url": "https://doi.org/10.13140/rg.2.2.18947.26405",
+    "source": "https://api.datacite.org/dois/10.13140/rg.2.2.18947.26405",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.13140/rg.2.2.18947.26405",
+      "year": 2026,
+      "publisher": "Unpublished"
+    }
+  },
+  {
+    "id": "datacite-3ebc9c3a2bb2eae1ab06",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Inverse Flexible Job Shop Scheduling with AGV Transportation under Coupled Machine-Control and AGV Failures via Improved MOEA/D",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34846278.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34846278.v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34846278.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-bf3521e3f1541608911c",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Dataset: Impacts of remote/hybrid work and remote services on activity and transportation patterns",
+    "summary": "Research dataset · Dryad (2026).",
+    "url": "https://doi.org/10.5061/dryad.c866t1gnw",
+    "source": "https://api.datacite.org/dois/10.5061/dryad.c866t1gnw",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5061/dryad.c866t1gnw",
+      "year": 2026,
+      "publisher": "Dryad"
+    }
+  },
+  {
+    "id": "datacite-7df82a95349c05663232",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Replication data for: Transportation Networks and the Geographic Concentration of Employment",
+    "summary": "Research dataset · Harvard Dataverse (2023).",
+    "url": "https://doi.org/10.7910/dvn/750pnh",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/750pnh",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/750pnh",
+      "year": 2023,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-7a2be46c6a4606ecff9e",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Data for \"Immersion or Detachment? Storyteller Antecedents and the Narrative Transportation Mechanism of Dialect Advertising\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23655117",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23655117",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23655117",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0152de6661bf5e4e56b7",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Substitution between Transportation Modes: The case of Russia's Blockade of Ukraine's Ports",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/b929443y5b.1",
+    "source": "https://api.datacite.org/dois/10.17632/b929443y5b.1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/b929443y5b.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-9e7a934990515e660f40",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Two-Stage 5-Dimensional Fuzzy Stochastic Multi-objective Transportation Problem and its Solution by Evolutionary Algorithms",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34773213.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34773213.v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34773213.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-2143905f05e092d5578d",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "How People Get Into Trucking: A United States Survey of Transportation Workers, 2026",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/r7c8o9",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/r7c8o9",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/r7c8o9",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-750e199f00ad335b1571",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Tribal transportation transitions: A preliminary study in California",
+    "summary": "Research dataset · Dryad (2026).",
+    "url": "https://doi.org/10.5061/dryad.m63xsj4jh",
+    "source": "https://api.datacite.org/dois/10.5061/dryad.m63xsj4jh",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5061/dryad.m63xsj4jh",
+      "year": 2026,
+      "publisher": "Dryad"
+    }
+  },
+  {
+    "id": "datacite-922c364f05bdc22db41a",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Transportation Problem Matrix Datasets",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23533480",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23533480",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23533480",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-55de4183c050c152a762",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Overture Maps transportation theme (road segments)",
+    "summary": "Research dataset · Climateverse India (2026).",
+    "url": "https://doi.org/10.71646/aupalu",
+    "source": "https://api.datacite.org/dois/10.71646/aupalu",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.71646/aupalu",
+      "year": 2026,
+      "publisher": "Climateverse India"
+    }
+  },
+  {
+    "id": "datacite-0e13ad2ecf3b158ff211",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Historical Transportation Routes",
+    "summary": "Research dataset · Zenodo (1995).",
+    "url": "https://doi.org/10.5281/zenodo.23508285",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23508285",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23508285",
+      "year": 1995,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fdab04331f86cfdf13cd",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Data from: Unlocking Circularity for Bridges and Tunnels: Reframing Circular Maintenance as a Strategy for Sustainable Transportation",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34734180.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34734180.v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34734180.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-918eecea0e9772a0f3ea",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Data for: Optimal dispatch of a coupled electricity–hydrogen–transportation system using reliability-weighted deep reinforcement learning",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/72jbky2vby.1",
+    "source": "https://api.datacite.org/dois/10.17632/72jbky2vby.1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/72jbky2vby.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-5e3132a90709601a2cd4",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Dataset of Mapping Application-Method-Modality Relationships in Deep Learning-Based Computer Vision for Road Intelligent Transportation Systems: A Systematic Review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19702132",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19702132",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19702132",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7ff54268ffbc74d0de0e",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Traj2Video：A novel transportation mode identification framework",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.30373021",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.30373021",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.30373021",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-1707901b5aee23f1573d",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Carbon emission factor coefficient of transportation construction",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.32831390.v4",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32831390.v4",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.32831390.v4",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-ce77646018836763f712",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Disentangling transportation noise and air pollution: a dataset of mutually-adjusted estimates for ischemic heart disease and myocardial infarction",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23382611",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23382611",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23382611",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-dd4bab884db63910127b",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "No Wheat Crisis: Trade Liberalization and Transportation Innovation in Quebec during the 1830s and 1840s",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e183906",
+    "source": "https://api.datacite.org/dois/10.3886/e183906",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e183906",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-798ba7abec62706a2fb4",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Enhancing Community Participation for Adults with Autism Spectrum Disorders through Peer-Mediated Transportation Interventions",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e184105v1",
+    "source": "https://api.datacite.org/dois/10.3886/e184105v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e184105v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-58b4e5a90f99e9366ac2",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Replication package for \"Inframarginal Travelers and Transportation Policy\"",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e198103v1",
+    "source": "https://api.datacite.org/dois/10.3886/e198103v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e198103v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-1fece8d27e3684939b14",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Transportation Patterns of Adults With Travel-Limiting Disabilities in Rural and Urban America",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e207768v1",
+    "source": "https://api.datacite.org/dois/10.3886/e207768v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e207768v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-c4af3adcc6fc1261505b",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Transportation, decentralization, and path dependence: How did the old tramway shape Shanghai, China?",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e208161v1",
+    "source": "https://api.datacite.org/dois/10.3886/e208161v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e208161v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-a41c791cab0e63baa511",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Toward equitable transportation electrification plan: Measuring public electric vehicle charging station access disparities in Austin, Texas",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e208257v1",
+    "source": "https://api.datacite.org/dois/10.3886/e208257v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e208257v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-43fb4228b72aa524fc5e",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Transportation in School Choice",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e244296v1",
+    "source": "https://api.datacite.org/dois/10.3886/e244296v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e244296v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-bf8ff999ea27d741de92",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Downtown Brockton Transportation Technology Project [Supporting Datset]",
+    "summary": "Research dataset · Strengthening Mobility and Revolutionizing Transportation (SMART) Program (2026).",
+    "url": "https://doi.org/10.21949/q4x5-8w68",
+    "source": "https://api.datacite.org/dois/10.21949/q4x5-8w68",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.21949/q4x5-8w68",
+      "year": 2026,
+      "publisher": "Strengthening Mobility and Revolutionizing Transportation (SMART) Program"
+    }
+  },
+  {
+    "id": "datacite-28ad8e16dff341f3fc3a",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Grain prices and transportation cost data for Spain, 1847-1907",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr316104.v1",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr316104.v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr316104.v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-8ead77d6a266f641a741",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Combining InSAR-Based Slow-Moving Landslide Detection and GeoShapley Interpretation to Quantitatively Reveal Spatially Heterogeneous Controlling Factors Along the Linzhi–Ya'an Section of the Qinghai–Tibet Plateau Transportation Corridor",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23309586",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23309586",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23309586",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-17fa9acc1dc6c67c8d13",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Analysis of Public Transportation Users' Intentions in Adopting QRIS Tap",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20313905",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20313905",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20313905",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c2b92a9f144abea630a1",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Replication: Transportation and Health in the Antebellum United States 1820-1847",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e118328",
+    "source": "https://api.datacite.org/dois/10.3886/e118328",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e118328",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-f4ef5e192cc3e35b8c7a",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "The Transportation Revolution and the English Coal Industry, 1695–1842: A Geographical Approach",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e193944v1",
+    "source": "https://api.datacite.org/dois/10.3886/e193944v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e193944v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-4ae039a9843d8b51864a",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Single vehicle data, trajectory data, and the reproduction of a Transportation Research B paper",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23239118",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23239118",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23239118",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0cec85c03b8e54411897",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "High-Resolution Remote Sensing Dataset for Typical Disaster-Damaged Transportation Elements and Landslides in CPEC and Southeast Asia",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.31659",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.31659",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.31659",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3dbd0d3a6fe463693822",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Supporting Materials for Data Defects and AI-Mediated Answer Reliability: Experimental Evidence from Chinese Municipal Transportation and Education/Public-Service Open Data",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34078110.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34078110.v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34078110.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-eb413da51cef12a731c4",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Forecasting air transportation demand in Thailand using machine learning algorithms",
+    "summary": "Research dataset · Thammasat University (2025).",
+    "url": "https://doi.org/10.14457/tu.the.2025.937",
+    "source": "https://api.datacite.org/dois/10.14457/tu.the.2025.937",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.14457/tu.the.2025.937",
+      "year": 2025,
+      "publisher": "Thammasat University"
+    }
+  },
+  {
+    "id": "datacite-a5077731d22695059359",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Transportation without energy and energy coppyrighted",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23103534",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23103534",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23103534",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d0aa8d0e660844f29a7d",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Biodiversity and climate impact assessment of a national transportation system",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21105322",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21105322",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21105322",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-78ff17b6332182808028",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Nationwide Personal Transportation Survey, 1969: [United States]",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr03328.v1",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr03328.v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr03328.v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-2f21299767b887e85cc9",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Nationwide Personal Transportation Survey, 1995: [United States]",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr03595.v1",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr03595.v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr03595.v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-ce9c2d84c2cf985ebe55",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Nationwide Personal Transportation Study, 1977 [United States]",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr7992",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr7992",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr7992",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-e4477dff5f19e2492538",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Cost of Providing Transportation and In-home Services to the Elderly, 1982-1983",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr08309.v1",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr08309.v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr08309.v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-3c4f06e122ad7b0ec6f4",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Nationwide Personal Transportation Study, 1983: [United States]",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr08661.v1",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr08661.v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr08661.v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-984f89c12a5c532a0a42",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Eurobarometer 35.1: Public Transportation and Biotechnology, March-April 1991",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr09698.v1",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr09698.v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr09698.v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-ad4e6e100c2c19c9c37a",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Nationwide Personal Transportation Survey, 1990: [United States]",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr09816.v1",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr09816.v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr09816.v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-264bda3e5568d97b1347",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Treasure Valley Transportation Survey, 2002",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr34698.v1",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr34698.v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr34698.v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-2595bfbf5184e1751ca9",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Transportation for the 21st Century Household Travel Survey (Philadelphia, 2000)",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr34759",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr34759",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr34759",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-5b5281971d3a6bbb73c1",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Chicago Area Transportation Survey (CATS) 1990 Household Travel Survey",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr34908.v1",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr34908.v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr34908.v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-93f57f9c2f9c2c42ca0e",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Historical Transportation of Navigable Rivers, Canals, and Railroads in the United States",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr36353.v1",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr36353.v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr36353.v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-4489797242705f683086",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Replication data for \"Transportation and Logistic by Roads in the Mountain Business Dynamics: A Composite Index\"",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/qd0clo",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/qd0clo",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/qd0clo",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-4cc5440b2f6b1ea5d7a7",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Supporting data for Measuring the State of Open Science in Transportation Using Large Language Models",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23045963",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23045963",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23045963",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4c0deb4cea8a71482be3",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Sample simulation and data files underlying the publication: \"Machine Learning-Based Prediction of Phase Equilibria and Interfacial Properties of Multicomponent CO2 Mixtures with Impurities: Application to CO2 Transportation\"",
+    "summary": "Research dataset · 4TU.ResearchData (2026).",
+    "url": "https://doi.org/10.4121/23d66255-748e-4124-8feb-9f0d50989147.v1",
+    "source": "https://api.datacite.org/dois/10.4121/23d66255-748e-4124-8feb-9f0d50989147.v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.4121/23d66255-748e-4124-8feb-9f0d50989147.v1",
+      "year": 2026,
+      "publisher": "4TU.ResearchData"
+    }
+  },
+  {
+    "id": "datacite-bfbc979015a0a0d037e8",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Capacity Building and Workforce Development for Coastal Transportation Infrastructure Exposed to Multi-Hazards: Phase I",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23044762",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23044762",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23044762",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-49d6bfacb9065d5a2307",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Replication Data for \"Beyond the Iceberg Model: Welfare Bias from Exogenously Specified Transportation Costs in CGE Models\"",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/6fvtnybmn8.1",
+    "source": "https://api.datacite.org/dois/10.17632/6fvtnybmn8.1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/6fvtnybmn8.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-3ae47351279ba3dc0491",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Replication package for \"Auditable Runtime Evidence for Automated-Vehicle Digital Twins in Intelligent Transportation Systems: A Systematic Review\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21023534",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21023534",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21023534",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-232caba3db403114458a",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Instance and solution data for 'Revisiting transportation problems under Monge costs with applications to the Discrete Ordered Median Problem'",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/kk8ms9rsby.2",
+    "source": "https://api.datacite.org/dois/10.17632/kk8ms9rsby.2",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/kk8ms9rsby.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-f17e1a38578b9e5f4762",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Fine-Grained Analysis of Bilingual Transportation Dis-course",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23019961",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23019961",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23019961",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ee91801d9c2f8cd86e21",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "REAT Space Transportation Re-entry Emission Inventory 2019 - 2025",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22981689",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22981689",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22981689",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7d3edcd07a4cf7b769a4",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Golitsis, P., & Szamosi, L. T. (2026). Global Supply Chain Pressure Index (GSCPI) and U.S. Transportation Cost Data, code, tables, figures and Monte Carlo simulations for NARDL Analysis, 1998–2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22294093",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22294093",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22294093",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-71d57c871c30016fb0d9",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "data of the transportation mechanism of nanomicelles in tumor cells",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.013ah",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.013ah",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.013ah",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ddac2b111e746bee0aac",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Data for The Impact of Dynamic Pricing on Building Customer Satisfaction and Loyalty: A Study on Online Transportation Service Users in Jakarta",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22867609",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22867609",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22867609",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3916a1a51ea50636b013",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Reproducibility package — What reported biomass transportation costs measure: accounting boundary, vehicle payload, and a transferable hauling-rate formulation in a systematic review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21462177",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21462177",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21462177",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8bc96ce2fa892767b8ce",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Dataset_Pricing Carbon Transparency, Board Independence, and Firm Size in Indonesian Transportation Firms",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22839576",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22839576",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22839576",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-774de3dc8209bc6ef8dd",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Supplementary Material: Artificial Intelligence-Enabled Energy Optimization in Electric and Hybrid Vehicles: Towards Sustainable and Smart Transportation Systems",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33317499",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33317499",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33317499",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-d57d011af6257f53e38d",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "A dataset related to landscape and transportation",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33846874.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33846874.v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33846874.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-d63b10d299e36778fcc1",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Entropy-Weighted Regret and Rollout for the Transportation Problem: Reproducibility Data, Benchmark, Code, and Results",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22787321",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22787321",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22787321",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-dd12d1c90fb67042e133",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Accessibility and Spatial Optimization of AEDs Under Transportation, Temporal and Age Constraints: Evidence from Shenyang, China",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33770116",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33770116",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33770116",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-44550bd440be970bc6d9",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "IMPROVING THE ECONOMIC MECHANISMS FOR DEVELOPING TRANSIT FREIGHT TRANSPORTATION AND ENHANCING UZBEKISTAN'S POTENTIAL AS A GLOBAL TRANSPORT HUB",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21223073",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21223073",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21223073",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c45c03c4b83df5a75269",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "Characterizing Adaptive Capacity for Rail Transportation Resilience",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20670665",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20670665",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20670665",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ca440009d5ccaa0ed316",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "CURRENT STATE OF PASSENGER TRANSPORTATION ORGANIZATION IN FOREIGN COUNTRIES",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19673719",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19673719",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19673719",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5b3a4e4b2643177d770c",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "National Transportation Atlas Database — 2024",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e253554v1",
+    "source": "https://api.datacite.org/dois/10.3886/e253554v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e253554v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-5210ac127dbdd696a240",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "National Transportation Atlas Database (NTAD) — Census TIGERLine Hydrographic Features 2002-2016 Datasets",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e253587v1",
+    "source": "https://api.datacite.org/dois/10.3886/e253587v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e253587v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-1b23fef86e8c3af6e941",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "National Transportation Atlas Database (NTAD) — North American Rail Network (NARN) 1995-Present [dataset]",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e253553v1",
+    "source": "https://api.datacite.org/dois/10.3886/e253553v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e253553v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-72f47bd91480079fd792",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "National Transportation Atlas Database (NTAD) — Means of Transportation to Work 2021-Present Datasets",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e252731v1",
+    "source": "https://api.datacite.org/dois/10.3886/e252731v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e252731v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-9c750d85375881ca6f27",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "National Transportation Atlas Database (NTAD) — Counties 1996-Present Datasets",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e252928v1",
+    "source": "https://api.datacite.org/dois/10.3886/e252928v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e252928v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-694062a25195bfea10a4",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "National Transportation Atlas Database (NTAD) — National Transit Map 2018-Present Dataset",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e252726v1",
+    "source": "https://api.datacite.org/dois/10.3886/e252726v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e252726v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-570b10ca6dfd0821df44",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "National Transportation Atlas Database — 2021",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e252728v1",
+    "source": "https://api.datacite.org/dois/10.3886/e252728v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e252728v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-f3f9b475b1b649a8ece0",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "National Transportation Atlas Database (NTAD) — National Highway Planning Network 1996-Present Datasets",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e252699v1",
+    "source": "https://api.datacite.org/dois/10.3886/e252699v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e252699v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-2929658ebe4a2336fb6f",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "National Transportation Atlas Database — 2020",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e252688v1",
+    "source": "https://api.datacite.org/dois/10.3886/e252688v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e252688v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-d5d3b959acf4102d91e6",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "National Transportation Atlas Database — 2023",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e252661v1",
+    "source": "https://api.datacite.org/dois/10.3886/e252661v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e252661v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-f40683f9c32274237cae",
+    "type": "dataset",
+    "domain": "transport",
+    "name": "National Transportation Atlas Databases — 2013",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e252295v1",
+    "source": "https://api.datacite.org/dois/10.3886/e252295v1",
+    "tags": [
+      "transport",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e252295v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  }
+]

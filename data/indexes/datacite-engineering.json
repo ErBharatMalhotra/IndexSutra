@@ -1,0 +1,1472 @@
+[
+  {
+    "id": "datacite-b8032edbd4a8efcd6223",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Supplementary Materials (S1–S4) for Integrating AutoCAD-Based 3D Modelling into Classical Engineering Graphics Problem Solving: A Quasi-Experimental Study",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25602645",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25602645",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25602645",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b25e9f56a8adce7d6d71",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Engineering lattice defects in 2D nanomaterials for enhancing biomedical performances",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.partic.00083",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.partic.00083",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.partic.00083",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-1da390a0ab410ace3786",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Grain boundary engineering for enhancing intergranular damage resistance of ferritic/martensitic steel P92",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.j00186.00379",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00186.00379",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00186.00379",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9c6f9e86b0cede7c3856",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Remote Sensing Monitoring and Simulation Dataset for Habitat Quality of the 250m Ecological System in the Tianbao Engineering Area of the Greater Xing'an Mountains (2015)",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.00442",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.00442",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.00442",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-74f90076669ea62e57bf",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "The Development of Technological Biomedical Engineering",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.16610",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.16610",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.16610",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-6b1de323d7d80e42cd76",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Figure Source Files for Hydrophobic Interfacial Microenvironment Engineering in Lignite-Char-Supported Cobalt Catalysts for Aqueous-Phase CO₂ Hydrogenation to Methanol",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00124.000ic",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00124.000ic",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00124.000ic",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8c5678182f20a04a645e",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Data for: Assessing fatigue susceptibility in engineering operations using large language models: An EEG-fNIRS study",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25601020",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25601020",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25601020",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-373484e5df9e1fbc9af6",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Engineering Property of Salt-Contaminated Clay: Mechanistic Insights from Diffuse Double Layer Evolution and Salt Crystallization Effect with Liquid Limit Prediction",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.40624",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.40624",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.40624",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-11f8306412349f517881",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Development of eRUBY maize with high betalain content in endosperm by an efficient push-and-pull synthetic metabolic engineering strategy",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.j00210.00052",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00210.00052",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00210.00052",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-794473b5983c96634657",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Supplementary Data file for \"Breaking the rate limiting barrier in lithium||sulfur batteries via spin state engineering\"",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.27277",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.27277",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.27277",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-6177f63da102b4693fa3",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Dataset of geological‑engineering evaluation parameters for petroleum reservoir strata",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.010h9",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.010h9",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.010h9",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-65be9f2e2bf2fd8d5e6a",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Synergy of grain boundary engineering and phase engineering for strong and ductile FV520B/TiC maraging stainless steel composites via laser powder bed fusion",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.31731",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.31731",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.31731",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-1922db30f75069aabfce",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Engineering the pyrolysis and carbonization parameters to regulate the microstructure and its sodium-ion storage performance of hard carbon anodes",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00125.00119",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00125.00119",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00125.00119",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e21caa817c25fe2a4f39",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "MSTEO-DAC: Engineering inputs and model outputs for solar-powered direct air capture",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35489062.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35489062.v1",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35489062.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-3294dc6fe893456ca03a",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Data: Comprehensive analysis of engineering and socio-ecological resilience in urban drainage systems. Case study: Main urban area of Chía, Colombia",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.39119",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.39119",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.39119",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-1153308f03e6ab53f382",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Regulating emission in Er doped silicate glass and fiber via coordination engineering",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.35565",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.35565",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.35565",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b24ca5b8ed91a53eb1cf",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Interfacial engineering of metallic rhodium by thiol modification approach for ambient electrosynthesis of ammonia",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.06088",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.06088",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.06088",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-960e7757b21ae36cf4cf",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Data of Dual‐Atom‐Site‐Rich Support Engineering Enables Strong Electronic Metal‐Support Interaction for Superior PtZn Intermetallic Fuel Cell Catalyst",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.42663",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.42663",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.42663",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-524e228b6ddf8b2ade88",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Mitigating intubation stress, mucosa injury, and inflammatory response in nasogastric tube intubation via suppression of NF-κB signaling pathway by engineering hydration lubrication coating",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.09192",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.09192",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.09192",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-556a035bc3ab712142f8",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Global trends and collaborative networks in plant genetic engineering （1994-2024）",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.32565",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.32565",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.32565",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-96146de642793bba6d4e",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Raw data for the PhD thesis: Discovering, Engineering and Integrating Biocatalysts",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25596059",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25596059",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25596059",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-39960fd924a1f2226fb6",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Surface oxygen vacancy defect engineering of p-CuAlO2via Ar&amp;H2 plasma treatment for enhancing VOCs sensing performances",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.02862",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.02862",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.02862",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-788ba4c45f29b66d0631",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Dynamical chiral high-harmonic generation via subcycle symmetry engineering - DATA",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.27180",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.27180",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.27180",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-525d85309426de6dfa0d",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Lithophilic metal–ceramic Achieving high durability in lithium-metal batteries via lithophilic metal-ceramic interface engineering",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.14641",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.14641",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.14641",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-aefe2c075d743a7e70f8",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Semi-structured Interview Dataset of Generative AI Embedded in Engineering Experimental Teaching",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.0130h",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.0130h",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.0130h",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e06d7b8f31eef961cdf0",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Dual Ohmic Contact Interface Engineering in TiO2/Ti3C2/CaIn2S4 Heterostructure for Enhanced and Selective Photocatalytic CO2-to-CH4 Conversion",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.010dh",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.010dh",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.010dh",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2f90e42083ae793c6788",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Polarization-Encoded Multi-Focus Stitched Imaging Based on All-Dielectric Metasurface Engineering",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.37430",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.37430",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.37430",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-4ab13350800928167f90",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Engineering Students Survey",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.19536",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.19536",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.19536",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-853308dea628f6628bf9",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Cooperative Conformational Dynamics Engineering of Lipase for Productive Positioning and Efficient Catalysis of Bulky Lipid Substrates",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25476366",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25476366",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25476366",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-338d8038eaa5e9d2d2eb",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Engineering a self-regulating butyrate-producing consortium for diagnostics and therapy",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25104057",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25104057",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25104057",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e3c78188f83c013250e2",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Data used for manuscript 250682286 of European Journal of Environmental and Civil Engineering",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.30719",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.30719",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.30719",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b452c09b12a4150ff22f",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Spin-Polarization Engineering via Magnetic Nd Single Atoms in Cu2O for Highly Selective Electrocatalytic CO2 Reduction to C2H4",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.29812",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.29812",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.29812",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-83e9a24f437435753a78",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Coordination Engineering of Metal-Guanazole Complexes for Flame-Retardant and Anti-Microbial Bamboo",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.29368",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.29368",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.29368",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-cd2c899284e733f5e101",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Genome shuffling and ribosome engineering of Streptomyces virginiae for improved virginiamycin production",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.04562",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.04562",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.04562",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-10881a13dbf1dfe99be2",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "A Paired Dataset of Computational Scores and Experimental Activities from Three Rounds of Iterative Engineering of Flavone Synthase AcFNS-I for Apigenin Synthesis",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.01cps",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.01cps",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.01cps",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ad7e9989272cbcb6f483",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Tunnel Engineering of the Imine Reductase Enhances Catalytic Turnover and Remodels Product-Egress Pathways V1",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.00zk7",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.00zk7",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.00zk7",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3a77fd595461229da613",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Engineering a CRISPR/Casδ system with transformer-based deep learning models for genome editing in plants",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24486337",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24486337",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24486337",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-87711fd7693ee91563b7",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Experimental and Computational Data for Thermostability–Activity Engineering of Family VIII Esterase ShAEH",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.0162s",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.0162s",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.0162s",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-367c605280f1317fa5ba",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "A dataset ofMicroplastic-Derived Hierarchical Porous Carbon via Dual-Functional ZnO Engineering for High-Performance Supercapacitors with Machine Learning Insights",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00125.00213",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00125.00213",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00125.00213",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-24bf365c26358f7540a4",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Phase-Structure Engineering of Ta2O5 Supports to Modulate Pt–WOx Interactions for Enhanced Glycerol Hydrogenolysis to 1,3-Propanediol",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00124.00516",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00124.00516",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00124.00516",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-cdd7a977ccf4fd73bb23",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Supplymentary material of \"Rational engineering and application of the β-glucosidase Bgl2A:V224D with high stability\"",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.13138",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.13138",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.13138",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-fd68eaa166c5ab801384",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Engineering the Solid Electrolyte Interphase for Enhancing High-Rate Cycling and Temperature Adaptability of Lithium-Ion Batteries",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.17306",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.17306",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.17306",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8e22cbe9f0e8a9f02b9d",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Identifying the Risk Factors Hindering the Application of Value Engineering in Construction Projects of Developing Countries: A Case Study of Iran",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.17765",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.17765",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.17765",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9f1b12dc35c7173ada97",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Re-engineering the Membrane-water Interface to Stabilize Photoelectrothermal Desalination",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.29477",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.29477",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.29477",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-82dd555784ef3f1478e9",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "The Impact of Institutional Support on the Practical Literacy of Engineering Students",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.28221",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.28221",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.28221",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-df3aff3c228e011ab0d3",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Recent advances in platelet engineering for anti-cancer therapies",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.partic.00077",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.partic.00077",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.partic.00077",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-70c6a6a9c6d7bd7ecfc4",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Circularly permuted LOV2 as a modular photoswitch for optogenetic engineering",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.03020",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.03020",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.03020",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-19c09f63f160f1a30bbd",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Electrostatic engineering of the TadA-8e ssDNA-binding interface narrows the ABE8e editing window while preserving on-target activity",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.017g0",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.017g0",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.017g0",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9b44e343654a71143e65",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Configurational Entropy Engineering of Bi‑Doped Glass Fiber Enabling Ultrabroadband Emission",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.38846",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.38846",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.38846",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3cf5da868c5eb9ec67e2",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Dataset Supporting Molecular Engineering of Iron Phthalocyanine Electrocatalysts for Four-Electron Oxygen Reduction",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.cjcatal.0003q",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.cjcatal.0003q",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.cjcatal.0003q",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d874cf5cb6c6d8e17859",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Modular bioreactor for multi-well electrical stimulation of in vitro cardiac tissue engineering constructs",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.21337",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.21337",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.21337",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-4310a718cf1d2461bc63",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "High-efficiency extracellular-vesicle-engineering by silicate-bioceramics-activating endothelial progenitor cells for myocardial infarction treatment in male mice",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.07604",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.07604",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.07604",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e3cc50de51e6aa71c433",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Defect mitigation engineering in multilayer dielectric gratings for enhanced nanosecond and picosecond laser-induced damage resistance",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.27488",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.27488",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.27488",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-42f2302c304230035fd7",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Holographic Femtosecond Laser Lithography and Analytic-Composite Light Field Engineering for Rapid Prototyping of Multifunctional Terahertz Metasurfaces",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.37024",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.37024",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.37024",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-acbaa039f748d086ef3c",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "TENON 2026 Commercial & Narrow-Frame Smart Lock Mortise Compatibility Matrix (CSV + Engineering Guide)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25583501",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25583501",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25583501",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cda39f81c57ad9b9102d",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Yili Peptide Injection Pen & Cartridge Specs: 3 mL Single-Chamber vs. 4 mL Dual-Chamber Engineering Reference & 60U Volumetric Tables",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25578519",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25578519",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25578519",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a01a4b0b114259a0da33",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Replication Dataset and Statistical Analysis Code for: Computational Sophistication, Physical-Model Resolution, and Engineering Specificity in Electric-Vehicle Battery Thermal Management",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25565492",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25565492",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25565492",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4322cbabc7108b28e430",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "TEM-Hydro projections of terrestrial carbon fluxes in China’s Three-North Shelterbelt Engineering Region under four SSPs, 2025–2100",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.31384318.v3",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.31384318.v3",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.31384318.v3",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-f87b19ba9ca8c88b907c",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Regional TEM simulations and statistical results for the Three-North Shelterbelt Engineering Region under four SSP scenarios (2015–2099)",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.31384318.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.31384318.v1",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.31384318.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-e8dc009bd105bda12b46",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Kyiv Oblast Structural Engineering Dataset 2026: Corrugated Steel Profnastil Fences (S-10/PS-20), DBN V.1.2-2 Snow-Load Carports (160-180 kg/m2), and Cantilever Sliding Gates",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35477863",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35477863",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35477863",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-f8325fb2f52e802b628f",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Metabolic model, MATLAB scripts and experimental data for E. coli K-12 RV04 metabolic engineering",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25559530",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25559530",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25559530",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b97cfead0999d077ec38",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Coordination engineering enhances 920 nm emission in Nd3+-doped silica fiber for high-repetition-rate ultrashort pulses laser",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.10432",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10432",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10432",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-6f267d513792a851ba1b",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Focus-free multipass optical parametric amplification with dispersion engineering",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.01fug",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.01fug",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.01fug",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-73abd95b7ae6d774c30d",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "The dataset is for reviewing a manuscript （264364249）submitted to the Journal of Earthquake Engineering",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.30463",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.30463",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.30463",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-aadf7dab5a3b51c63bfe",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Engineering Bandgap of Ternary Ag2TexS1-x Quantum Dots for Solution-processed Near-Infrared Photodetectors",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.10447",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10447",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10447",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-4245d29a5c3eec2f9d65",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Engineering Synergistic Di-Iron Sites and Anion Microenvironments in a Metal-Organic Framework Catalyst for Aerobic Wacker-Type Olefin Oxidation",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.40685",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.40685",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.40685",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-118e70b1d3775c3f32f1",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Rill Morphological Characteristics of Soil Engineering Spoil Heap Slopes under Net Cover Protection",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.cjae.00137",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.cjae.00137",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.cjae.00137",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b4e3ea740391218f43a6",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Industrial Collated Nails Engineering Dataset: 15° Coil Nails, 30°–34° Paper Collated Framing Nails & 20GP Container Loading Specs",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25549237",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25549237",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25549237",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-336a281d2091225c26b8",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Designing topographically textured microparticles for induction and modulation of osteogenesis in mesenchymal stem cell engineering",
+    "summary": "Research dataset · The University of Nottingham (2020).",
+    "url": "https://doi.org/10.17639/nott.7083",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7083",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7083",
+      "year": 2020,
+      "publisher": "The University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-af1a986baf3b3c065cf5",
+    "type": "dataset",
+    "domain": "engineering",
+    "name": "Engineering nanowires in bacteria to elucidate electron transport structural–functional relationships",
+    "summary": "Research dataset · University of Nottingham (2023).",
+    "url": "https://doi.org/10.17639/nott.7304",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7304",
+    "tags": [
+      "engineering",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7304",
+      "year": 2023,
+      "publisher": "University of Nottingham"
+    }
+  }
+]

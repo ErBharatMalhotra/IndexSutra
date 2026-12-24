@@ -1,0 +1,3194 @@
+[
+  {
+    "id": "datacite-dda01191702a0fd85878",
+    "type": "dataset",
+    "domain": "security",
+    "name": "West African Online Learning Spaces Security Status and Students’ Cybersecurity Awareness Level During COVID-19 Lockdown Data set",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.14277",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.14277",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.14277",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-777b074159437ff7b585",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Cybersecurity-driven communication framework for edge-assisted satellite internet of things environmental monitoring",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35074378.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35074378.v1",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35074378.v1",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-828e2a7fe345ba8b3af4",
+    "type": "dataset",
+    "domain": "security",
+    "name": "ai-safety-agentic-cybersecurity-execution-control",
+    "summary": "Research dataset · Hugging Face (2026).",
+    "url": "https://doi.org/10.57967/hf/12734",
+    "source": "https://api.datacite.org/dois/10.57967/hf/12734",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57967/hf/12734",
+      "year": 2026,
+      "publisher": "Hugging Face"
+    }
+  },
+  {
+    "id": "datacite-31761b146d5633c24519",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Global Cybersecurity Index — Daily Readings, 23 Nov – 22 Dec 2026 (The Night Desk)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25227233",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25227233",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25227233",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-23e8a45d5a94a5a525f7",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Global Cybersecurity Index — Daily Readings, 22 Nov – 21 Dec 2026 (The Night Desk)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25497681",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25497681",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25497681",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ff5e192daf4d8c85f480",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Cross-Linguistic LLM Cybersecurity Decisions: Dataset",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25488524",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25488524",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25488524",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-baec4e6d20f4e9ef02fd",
+    "type": "dataset",
+    "domain": "security",
+    "name": "cybersecurity enriched events",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25484879",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25484879",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25484879",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c440b80129df6f72c378",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Global Cybersecurity Index — Daily Readings, 21 Nov – 20 Dec 2026 (The Night Desk)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25477481",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25477481",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25477481",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-935215eff40c4dda9e1c",
+    "type": "dataset",
+    "domain": "security",
+    "name": "From Ordinal Risk Matrices to Uncertainty-Aware Cybersecurity Risk Assessment: FAIR Research Compendium",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23169590",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23169590",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23169590",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cf81d5c44ab4cd586785",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Japan Cybersecurity Incident Tracker 2026: publicly disclosed incidents and vendor supply-chain exposure (snapshot 20 December 2026)",
+    "summary": "Research dataset · MKUltraman (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24453233",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24453233",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24453233",
+      "year": 2026,
+      "publisher": "MKUltraman"
+    }
+  },
+  {
+    "id": "datacite-4cc6835790567806f05c",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Stock Market Reactions to Public Reports of Corporate Cybersecurity Incidents",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25358427",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25358427",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25358427",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2ba7dd884b37992acc32",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Q1 2027 US & European Cybersecurity Hiring, Salary & AI Red-Teaming Benchmark (3,767 Live ATS Roles)",
+    "summary": "Research dataset · CyberJobs.cc (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25413706",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25413706",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25413706",
+      "year": 2026,
+      "publisher": "CyberJobs.cc"
+    }
+  },
+  {
+    "id": "datacite-571a9bb78ef46c292f6c",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Modified IEEE 5 Bus Cybersecurity Dataset",
+    "summary": "Research dataset · IEEE DataPort (2026).",
+    "url": "https://doi.org/10.21227/81q9-b893",
+    "source": "https://api.datacite.org/dois/10.21227/81q9-b893",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.21227/81q9-b893",
+      "year": 2026,
+      "publisher": "IEEE DataPort"
+    }
+  },
+  {
+    "id": "datacite-e791e93cf18fca042188",
+    "type": "dataset",
+    "domain": "security",
+    "name": "KCRO: Kubernetes Cybersecurity Research Ontology",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24981011",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24981011",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24981011",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-23b71fa0d632cc14d7ce",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Appendices for: General Public (Mis)Understanding of Cybersecurity Terms",
+    "summary": "Research dataset · National Institute of Standards and Technology (2026).",
+    "url": "https://doi.org/10.18434/mds2-4438",
+    "source": "https://api.datacite.org/dois/10.18434/mds2-4438",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.18434/mds2-4438",
+      "year": 2026,
+      "publisher": "National Institute of Standards and Technology"
+    }
+  },
+  {
+    "id": "datacite-fec01e9a6e1de063f270",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Stock Market Reactions to Public Reports of Corporate Cybersecurity Incidents: Supporting Code and Derived Data",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25217325",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25217325",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25217325",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b28ae1391ce38769958d",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Global Cybersecurity Index — Daily Readings, 17 Nov – 16 Dec 2026 (The Night Desk)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25311174",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25311174",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25311174",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8de1dfa27fd39e7152d1",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Global Cybersecurity Index — Daily Readings, 15 Nov – 14 Dec 2026 (The Night Desk)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25227234",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25227234",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25227234",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-80d04ff9bf0707896772",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Global Cybersecurity Index — Daily Readings, 16 Nov – 15 Dec 2026 (The Night Desk)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25272475",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25272475",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25272475",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6dec69150e0f86ab3359",
+    "type": "dataset",
+    "domain": "security",
+    "name": "BUILDING AN ENGLISH–UZBEK CYBERSECURITY TERMBASE: SOURCE SELECTION, INCLUSION CRITERIA AND CONTRASTIVE METHODS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25288548",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25288548",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25288548",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-40d0a8d9775138772f95",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Humans, AI, Cybersecurity and Quantum Future",
+    "summary": "Research dataset · Unpublished (2026).",
+    "url": "https://doi.org/10.13140/rg.2.2.25736.87044",
+    "source": "https://api.datacite.org/dois/10.13140/rg.2.2.25736.87044",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.13140/rg.2.2.25736.87044",
+      "year": 2026,
+      "publisher": "Unpublished"
+    }
+  },
+  {
+    "id": "datacite-0d9094a6917ee1e8af20",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Extended Data and PRISMA 2020 Reporting Guidelines for: Machine Learning-Based Cybersecurity: A Systematic Review of Intrusion Detection, Threat Prediction, and Intelligent Security Systems",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25242793",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25242793",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25242793",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-704edb1712e153a4c349",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Replication package for \"National cybersecurity commitments and social gaps in digital financial inclusion: Evidence from the Global Findex and the European Union\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25241906",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25241906",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25241906",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-42cb289983d1ea6a5228",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Supplementary tables: Cybersecurity, blockchain and biometrics in marketing and tourism – comparative bibliometric analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25235212",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25235212",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25235212",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9b1e6c77641dac099ea0",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Replication Data and Materials for: Who secures the smart city? Citizen perceptions of institutions, actors, and cybersecurity governance in Makassar, Indonesia",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25220259",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25220259",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25220259",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b5d72edf890e3d7102f0",
+    "type": "dataset",
+    "domain": "security",
+    "name": "BETH Dataset: Real Cybersecurity Data for Anomaly Detection Research",
+    "summary": "Research dataset · Imperial College London (2021).",
+    "url": "https://doi.org/10.14469/hpc/9422",
+    "source": "https://api.datacite.org/dois/10.14469/hpc/9422",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.14469/hpc/9422",
+      "year": 2021,
+      "publisher": "Imperial College London"
+    }
+  },
+  {
+    "id": "datacite-d7f5af414c515c3dde45",
+    "type": "dataset",
+    "domain": "security",
+    "name": "LLM-as-a-Judge Reliability: Self-Preference and Rubric Saturation in Cybersecurity Course Evaluation: data and analysis code",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25193908",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25193908",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25193908",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9ed4f5e3ad3060aa12bf",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Japan Cybersecurity Incident Tracker 2026: publicly disclosed incidents and vendor supply-chain exposure (snapshot 14 December 2026)",
+    "summary": "Research dataset · MKUltraman (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25195828",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25195828",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25195828",
+      "year": 2026,
+      "publisher": "MKUltraman"
+    }
+  },
+  {
+    "id": "datacite-7928b23f0a1b4638e35d",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Cybersecurity mesh architecture: review data, provider evidence matrix, threat register and precedence-check script",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25191556",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25191556",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25191556",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-787bfa02175800086756",
+    "type": "dataset",
+    "domain": "security",
+    "name": "2027 US Cybersecurity Vendors Sales Hiring & OTE Dataset (Palo Alto Networks, Fortinet, Cloudflare, Cisco)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25146871",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25146871",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25146871",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1d70d6c2ce3ea467d067",
+    "type": "dataset",
+    "domain": "security",
+    "name": "2027 US Cybersecurity Sales & Enterprise AE OTE Benchmarks",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25144189",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25144189",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25144189",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-31a8465eeb192b21eb80",
+    "type": "dataset",
+    "domain": "security",
+    "name": "2026-2027 Global Remote Cybersecurity Hiring, Employer Scorecard and Pay Transparency Dataset (CyberJobs.cc)",
+    "summary": "Research dataset · CyberJobs.cc (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25140150",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25140150",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25140150",
+      "year": 2026,
+      "publisher": "CyberJobs.cc"
+    }
+  },
+  {
+    "id": "datacite-001913bd66a08286641b",
+    "type": "dataset",
+    "domain": "security",
+    "name": "2026-2027 Cybersecurity Certification ROI and Pay Premium Index (CyberJobs.cc)",
+    "summary": "Research dataset · CyberJobs.cc (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25139978",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25139978",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25139978",
+      "year": 2026,
+      "publisher": "CyberJobs.cc"
+    }
+  },
+  {
+    "id": "datacite-e9e8fce389e49f19cbbd",
+    "type": "dataset",
+    "domain": "security",
+    "name": "2026-2027 Cybersecurity Salary Benchmark Report and Open Roles Dataset (CyberJobs.cc)",
+    "summary": "Research dataset · CyberJobs.cc (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25139825",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25139825",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25139825",
+      "year": 2026,
+      "publisher": "CyberJobs.cc"
+    }
+  },
+  {
+    "id": "datacite-ec4010a363b2c2e8fce6",
+    "type": "dataset",
+    "domain": "security",
+    "name": "NPCM Evidence Traceability Matrix for Industrial Controller Cybersecurity Assessment",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25094110",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25094110",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25094110",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f2a1d0713c3d615d2031",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Dataset From Cybersecurity Tabletop Exercises in the INJECT Platform",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19249685",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19249685",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19249685",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-76c17e0670f156e23652",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Supplementary data: management body cybersecurity training obligations under NIS2 Article 20 across the twenty-seven EU member states (version 2)",
+    "summary": "Research dataset · Stockholm University (2026).",
+    "url": "https://doi.org/10.17045/sthlmuni.35263045.v1",
+    "source": "https://api.datacite.org/dois/10.17045/sthlmuni.35263045.v1",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17045/sthlmuni.35263045.v1",
+      "year": 2026,
+      "publisher": "Stockholm University"
+    }
+  },
+  {
+    "id": "datacite-ed1670a295f4a77dc1cc",
+    "type": "dataset",
+    "domain": "security",
+    "name": "CYBERSECURITY AS A HEDGE AGAINST MUNICIPAL FISCAL RISK: NORMATIVE AND BEHAVIORAL BUDGET ALLOCATION IN A PERUVIAN MUNICIPALITY",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25000930",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25000930",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25000930",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5b734f52524c4b4a2731",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Japan Cybersecurity Incident Tracker 2026: publicly disclosed incidents and vendor supply-chain exposure (snapshot 8 December 2026)",
+    "summary": "Research dataset · MKUltraman (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24974382",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24974382",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24974382",
+      "year": 2026,
+      "publisher": "MKUltraman"
+    }
+  },
+  {
+    "id": "datacite-d07f64b698af5676ce92",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Corporate Cybersecurity Investment, Vulnerability Disclosure, and Reputation Loss: A Dynamic Signaling Game Model",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33416371.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33416371.v1",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33416371.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-3f2a5f0629cd843b5098",
+    "type": "dataset",
+    "domain": "security",
+    "name": "SpecStream PG256 096: CISA KEV and NVD CVE Cybersecurity Vendor Lists",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24945364",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24945364",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24945364",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a7159d59c0673674ea48",
+    "type": "dataset",
+    "domain": "security",
+    "name": "SpecStream PG256 147: CISA KEV and NVD CVE Cybersecurity Vendor Lists",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24945360",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24945360",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24945360",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ba1020c3606da1a8e204",
+    "type": "dataset",
+    "domain": "security",
+    "name": "SpecStream PG256 130: CISA KEV and NVD CVE Cybersecurity Vendor Lists",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24945322",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24945322",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24945322",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a78e30b37dc16ad37826",
+    "type": "dataset",
+    "domain": "security",
+    "name": "SpecStream PG256 113: CISA KEV and NVD CVE Cybersecurity Vendor Lists",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24945142",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24945142",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24945142",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-54c1e257a70e370eda81",
+    "type": "dataset",
+    "domain": "security",
+    "name": "SpecStream PG256 079: CISA KEV and NVD CVE Cybersecurity Vendor Lists",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24944875",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24944875",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24944875",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f2de13685c07ab51d2bc",
+    "type": "dataset",
+    "domain": "security",
+    "name": "SpecStream PG256 062: CISA KEV and NVD CVE Cybersecurity Vendor Lists",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24944714",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24944714",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24944714",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-af5bbc81a4c138f70545",
+    "type": "dataset",
+    "domain": "security",
+    "name": "SpecStream PG256 045: CISA KEV and NVD CVE Cybersecurity Vendor Lists",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24944682",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24944682",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24944682",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fcfc7699a95d20179810",
+    "type": "dataset",
+    "domain": "security",
+    "name": "SpecStream PG256 011: CISA KEV and NVD CVE Cybersecurity Vendor Lists",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24944579",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24944579",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24944579",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3b26b0a1431a585cc797",
+    "type": "dataset",
+    "domain": "security",
+    "name": "SpecStream PG256 028: CISA KEV and NVD CVE Cybersecurity Vendor Lists",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24944566",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24944566",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24944566",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-dc5870d76e4c10d95d3d",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Arabic SMS Spam Dataset for Machine Learning, Deep Learning, and Cybersecurity Research",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24934691",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24934691",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24934691",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d3fb608bd29474da719f",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Supplementary dataset for 'From Periodic Audits to Agentic Compliance: A Systematic Review of AI-enabled Continuous Compliance Monitoring for Cybersecurity'",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24909897",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24909897",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24909897",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c45254a3b32f9e556ea4",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Cisco Network Cybersecurity CVE Vulnerabilities v2 2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24910391",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24910391",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24910391",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4c32226c0d8b8826aacc",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Apple Platform Cybersecurity CVE Vulnerabilities v2 2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24910385",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24910385",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24910385",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4c3917b1df299bff4bd9",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Adobe Software Cybersecurity CVE Vulnerabilities v2 2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24910380",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24910380",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24910380",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a37752faf4cc5118e136",
+    "type": "dataset",
+    "domain": "security",
+    "name": "CRAFT-MCDM: Supporting Data, Expert Assessments, Sensitivity Analyses, and Reproducibility Package for Digital Tower Cybersecurity",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24284707",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24284707",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24284707",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-12a53d07b4ff2d42953b",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Declination - WP1: Board oversight of cybersecurity and AI, Mexico and Canada (data release 2026-12, codebook v2.1)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24857586",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24857586",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24857586",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7a4b39eb823a36d0f3c9",
+    "type": "dataset",
+    "domain": "security",
+    "name": "CORE+: A Modular Architecture for the Contextual Extension of National Cybersecurity Maturity Models — Data and Supplementary Material",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24518146",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24518146",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24518146",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ea2c1341afcda58d4b2c",
+    "type": "dataset",
+    "domain": "security",
+    "name": "VISTA: A Global Cybersecurity Vulnerability and Incident Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24790781",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24790781",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24790781",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a44c09389abb2aa89b1b",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Japan Cybersecurity Incident Tracker 2026: publicly disclosed incidents and vendor supply-chain exposure (snapshot 4 December 2026)",
+    "summary": "Research dataset · MKUltraman (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24831161",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24831161",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24831161",
+      "year": 2026,
+      "publisher": "MKUltraman"
+    }
+  },
+  {
+    "id": "datacite-9dfa3ccd55d5ed356bd0",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Advanced Manufacturing : Industry 5.0 Dataset for AI driven cybersecurity modelling and analysis",
+    "summary": "Research dataset · Edith Cowan University (2026).",
+    "url": "https://doi.org/10.25958/tppx-wz66",
+    "source": "https://api.datacite.org/dois/10.25958/tppx-wz66",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25958/tppx-wz66",
+      "year": 2026,
+      "publisher": "Edith Cowan University"
+    }
+  },
+  {
+    "id": "datacite-5d71b65fceedcbc97dcf",
+    "type": "dataset",
+    "domain": "security",
+    "name": "2016 Cybersecurity Report Data Set",
+    "summary": "Research dataset · Inter-American Development Bank (2015).",
+    "url": "https://doi.org/10.60966/ths5uudn",
+    "source": "https://api.datacite.org/dois/10.60966/ths5uudn",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.60966/ths5uudn",
+      "year": 2015,
+      "publisher": "Inter-American Development Bank"
+    }
+  },
+  {
+    "id": "datacite-3f6f27e77eba9bcc4028",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Replication Data for: Advanced Experiences in Cybersecurity Policies and Practices: An Overview of Estonia, Israel, South Korea, and the United States",
+    "summary": "Research dataset · Inter-American Development Bank (2016).",
+    "url": "https://doi.org/10.60966/gmbqi6gu",
+    "source": "https://api.datacite.org/dois/10.60966/gmbqi6gu",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.60966/gmbqi6gu",
+      "year": 2016,
+      "publisher": "Inter-American Development Bank"
+    }
+  },
+  {
+    "id": "datacite-acaa895a130cbb560183",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Table D1 and Table D3: Supplementary Simulation Results for the SDN-ICS Cybersecurity Framework",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24786965",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24786965",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24786965",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-706e078582e54920727c",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Learner Perceptions of Gamified Assessment in a SWAYAM Cybersecurity MOOC: Survey Data and Research Documentation (2024)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24779600",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24779600",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24779600",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ba04105f90b79304974d",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Research Dataset for “Beyond Cybersecurity Controls: How Organizational Capabilities and Risk Management Shape Secure Corporate Govern",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35204335.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35204335.v1",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35204335.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-972f04d5c8c76f8fc5aa",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Verified Cybersecurity and Vulnerability Reasoning Dataset: Core Multi-Language Bundle (C/C++ v1.1, JavaScript/TypeScript v1.0, Python v1.3)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24734336",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24734336",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24734336",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a06fb817eb62764d2cb3",
+    "type": "dataset",
+    "domain": "security",
+    "name": "precinct6-cybersecurity",
+    "summary": "Research dataset · Hugging Face (2026).",
+    "url": "https://doi.org/10.57967/hf/12080",
+    "source": "https://api.datacite.org/dois/10.57967/hf/12080",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57967/hf/12080",
+      "year": 2026,
+      "publisher": "Hugging Face"
+    }
+  },
+  {
+    "id": "datacite-3abe10d3dea223c0181d",
+    "type": "dataset",
+    "domain": "security",
+    "name": "precinct6-cybersecurity-100m",
+    "summary": "Research dataset · Hugging Face (2026).",
+    "url": "https://doi.org/10.57967/hf/12079",
+    "source": "https://api.datacite.org/dois/10.57967/hf/12079",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57967/hf/12079",
+      "year": 2026,
+      "publisher": "Hugging Face"
+    }
+  },
+  {
+    "id": "datacite-bc0b554232c4c90e649a",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Interaction between Brain-based Learning Strategies and Patterns of Infographics and its Impact on the Development of Information Concepts among Saudi Undergraduate Cybersecurity Students",
+    "summary": "Research dataset · figshare (2022).",
+    "url": "https://doi.org/10.6084/m9.figshare.20455503.v4",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.20455503.v4",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.20455503.v4",
+      "year": 2022,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-eb0ec0405c8783b3a401",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Interaction between Brain-based Learning Strategies and Patterns of Infographics and its Impact on the Development of Information Concepts among Saudi Undergraduate Cybersecurity Students",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.20455503.v5",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.20455503.v5",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.20455503.v5",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-faeb6acf00ff84919923",
+    "type": "dataset",
+    "domain": "security",
+    "name": "KidCy: Innovative Approach to Kids' Cybersecurity Education",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24556773",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24556773",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24556773",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9a5854b7f32f77bafac3",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Datasets for Towards AI-Driven Just-in-Time Adaptive Cybersecurity Interventions: A Systematic Review on Personalisation, Security Behavior, Adherence, and Trust",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24733854",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24733854",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24733854",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e4a89f01398cfafe7eed",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Algorithm Aversion in Cybersecurity Advice Dataset",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24712965",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24712965",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24712965",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e132dabe37b8124ed9cb",
+    "type": "dataset",
+    "domain": "security",
+    "name": "TACTIC-IoT: A multimodal cybersecurity dataset for IoT intrusion detection",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24549007",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24549007",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24549007",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d43e9476e2cfaf6ea0d5",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Supplementary Tables S1–S2 for \"Behavioral Consequences of Retrieval and Memory Attacks on LLM Agents: A Focused Analysis Within the Generative AI Cybersecurity Landscape",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24659128",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24659128",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24659128",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-14477d11b4b7a62d5e97",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Towards AI-Driven Just-in-Time Adaptive Cybersecurity Interventions: A Systematic Review on Personalisation, Security Behavior, Adherence, and Trust",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24614902",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24614902",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24614902",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cf293323c4bf5330ba70",
+    "type": "dataset",
+    "domain": "security",
+    "name": "POLICY CONTINUITY / RESEARCH DATA SERIES 01 Project Charter SECURA BANK | Hypothetical post-quantum cybersecurity initiative",
+    "summary": "Research dataset · Unpublished (2026).",
+    "url": "https://doi.org/10.13140/rg.2.2.20446.47685",
+    "source": "https://api.datacite.org/dois/10.13140/rg.2.2.20446.47685",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.13140/rg.2.2.20446.47685",
+      "year": 2026,
+      "publisher": "Unpublished"
+    }
+  },
+  {
+    "id": "datacite-991ca3e990681027bc61",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Data and code for: From Classroom to Cyber Workforce: A Bibliometric Analysis of Cybersecurity Workforce Development Research (2010–2025)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23297014",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23297014",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23297014",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-16ced1a08c32c60006c5",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Country-level data on e-government development and national cybersecurity capacity: 142 countries, NCSI snapshot of October 2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24610849",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24610849",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24610849",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9ec0703033fd3dd208b8",
+    "type": "dataset",
+    "domain": "security",
+    "name": "TPSB shared-buffer protection for cybersecurity services: Replay corpus, experimental results and reproducibility code",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24595955",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24595955",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24595955",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e2fe0f760bddb2b190f6",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Emerging Digital Risks in IPO Disclosure: Artificial Intelligence and Cybersecurity in U.S. Form S-1 Filings - Online Appendix",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/4sc8bywhcm.1",
+    "source": "https://api.datacite.org/dois/10.17632/4sc8bywhcm.1",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/4sc8bywhcm.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-43a15547eeae5037ea3c",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Multi-source Cybersecurity LAN dataset",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23388937",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23388937",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23388937",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cde88ffae06a436ec234",
+    "type": "dataset",
+    "domain": "security",
+    "name": "CAN-Bus Cybersecurity Dataset for Collaborative HSM–IDS Validation: Normal Traffic from an Instrumented Test Vehicle, DoS/Fuzzy Sequences, and Self-Generated Replay Attacks",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34294128.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34294128.v1",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34294128.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-a7bb40dc58adf374eabd",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Supplementary Dataset for \"Towards Design Principles for AI-Driven Adaptive Cybersecurity Frameworks in Critical Infrastructure: A Systematic Review\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24453498",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24453498",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24453498",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fe9dbbda6259f209b68f",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Survey data from a survey about cybersecurity training and usability of security functions",
+    "summary": "Research dataset · University of Skövde (2021).",
+    "url": "https://doi.org/10.5878/15xq-8e51",
+    "source": "https://api.datacite.org/dois/10.5878/15xq-8e51",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5878/15xq-8e51",
+      "year": 2021,
+      "publisher": "University of Skövde"
+    }
+  },
+  {
+    "id": "datacite-e3bd9852cee648cf2142",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Survey data on swedes perception of cybersecurity information",
+    "summary": "Research dataset · Jönköping University (2026).",
+    "url": "https://doi.org/10.57817/9d4w-hy84",
+    "source": "https://api.datacite.org/dois/10.57817/9d4w-hy84",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57817/9d4w-hy84",
+      "year": 2026,
+      "publisher": "Jönköping University"
+    }
+  },
+  {
+    "id": "datacite-7543cea7e94b2c41e910",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Japan Cybersecurity Incident Tracker 2026: publicly disclosed incidents and vendor supply-chain exposure (snapshot 24 November 2026)",
+    "summary": "Research dataset · MKUltraman (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24487354",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24487354",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24487354",
+      "year": 2026,
+      "publisher": "MKUltraman"
+    }
+  },
+  {
+    "id": "datacite-2b877a80c07d6e1b9d9c",
+    "type": "dataset",
+    "domain": "security",
+    "name": "RC-CyberSecurity-Combined",
+    "summary": "Research dataset · Hugging Face (2026).",
+    "url": "https://doi.org/10.57967/hf/11813",
+    "source": "https://api.datacite.org/dois/10.57967/hf/11813",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57967/hf/11813",
+      "year": 2026,
+      "publisher": "Hugging Face"
+    }
+  },
+  {
+    "id": "datacite-9ad8b15dde8ac5fb4cd3",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Supporting Dataset for Governance-Constrained Decision Orchestration: Evidence-Conditioned Advisory Support and Dynamic Reassessment for Cybersecurity Decision Support",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24470545",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24470545",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24470545",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c58c3776c0eb0221f8b3",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Japan Cybersecurity Incident Tracker 2026: publicly disclosed incidents and vendor supply-chain exposure (snapshot 23 November 2026)",
+    "summary": "Research dataset · MKUltraman (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24453234",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24453234",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24453234",
+      "year": 2026,
+      "publisher": "MKUltraman"
+    }
+  },
+  {
+    "id": "datacite-c22ed0b816a0f5305572",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Cybersecurity Maturity Models and Frameworks Tailored for SMEs: Bridging the Gap Between Self-Perceived Cybersecurity and Actual Posture",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24448689",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24448689",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24448689",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-992d02c9d7a947263b07",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Reproduction package for a risk-based security assessment framework for AI-driven cybersecurity systems: synthetic ML-assisted SOC alert triage experiment",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24441909",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24441909",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24441909",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b4e1964d5726453ae204",
+    "type": "dataset",
+    "domain": "security",
+    "name": "A REVIEW OF MACHINE LEARNING AND DEEP LEARNING APPLICATIONS IN HEALTHCARE, AFFECTIVE COMPUTING, SAFETY MONITORING, AGRICULTURE, CYBERSECURITY AND EDUCATION",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24393464",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24393464",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24393464",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6e4091088c2d3b085cc1",
+    "type": "dataset",
+    "domain": "security",
+    "name": "CROSS-TRACE: A Reproducible HAI and CIC-IDS2017 Derived Benchmark for Cybersecurity Evidence Fusion and Correlated-Failure Evaluation",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24373346",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24373346",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24373346",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-112772f2af3e66520ed6",
+    "type": "dataset",
+    "domain": "security",
+    "name": "arabic-cybersecurity-web",
+    "summary": "Research dataset · Hugging Face (2026).",
+    "url": "https://doi.org/10.57967/hf/11713",
+    "source": "https://api.datacite.org/dois/10.57967/hf/11713",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57967/hf/11713",
+      "year": 2026,
+      "publisher": "Hugging Face"
+    }
+  },
+  {
+    "id": "datacite-22b3b7fc45a5e2ff22b1",
+    "type": "dataset",
+    "domain": "security",
+    "name": "CyQuAD: A Cybersecurity Question-Answering Dataset",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24167734",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24167734",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24167734",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1b59cfd5c037e2066beb",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Anonymized Dataset for \"The Game-Theoretic Cybersecurity Behavior Scale\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24324802",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24324802",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24324802",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6cb93eb680db444d7728",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Supplementary material for: AI Governance Framework for Ecuadorian Higher Education Integrating Cybersecurity and Personal Data Protection",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24322853",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24322853",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24322853",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-01262f0449253d8be090",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Reproducibility Package for: Stochastic Resource Allocation for Cybersecurity Internal Audit: A Two-Stage MILP Decision-Support Framework",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24290275",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24290275",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24290275",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-81d77ede3116b328f714",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Reproduction package for: Sensitivity of cybersecurity maturity ratings and remediation priorities in electric power generation: a paired benchmark of weights and thresholds",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24255451",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24255451",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24255451",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-612392ca6b44f437c9e5",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Open cybersecurity job postings and stated salaries (snapshot of 14 November 2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24212304",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24212304",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24212304",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c22739d42d6585339c01",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Expert Consensus Data from a Three-Round Delphi Study on Cybersecurity Competences for Older Adults",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/sx23ygd4c6.1",
+    "source": "https://api.datacite.org/dois/10.17632/sx23ygd4c6.1",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/sx23ygd4c6.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-c9a5e68f4d3967ee7d49",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Regulatory Architecture and the Political Economy of Cybersecurity: A Comparative Analysis of Banking Governance in Türkiye and the United States",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23912990",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23912990",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23912990",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6bdbec88a4d6845ffc69",
+    "type": "dataset",
+    "domain": "security",
+    "name": "National Cybersecurity Commitment, Digital Skills and Reported Online Victimisation Across Europe: A Population-Level Analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24189996",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24189996",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24189996",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9b4b9fb1092ede8c9805",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Online appendix: Cybersecurity Education and Industry Demand: Insight from Norway",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33098708.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33098708.v1",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33098708.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-3baa05d5a048ef273537",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Supplementary material of the dissertation \"Combining STPA, STRIDE, and LINDDUN PRO to derive cybersecurity and data privacy requirements with LGPD traceability: a smart tourism use case\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24179277",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24179277",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24179277",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-88206cc9ced9502ff51b",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Cyber-EV2X: Cybersecurity Dataset for Electric Vehicle-to-Everything Communications in VANETs",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22203143",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22203143",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22203143",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a52dc677911c83d82d40",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Cybersecurity",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24088895",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24088895",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24088895",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7786663c7cc36bf89f38",
+    "type": "dataset",
+    "domain": "security",
+    "name": "SOCIAL ENGINEERING ATTACKS IN CYBERSECURITY AND METHODS OF PROTECTION",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24082293",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24082293",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24082293",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6512e5befc92733a0130",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Supplementary files for: Localising Cybersecurity Education for Non-English-Medium Higher Education: An Integrative Review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23938711",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23938711",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23938711",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-56bb1e59db1d12a5703c",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Cybersecurity Database: open dataset of cybersecurity laws, regulations, national strategies and standards",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24014078",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24014078",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24014078",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-38bc1ecb602e440ea94c",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Inter-rater coverage scores and reproduction code: cybersecurity governance across IMO and IACS instruments for maritime autonomous surface ships",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24000988",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24000988",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24000988",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2b214867debbc25045c1",
+    "type": "dataset",
+    "domain": "security",
+    "name": "2026 State of AI Impact on Software Security and Cybersecurity Report Dataset",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23810644",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23810644",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23810644",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4e6ed216d3a4df975d05",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Data for \"Too Many Cybersecurity Demands, Less Protective Behavior? The Serial Mediating Roles of Internal Safety Locus of Control and Cybersecurity Fatigue\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23922723",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23922723",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23922723",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-997083765a676e523478",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Replication Data for: Driving Cybersecurity Beyond Cyberspace",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/n6jmwv",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/n6jmwv",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/n6jmwv",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-46d33656761fb9546e59",
+    "type": "dataset",
+    "domain": "security",
+    "name": "DHESS: Drone-Based Object Detection and Cybersecurity Dataset",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23860502",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23860502",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23860502",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3adbb27fe8ddfeed61c8",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Dataset of Analysis of QR Code Phishing (Quishing) Awareness and Cybersecurity Behavior Among University Students",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23854556",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23854556",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23854556",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9099b4a028d32834e851",
+    "type": "dataset",
+    "domain": "security",
+    "name": "AI literacy and cybersecurity practices among Turkish academics: survey dataset",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23847242",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23847242",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23847242",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5db358fd4e45c3dcb9c3",
+    "type": "dataset",
+    "domain": "security",
+    "name": "BabeLLM - Standardized ontology of LLM-based Cybersecurity tasks",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/5vr5ykdns5.1",
+    "source": "https://api.datacite.org/dois/10.17632/5vr5ykdns5.1",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/5vr5ykdns5.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-6a7c9c0e7997eba5c3da",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Open-source inventory of cybersecurity incidents affecting Peruvian public entities (2020-2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23796355",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23796355",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23796355",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a1da44fafff01b454560",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Parsed CVE records (2022–2024, CNA CVSS v3 severity) used in \"A null-controlled audit of machine learning on cybersecurity data\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23793149",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23793149",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23793149",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2e0ba8675a65f82f7237",
+    "type": "dataset",
+    "domain": "security",
+    "name": "INTEGRATING ARTIFICIAL INTELLIGENCE AND CYBERSECURITY IN HIGHER EDUCATION:OPPORTUNITIES, RISKS, AND INSTITUTIONAL DEVELOPMENT PROSPECTS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23791523",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23791523",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23791523",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-acb22c2b840c99e6829a",
+    "type": "dataset",
+    "domain": "security",
+    "name": "OPTIMIZING CYBERSECURITY INVESTMENT STRATEGY USING GENETIC ALGORITHM: BALANCING RISK MITIGATION AND INVESTMENT COST",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23726270",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23726270",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23726270",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e671846d901aaf0a7b7d",
+    "type": "dataset",
+    "domain": "security",
+    "name": "\"Best Cybersecurity Courses for Ethical Hacking and Penetration Testing\"",
+    "summary": "Research dataset · IEEE DataPort (2026).",
+    "url": "https://doi.org/10.21227/5f12-1z78",
+    "source": "https://api.datacite.org/dois/10.21227/5f12-1z78",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.21227/5f12-1z78",
+      "year": 2026,
+      "publisher": "IEEE DataPort"
+    }
+  },
+  {
+    "id": "datacite-c3231807c8c23614c229",
+    "type": "dataset",
+    "domain": "security",
+    "name": "New Generations of Internet of Things Datasets for Cybersecurity Applications based Machine Learning: TON_IoT Datasets",
+    "summary": "Research dataset · UNSW Sydney (2019).",
+    "url": "https://doi.org/10.26190/5d7ac9bfe8487",
+    "source": "https://api.datacite.org/dois/10.26190/5d7ac9bfe8487",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.26190/5d7ac9bfe8487",
+      "year": 2019,
+      "publisher": "UNSW Sydney"
+    }
+  },
+  {
+    "id": "datacite-443e579cd0f902f85430",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Applying the Socio-Technical Systems Cybersecurity Framework: A Methodological Protocol for Strengthening Institutional Resilience",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23732553",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23732553",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23732553",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-60fd0390d0c965b4e25a",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Supplementary Material — Profile-Dependent Selection of Cybersecurity Maturity Frameworks for Maritime IT/OT",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23684083",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23684083",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23684083",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-88ce010082bebd8e682f",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Trustworthy Federated Learning for Cybersecurity: A Three-Level Assurance Taxonomy, Design-Space Audit, and Source-Linked Critical Review.",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23645978",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23645978",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23645978",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0baa5f1ec1d8738a7493",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Cybersecurity Resilience in Higher Education Institutions in Uganda_Qualitative_Data",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/2gcz4m5p2t.1",
+    "source": "https://api.datacite.org/dois/10.17632/2gcz4m5p2t.1",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/2gcz4m5p2t.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-0c4c1b5b5b4b0cf90ae6",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Data and code for: ISO/IEC 27005-aligned multi-agent framework for auditable cybersecurity risk assessment",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23411530",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23411530",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23411530",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-101b1397810da5ffe75f",
+    "type": "dataset",
+    "domain": "security",
+    "name": "CERT-SCAN: Cybersecurity in U.S. Drinking Water and Wastewater Operator Certification Across 52 Jurisdictions",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23608015",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23608015",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23608015",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c0a652523184333914aa",
+    "type": "dataset",
+    "domain": "security",
+    "name": "ARTIFICIAL INTELLIGENCE IN CYBERSECURITY: MODERN METHODS OF CYBER-ATTACK DETECTION AND PREVENTION",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23566361",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23566361",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23566361",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c7db51d0a7276fe61869",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Cybersecurity literacy of Indonesian schoolteachers: a 60-item, three-dimension questionnaire dataset (N = 233)",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/8mvkw9kjvp.1",
+    "source": "https://api.datacite.org/dois/10.17632/8mvkw9kjvp.1",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/8mvkw9kjvp.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-f6f3f728eeaae751adcf",
+    "type": "dataset",
+    "domain": "security",
+    "name": "A Traceable Hybrid ISO and NIST Model for Cybersecurity Risk Assessment in Public Service Information Systems",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23461144",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23461144",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23461144",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6ad8da6560560ef8a18a",
+    "type": "dataset",
+    "domain": "security",
+    "name": "\"CyberCL-SIM v1.0: A Chronological Cybersecurity Telemetry for Self-Supervised and Continual Learning\"",
+    "summary": "Research dataset · IEEE DataPort (2026).",
+    "url": "https://doi.org/10.21227/5tct-mh42",
+    "source": "https://api.datacite.org/dois/10.21227/5tct-mh42",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.21227/5tct-mh42",
+      "year": 2026,
+      "publisher": "IEEE DataPort"
+    }
+  },
+  {
+    "id": "datacite-307bade84ef55ef3168a",
+    "type": "dataset",
+    "domain": "security",
+    "name": "AI-based cybersecurity anomaly detection for OT systems in the EU Resilience Framework Dataset",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23045798",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23045798",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23045798",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6227be48fc6690b91c90",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Cybersecurity in the News 2019–2026: article-level dataset and coverage tables",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23446378",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23446378",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23446378",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-72c40aeaeb2a0ebd3043",
+    "type": "dataset",
+    "domain": "security",
+    "name": "AI-for-Cybersecurity",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23436056",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23436056",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23436056",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2d118b425907d473df13",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Data S1 and Data S2 for \"Developing a national cybersecurity strategy for a safer digital future in Liberia\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23382321",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23382321",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23382321",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c2ad5ce7dc5688cf3a68",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Hall-sensor data set for vehicle cybersecurity applications",
+    "summary": "Research dataset · European Commission, Joint Research Centre (2026).",
+    "url": "https://doi.org/10.2905/jrc.fzqqq8r",
+    "source": "https://api.datacite.org/dois/10.2905/jrc.fzqqq8r",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.2905/jrc.fzqqq8r",
+      "year": 2026,
+      "publisher": "European Commission, Joint Research Centre"
+    }
+  },
+  {
+    "id": "datacite-f8d0194c95ead7b733c3",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Supplementary materials for \"Claims Versus Evidence in Cybersecurity Research: A PRISMA-Guided Systematic Review and Quality Appraisal of 90 Consecutive Journal Articles\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23335654",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23335654",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23335654",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7bedcea68e64f7fb375c",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Cybersecurity and Resilience Assessment of Financial Institutions in Ethiopia: MSc Thesis and Article Manuscript (Addis Ababa University, 2025)",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/xmgwtrmpx7.2",
+    "source": "https://api.datacite.org/dois/10.17632/xmgwtrmpx7.2",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/xmgwtrmpx7.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-a68f6b19d791d6e83721",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Cybersecurity through collaboration",
+    "summary": "Research dataset · Unpublished (2026).",
+    "url": "https://doi.org/10.13140/rg.2.2.20776.53763",
+    "source": "https://api.datacite.org/dois/10.13140/rg.2.2.20776.53763",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.13140/rg.2.2.20776.53763",
+      "year": 2026,
+      "publisher": "Unpublished"
+    }
+  },
+  {
+    "id": "datacite-939c25f5c104fa2e8190",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Structural Dependence in Cybersecurity Benchmarks: Reproducibility Data and Analysis Code",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23186864",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23186864",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23186864",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c40e27cc9942be034f64",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Varieties of International Cyber Strategies (VoICS): Text Analysis of National Cybersecurity Documents",
+    "summary": "Research dataset · University of Cincinnati (2025).",
+    "url": "https://doi.org/10.7945/n1h7-wv34",
+    "source": "https://api.datacite.org/dois/10.7945/n1h7-wv34",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7945/n1h7-wv34",
+      "year": 2025,
+      "publisher": "University of Cincinnati"
+    }
+  },
+  {
+    "id": "datacite-89809ad66dff09bd1f3d",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Cybersecurity Fraud and Awareness Survey Dataset Among Internet Users",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/tb9nnp6c5f.1",
+    "source": "https://api.datacite.org/dois/10.17632/tb9nnp6c5f.1",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/tb9nnp6c5f.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-da66556765d96cb92080",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Cybersecurity Awareness &amp; Mobile Security Practices Across Different Age Groups",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/ty8m4vkf65.1",
+    "source": "https://api.datacite.org/dois/10.17632/ty8m4vkf65.1",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/ty8m4vkf65.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-a6b7a9f4267e43c4cc61",
+    "type": "dataset",
+    "domain": "security",
+    "name": "ACP-SME v0.2.0: A Metadata-Driven Adaptive Cybersecurity Protector for SMEs — Reference Prototype, Reproduction Package, and Revision Analyses Version: 0.2.0",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23110499",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23110499",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23110499",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fddfbbe89e90cbda64a4",
+    "type": "dataset",
+    "domain": "security",
+    "name": "ScriptSecEval: Evaluating LLM Judges in Cybersecurity Script Analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23060932",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23060932",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23060932",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c2e0eef9d2b75e85d094",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Supplementary data: Broad Consensus, Thin Evidence – A Systematic Mapping Study and Evidence Appraisal of Smart-City Cybersecurity Research",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23088008",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23088008",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23088008",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d1677e1264f7562520a4",
+    "type": "dataset",
+    "domain": "security",
+    "name": "NITRO 5G Cybersecurity Exercise Dataset: Network Captures and Command Histories",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23058084",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23058084",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23058084",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1ad27eeeff92e84fe85a",
+    "type": "dataset",
+    "domain": "security",
+    "name": "Supplementary material to the chapter “On the uses of white noise for possible enhancements in Blockchains towards enhanced Cybersecurity &amp; Privacy”",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/hggjf89r9z.1",
+    "source": "https://api.datacite.org/dois/10.17632/hggjf89r9z.1",
+    "tags": [
+      "security",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/hggjf89r9z.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  }
+]

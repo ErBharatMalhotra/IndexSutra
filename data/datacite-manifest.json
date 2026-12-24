@@ -1,0 +1,188 @@
+{
+  "ai": {
+    "query": "intelligence",
+    "checkedAt": "2026-12-24",
+    "rows": 263,
+    "indexed": 136
+  },
+  "development": {
+    "query": "software",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 164
+  },
+  "security": {
+    "query": "cybersecurity",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 152
+  },
+  "education": {
+    "query": "education",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 160
+  },
+  "design": {
+    "query": "design",
+    "checkedAt": "2026-12-24",
+    "rows": 282,
+    "indexed": 219
+  },
+  "media": {
+    "query": "media",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 195
+  },
+  "gaming": {
+    "query": "gaming",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 166
+  },
+  "reading": {
+    "query": "literature",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 159
+  },
+  "productivity": {
+    "query": "workflow",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 143
+  },
+  "data": {
+    "query": "database",
+    "checkedAt": "2026-12-24",
+    "rows": 228,
+    "indexed": 167
+  },
+  "science": {
+    "query": "scientific",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 153
+  },
+  "business": {
+    "query": "business",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 136
+  },
+  "infrastructure": {
+    "query": "infrastructure",
+    "checkedAt": "2026-12-24",
+    "rows": 270,
+    "indexed": 147
+  },
+  "mobile": {
+    "query": "mobile",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 150
+  },
+  "lifestyle": {
+    "query": "wellbeing",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 210
+  },
+  "general": {
+    "query": "interdisciplinary",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 169
+  },
+  "health": {
+    "query": "medical",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 154
+  },
+  "finance": {
+    "query": "financial",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 132
+  },
+  "law": {
+    "query": "legal",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 150
+  },
+  "environment": {
+    "query": "climate",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 184
+  },
+  "travel": {
+    "query": "tourism",
+    "checkedAt": "2026-12-24",
+    "rows": 227,
+    "indexed": 132
+  },
+  "food": {
+    "query": "nutrition",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 166
+  },
+  "sports": {
+    "query": "sports",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 95
+  },
+  "arts": {
+    "query": "museum",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 164
+  },
+  "history": {
+    "query": "historical",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 154
+  },
+  "agriculture": {
+    "query": "agriculture",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 151
+  },
+  "government": {
+    "query": "government",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 149
+  },
+  "languages": {
+    "query": "linguistics",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 156
+  },
+  "engineering": {
+    "query": "engineering",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 70
+  },
+  "energy": {
+    "query": "energy",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 221
+  },
+  "transport": {
+    "query": "transportation",
+    "checkedAt": "2026-12-24",
+    "rows": 300,
+    "indexed": 156
+  }
+}

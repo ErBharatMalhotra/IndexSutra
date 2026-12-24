@@ -1,0 +1,3236 @@
+[
+  {
+    "id": "datacite-24d78759b6eeb5e29b4f",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Analysis of cognitive level and influencing factors of fever associated thrombocytopenia syndrome among medical staff in Yangzhou City",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.o00130.00234",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.o00130.00234",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.o00130.00234",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-697a61e7e121eb49a4a0",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Self-perceived healthcare leadership competencies among final-year medical students in Syria: a cross-sectional study",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25591523",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25591523",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25591523",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0708d6d1f6a34a3b4ab6",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Possibility of diagnosing rotator cuff tears in areas with scarce medical resources: Can non-standard anteroposterior radiographs accurately predict rotator cuff tears?",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.11862",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.11862",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.11862",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8d3b5e85efd34931ba41",
+    "type": "dataset",
+    "domain": "health",
+    "name": "A dataset of assessment marks and peer quiz participation in medical students in South India, 2024-2025",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.014nx",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.014nx",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.014nx",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-5441d52537e847af8ed1",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Simulation Study on the Production of Medical Radionuclide Technetium-99m Based on a 40 MeV Electron Accelerator Irradiated Molybdenum-100 Aqueous Solution",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.hjs.00697",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.hjs.00697",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.hjs.00697",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d90ffe53bbca76bda70a",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Feasibility of reaction cross section measurement for some medical radioisotopes",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.j00186.00208",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00186.00208",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00186.00208",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3187a466f6fac318db3d",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Preliminary validation of the Infectious Diseases Prevention and Control Readiness Assessment Instrument among medical staff in primary healthcare institutions",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.o00130.05303",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.o00130.05303",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.o00130.05303",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3eda07c2d2d528e42a35",
+    "type": "dataset",
+    "domain": "health",
+    "name": "The impact of perfectionist personality on the mental health of medical graduate freshmen",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.psych.00531",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.psych.00531",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.psych.00531",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ba0691fac6c8945e2e43",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Effects of Intelligent Medical Collaboration Model-Based Remote Follow-Up on Health Promotion and Clinical Outcomes in Patients with Urolithiasis （Supplementary materials）",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.xbyxb.00100",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.xbyxb.00100",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.xbyxb.00100",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-03a76917297cfdb5a039",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Trends and group characteristics of medical professional-patient social mentality in China (2018~2024)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.psych.00712",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.psych.00712",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.psych.00712",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-aed028072f07cb8aff5b",
+    "type": "dataset",
+    "domain": "health",
+    "name": "ILBSA: An Improved Load-Balancing Scheduling Algorithm for Multi-Machine Additive Manufacturing of Patient-Specific Medical Devices",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.27870",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.27870",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.27870",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-96ef1819061ade3b57da",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Why Patients Seek Medical Cannabis, by Age",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25597494",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25597494",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25597494",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a9298c3c125c9389a033",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Medical Card Access Index: US state medical cannabis card rules, fees and wait times",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25597439",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25597439",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25597439",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3edc96764add74a386c1",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Calculation Manuscript of Research on the Clearance level for liquids released with Medical Radioisotopes99mTc,131I,90Y,223Ra",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.hjs.00572",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.hjs.00572",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.hjs.00572",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-db7ce53957ca9cb354e4",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Trends in mortality attributable to complications of medical and surgical care among cancer patients",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33973026",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33973026",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33973026",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-05f399be77dccc9cc862",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Supplementary results tables for cross-lagged panel models of perceived stress, anxiety symptoms, and depressive symptoms among medical students",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.45089",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.45089",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.45089",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9f9066afe27a20890807",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Research progress on digital health literacy in the field of medical and health care",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.dmh.00796",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.dmh.00796",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.dmh.00796",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8c53b38bf6b0bfac8ff4",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Depression, Anxiety, Stress Levels and Five-Factor Personality Traits as Predictors of Clinical Medical Students’ Migration Intention: A Cross-sectional Study of Brain Drain",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.06194",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.06194",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.06194",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-1eb4f4bdafb087288135",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Electronic Medical Record Data for Inpatients in the Department of Respiratory Medicine and Critical Care Medicine of the Hospital",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.30774",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.30774",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.30774",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8f5a2d8198c5e26d1f16",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Neutron Energy Region Values for In-reactor Medical Isotopes Production Dataset",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.j00186.00468",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00186.00468",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00186.00468",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-147faf0b80f3c473c899",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Clinical Application of Medical Image Registration in Post-processing of Head and Neck CT Angiography",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.dmh.01208",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.dmh.01208",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.dmh.01208",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-5e1f7ec5dd6c56341d81",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Re-query plan and sample for: Automated registry–publication linkage rules for counting clinical trials without results: cross-sectional comparison with manual searching by another research group in trials conducted at German university medical centres",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25590507",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25590507",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25590507",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-979018882e6a2961c035",
+    "type": "dataset",
+    "domain": "health",
+    "name": "XU Jin1,2, LI Ke1,2, ZHANG Xiaoxia3, MA Junbai1, WANG Hao1 1. School of Basic Medical Sciences, Ningxia Medical University, Yinchuan 750004,China; 2. Ningxia Hui Autonomous Region People's Hospital, Yinchuan 750002; 3.College of Traditional Chinese Medicine, Ningxia Medical University, Yinchuan 750004, China.",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.j00217.10496",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00217.10496",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00217.10496",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-56ef9688d4a7cc5f2b79",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Assessment of Efficiency and Impact of Taiwan's Medical Aids to Allied Countries",
+    "summary": "Research dataset · Survey Research Data Archive (2026).",
+    "url": "https://doi.org/10.6141/tw-srda-e10437-1",
+    "source": "https://api.datacite.org/dois/10.6141/tw-srda-e10437-1",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6141/tw-srda-e10437-1",
+      "year": 2026,
+      "publisher": "Survey Research Data Archive"
+    }
+  },
+  {
+    "id": "datacite-edf1c94a8b5ee3ebfdc2",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Research on the impact of AI medical voice assistant voice characteristics on older adults' perceived credibility and intention to use",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.20062",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.20062",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.20062",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e4645a4fb75be9c7c421",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Feasibility of medical radioisotope production based on the proton beams at China Spallation Neutron Source",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.j00186.00470",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00186.00470",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00186.00470",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-cebd81057bf481c6853b",
+    "type": "dataset",
+    "domain": "health",
+    "name": "What laboratories charge for a test: printed prices for food, cosmetics, medical devices, drug candidates, metals and plastics, water and soil",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25586931",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25586931",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25586931",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0ff495e67fdfb0ff9ae6",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Research on the impact of AI medical voice assistant voice characteristics on older adults' perceived credibility",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.19954",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.19954",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.19954",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-eb1d082628ae43f0a14d",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Exploring the Competitiveness of Medical Tourism in Uzbekistan: Determinants, Barriers, and Future Prospects",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.39235",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.39235",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.39235",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-4d427d6b84e04cdeb157",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Raw Data of \"Assessment of the induced radioactivity in the treatment room of the Heavy Ion Medical Machine in Wuwei using PHITS\"",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.j00186.00009",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00186.00009",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00186.00009",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b036ec925b4582fa84e1",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Research Domains of Medical Technologists in Articles Published in the Japanese Journal of Medical Technology; Visualization of Research Domains from 2014 to 2025",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23179612",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23179612",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23179612",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2d7e4a56b416944fac8f",
+    "type": "dataset",
+    "domain": "health",
+    "name": "BIOS-CN and DiseaseKG medical datasets",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00133.00714",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00133.00714",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00133.00714",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-acf6a9cb2edd55bb34be",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Surface Modification of Medical Grade Biomaterials by Using Low-Temperature -Processed Dual Functional Ag-TiO2 coating for preventing Biofilm Formation",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.12609",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.12609",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.12609",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-033dc8a175c4a8960921",
+    "type": "dataset",
+    "domain": "health",
+    "name": "China International Medical Price Index & Grade-A Tertiary Hospital Directory (2026 Edition)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25587229",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25587229",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25587229",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-65ccdc6eff31395d4c8e",
+    "type": "dataset",
+    "domain": "health",
+    "name": "What laboratories charge for a test: printed prices for food, cosmetics, medical devices, drug candidates, water and soil",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25586932",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25586932",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25586932",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4b9e62e6492eea9c5740",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Test datasets for indexing of Chinese medical articles by 4 large models.",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.o00130.03231",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.o00130.03231",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.o00130.03231",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-c6d26683cdc2aea3a1da",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Zhihu Community Q&amp;A Dataset on Internet Medical, Disease and Public Health Topics",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.j00133.00394",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00133.00394",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00133.00394",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8a2315c0aed42b9420ce",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Questionnaire on the Relationship Between Narrative Competence and Occupational Burnout Among Chinese Medical Practitioners",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.42701",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.42701",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.42701",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8c964bf30f7355a2d71c",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Medical License Reinstatement After Revocation — U.S. Physicians by State, Age and Period (2000–2019 revocations, followed through September 2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25486023",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25486023",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25486023",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6e1b1e2ff7d213595fcb",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Assessing the Clinical Impact of the BioFire® FilmArray® Blood Culture Identification 2 (BCID2) Panel in the Selection of Empiric Antibiotic Therapy at an Academic Medical Center (Spectrum00876) Raw Data",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35441878.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35441878.v1",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35441878.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-9a1ab5ee4c449dfdfa50",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Home broadband, technological support and remote medical care in Chile: derived data and analysis code from the 2024 CASEN survey",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25568953",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25568953",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25568953",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c074c845b6e93d0fb66c",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Data and code: Delegating access to medical records to AI agents: authority and confidentiality in Israel, the European Union, and the USA",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25564664",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25564664",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25564664",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-dcae5476e145e4c20870",
+    "type": "dataset",
+    "domain": "health",
+    "name": "DEVELOPING COMMUNICATIVE COMPETENCE IN MEDICAL STUDENTS THROUGH AI-BASED DIALOGUE SIMULATORS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25564632",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25564632",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25564632",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2a2125dae2856868c31f",
+    "type": "dataset",
+    "domain": "health",
+    "name": "TERMINOLOGICAL EQUIVALENCE IN EMERGENCY MEDICAL INTERPRETING: CHALLENGES AND SOLUTIONS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25564160",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25564160",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25564160",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9ce38cdff8e5aaa4a4e1",
+    "type": "dataset",
+    "domain": "health",
+    "name": "GL-MedQuAD: A Curated English–Galician Medical Question Answering Dataset",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21533331",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21533331",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21533331",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-155344eb2a6ec887baa5",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Emergency medical service delivery in Germany, Austria, and Switzerland: Dataset of a comparative cross-sectional survey of EMS professionals",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25544160",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25544160",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25544160",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f96e06a5a72ee8cf2b61",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Dataset for \"Integrated healthcare governance, fiscal self-sufficiency and rural health service utilization: quasi-experimental evidence from China's compact county medical community reform\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25036683",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25036683",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25036683",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ff99f7fd57e652a6e471",
+    "type": "dataset",
+    "domain": "health",
+    "name": "MEDICAL EXAMINATION OF ATHLETES: PRINCIPLES, METHODS AND ORGANIZATION",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25553109",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25553109",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25553109",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d98cbfa8f36104a85b1a",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Molecular biointerface characterisation for an implanted medical device using cryogenic orbitrap secondary ion mass spectrometry (Cryo-OrbiSIMS)",
+    "summary": "Research dataset · The University of Nottingham. (2025).",
+    "url": "https://doi.org/10.17639/nott.7533",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7533",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7533",
+      "year": 2025,
+      "publisher": "The University of Nottingham."
+    }
+  },
+  {
+    "id": "datacite-df19ba0c31bbc7d9e946",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Acute medical admission dataset from two hospital sites in one NHS trust (2021–2025)",
+    "summary": "Research dataset · University of Nottingham (2027).",
+    "url": "https://doi.org/10.17639/nott.15361",
+    "source": "https://api.datacite.org/dois/10.17639/nott.15361",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.15361",
+      "year": 2027,
+      "publisher": "University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-6d36718302b1edf71a5b",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Code for Medical Image Classification with Expert Routing and Cross-Modal Reconstruction",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00240.000c3",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00240.000c3",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00240.000c3",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-41ea4779d7abc9e96a72",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Supplementary Material for MedE-Align: Medical Image Classification with Expert Routing and Cross-Modal Reconstruction",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.01fxo",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.01fxo",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.01fxo",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-1441ecc5e99c6ecc79d7",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Mansonia uniformis (Diptera: Culicidae), a genus and species new to southwestern Asia, with a review of its medical and veterinary importance",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/dwdh",
+    "source": "https://api.datacite.org/dois/10.48580/dwdh",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/dwdh",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-da6a39747b38c4c8e68f",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Code, model outputs, and term maps for: Medical fine-tuning of vision–language models and diagnostic performance in Indian and United States dermatology",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25539513",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25539513",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25539513",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2846696ab9a2c985f798",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Data from Indoor Biometeorological System (IBS) measurements in the University Medical Centre Freiburg from 2023-05-15 to 2023-10-15 [L1]",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25501819",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25501819",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25501819",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9ffd75e7edf26e2d6705",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Quality controlled and gap-filled indoor climate data from the University Medical Centre Freiburg in summer 2023",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.15356527",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.15356527",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.15356527",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e2ffff7da23790e8ffba",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Training, Validation and Test Splits for EAPNet on Five Medical Image Segmentation Datasets",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/4cn2kcsp2k.1",
+    "source": "https://api.datacite.org/dois/10.17632/4cn2kcsp2k.1",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/4cn2kcsp2k.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-2ea0c601c04ca52665e9",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Trained models, code and result records for \"Systematic Evaluation of Attention Mechanisms in DUCK-Net Across Medical Image Segmentation Tasks\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25199673",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25199673",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25199673",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a163db9ac2de1c224208",
+    "type": "dataset",
+    "domain": "health",
+    "name": "MedDup index v1: duplicate index for 13 public 2D medical imaging benchmarks",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25517396",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25517396",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25517396",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f6f448e9488fd9c20d52",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Data table with the characteristics of the primary studies coded for the meta-analysis \"Global Estimates of Posttraumatic Stress Disorder Following COVID-19 Requiring Medical Care: A Systematic Review and Meta-Analysis\" by Wege et al., and code book",
+    "summary": "Research dataset · Leibniz Institute for Psychology (ZPID) (2026).",
+    "url": "https://doi.org/10.23668/psycharchives.22999",
+    "source": "https://api.datacite.org/dois/10.23668/psycharchives.22999",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23668/psycharchives.22999",
+      "year": 2026,
+      "publisher": "Leibniz Institute for Psychology (ZPID)"
+    }
+  },
+  {
+    "id": "datacite-ebedcefc590bd1bfaf55",
+    "type": "dataset",
+    "domain": "health",
+    "name": "The Lived Experience of Trainees and Supervisors regarding Mentoring in UK Postgraduate Medical Training: A descriptive phenomenological approach",
+    "summary": "Research dataset · The University of Nottingham (2022).",
+    "url": "https://doi.org/10.17639/nott.7234",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7234",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7234",
+      "year": 2022,
+      "publisher": "The University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-c8af290ac244110573af",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Ink-jet 3D printing as a strategy for developing bespoke non-eluting biofilm resistant medical devices",
+    "summary": "Research dataset · University of Nottingham (2022).",
+    "url": "https://doi.org/10.17639/nott.7166",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7166",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7166",
+      "year": 2022,
+      "publisher": "University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-ff45ff4080b60674e7b3",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Clinician-patient communication of medical imaging results: a scoping review",
+    "summary": "Research dataset · The University of Nottingham (2024).",
+    "url": "https://doi.org/10.17639/nott.7402",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7402",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7402",
+      "year": 2024,
+      "publisher": "The University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-0306dd778ed6904a31c4",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Spatially Resolved Molecular Analysis of Host Response to Medical Device Implantation Using the 3D OrbiSIMS Highlights a Critical Role for Lipids",
+    "summary": "Research dataset · University of Nottingham (2024).",
+    "url": "https://doi.org/10.17639/nott.7377",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7377",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7377",
+      "year": 2024,
+      "publisher": "University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-343024304bd0db0adb68",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Field reports in support of Responsibility and Regulation: Exploring Social Measures of Trust in Medical AI - https://doi.org/10.1145/3686038.3686041",
+    "summary": "Research dataset · The University of Nottingham (2024).",
+    "url": "https://doi.org/10.17639/nott.7458",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7458",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7458",
+      "year": 2024,
+      "publisher": "The University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-b4a27cee07cd68b52b33",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Knowledge Utilization in Medical Science News",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22701188",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22701188",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22701188",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1e337d71409779db90e9",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Verified Computational Benchmark Results in Biology and Medical Optimization: Prostate HDR Brachytherapy, Cancer Metabolic Cut Sets, Gene Networks, IMRT and Lattice Protein Models",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25502365",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25502365",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25502365",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fc71061a7cf0287c167a",
+    "type": "dataset",
+    "domain": "health",
+    "name": "INTEGRATING THE HISTORY OF HEALTHCARE REFORMS IN UZBEKISTAN INTO THE COURSE \"THE NEWEST HISTORY OF UZBEKISTAN\": A CONTEXT-PROFESSIONAL APPROACH FOR MEDICAL STUDENTS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25502299",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25502299",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25502299",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1cff4588bba21b4f0bce",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Code and per-run results: factorial study of encoder–decoder pairs for medical image segmentation across dermoscopy, breast ultrasound and histology",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25492116",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25492116",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25492116",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1ac57b604bcfebf3ea40",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Data and code for: LLM-associated vocabulary and AI-use disclosures in medical education journals: a longitudinal bibliometric study",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25480637",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25480637",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25480637",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6b23aee5d8b3238db4c9",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Data and code for \"Sycophancy and Pressure Resistance in Medical Large Language Models: Systematic Review of Benchmark and Simulation Studies\"",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35250994.v6",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35250994.v6",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35250994.v6",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-70ea6e1202906b645c5e",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Pages Generated Using the Journal Search and BI Data Analysis Skills of the Chinese Medical Association Publishing House",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.o00130.004sz",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.o00130.004sz",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.o00130.004sz",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8a6e615a98056d6b8100",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Jiehuo Chinese Classical Medical Formulas — Structured Dataset v1 (859 entries, verbatim text + citations + modern glosses)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25468286",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25468286",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25468286",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a6e50c07e90ed3e016e0",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Läkartidningen medical journal 2006",
+    "summary": "Research dataset · Språkbanken (2024).",
+    "url": "https://doi.org/10.23695/wwpa-vv52",
+    "source": "https://api.datacite.org/dois/10.23695/wwpa-vv52",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23695/wwpa-vv52",
+      "year": 2024,
+      "publisher": "Språkbanken"
+    }
+  },
+  {
+    "id": "datacite-96c418066e406e1b785e",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Läkartidningen medical journal 2004",
+    "summary": "Research dataset · Språkbanken (2024).",
+    "url": "https://doi.org/10.23695/gzhs-zm64",
+    "source": "https://api.datacite.org/dois/10.23695/gzhs-zm64",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23695/gzhs-zm64",
+      "year": 2024,
+      "publisher": "Språkbanken"
+    }
+  },
+  {
+    "id": "datacite-a02153896b44e3f92f1e",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Läkartidningen medical journal 2005",
+    "summary": "Research dataset · Språkbanken (2024).",
+    "url": "https://doi.org/10.23695/c49x-tr11",
+    "source": "https://api.datacite.org/dois/10.23695/c49x-tr11",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23695/c49x-tr11",
+      "year": 2024,
+      "publisher": "Språkbanken"
+    }
+  },
+  {
+    "id": "datacite-66c6b8fa75c87009dfee",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Läkartidningen medical journal 2002",
+    "summary": "Research dataset · Språkbanken (2024).",
+    "url": "https://doi.org/10.23695/2xha-xa49",
+    "source": "https://api.datacite.org/dois/10.23695/2xha-xa49",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23695/2xha-xa49",
+      "year": 2024,
+      "publisher": "Språkbanken"
+    }
+  },
+  {
+    "id": "datacite-9f73a1c8cbfc8fa1ad82",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Läkartidningen medical journal 2003",
+    "summary": "Research dataset · Språkbanken (2024).",
+    "url": "https://doi.org/10.23695/nh77-xh13",
+    "source": "https://api.datacite.org/dois/10.23695/nh77-xh13",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23695/nh77-xh13",
+      "year": 2024,
+      "publisher": "Språkbanken"
+    }
+  },
+  {
+    "id": "datacite-da58fab2f10513475282",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Läkartidningen medical journal 2001",
+    "summary": "Research dataset · Språkbanken (2024).",
+    "url": "https://doi.org/10.23695/1wx4-3q64",
+    "source": "https://api.datacite.org/dois/10.23695/1wx4-3q64",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23695/1wx4-3q64",
+      "year": 2024,
+      "publisher": "Språkbanken"
+    }
+  },
+  {
+    "id": "datacite-9f6ad0cffda77d379640",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Läkartidningen medical journal 2000",
+    "summary": "Research dataset · Språkbanken (2024).",
+    "url": "https://doi.org/10.23695/2bj8-1850",
+    "source": "https://api.datacite.org/dois/10.23695/2bj8-1850",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23695/2bj8-1850",
+      "year": 2024,
+      "publisher": "Språkbanken"
+    }
+  },
+  {
+    "id": "datacite-3f85c9ecf46f85140e67",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Läkartidningen medical journal 1999",
+    "summary": "Research dataset · Språkbanken (2024).",
+    "url": "https://doi.org/10.23695/yapt-pq34",
+    "source": "https://api.datacite.org/dois/10.23695/yapt-pq34",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23695/yapt-pq34",
+      "year": 2024,
+      "publisher": "Språkbanken"
+    }
+  },
+  {
+    "id": "datacite-6eb43ae13b0e7bea590b",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Läkartidningen medical journal 1998",
+    "summary": "Research dataset · Språkbanken (2024).",
+    "url": "https://doi.org/10.23695/93yw-0z96",
+    "source": "https://api.datacite.org/dois/10.23695/93yw-0z96",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23695/93yw-0z96",
+      "year": 2024,
+      "publisher": "Språkbanken"
+    }
+  },
+  {
+    "id": "datacite-3699b3c8359993e01a84",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Läkartidningen medical journal 1996",
+    "summary": "Research dataset · Språkbanken (2024).",
+    "url": "https://doi.org/10.23695/8bvs-5p11",
+    "source": "https://api.datacite.org/dois/10.23695/8bvs-5p11",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23695/8bvs-5p11",
+      "year": 2024,
+      "publisher": "Språkbanken"
+    }
+  },
+  {
+    "id": "datacite-6e3677669b2af9af0f2f",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Läkartidningen medical journal 1997",
+    "summary": "Research dataset · Språkbanken (2024).",
+    "url": "https://doi.org/10.23695/gcw9-9623",
+    "source": "https://api.datacite.org/dois/10.23695/gcw9-9623",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23695/gcw9-9623",
+      "year": 2024,
+      "publisher": "Språkbanken"
+    }
+  },
+  {
+    "id": "datacite-36ec1953bdab91c194dc",
+    "type": "dataset",
+    "domain": "health",
+    "name": "《桑韓鏘鏗錄醫譚》三冊(寬延元年刊,千葉大學附屬圖書館亥鼻分館,國書 300055465) / Sōkan shōkenroku idan — Medical Dialogues and Literary Exchanges with the Joseon Embassy to Japan (1748)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25465202",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25465202",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25465202",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2c9d233bfd79d1a7467f",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Decommissioning and regulatory release of the severance hospital medical cyclotron vault: survey unit specific derived concentration guideline levels based on reuse dose and final status survey",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35444725.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35444725.v1",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35444725.v1",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-251e19d147d7f4d40c31",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Replication archive for: Generative AI and the Internet of Medical Things: A Corpus-Audited Scientometric Map and a Proposed Reference Architecture",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22811260",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22811260",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22811260",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-449262e0f9a4ec8a91da",
+    "type": "dataset",
+    "domain": "health",
+    "name": "PMC-PaIR: Clinically similar medical image pairs from PubMed Central case reports",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25449144",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25449144",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25449144",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-44bc80ce98da90fac1f9",
+    "type": "dataset",
+    "domain": "health",
+    "name": "The Zhong-He Medical Paradigm Dataset: Regulating Autonomic and Microvascular Homeostasis Via Hierarchical Pathology, Alkaline Buffers, and Neuroaesthetic Fields (Bilingual Edition)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22794405",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22794405",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22794405",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bcade4865e329cb57084",
+    "type": "dataset",
+    "domain": "health",
+    "name": "MedZSAD: archive copy of re-hostable datasets and per-image scores for the zero-shot medical anomaly detection benchmark",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25417544",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25417544",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25417544",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5e0d43e317287d7b7d21",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Survey Data on Generative AI-Fueled Academic Digital Hoarding among Medical Postgraduate Researchers in China",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25418456",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25418456",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25418456",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-394a44336c027c53e84a",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Data and code for: Blockchain-Integrated Federated Learning for Securing the Internet of Medical Things: A Scoping Review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25265498",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25265498",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25265498",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-85b5382284d5ca30a819",
+    "type": "dataset",
+    "domain": "health",
+    "name": "China Tier-3A International Medical Center (IMC) Directory & Public Verification Benchmarks (v2026.12 — 112 Hospitals, 13 Cities)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24488827",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24488827",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24488827",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0bf7895f0a7143b1018d",
+    "type": "dataset",
+    "domain": "health",
+    "name": "《醫略抄》(丹波雅忠,千葉大學附屬圖書館亥鼻分館,國書 300054992) / Iryakushō — A Japanese Medical Compendium in Classical Chinese (1796)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25432431",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25432431",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25432431",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9b1417a0caf440bf7de4",
+    "type": "dataset",
+    "domain": "health",
+    "name": "《醫學玄旨》上下卷(鷲崎順承,千葉大學附屬圖書館亥鼻分館,國書 300055451) / Igaku genshi — Pulse Diagnosis and Medical Diagrams in Edo Japan (1728)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25431504",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25431504",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25431504",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-edebbba9b9b148793bf1",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Does Medical Specialisation Transfer to Moroccan Darija? A Blinded Physician Evaluation of MedGemma 2, Gemma 4 and ChatGPT on Primary-Care Questions",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25422061",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25422061",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25422061",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-666982360f91edd287e0",
+    "type": "dataset",
+    "domain": "health",
+    "name": "《房總醫家人名錄》(河崎英齋,千葉大學附屬圖書館亥鼻分館,國書 300055641) / Bōsō ika jinmeiroku — A Directory of Medical Practitioners in the Bōsō Region of Japan (1825)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25431143",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25431143",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25431143",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-323189f8a866d9ffbaf0",
+    "type": "dataset",
+    "domain": "health",
+    "name": "《北山醫話》前集三卷(正德四年,千葉大學附屬圖書館亥鼻分館,國書 300054994) / Kitayama iwa — Medical Essays in Edo Japan, First Collection (1714)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25427942",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25427942",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25427942",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c995ed4af4aa7a6ad866",
+    "type": "dataset",
+    "domain": "health",
+    "name": "《傷寒金匱藥方分量考》(岡田靜默,文化九年,千葉大學附屬圖書館亥鼻分館,國書 300055052) / Shōkan Kinki yakuhō bunryōkō — Weights and Measures in Edo-Period Readings of Chinese Medical Classics (1812)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25426005",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25426005",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25426005",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0418e11d00045018c75d",
+    "type": "dataset",
+    "domain": "health",
+    "name": "《骨度正誤圖説》(村上宗占,寶曆二年跋,千葉大學附屬圖書館亥鼻分館,國書 300055350) / Kotsudo seigo zusetsu — Body Measurements and Medical Illustrations in Edo Japan",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25424356",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25424356",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25424356",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5447e34ec89d113028a4",
+    "type": "dataset",
+    "domain": "health",
+    "name": "《辨斥醫斷》(田中榮信,天明三年刊,千葉大學附屬圖書館亥鼻分館,國書 300054556) / Benseki idan — A Defence of Idan in Japanese Medical Debate, 1783",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25422548",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25422548",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25422548",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e0494273d5cb75b8d498",
+    "type": "dataset",
+    "domain": "health",
+    "name": "《丹溪朱先生醫案》上下卷(享保十七年刊,千葉大學附屬圖書館亥鼻分館,國書 300054506) / Danxi Zhu xiansheng yi'an — Medical Cases of Zhu Danxi, Japanese Edition of 1732",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25420783",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25420783",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25420783",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-63a55e361a3a345a53fb",
+    "type": "dataset",
+    "domain": "health",
+    "name": "《天刑秘録/鎖陰治験》一冊(千葉大學附屬圖書館亥鼻分館 81869,國書 300055517) / Tenkei hiroku and Sain chiken — A Japanese medical manuscript in classical Chinese and Japanese",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25416571",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25416571",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25416571",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4c8e98157389f852fb28",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Native Medical CNN Model Training Records before and after Optimization",
+    "summary": "Research dataset · Harvard Dataverse (2025).",
+    "url": "https://doi.org/10.7910/dvn/5t5txe",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/5t5txe",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/5t5txe",
+      "year": 2025,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-006412cf0ed5963d0df4",
+    "type": "dataset",
+    "domain": "health",
+    "name": "U-Limb: Hannover Medical School raw surface EMG subset",
+    "summary": "Research dataset · NEMAR (Neuroelectromagnetic Data Archive and Tools Resource) (2026).",
+    "url": "https://doi.org/10.82901/nemar.nm001359",
+    "source": "https://api.datacite.org/dois/10.82901/nemar.nm001359",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.82901/nemar.nm001359",
+      "year": 2026,
+      "publisher": "NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)"
+    }
+  },
+  {
+    "id": "datacite-9bba3bab8d9f8e55ba92",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Data for Wearable and Implantable Antennas for Medical Applications: A Systematic Review of Design and Validation Practice, 2015–2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25392000",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25392000",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25392000",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-85e858976d6026caabb8",
+    "type": "dataset",
+    "domain": "health",
+    "name": "ЦЕНТРАЛЬНО-АЗИАТСКИЙ МЕДИЦИНСКИЙ УНИВЕРСТИТЕТ CENTRAL ASIAN MEDICAL UNIVERSITY CAMU",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25393546",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25393546",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25393546",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-708691687b92508925a3",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Medical and nonmedical expenditure burden in vitiligo: a cross-sectional exploratory analysis of patient-reported data",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/d6pk9h93rk.1",
+    "source": "https://api.datacite.org/dois/10.17632/d6pk9h93rk.1",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/d6pk9h93rk.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-a5e3366adec68ef61ca9",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Short-Horizon Prediction of Multi-Stage Attacks on the Internet of Medical Things with Blockchain-Assisted Validation and Response",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25391968",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25391968",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25391968",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-87ca4fdafa96b0b93944",
+    "type": "dataset",
+    "domain": "health",
+    "name": "MediVision AI: An Agentic Multi-Modal System for Automated Medical Image Analysis and Verified Diagnostic Reporting",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25390025",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25390025",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25390025",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b92882e6fece505568d4",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Quick redials after calls with a voice AI agent on a medical laboratory phone line: aggregate counts",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25384962",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25384962",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25384962",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7c79f0a8815467de0c94",
+    "type": "dataset",
+    "domain": "health",
+    "name": "China Medical Benchmarks 2026: Partner Hospital Network &amp; 4-Tier Public/International Fee Schedules",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35384425",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35384425",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35384425",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-9ac67323f13d4bf362a4",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Construction and Practice of an AI-Enabled Blended Teaching Model for Medical Immunology: A Framework of “Anthropomorphic Reconstruction—Agent Collaboration—Multidimensional Evaluation”",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00217.00chv",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00217.00chv",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00217.00chv",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a34f0c52840b4fc42f71",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Doctors: about the arrival of medical doctors in Yongning, gradually replacing earlier healing practices",
+    "summary": "Research dataset · COCOON - https://cocoon.huma-num.fr (Huma-Num - CNRS) (2020).",
+    "url": "https://doi.org/10.34847/cocoon.8d7569ce-e48c-400a-b569-cee48cb00a67",
+    "source": "https://api.datacite.org/dois/10.34847/cocoon.8d7569ce-e48c-400a-b569-cee48cb00a67",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34847/cocoon.8d7569ce-e48c-400a-b569-cee48cb00a67",
+      "year": 2020,
+      "publisher": "COCOON - https://cocoon.huma-num.fr (Huma-Num - CNRS)"
+    }
+  },
+  {
+    "id": "datacite-7ac5e647a230ccd66dbb",
+    "type": "dataset",
+    "domain": "health",
+    "name": "LSE-METI-UVigo : Medical Emergency Triage Interactions dataset",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20035734",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20035734",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20035734",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c5321fac26bef96dadf6",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Effect of Structured AI-Assisted Medical Research Training on Observable AI Literacy Among Undergraduate Medical Students",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25334674",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25334674",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25334674",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-89a818d26ac6150daeac",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Improving the Quality and Accessibility of Medical Services through Public-Private Partnership in Kashkadarya Region",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25322296",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25322296",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25322296",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-33c2f7fd4863bc5511ac",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Public Participation in Reporting Medical Insurance Fraud",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.01epp",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.01epp",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.01epp",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8a4d87076541e6d4c6d7",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Biocompatible unimolecular micelles obtained via the Passerini reaction as versatile nanocarriers for potential medical applications",
+    "summary": "Research dataset · University of Nottingham (2018).",
+    "url": "https://doi.org/10.17639/nott.351",
+    "source": "https://api.datacite.org/dois/10.17639/nott.351",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.351",
+      "year": 2018,
+      "publisher": "University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-77c503659fcdd37b16fd",
+    "type": "dataset",
+    "domain": "health",
+    "name": "IMPROVING THE EFFICIENCY OF CLINICAL MANAGEMENT THROUGH THE INTEGRATION OF ELECTRONIC DATABASES AND DIGITAL MEDICAL RECORDS IN MEDICINE",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25296548",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25296548",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25296548",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4c884aa0e6f46bd0ae75",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Supplementary data: Out-of-pocket cost burden among patients diagnosed with breast cancer and mental health comorbidities: a cross-sectional study using Medical Expenditure Panel Survey data",
+    "summary": "Research dataset · Becaris (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35343598",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35343598",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35343598",
+      "year": 2026,
+      "publisher": "Becaris"
+    }
+  },
+  {
+    "id": "datacite-7df479e1d7325d8ea450",
+    "type": "dataset",
+    "domain": "health",
+    "name": "DEVELOPING STUDENTS' ANALYTICAL COMPETENCE BASED ON THE INTEGRATION OF DIGITAL INFORMATION TECHNOLOGIES AT MEDICAL HIGHER EDUCATION INSTITUTIONS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25291316",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25291316",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25291316",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ec1d30ab102f088f6874",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Herbal remedies and phytotherapeutic preparations in migraine among medical students: prevalence of use, information sources, and potential herb–drug interaction risks—a critical narrative review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25288583",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25288583",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25288583",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d981e34f23b0df91bd3b",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Supplemental material for: Gamified teaching in Medical Immunology for nursing and midwifery undergraduates: a mixed-methods needs assessment of 1,301 students and 11 teachers",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25278508",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25278508",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25278508",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d9a31f9589182ec8beb7",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Data for Neuroanatomy Education for Medical Students: A Scoping Review of Instructional Approaches, Learning Outcomes and Evidence Gaps",
+    "summary": "Research dataset · National University of Singapore (2026).",
+    "url": "https://doi.org/10.25722/8xq8-6y68",
+    "source": "https://api.datacite.org/dois/10.25722/8xq8-6y68",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25722/8xq8-6y68",
+      "year": 2026,
+      "publisher": "National University of Singapore"
+    }
+  },
+  {
+    "id": "datacite-3e77fc02f9f8eb901201",
+    "type": "dataset",
+    "domain": "health",
+    "name": "medical deposit 4",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25256554",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25256554",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25256554",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-217944d9a9dea82b40cd",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Antimicrobials as adjunctive therapy during medical dissolution of struvite urolithiasis in dogs, a systematic review (dataset)",
+    "summary": "Research dataset · Borealis (2026).",
+    "url": "https://doi.org/10.5683/sp4/lwnvzi",
+    "source": "https://api.datacite.org/dois/10.5683/sp4/lwnvzi",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5683/sp4/lwnvzi",
+      "year": 2026,
+      "publisher": "Borealis"
+    }
+  },
+  {
+    "id": "datacite-4f7e01ee794615190fa2",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Supplementary materials and derived data for \"How Evaluation Protocols Shape Deep Learning Comparisons in Medical Image Segmentation: A Critical Review and Empirical Case Study\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25244942",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25244942",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25244942",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a95c0bcc236ed6ca6a77",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Dataset for the paper: \"What Do Medical Students Research When Research Is Mandatory? Thematic, Methodological, and Disciplinary Trends of Medical Master Theses Over 15 Years at the University of Lausanne\"",
+    "summary": "Research dataset · Zenodo (2020).",
+    "url": "https://doi.org/10.5281/zenodo.23566161",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23566161",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23566161",
+      "year": 2020,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7980abb9b588e09b9651",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Motivation and self-management of learning in medical students: A qualitative perspective based on Self-Determination Theory",
+    "summary": "Research dataset · Dataverse UdeA (2026).",
+    "url": "https://doi.org/10.82116/38ieu5",
+    "source": "https://api.datacite.org/dois/10.82116/38ieu5",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.82116/38ieu5",
+      "year": 2026,
+      "publisher": "Dataverse UdeA"
+    }
+  },
+  {
+    "id": "datacite-16560145abf6d193e330",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Code, splits, predictions and analysis outputs for \"When enhancement deletes information: a controlled protocol for evaluating intensity preprocessing before CNN classification of medical images\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24006400",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24006400",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24006400",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-224cfd2de8552238edca",
+    "type": "dataset",
+    "domain": "health",
+    "name": "《補正醫案類語》全五冊十二卷(1846,京都大學附屬圖書館富士川文庫 イ/368,RB00000833) / Ian ruigo (1846): Medical case terminology in Edo Japan, a transcription with Japanese glosses",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25230881",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25230881",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25230881",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9d40ad16fa2673a20956",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Medical illnesses are more important than medications as risk factors of falls in older community dwellers? A cross-sectional study",
+    "summary": "Research dataset · CUHK Research Data Repository (2026).",
+    "url": "https://doi.org/10.48668/vc60am",
+    "source": "https://api.datacite.org/dois/10.48668/vc60am",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48668/vc60am",
+      "year": 2026,
+      "publisher": "CUHK Research Data Repository"
+    }
+  },
+  {
+    "id": "datacite-0e509a8d63f15b0b744c",
+    "type": "dataset",
+    "domain": "health",
+    "name": "愛爾蘭國王與王后醫師學院行醫執照(都柏林,1866) / King and Queen's College of Physicians in Ireland, Medical Licence (Dublin, 1866) — Wellcome Collection, EPH++4:21",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25220428",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25220428",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25220428",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2d70071196568a06eb38",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Weighting in spherical fuzzy decision models for medical diagnosis: data, recalculations, and corrected benchmark",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25197710",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25197710",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25197710",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b7993913c74d71ac6f9a",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Data and code for: How much of a medical desert is a modelling choice? Specification sensitivity in open-data hospital-access classification",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33148391.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33148391.v1",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33148391.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-a4fd008027ac5185d542",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Disposable Medical (Isolation) Gowns and Waste Coffee Filters as New Sources of Eco-Friendly Thermal Insulation and Sound Absorption Materials for Buildings",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.31995149",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.31995149",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.31995149",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-683e54b84265944c4aac",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Which Country Do AI Assistants Recommend for Medical Treatment Abroad? Counts from 700 Answers by Five AI Assistants in Seven Patient Markets (Dataset, 2026)",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35319493.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35319493.v1",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35319493.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-f685232952316b85ca69",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Unmet Medical Need and Presenteeism and Absenteeism among Korean Workers: Evidence from a Panel Study",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/x34cfrydr5.3",
+    "source": "https://api.datacite.org/dois/10.17632/x34cfrydr5.3",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/x34cfrydr5.3",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-8b9607750444cca9a418",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Code and model outputs for: Diagnostic accuracy, calibration, and abstention of medical and general-purpose vision–language models in Indian outpatient dermatology",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25196023",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25196023",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25196023",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d2c1e6bf1531dfae4fe0",
+    "type": "dataset",
+    "domain": "health",
+    "name": "METHODS FOR DEVELOPING CRITICAL THINKING SKILLS IN FUTURE MEDICAL DOCTORS USING ACTIVE LEARNING TECHNOLOGIES (USING THE SUBJECT HYGIENE AS AN EXAMPLE)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25197742",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25197742",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25197742",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-455ab3dce361bee4cc6f",
+    "type": "dataset",
+    "domain": "health",
+    "name": "MultiCaRe: An open-source clinical case dataset for medical image classification and multimodal AI applications",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.10079369",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.10079369",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.10079369",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2c4c8d119ae50612e391",
+    "type": "dataset",
+    "domain": "health",
+    "name": "TrialGlass 2017-2026 U.S. Federal Randomized Trial Census: Longitudinal Outcome-Switching and Deterministic Integer Serious-Adverse-Event Audit Across 8,294 Completed Clinical Trials",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25184465",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25184465",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25184465",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8061cf8e1645a8e73784",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Additional file 1 of Bacteriophage loss to medical surfaces and production devices: a hidden barrier in phage therapy",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35310020.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35310020.v1",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35310020.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-d4c8aa3a53cecd0c30d5",
+    "type": "dataset",
+    "domain": "health",
+    "name": "ResidentLM-SFT: An Open, Multilingual, Licence-Clean Medical Instruction-Tuning Dataset",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25168065",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25168065",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25168065",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5dfb9838f91e6d82aee8",
+    "type": "dataset",
+    "domain": "health",
+    "name": "National Studies of Physicians from Twenty-four Medical and Surgical Specialties, 1976-1978",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr07782.v1",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr07782.v1",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr07782.v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-d44ffe7dd4f8447f9222",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Harvard School of Public Health/Robert Wood Johnson Foundation Poll # 2006-PRIOR2: Priorities 2--Medical Care, United States, 2006",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr38361.v1",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr38361.v1",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr38361.v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-a56fb70fdf4ec42fa9a0",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Harvard School of Public Health/Robert Wood Johnson Foundation Poll # 2007-PRIOR2: Priorities 2--Medical Care, United States, 2007",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr38369",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr38369",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr38369",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-a69f636cf564d7651651",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Harvard School of Public Health/Robert Wood Johnson Foundation Poll # 2008-PRIOR1: Health Priorities 1--Americans' Views of the Medical Care System, United States, 2008",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr38370.v1",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr38370.v1",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr38370.v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-0e25d9d5d080696cf9e0",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Harvard School of Public Health/Robert Wood Johnson Foundation Poll: Health Priorities Survey 1--The Medical System and The Uninsured, United States, 2009",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr38372",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr38372",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr38372",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-0095495983c92a12804d",
+    "type": "dataset",
+    "domain": "health",
+    "name": "National Survey of Attitudes and Choices in Medical Education and Training (ACMET) II, 1997",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr03317",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr03317",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr03317",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-d472562eaf62bbe33371",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Southern Rural Access Program (SRAP) Survey of Access to Outpatient Medical Services in the Rural Southeast, 2002-2003",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr04724",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr04724",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr04724",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-28992aaa50f52a727fa3",
+    "type": "dataset",
+    "domain": "health",
+    "name": "Understanding the Consequences of Medical Underwriting, 1991-1992: [Minnesota]",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr06454",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr06454",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr06454",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-31950773a3979d65f822",
+    "type": "dataset",
+    "domain": "health",
+    "name": "National Survey of Access to Medical Care, 1982",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr08244.v1",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr08244.v1",
+    "tags": [
+      "health",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr08244.v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  }
+]

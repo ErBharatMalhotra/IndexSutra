@@ -20,7 +20,7 @@ const byHost = new Map();
 for (const entry of entries) {
   // DOI records are checked against Crossref at import. Repeated HEAD requests
   // to the shared DOI resolver would only observe redirects.
-  if (entry.crossrefSource) continue;
+  if (entry.crossrefSource || entry.dataciteSource) continue;
   const url = checkableUrl(entry.url);
   if (!url || url.hostname === 'github.com' ||
       (previous[entry.id]?.url === entry.url && !stale(previous[entry.id]))) continue;

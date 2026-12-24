@@ -1,0 +1,4601 @@
+[
+  {
+    "id": "datacite-2f56f86151f53ae79fd2",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design of an energetic particle radiation diagnostic spectroscopy system based on national core chips and Qt on Linux in EAST",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.04821",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.04821",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.04821",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-70e7bb2dc16eed8ed862",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Preliminary design of diagnostic system for negative neutral beam injector at ASIPP",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.04049",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.04049",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.04049",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-37047d4700018649baac",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design of polyhedral cage-engineered MOFs for efficient methane purification from natural gas",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00291.00001",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00291.00001",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00291.00001",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d05585442fa74efb3e33",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Structure-Guided Design of 7‑Azaindole DNMT1 Inhibitors Active Against Hypomethylating Agent‑Resistant Acute Myeloid Leukemia",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.30547",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.30547",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.30547",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-54ebd210e6f48b237986",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design and analysis of mock-up of CFETR water cooled ceramic blanket for neutronics experiment",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.04272",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.04272",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.04272",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9ae5f32fd784f411799f",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Modular Design of Salmonella Typhimurium OMV-Based Nanovaccines for Tunable Dual-Form Polysaccharide Antigen Delivery",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.31935",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.31935",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.31935",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-7ae4489e70af1a726a96",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Data Analysis Results for the Paper “Construction and Validation of an AI Collaborative Design Workflow Based on Expectancy–Value Theory”",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.39756",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.39756",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.39756",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-20acbbf9cb23e36dbca9",
+    "type": "dataset",
+    "domain": "design",
+    "name": "A dataset of the main text figures of Design Principles for Water Dissociation Catalysts in High-Performance Bipolar Membranes",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.01825",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.01825",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.01825",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e1ff75d7c1c165806c37",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Data for RNAi therapy targeting coronavirus genomes, pulmonary delivery strategies and design principles: A review",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.42328",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.42328",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.42328",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a7d080e90dcdd2fbdda9",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Dataset of Charts and Graphs for Research on Contextual Semantic-Based Modular Design of Outdoor Speakers for Generation Z",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.30239",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.30239",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.30239",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-bf026179ad7fae58e8ea",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Off-axis triple inverse optical design",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.05811",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.05811",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.05811",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-c1b901ab1e01a0a00c5e",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Data for: Sub-cable Butt Joint Design for CS Magnet of CFETR",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.03947",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.03947",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.03947",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-7fa30f64a95d687136f5",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design, synthesis, and gas adsorption data collection of carborane-based covalent organic framework materials.",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00189.00046",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00189.00046",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00189.00046",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-84ad7dded601e1728156",
+    "type": "dataset",
+    "domain": "design",
+    "name": "A dataset for the manuscript \"Design and integration of a crab-waist interaction region for the Super Tau-Charm Facility\"",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.j00186.00785",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00186.00785",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00186.00785",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-19b39e98013164229da8",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design and Implementation of a Dual-Arm Visual Servoing Grasping System for Aerial Manipulation",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.24509",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.24509",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.24509",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-fd9d9e3664dada7859d5",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design and fabrication of broadband chirped mirror pairs with group delay dispersion of -100fs2 and -200fs2",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.19326",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.19326",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.19326",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d472fd7fe7ce538a1c1b",
+    "type": "dataset",
+    "domain": "design",
+    "name": "LandCF-ID v1.0: Urbanization factors for design runoff volume and peak discharge in Indonesia",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25596517",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25596517",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25596517",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1dd1c4d9574af9df3c21",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Simulation data for \"Design of a dual-wideband high temperature superconducting filter\"",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.04030",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.04030",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.04030",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b4eebfccadd47057bea2",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Replication code and results for \"Accountability by Design for Enterprise AI Agents: A Dynamic Decision-Rights and Escalation Framework for High-Stakes Business Operations\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25601802",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25601802",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25601802",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7e78ed70d7ae6eccd506",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Integrating Diffusion Modeling to Multi Epitope Vaccine Design against SADS-CoV",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.25025",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.25025",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.25025",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-0fb0c26fc1727d7a530a",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Dataset of design images for ultra-high repetition rate accelerator beam dump",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00177.00020",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00177.00020",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00177.00020",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-cbfb40e58534ac9422f0",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design and Development of Real-Time Monitoring System for TMSR Molten Salt Pumps",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.hjs.00016",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.hjs.00016",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.hjs.00016",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2e43bdf206dfa2d7e536",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design Report on Precise Radiometric Correction for Hyperspectral Data（XDA28050401）",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.001fg",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.001fg",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.001fg",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-028450cea12241c824bd",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design Requirements Analysis Report for Black Soil Space-based Soil Monitoring Satellites",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.01182",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.01182",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.01182",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-c95331edba149d4496b6",
+    "type": "dataset",
+    "domain": "design",
+    "name": "data for Progress of concept design for CFETR diagnostic system",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.03328",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.03328",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.03328",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-804ef177c38eea081634",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Preamplifier design and analysis for dual output silicon photomultiplier",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.hjs.00118",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.hjs.00118",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.hjs.00118",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2d51d6f8d68dbca91937",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Questionnaire on the cultural and creative design of tourism in Lianyungang Huaguoshan Mountain",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.21079",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.21079",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.21079",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-75c3428f89cac8de7864",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Dataset for Wide-Range Linear Iontronic Pressure Sensor Based on Bilayer Ionic Gel with Synergistic Concentration-Structure Design for Electronic Skin Application",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.015k5",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.015k5",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.015k5",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f05927f48c4141faec41",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Electrostatic Analysis and Preliminary Design of Transmission Line for the CRAFT NNBI Test Platform",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.03994",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.03994",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.03994",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-726df694b16787efd725",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Conceptual design study for CFETR divertor target using CLAM steel as structural material",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.04369",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.04369",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.04369",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2f90dbf530612d3465be",
+    "type": "dataset",
+    "domain": "design",
+    "name": "data of optical design and evaluation of advanced scanning Dyson imaging spectrometer for ocean color",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.04675",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.04675",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.04675",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f07a9b1ad55aec880e02",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Research Table Dataset on Contextual Semantic-Based Modular Design of Outdoor Speakers for Generation Z",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.30240",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.30240",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.30240",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-cda03b7da6c44d363efe",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Defogging lens design for infrared laser active imaging by orbital angular momentum meta-surface",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.18993",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.18993",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.18993",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-7dfdc5c2da8cdee1e89f",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design and Test of Superconducting Heavy-ion Gantry",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.hjs.00477",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.hjs.00477",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.hjs.00477",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2f1d5cb0228d74dbcc60",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Metal Identity as a Design Switch: Engineering Salt Adaptive Photothermal Evaporation in Conjugated Metal-organic Frameworks",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.34555",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.34555",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.34555",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-5acfb6ff0a5d55ba6f7e",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Data Archive for: \"De novo design of self-assembling peptides with antimicrobial activity guided by deep-learning\"",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.19186",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.19186",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.19186",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-0aabdf895514474e6d33",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design of Centralized Integrated Control Platform for High-Current Linear Induction Accelerator",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.hjs.00645",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.hjs.00645",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.hjs.00645",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8b3a1b420c8d0131d3f0",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design and Validation of a ‘‘holistic’’ test to Evaluate the Execution Time and Decision-Making in Technical Football Actions",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.15345",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.15345",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.15345",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-235573e3c2fe2772b0bc",
+    "type": "dataset",
+    "domain": "design",
+    "name": "DropCity: A Hierarchical Design Automation Framework for Biochemical Workload Mapping on Active-Matrix Digital Microfluidic Biochips",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.015kx",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.015kx",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.015kx",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a4c77b3e271917a735ae",
+    "type": "dataset",
+    "domain": "design",
+    "name": "ArchGuard Evaluation Dataset: Design Defects in Code Changes Made by AI Coding Agents",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25599550",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25599550",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25599550",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9968232739ecaca86f8e",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Preliminary insulation design for transmission line of CFETR NNBI test platform",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.04199",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.04199",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.04199",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8f8f8c1e94627025df54",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Arduino code data that support the findings of the Design and Implementation of a Multi-Switching Contactless Solution Using RF and Wi-Fi Control for Smart Automation.",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.17523",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.17523",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.17523",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b8afb983d38df8bdd92d",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Data for \"Predicting Luminous Thresholds along Museum Routes: A Weighted-Dominance Law with a Visibility Condition, Verified by Design, Simulation and Measurement\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25598857",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25598857",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25598857",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-550c504ccb7913558599",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design of Multi-Site Single-Atom Alloy Catalysts for Tandem CH4 Conversion",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.0185h",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.0185h",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.0185h",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d86287766bf710c3351f",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Autonomous Experimentation and Flow-Control Design by Large Language Model Agents - Reproducibility Package",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25558035",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25558035",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25558035",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0b234f280bede454c1d7",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design and analysis of 1.8K cold box of large scale superfluid helium refrigerator",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.04795",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.04795",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.04795",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-96f361f202546912b8f9",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Improved BP Neural Network Database for Plate-Type Lifting Lug Design",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.30714",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.30714",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.30714",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f94c15e670609a328293",
+    "type": "dataset",
+    "domain": "design",
+    "name": "The design and application of a novel vectored thruster for special-shaped AUV",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.13940",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.13940",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.13940",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-7e4ba54de3c850f272e2",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Healing Design of VR Games: An Empirical Study Tracking the Effectiveness of Interactive Mechanisms on Emotional Interve- ntion Among College Students",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.30322",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.30322",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.30322",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-7175f84b63229f00e844",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Data of conceptual design and preliminary feasibility study of fluid-driven suspended control rods for molten salt reactors",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.j00186.00775",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00186.00775",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00186.00775",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-4ecbe4cfb7df12ffcde0",
+    "type": "dataset",
+    "domain": "design",
+    "name": "The design of emulated target trials and the application in evaluating vaccine effectiveness",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.o00130.03734",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.o00130.03734",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.o00130.03734",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-6658e4a3da5189d98493",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Lattice design of the transport system for the bypass line in the storage ring based fully coherent light source",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.hjs.00492",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.hjs.00492",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.hjs.00492",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2ab82ca3e5c63cb03ede",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Ultra-compact, general-purpose optical processor based on inverse design",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.07787",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.07787",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.07787",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f6db323d4e3a23c480af",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Generation and full-parameter control of long depth-of-focus multi-structure patterned light fields based on analytical phase design",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.44541",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.44541",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.44541",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-4ac897691c8c3adc65a5",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Data support of 《Design and performance of a high-speed and low-noise preamplifier for SiPM》",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.j00186.00277",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00186.00277",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00186.00277",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-6fca662f5e114da23bd1",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Dataset of design algorithms for neutron-focusing supermirrors",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.j00186.00018",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00186.00018",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00186.00018",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-51618b7f3b9a45f74975",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Data for A Strategy against Fatal Eastern Equine Encephalitis: Design of a Multiepitope mRNA Vaccine",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.19154",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.19154",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.19154",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-1a49d083aaae5c4f93af",
+    "type": "dataset",
+    "domain": "design",
+    "name": "A Speech–Cognitive Dual-Task Paradigm for Neurocognitive Assessment: Design, Feasibility, and Neuroimaging Evidence",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.37358",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.37358",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.37358",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-958f74036b34c9f4b72d",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Optimal design for the renovation of a medical linear accelerator room into a cyclotron room",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00203.00010",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00203.00010",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00203.00010",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-722309fdce6921a81de1",
+    "type": "dataset",
+    "domain": "design",
+    "name": "DEM analysis of the influence of stirrer design on die filling with forced powder feeding",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.partic.00022",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.partic.00022",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.partic.00022",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-95c1094413afa74431e5",
+    "type": "dataset",
+    "domain": "design",
+    "name": "HIDLM Supplementary Materials: A Healing-Immersive Digital Learning Model for the Digital Transmission of Intangible Cultural Heritage — Conceptual Framework, Design Methods, and Proposed Study Design",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.015l5",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.015l5",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.015l5",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-c5d98150a4fc188bceed",
+    "type": "dataset",
+    "domain": "design",
+    "name": "CFETR cryopump design and critical parameter analysis based on Monte Carlo method",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.03839",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.03839",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.03839",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-0dac20e7ceefe1ffacc6",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Structural Design and Analysis of the BCC Lifting Frame associated data",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.05169",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.05169",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.05169",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-84007aeb3134aedc27ab",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Analysis and Design of an Energy Verification System for SC200 Proton Therapy Facility",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.07167",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.07167",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.07167",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-c5885bea7863ce5e3570",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Physiological dataset of participants' VR experience of color design scheme for lunar work module",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.41899",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.41899",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.41899",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-1b10897cc11f20b3ccb5",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Electromagnetic Design and Mechanical Analysis of a 13-T Superconducting Magne",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.07387",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.07387",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.07387",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-80aeb937c08727de2178",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Developing a Context-Based Framework for Sustainable Design in Cold and Arid Climates: From Traditional Architecture to Modern Technologies",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.20887",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.20887",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.20887",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e3c3ad8872904c91f1b7",
+    "type": "dataset",
+    "domain": "design",
+    "name": "A design method of microlens arrays for decoherence in lithography illumination systems",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.18998",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.18998",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.18998",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-7911ddf6e0c7176cf6aa",
+    "type": "dataset",
+    "domain": "design",
+    "name": "The raw data of \"The study of design and performance improvement of catalysts for the stepwise production of bicyclohexane from benzene and cyclohexene\"",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.j00124.00031",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00124.00031",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00124.00031",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-678abce560ac3ad5236f",
+    "type": "dataset",
+    "domain": "design",
+    "name": "The data of “Design and performance study of an inverted graphene high-pressure sensor”",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00273.0002m",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00273.0002m",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00273.0002m",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e93f0809ed3d2f8e0837",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design and fabrication of an achromatic liquid crystal polarization grating with large deflection angle for visible wavelength",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.11357",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.11357",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.11357",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-5438ce4765b88c2d551e",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Low-noise read-out electronics design for a solar soft X-ray spectrometer onboard the MSS-1B satellite",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.j00186.00664",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00186.00664",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00186.00664",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9204dc22eb1335b01eb9",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Structural Design and Analysis of the BCC Temporary Supports associated data",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.05167",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.05167",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.05167",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-0e8940ea803892550a80",
+    "type": "dataset",
+    "domain": "design",
+    "name": "The Influence of Robotic Anthropomorphism And Cuteness Design on Consumer Emotions and Revisit Intentions During Service Failures-Experimental Materials",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.j00052.00159",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00052.00159",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00052.00159",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-5e8d68990da10c55cc09",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Data and Code for Coercivity–Remanence Trade-off and Surrogate-Based Inverse Design in Micromagnetic Models of Dy-Free Nd2Fe14B",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.01ega",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.01ega",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.01ega",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-47a76dadfd6ef3270bb7",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Dataset for \"Machine Learning–Guided Design of Mechanoadaptive Bioglues for Multi-Tissue Trauma and First-Aid Applications\"",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.29531",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.29531",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.29531",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2bfbc91e9860c775b83d",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design and Enzyme-mimicking Activity of High-loading Cu Single-atom Nanozyme",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.07790",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.07790",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.07790",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8740e45556f42a1513f8",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Dimensional composites: data-driven mechanics and generative design of same-chemistry 0D–3D carbon filler networks",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25288294",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25288294",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25288294",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-26095e688d102ba63db9",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Dataset of Metal–Insulator–Metal Few-Layer Metasurfaces for Inverse Design of Tailored Chiral Structural Colors",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.0143z",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.0143z",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.0143z",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3fe1c802743424b6c2bb",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Dataset related to the design of a novel rhodamine B-based pH-responsive magnetic adsorbent and its application in phosphopeptidomics.",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.30304",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.30304",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.30304",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f98d3086cfbf1829ff1a",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Immunoinformatics approach to design chimeric CD70-Peptide Vaccines against Renal cell carcinoma",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.09363",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.09363",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.09363",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f7283b0c9d325804d848",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Hardware Design of a Highly Integrated RFSoC-Based Platform for Wideband Spectrum Sensing",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.39877",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.39877",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.39877",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a312b8b9a0aca2276cfe",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Direct de novo design of picomolar miniproteins against PD-L1",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.10725",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10725",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10725",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-77c1a3b4a0cee61e7af1",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design of a Wideband Spaceborne Stacked GNSS Antenna Featuring Chamfered-Serrated Conductive Walls and a Cross-Shaped Shorting Stub",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.space.02929",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.space.02929",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.space.02929",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9d1699f210b1a20d2ab2",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Key problems in design and commissioning of compact FEL-THz beam injector",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.16810",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.16810",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.16810",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2e67306abeea9998b9f8",
+    "type": "dataset",
+    "domain": "design",
+    "name": "The Effects of Anthropomorphized Emotion Expression and Ethical Design Approach of Intelligent Machine on Human-Machine Cooperation",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.psych.00124",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.psych.00124",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.psych.00124",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-1e178b32034041c447c4",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Data for \"Design of S-band photoinjector with high bunch charge and low emittance based on multi-objective genetic algorithm\"",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.j00186.00023",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00186.00023",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00186.00023",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e3aac201114f616fdd34",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design and simulation in plasmonic interference lithography based on the second-order diffracted wave of grating and hyperbolic multilayer graphene",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.13258",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.13258",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.13258",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e2ba3c5b9c64c152ac2f",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Fast pulse monitoring design and implementation of image data set for ion accelerator Chopper system",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00177.00033",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00177.00033",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00177.00033",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9f7714838b3fd342675c",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Thermo-mechanical design of the neutralizer for CRAFT negative ion-based neutral beam injection system",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.04431",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.04431",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.04431",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-36888764e3c4fa537c6a",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Growing as an Earthling: EMISSARY and the Design of a Non-Biological Intelligence That Develops With a Family",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25592205",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25592205",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25592205",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d636076b84808995c1d3",
+    "type": "dataset",
+    "domain": "design",
+    "name": "HSP90 inhibitors are a fibrosis-associated candidate drug class prioritised by a multi-view connectivity-map framework: a keloid case study with cross-platform orthogonal verification and a pre-specified validation design",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.016ao",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.016ao",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.016ao",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-626e9db2c04d0b83be42",
+    "type": "dataset",
+    "domain": "design",
+    "name": "User Research Questionnaire and Research Data for the Digital Experience Design of the Shatoujiao Fish Lantern Dance",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.30340",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.30340",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.30340",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-468cf2fa52e076738f72",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design of Bifunctional PtIr/TiN Catalysts and Their Application for PEM-URFCs",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00124.00462",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00124.00462",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00124.00462",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-735e9838df0f96709be5",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design and Analysis of Close-Range Observation Strategies for Asteroid Kinetic-Impact Response Processes",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.space.03649",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.space.03649",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.space.03649",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a0f06dd6232e91f9f8ff",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design of lattice structures for additive manufacturing of niti alloys",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.28134",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.28134",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.28134",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f02ad009f7f546a97ab7",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Physical design dataset of small modular chloride salt fast reactor",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.hjs.00657",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.hjs.00657",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.hjs.00657",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-bf9e8de687a5db0c110c",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Exploring Collaborative Translation Task Design and Its Associations with Psychological Needs, Motivation, and Perceived Translation Ability Development",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25591175",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25591175",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25591175",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0f0401d6da1dc3567ba9",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Optimization study and design of scintillating fiber detector for D-T neutron measurements on EAST with Geant4",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.j00186.00008",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00186.00008",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00186.00008",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b33c43d713e9e8e2fa89",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Radiation Shielding Design and Residual Radioactivity Assessment for the Beam Dump at XiPAF",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.hjs.00494",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.hjs.00494",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.hjs.00494",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-0fea4818cdb22f3fb463",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design of inter-satellite ranging system based on dual one-way ranging method",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.07629",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.07629",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.07629",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-659e15725757b77fb977",
+    "type": "dataset",
+    "domain": "design",
+    "name": "model from manuscript entitled \"Multiband design of permeable facings for rigidly backed porous sound absorbers\"",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.01ed2",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.01ed2",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.01ed2",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-46e11a721c3224ad1220",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Tracking and Transmission Design in Terahertz V2I Networks",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.nbsdc.00117",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.nbsdc.00117",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.nbsdc.00117",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-16a3a3abe3f65b233f85",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design of real-time feedback control of vertical growth rate on EAST",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.07368",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.07368",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.07368",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ed2ea18e4aada033cbbc",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Hope-2 Pina Micro-Satellite Laser Reflector Design and Laser Ranging Analysis",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.space.03233",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.space.03233",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.space.03233",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-58304352a523bee67982",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Data for the article “A universal and facile design strategy for ultrasensitive strain sensors with a 3.365 με detection limit”",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.010t9",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.010t9",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.010t9",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-59b837ed6d28951861b8",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Data and code supporting “Design and Ground Validation of an Integrated Instrument for Energetic Proton Spectroscopy and Unmoderated Thermal-Neutron Monitoring in LEO”",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00186.000yz",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00186.000yz",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00186.000yz",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-379ad7c6e44a0551990c",
+    "type": "dataset",
+    "domain": "design",
+    "name": "2-Design principles and radiometric calibration of a ground-viewing radiometer for automated vicarious calibration",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.05939",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.05939",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.05939",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-03d8985098370c197028",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design and modification of metal sulfide-based catalysts for lithium-sulfur batteries",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.partic.00026",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.partic.00026",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.partic.00026",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-672a8f4be22d50621c50",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Progress on Design, Preparation and Performance of Wide Temperature Range Self-lubricating Coating",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.39329",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.39329",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.39329",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-09c8063a3b0d99316b4f",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Single-wavelength-sized focusing design and analysis for SULF 1–petawatt beamline",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.37154",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.37154",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.37154",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a072e513be18765dc657",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Conceptual design of primary heat transfer system for CFETR power extraction system",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.07348",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.07348",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.07348",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b97655000ee7066bc1af",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design of a Torque-Balancing Mechanism and Optimization of Characteristic Parameters for a Multi-Terrain Mobile Robot",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.0138w",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.0138w",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.0138w",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b7445408204e57ebae5a",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Inverse-design based photonic spin splitter and optical switch for miniaturized cold-atom magnetometer",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.30006",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.30006",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.30006",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d3c8ba58f694587eb8c6",
+    "type": "dataset",
+    "domain": "design",
+    "name": "User experience and design outcomes evaluation of a design tool called \"Context Connection\"",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.06625",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.06625",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.06625",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-41fd7e24051824a5e2c5",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design of a cryogenic photocathode gun with a novel TM02 mode coupler for low emittance",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.j00186.00712",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00186.00712",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00186.00712",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e2b29c5b88cabd2d86ff",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Supplementary materials from: In silico design and evaluation of two distinct multi-epitope vaccines against bovine viral diarrhea virus",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.09271",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.09271",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.09271",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-023db7cf5eefb2439474",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Large area 3He tube array detector with modular design for multi‑physics instrument at CSNS",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.07230",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.07230",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.07230",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-92909b688d8c98b78709",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Turbine model and design",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.35907",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.35907",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.35907",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-6b911b6b6d7bd745ba37",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design and operation of a transportable Rb-87 atomic fountain clock",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.07003",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.07003",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.07003",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-427135dccead077608d0",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Research Charts on the Design of Interactive Enrichment Products Based on Pet Parrot Behavior Language",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.29912",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.29912",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.29912",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-7a823cc05677447f4098",
+    "type": "dataset",
+    "domain": "design",
+    "name": "The Dataset of the article “Machine Learning-Assisted Design of High-Temperature BSPT-Based Piezoelectric Ce-ramics with Enhanced Dual Properties”",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.27980",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.27980",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.27980",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-5201bd52eeaa3cfc5a06",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Wear prediction and optimal design of piston ring in Stirling engine",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00294.00038",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00294.00038",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00294.00038",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b481660b3da7fe03005e",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design and Analysis of CFETR CSMC Cooling Loop date set",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.05092",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.05092",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.05092",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-c82a1999f2a9334ec265",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Opto-mechanical System Design and Field Experimental Analysis of Hyperspectral Ratio Radiometer",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.06066",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.06066",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.06066",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d09ef1004929798a9f56",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design of All-Fused-Ring Nonfullerene Acceptor for Highly Sensitive Self-Powered Near-Infrared Organic Photodetectors",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.07410",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.07410",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.07410",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-4fd52fe3417ed8593ac3",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Research on resistance characteristics of labyrinth throttle based on central composite design",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.hjs.00389",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.hjs.00389",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.hjs.00389",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-061f2db3aa8668bbc976",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Data for the beamline design of CSNS EMuS",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.j00186.00128",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00186.00128",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00186.00128",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-35c8663b40f92a8416a2",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Machine Learning-Guided Catalyst Design for Ethane–CO₂ Co-Conversion",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.45674",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.45674",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.45674",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a8301044c2f1b5426e36",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Dataset and Statistical Analysis of a Central Composite Design for Lignin Solubilization in Aqueous NaOH",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.24873",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.24873",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.24873",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-534a09e9aefa706684ec",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design of a Lamb-shift polarimeter for pulsed high-intensity polarized H+/D+ ion source",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00186.01126",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00186.01126",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00186.01126",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-1a45e478431577204721",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Structural design of deep-sea mineral exploration device",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.j00186.00560",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00186.00560",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00186.00560",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-628d778891334f22d150",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Questionnaire on the Design of Balcony Cat Trees from a Bio-Design Perspective: Data Analysis File Related to Cat Paradise",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.29968",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.29968",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.29968",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-47f7388494ff6f27fd8e",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Code and data for paper \"Design of a medical ultrasound imaging system based on a ring array\"",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.18061",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.18061",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.18061",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-efe7585c9673a1d0a9f5",
+    "type": "dataset",
+    "domain": "design",
+    "name": "dataset of Design and test of magnetic probe for parallel wave-number measurement of lower hybrid waves in EAST",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.04033",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.04033",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.04033",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-6611b6cdce9a74f7345a",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Research dataset for multi-objective optimization design of photovoltaic skylights in large railway stations",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.15026",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.15026",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.15026",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3fb9ed27579735b27cc7",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Figure Dataset for High-ASRF Y-Shaped Interferometric Array Design and Dual-Aperture Collaborative Brightness Temperature Reconstruction",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.space.0031z",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.space.0031z",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.space.0031z",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e44ec4203ea5c9ff3072",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Dispersion-Oriented Inverse Design of Photonic-Crystal Fiber for Four-Wave Mixing Application",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.07147",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.07147",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.07147",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-600e582691a53a6d41e6",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Cultural semantics and design quality evaluation dataset for Haihunhou motif redesign",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24642623",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24642623",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24642623",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-57c9292a74e9afe3ca69",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Interactive Design Platform",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.018wp",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.018wp",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.018wp",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9b4da59989af2a4fe891",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design of a dual-channel Internet of Things smart switch for laboratory load control and current monitoring: design sources and characterization records",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25585347",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25585347",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25585347",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-443936bd6f96028a272d",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Refractive Index Matching and Optical Performance Enhancement of Y2O3-MnMgO Nanocomposite Ceramics via Mn Solid Solution Design",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.010p0",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.010p0",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.010p0",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-141122f7564277361df2",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Replication Data and Analytical Materials for: A multi-group analysis of culture, brand design, and customer engagement on social media: Evidence from China and Malaysia",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25585572",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25585572",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25585572",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-95943a5954f471dafc5e",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design and Practice of Hypertension Specialized Disease Management System",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.dmh.00348",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.dmh.00348",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.dmh.00348",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-dc9cf452fb3a08fafcbc",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Progress on final design of ITER radial X-ray camera",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.04501",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.04501",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.04501",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-bbebb98633d27e01b8b3",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design and economic calculation of intelligent aeration module for sewage treatment plant based on fuzzy control algorithm",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.34894",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.34894",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.34894",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-5b9dbb4e8e327c5cf1fc",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Research on the Design of Balcony Cat Climbing Frames from a Biophilic Design Perspective - Image Update",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.30121",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.30121",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.30121",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-14ddfca2ee11ac34d2f2",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Reflective terahertz metalens with hybrid phase design for high-efficiency off-axis focusing",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.30273",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.30273",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.30273",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-56ab2de38b9daccc47d2",
+    "type": "dataset",
+    "domain": "design",
+    "name": "data of 'An advanced optical design of Czerny-Turner spectrometer with high flux and low aberration in broadband '",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.05456",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.05456",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.05456",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-032c366ff85782a1241a",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Prototype design of satellite payload for neutron spectrum acquisition",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.j00186.00789",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00186.00789",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00186.00789",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-6a645d2b1aa0ab43af8b",
+    "type": "dataset",
+    "domain": "design",
+    "name": "A Bayesian simulation study of trial design for pattern-guided Kami Guibi-tang during hypnotic withdrawal in older adults",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25586124",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25586124",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25586124",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-111bf8118f6a08b77e54",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Raw data for Design and Assessment of Broad-spectrum Multi-epitope Vaccines against Diverse Bovine Viral Diarrhea Virus Subtypes Based on Reverse Vaccinology",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.12681",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.12681",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.12681",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-560a7c03caa00dbbe389",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design and fabrication of liquid crystal optical phased arrays with wide deflection angle",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.32403",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.32403",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.32403",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9db5fa81f3662aafbbab",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Pre-Compensation Design and Verification of Flexure-Backed Support for Transport Mirrors",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.28220",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.28220",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.28220",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-25877bef2c6d8afa5606",
+    "type": "dataset",
+    "domain": "design",
+    "name": "DDF-ID v1.0: Design daily rainfall, depth-duration ratios and storm patterns for Indonesia",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25583339",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25583339",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25583339",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-931b93752f08f896e679",
+    "type": "dataset",
+    "domain": "design",
+    "name": "ClimCF-ID v1.0: CMIP6 climate change factors for design rainfall in Indonesia",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25583331",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25583331",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25583331",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f5de807bbe93d7536942",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Meteorological and soil data from Bayelva, Svalbard, homogenised data product (version 2: 1998-09-13 to 2024-12-31, design 2: one row per time-step)",
+    "summary": "Research dataset · PANGAEA (2025).",
+    "url": "https://doi.org/10.1594/pangaea.982254",
+    "source": "https://api.datacite.org/dois/10.1594/pangaea.982254",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.1594/pangaea.982254",
+      "year": 2025,
+      "publisher": "PANGAEA"
+    }
+  },
+  {
+    "id": "datacite-e0bc78eff891ea6f97f2",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Meteorological and soil data from Bayelva, Svalbard, homogenised data product (version 2: 1998-09-13 to 2024-12-31, design 1: database)",
+    "summary": "Research dataset · PANGAEA (2025).",
+    "url": "https://doi.org/10.1594/pangaea.981132",
+    "source": "https://api.datacite.org/dois/10.1594/pangaea.981132",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.1594/pangaea.981132",
+      "year": 2025,
+      "publisher": "PANGAEA"
+    }
+  },
+  {
+    "id": "datacite-c1309e2e414768838327",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Spatial UI metaphors in design process",
+    "summary": "Research dataset · Zenodo (2024).",
+    "url": "https://doi.org/10.5281/zenodo.14569055",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.14569055",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.14569055",
+      "year": 2024,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-067583a616056aee5df4",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Allocating a limited simulation budget between direct inverse design and surrogate screening: data and code",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25584180",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25584180",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25584180",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-296cb83c1ef285636bd8",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Reproducibility package: Machine-Learning-Guided Design Windows and Parametric-Yield Reliability of Double-Gate Negative-Capacitance Heterojunction Tunnel FETs",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25577385",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25577385",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25577385",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-51edb3ad010ba6b8a9de",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Structural and Foundation Verification Outputs for Optimized Multi-Tunnel Greenhouse Design Alternatives (M1OPT, M2OPT, and M3OPT)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25576222",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25576222",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25576222",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9e6acd734b4bffd64f38",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Data and code for: Validation design and wind-forcing choices jointly bound inference about reported locust occurrence in Central Asia",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24770222",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24770222",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24770222",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-783a38582bdd1025140d",
+    "type": "dataset",
+    "domain": "design",
+    "name": "IMPROVING THE HYDRAULIC DESIGN OF UNLINED EARTH CANALS BASED ON COUPLED SEDIMENT TRANSPORT CAPACITY AND CRITICAL SHEAR STRESS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25572438",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25572438",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25572438",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e74d55b73373a8ce81a2",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Teaching integrated design in the architectural engineering capstone: underlying data",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25571848",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25571848",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25571848",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-89c8cad39a2925dea2dc",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Supplementary material for: Selective Policy Learning in Ghana's Water Sector: A Hybrid Multi-Criteria Evaluation of the Design of Ghana's 2007 and 2024 National Water Policies",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25571194",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25571194",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25571194",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7ea8ce977273e6f8da26",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Data and code for \"Tourism regulation as a design variable for island microgrids: optimisation, explainable surrogates and cross-regime regret for Saint Martin's Island, Bangladesh\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25555647",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25555647",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25555647",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cca4670155950cbf7ead",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Simulation and measurement data for \"A 915-MHz Rectifier With Resonant-Inductor Matching for Ultra-Low-Power RF Energy Harvesting: Layout-Aware Co-Design\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25470575",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25470575",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25470575",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6fec6e25a9d1b2727256",
+    "type": "dataset",
+    "domain": "design",
+    "name": "CNN weights (CIFAR-10) for \"Inverse design of implicit bias by symmetry, stochasticity and holomorphic parametrizations\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25564570",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25564570",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25564570",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-68099d8b2a0dd2600d45",
+    "type": "dataset",
+    "domain": "design",
+    "name": "CVAE training data and generated peptide/enzyme candidates for AMP, CPP and cellulase design",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20594472",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20594472",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20594472",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d53ef36bb35f70866d68",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Study Design \"MOSAIC MS -MetabolOmic Signatures of disease Activity In predicting Clinical outcomes in Multiple Sclerosis\"",
+    "summary": "Research dataset · University of Nottingham (2026).",
+    "url": "https://doi.org/10.17639/nott.44071",
+    "source": "https://api.datacite.org/dois/10.17639/nott.44071",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.44071",
+      "year": 2026,
+      "publisher": "University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-e803d253fffcb89f374c",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Medical Information Credibility (MedIC) Method: Design study of a robust protocol for credibility annotation of online health information",
+    "summary": "Research dataset · Zenodo (2025).",
+    "url": "https://doi.org/10.5281/zenodo.14710524",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.14710524",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.14710524",
+      "year": 2025,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-40b4748f62bceb6f6e01",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design data, finite element verification results and trained neural operators for the co-design of stiffened composite panels",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25404822",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25404822",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25404822",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7efc20aac44eadbc3f5e",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Simulation data and code for self-consistent decision-feedback design for blind channel-matched equalization",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25556820",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25556820",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25556820",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-35eddc215a4f4ed50127",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Data and code for: Sugarcane Inside and Outside an Official Plot Registry: A Design-Based Comparison with Sentinel-2 and Sentinel-1 Time Series in a District of Northeastern Thailand",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25556790",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25556790",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25556790",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-eb666fdce5042d3f6268",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Replication Package, Ten-Scene Creative Commons Stylized Benchmark, and Supplementary Tables (S1–S4) for: A Comparative Study of Sketch-Guided Stylized Image Generation for Pre-Production Design",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25444072",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25444072",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25444072",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7fa4021a5c4cceca697d",
+    "type": "dataset",
+    "domain": "design",
+    "name": "ai-safety-secure-by-design-semiconductor-architecture",
+    "summary": "Research dataset · Hugging Face (2026).",
+    "url": "https://doi.org/10.57967/hf/12733",
+    "source": "https://api.datacite.org/dois/10.57967/hf/12733",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57967/hf/12733",
+      "year": 2026,
+      "publisher": "Hugging Face"
+    }
+  },
+  {
+    "id": "datacite-7a27e5dfce4c1acd9f25",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Research data for Design Cognition Experiment with 3D Printed Clay Formwork under DfMA",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25554789",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25554789",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25554789",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4030a2a2faa8a3f42d1c",
+    "type": "dataset",
+    "domain": "design",
+    "name": "The effects of depth and style of icon design on task performance under different cognitive loads for virtual emergency - experimental dataset",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.26002",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.26002",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.26002",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-0c150c34cd6267722cc3",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Primary heat transfer system design of the WCCB blanket for multiple operation modes of CFETR",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.04165",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.04165",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.04165",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b8e879732c8b32c0d952",
+    "type": "dataset",
+    "domain": "design",
+    "name": "A Speech-Based Dual-Task Paradigm for Neurocognitive Assessment: Design, Feasibility, and Neuroimaging Evidence",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.29573",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.29573",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.29573",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-06b48405c3904b4d2a47",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Data for: Design Optimization of a High-Power Coupler for a Continuous-Wave Radio-Frequency Quadrupole Accelerator",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.016sa",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.016sa",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.016sa",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-fbf296da0fbd72a7db88",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Complete manuscript data（SEM，Origin，TEM and The Design of Experiments images）",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.j00124.00139",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00124.00139",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00124.00139",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f1c874b84158e10d2d4a",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design, Synthesis, and Pharmacological Evaluation of Novel 6-Substituted Benzo[4,5]imidazo[1,2-c]quinazolin-5(6H)-ylacetic Acid Derivatives as Multifunctional Small-Molecule GLP-1R Agonists for Type 2 Diabetes–Alzheimer's Disease Comorbidity",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.0125v",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.0125v",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.0125v",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-caafcb38ad5907aa7740",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Data and code for: Probing the Attainable Lower Bound of Thermal Conductivity in Silica Aerogels through AI-Guided Inverse Design and Molecular Dynamics",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24865653",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24865653",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24865653",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-beb71b6f55a33eab2e35",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Code and derived data for: Satellite product choice shapes rainfall variability, signal detection and design estimates after gauge calibration: five products at ungauged sites in Ecuador",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25509504",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25509504",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25509504",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-17bca084440a66629d32",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Derived tables for \"Setting surcharge thresholds below the sensor's near field: a design rule for ultrasonic sewer monitoring\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23683803",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23683803",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23683803",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ab286479f01a91f56670",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Narrative Before Category: Toward a Design Theory for AI-Assisted Intake Decisions",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24669454",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24669454",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24669454",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-332e6581acb498c8e9fd",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Visual Impairments Reflective Design Cards",
+    "summary": "Research dataset · The University of Nottingham (2022).",
+    "url": "https://doi.org/10.17639/nott.7231",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7231",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7231",
+      "year": 2022,
+      "publisher": "The University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-32ba4eff041d68164996",
+    "type": "dataset",
+    "domain": "design",
+    "name": "A machine learning pipeline to accelerate the design of in vitro release tests from liposomes",
+    "summary": "Research dataset · University of Nottingham (2025).",
+    "url": "https://doi.org/10.17639/nott.7522",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7522",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7522",
+      "year": 2025,
+      "publisher": "University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-77f9707cf310d9a3d962",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Mind the People: Cards for embedding Human-centred Design Principles in Policymaking (version 1.0, November 2026)",
+    "summary": "Research dataset · University of Nottingham (2026).",
+    "url": "https://doi.org/10.17639/nott.48097",
+    "source": "https://api.datacite.org/dois/10.17639/nott.48097",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.48097",
+      "year": 2026,
+      "publisher": "University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-5342bd2e5db40e5ca4fc",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design and evaluation of new quinazolin-4(3H)-one derived PqsR antagonists as quorum sensing quenchers in Pseudomonas aeruginosa",
+    "summary": "Research dataset · The University of Nottingham (2022).",
+    "url": "https://doi.org/10.17639/nott.7190",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7190",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7190",
+      "year": 2022,
+      "publisher": "The University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-7e3cc4d64a4534b949e4",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Meteorological and soil data from Bayelva, Svalbard, homogenised data product (version 3: 1998-09-13 to 2025-12-31, design 1: database)",
+    "summary": "Research dataset · PANGAEA (2026).",
+    "url": "https://doi.org/10.1594/pangaea.998457",
+    "source": "https://api.datacite.org/dois/10.1594/pangaea.998457",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.1594/pangaea.998457",
+      "year": 2026,
+      "publisher": "PANGAEA"
+    }
+  },
+  {
+    "id": "datacite-69e8997d5874b14568ee",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Meteorological and soil data from Bayelva, Svalbard, homogenised data product (version 3: 1998-09-13 to 2025-12-31, design 2: one row per time-step)",
+    "summary": "Research dataset · PANGAEA (2026).",
+    "url": "https://doi.org/10.1594/pangaea.998456",
+    "source": "https://api.datacite.org/dois/10.1594/pangaea.998456",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.1594/pangaea.998456",
+      "year": 2026,
+      "publisher": "PANGAEA"
+    }
+  },
+  {
+    "id": "datacite-87aa8a00856abfc62503",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Code and data for: Finite spectral resolution in Bloch surface wave sensors: how much does free-thickness design add to an optimized periodic stack?",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35386243.v4",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35386243.v4",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35386243.v4",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-96ac212a087190b74250",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Joint evaluation of plant layout and batch production capacity in a dairy plant using discrete-event simulation and factorial design: simulation model, data and scripts",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25464813",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25464813",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25464813",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3d085ab164fbbddb2b60",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Deep learning design of programmed enhancer pairs",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19463375",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19463375",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19463375",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9aeedd3f4b26ccc8a081",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Data and code for \"Distance and Similarity Measures for q-Rung Orthopair Fuzzy Sets: An Axiomatic Audit and Design Rules\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25184238",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25184238",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25184238",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-492503c957c8c45cfe56",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Simulation results supporting \"Inverse design of Carnot batteries under path-dependent electricity market development\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25541047",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25541047",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25541047",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e08fea76ab70b3fea7ea",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Supplementary files for \"Modular Building Systems and Their Design Criteria across Material, Building and Urban Scales: A Scoping Review\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25527619",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25527619",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25527619",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c2b37aae22cfd5096f82",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Analysis scripts and results for: Vertical precision, flat routing and DEM choice at road crossings: effects on catchment area and design flow across Kenya",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25152975",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25152975",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25152975",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-58cd486db7750f1146fb",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Synthetic Grid Network Model for Regime-Dependent Assessment of Intersection Design (PTV Vissim)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21188283",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21188283",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21188283",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ec2b82f495f42c67a90f",
+    "type": "dataset",
+    "domain": "design",
+    "name": "MS Data Design Catalogue",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25539934",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25539934",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25539934",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0e71e1e61ec5d6ca3d57",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Who Decides What Reaches the Classroom? Human Judgment in Generative AI–Assisted Instructional Design",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25537008",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25537008",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25537008",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1e37eb93f704645b7ff5",
+    "type": "dataset",
+    "domain": "design",
+    "name": "SCAPS-1D data set for: Specific-power and radiation-tolerance co-design of lead-free FA0.75Cs0.25SnI3 perovskite solar cells on ultrathin polyimide for space power",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25536401",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25536401",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25536401",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c5620aad003417c0512a",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Requirements-Design Traceability and Alignment in Spec-Driven Development",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35465755.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35465755.v1",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35465755.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-5e47c6e827de052c7421",
+    "type": "dataset",
+    "domain": "design",
+    "name": "DESIGN AND MANAGEMENT OF A DIGITAL PLATFORM FOR FINANCING INVESTMENT PROJECTS BASED ON MUDARABAH PRINCIPLES",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25535822",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25535822",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25535822",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e75b2bdad1f0e2038304",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Data supporting the thesis titled \"Machine Learning Approaches to Reaction Design and Optimisation\" by Samuel George Espley",
+    "summary": "Research dataset · University of Bath (2026).",
+    "url": "https://doi.org/10.15125/bath-01455",
+    "source": "https://api.datacite.org/dois/10.15125/bath-01455",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15125/bath-01455",
+      "year": 2026,
+      "publisher": "University of Bath"
+    }
+  },
+  {
+    "id": "datacite-7793aaa31469c495a2ac",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Mission-Driven Multidisciplinary Preliminary Design of Remotely Operated Underwater Vehicles: Computational Reproducibility Package",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25533350",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25533350",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25533350",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cf74461f6fff6eea8234",
+    "type": "dataset",
+    "domain": "design",
+    "name": "The Effect of Iteration on the Design Performance of Primary School Children",
+    "summary": "Research dataset · DataverseNL (2020).",
+    "url": "https://doi.org/10.34894/kujluo",
+    "source": "https://api.datacite.org/dois/10.34894/kujluo",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34894/kujluo",
+      "year": 2020,
+      "publisher": "DataverseNL"
+    }
+  },
+  {
+    "id": "datacite-990e48c22941ca226b19",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Value-sensitive design and full-scale implementation report for Cyprus",
+    "summary": "Research dataset · DataverseNL (2025).",
+    "url": "https://doi.org/10.34894/xfxtzt",
+    "source": "https://api.datacite.org/dois/10.34894/xfxtzt",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34894/xfxtzt",
+      "year": 2025,
+      "publisher": "DataverseNL"
+    }
+  },
+  {
+    "id": "datacite-681fd3046233a608c841",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Training code and input data for hysteresis prediction of RC columns from design information",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25529965",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25529965",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25529965",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ffb247ad90fc9878e470",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design and frequency optimisation of a corner-conformal directional eddy current probe",
+    "summary": "Research dataset · IEEE DataPort (2026).",
+    "url": "https://doi.org/10.21227/9mpp-r156",
+    "source": "https://api.datacite.org/dois/10.21227/9mpp-r156",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.21227/9mpp-r156",
+      "year": 2026,
+      "publisher": "IEEE DataPort"
+    }
+  },
+  {
+    "id": "datacite-adf7a5144e3e1d7bcd88",
+    "type": "dataset",
+    "domain": "design",
+    "name": "A response superposition theorem for graded piezoresistive foams: global design limits and single-device separation of contact size and force: simulation code and data",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25488219",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25488219",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25488219",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e2078b7e087e5778cf2d",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Design and optimization of universally biodegradable blends from brittle and tough polyhydroxyalkanoates: Effects of blending ratio and peroxide addition on blend performance",
+    "summary": "Research dataset · Borealis (2026).",
+    "url": "https://doi.org/10.5683/sp4/69oca0",
+    "source": "https://api.datacite.org/dois/10.5683/sp4/69oca0",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5683/sp4/69oca0",
+      "year": 2026,
+      "publisher": "Borealis"
+    }
+  },
+  {
+    "id": "datacite-860cd7387fdfdb32fe28",
+    "type": "dataset",
+    "domain": "design",
+    "name": "JGI Gold Study Gs0142514 for DNA design in Sorghum",
+    "summary": "Research dataset · Center for Advanced Bioenergy and Bioproducts Innovation (CABBI), Urbana, IL (United States) (2019).",
+    "url": "https://doi.org/10.82250/17434431",
+    "source": "https://api.datacite.org/dois/10.82250/17434431",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.82250/17434431",
+      "year": 2019,
+      "publisher": "Center for Advanced Bioenergy and Bioproducts Innovation (CABBI), Urbana, IL (United States)"
+    }
+  },
+  {
+    "id": "datacite-08de28b0d66880711327",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Supplementary material: Design-based research about virtual oceanography fieldwork as an authentic learning environment",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25528836",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25528836",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25528836",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-62da474442b583570de0",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Dataset for: On the Time and Energy Optimality Trade-offs in Zero Vibration Input Shaping Design Problems",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25386805",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25386805",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25386805",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bb7e8ed3eca7bdcec0a3",
+    "type": "dataset",
+    "domain": "design",
+    "name": "Dataset and codes for inverse design of mid-infrared QR-code-like metasurface bandpass filters via a capsule-enhanced broadband surrogate",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/j39cgjwhx6.1",
+    "source": "https://api.datacite.org/dois/10.17632/j39cgjwhx6.1",
+    "tags": [
+      "design",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/j39cgjwhx6.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  }
+]

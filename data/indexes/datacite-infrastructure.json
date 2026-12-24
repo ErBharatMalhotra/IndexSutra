@@ -1,0 +1,3089 @@
+[
+  {
+    "id": "datacite-742fdc57f316973308d4",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Dataset for: Beyond RGB: Thermal, LiDAR and Contact-Based NDT Payloads for UAV Infrastructure Inspection: A Review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25589352",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25589352",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25589352",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e2e3a9b7093f21868c87",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Sovereign Master Ledger & Executive Due Diligence White Paper: The Zhonghe Tang Open-Science Art Asset Infrastructure (320+ ORCID / 520+ DataCite / 250+ NLM Matrix) / 中和堂主權藝術資產與開放科學總綱白皮書:金融盡職調查、司法級光譜取證與百年傳承驗證矩陣",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24420847",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24420847",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24420847",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e944297bb817f3367178",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Chilean Water, Mining, Energy & Industrial Infrastructure Footprint Dataset (DD-OMEGA-AUTO-024) [DD-OMEGA-AUTO-024]",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25596909",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25596909",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25596909",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2fb232d577447d7ce8c4",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Replication package: Mission reliability and life-cycle cost of infrastructure inspection technologies under electronic warfare",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22687045",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22687045",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22687045",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-566c15eda88d1f8ee864",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Data Infrastructure and Frontier Technology Entrepreneurship: How Public Data Openness Reshapes Regional Venture Creation",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.41371",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.41371",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.41371",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-76cd33e135b84c603e40",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "State Utility Regulatory Filings: Pharmaceutical Infrastructure Utility Metrics and Risk Scores (DD-OMEGA-AUTO-021) [DD-OMEGA-AUTO-021]",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25587531",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25587531",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25587531",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c7b74011d3d07ce8955e",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Shadow AI infrastructure census, December 2026: aggregate tables by technology class, product, sector and top-level domain",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25584547",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25584547",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25584547",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cb998056d07ba5b26cbf",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Shadow AI infrastructure census: Passive Census of Self-Hosted AI Hosts - Classes, Traffic Roles",
+    "summary": "Research dataset · IEEE DataPort (2026).",
+    "url": "https://doi.org/10.21227/dcwk-mp94",
+    "source": "https://api.datacite.org/dois/10.21227/dcwk-mp94",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.21227/dcwk-mp94",
+      "year": 2026,
+      "publisher": "IEEE DataPort"
+    }
+  },
+  {
+    "id": "datacite-2c5e396ade96aa300568",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Self-Hosted AI Infrastructure on the Public Internet: Aggregate Census Tables for 241,892 Hosts (December 2026)",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35484283.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35484283.v1",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35484283.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-c80569ac8b5ee92c6ed0",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Replication package for: Information Cannot Substitute for Water: Digital Infrastructure and the Climate Resilience of the Water–Food–Energy Nexus in 183 Economies, 2000–2022",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25582112",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25582112",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25582112",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-95c0d6a1086121d252a3",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Establish an Information Integration and Data Sharing Platform for National Quality Infrastructure (NQI) in China",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.33820",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.33820",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.33820",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ae24a8fd94a9007ff1f9",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Data and code for: Do fee waivers widen participation in scholarly infrastructure? Evidence from Crossref's Global Equitable Membership programme",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25576586",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25576586",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25576586",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1b4555c3d7b0b6c4e9da",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Replication package for: From Prompting to Agents: An Empirical Study of System-Level Augmentation for Small Language Models in Infrastructure-as-Code Generation",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25570096",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25570096",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25570096",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-85fa54bde6fea0667339",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Text Service Infrastructure: Humboldt Digital DB + SRC [STABLE]",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.17158145",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.17158145",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.17158145",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-03f339b9ef660e218527",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Unveiling hidden disparities of transport infrastructure between the Global North and South",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20927864",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20927864",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20927864",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d6636704f6d90a710538",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Infrastructure real estate investment trusts and credit spillovers among local government financing vehicles in Chinese cities",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25548842",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25548842",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25548842",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-445fc09d38291815743f",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Analytical Framework for Studying Ukraine's Innovation Infrastructure in the Context of Digitalisation and Neo-Industrial Recovery: Open Research Data",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25524137",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25524137",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25524137",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f59adbfbb565a360a519",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Survey data on employee motivation, compensation, job satisfaction, job autonomy, work-life balance and performance in construction and infrastructure firms, Bhopal, India",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/smm5hzvv2s",
+    "source": "https://api.datacite.org/dois/10.17632/smm5hzvv2s",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/smm5hzvv2s",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-8d07c0f2890330e1bb29",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Mechanism-Based Electrochemical Assessment of Corrosion in Reinforced Concrete and Steel Infrastructure: A Systematic and Statistical Review",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/v5fty2jkyp.1",
+    "source": "https://api.datacite.org/dois/10.17632/v5fty2jkyp.1",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/v5fty2jkyp.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-ea04205ee7b07302ffa6",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Computational Data and Models for the Latitude-Dependent Techno-Economics of Integrated Solar–Hydrogen Infrastructure",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/cgbvdk9t7v.1",
+    "source": "https://api.datacite.org/dois/10.17632/cgbvdk9t7v.1",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/cgbvdk9t7v.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-4ac8377328f2d0c28729",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "A Privacy-Preserving Infrastructure for Multimodal Human Mobility Sensing: Research Dataset and Analysis Code",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23533752",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23533752",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23533752",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-20c9df7b87406776cddc",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "OpenGasGrid - European gas infrastructure data for energy system modeling",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24751861",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24751861",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24751861",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-21f30bcb1cf3fedc8d6f",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "NSFC WS1 Mid-Term Dataset: Natural Disaster Conditional Value-at-Risk (CoVaR) at China's Non-Renewable Energy Infrastructure Sites, 2016–2024",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25520715",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25520715",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25520715",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4c6f2fa86fd789ee0d86",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Data Package: Audited AI Screening of Dispersed Farmland Infrastructure Across China",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35462815.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35462815.v1",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35462815.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-82a782ed9cae00473bb9",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Economic infrastructure development increases the burden of childhood malaria control in Africa",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24810819",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24810819",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24810819",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7fd44670e5480832ae5f",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Code and derived data for: Spatial clustering and population-relative inequality of public EV charging infrastructure in Indonesia",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/r2zhn5g9n8.1",
+    "source": "https://api.datacite.org/dois/10.17632/r2zhn5g9n8.1",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/r2zhn5g9n8.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-8362a9ebc3a7cdb5abb7",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Replication data and code for \"Bonds make conservation citizens, but not yet participants: place attachment, relational values, and the channel infrastructure gap in Chilean Patagonia\"",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/y25j78thvx.1",
+    "source": "https://api.datacite.org/dois/10.17632/y25j78thvx.1",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/y25j78thvx.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-726b3129525fc2d15e41",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Supporting data and methodological records for Reservoirs as conditional adaptation infrastructure under climate change: A systematic review of sustainable water systems in South America",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23780176",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23780176",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23780176",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fb6896d734f6deca119d",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Code and Data for \"A Mixed-Integer Optimization Model for Passive Counter-UAS Defense of Infrastructure Sites\"",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/yrgz726pr9.2",
+    "source": "https://api.datacite.org/dois/10.17632/yrgz726pr9.2",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/yrgz726pr9.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-04ca2fa971d4c0b9d72b",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "niclambrou/ca-wildfire-social-infrastructure-loss: CA Wildfire Social Infrastructure Loss",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20767275",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20767275",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20767275",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-04bae034d085140c0e7a",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Authenticated telemetry and decision deadlines for secure monitoring of U.S. drinking water infrastructure",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25428182",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25428182",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25428182",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5c1bac8b7a495100a031",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Data and code from: A portable egg incubation system for three-spined sticklebacks in low-infrastructure settings",
+    "summary": "Research dataset · Dryad (2026).",
+    "url": "https://doi.org/10.5061/dryad.jh9w0vttd",
+    "source": "https://api.datacite.org/dois/10.5061/dryad.jh9w0vttd",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5061/dryad.jh9w0vttd",
+      "year": 2026,
+      "publisher": "Dryad"
+    }
+  },
+  {
+    "id": "datacite-94440f4dbdc5e5abe12e",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "The Human Infrastructure of Healthcare (Part 5 of 5): reproducibility package",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25459889",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25459889",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25459889",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9d951c4401f11b65857a",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Replication package: Public investment, infrastructure and sustainable water development efficiency in Latin America and the Caribbean. A dynamic DEA-SBM analysis, 2008–2022",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24141037",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24141037",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24141037",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b135341cb0b46178fafa",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Replication package for Do Infrastructure-as-Code Analyzers Check Availability? Tool Coverage and the Prevalence of Availability Omissions in Open-Source Kubernetes Manifests",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25398771",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25398771",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25398771",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f7964ec9fdfb0562bb8b",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Metrology and the Quality Infrastructure for the Digital Product Passport",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.33826",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.33826",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.33826",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-1b070fbbec2c7f6d3028",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Determinants of Intra-Regional Trade Performance in the East African Community (EAC): Evidence from Regional Integration, Economic Size and Infrastructure Development - Dataset",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35444251",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35444251",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35444251",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-8d237c48c26d7ab80216",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Underlying data for: \"When most visitors arrive on their own: a case study of destination infrastructure catching up with self-guided tourism in Bukhara, Uzbekistan\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25445720",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25445720",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25445720",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ff757f8722abbb067fe7",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "ASSET: A Global Energy and Transport Infrastructure Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25392403",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25392403",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25392403",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c13493fcc3c6aed9fc10",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Adoption and reported sustainability performance in infrastructure projects: a configurational analysis of coupling practices",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25430290",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25430290",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25430290",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a36a819f8a2bf33873cd",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "THE IMPACT OF TRANSPORT INFRASTRUCTURE ON ECONOMIC DEVELOPMENT",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25429099",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25429099",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25429099",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4611cb15bc1617b89914",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Replication Package for Methods and Tools for Testing Infrastructure as Code Programs",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25417024",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25417024",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25417024",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-60847860e7d1a98813df",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Replication Data for: Securing the Digital Edge: Security Management, ICT Infrastructure and Firm Scale in an Emerging Market",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19430762",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19430762",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19430762",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1d982f8312082566ad3e",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Model configurations and processed output for \"Modeling tsunami-induced sediment transport and erosion with implications for coastal infrastructure vulnerabilities\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.18356240",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.18356240",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.18356240",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-08e4ae84cc27814c011a",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Reframing the AI Compute Continuum: Workload-Resource-Location Fit in Sustainable Platform Infrastructure",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25392958",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25392958",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25392958",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ce000ffeaf2b6faa1b48",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "City-level solar photovoltaic potential of European cities interested in the Cities Mission: rooftops, parking facilities and transport infrastructure",
+    "summary": "Research dataset · European Commission, Joint Research Centre (2026).",
+    "url": "https://doi.org/10.2905/jrc.t6erpz0",
+    "source": "https://api.datacite.org/dois/10.2905/jrc.t6erpz0",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.2905/jrc.t6erpz0",
+      "year": 2026,
+      "publisher": "European Commission, Joint Research Centre"
+    }
+  },
+  {
+    "id": "datacite-54415a03f30ce908880a",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Digitalisation in the Quality Infrastructure-Perspectives from NOVO Nordisk",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.33818",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.33818",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.33818",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-aa45f20c36aad7cf168b",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Order statistics and the forensic detection of collusion in public infrastructure projects",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.31113532.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.31113532.v1",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.31113532.v1",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-a11bf798c19727c7a146",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Characterizing and Optimizing File-System I/O of LLM Coding-Agent Workloads: Implications for AI Agent Sandbox Infrastructure (Artifact)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24551800",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24551800",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24551800",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-121664157bf17e373c80",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "PD-Defect: A Field-Captured Smartphone Image Dataset for AI-Based Inspection of Power Distribution Infrastructure",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34329402",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34329402",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34329402",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-6282079a801b8fa0215f",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Data and code for: Recorded Causes of Delay in World Bank–Financed Infrastructure: Evidence from 2,747 Completion Reports Coded with a Validated Large Language Model",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24672500",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24672500",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24672500",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-13f8f777c663ebefeee8",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Replication Package for: All Clear for Takeoff: Evidence from Airports on the Effects of Infrastructure Privatization",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/rjo6hr",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/rjo6hr",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/rjo6hr",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-e4047834d0844f44d4d6",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Digital Calibration Certificate in a Trusted Quality Infrastructure Federated Data Space-A Proof of Concept",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.33817",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.33817",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.33817",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2271851a8d622233be25",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Additional file 11 of Digital infrastructure and psychiatrist workforce scarcity in 15 middle eastern and South Asian countries: an ecological analysis with a WHO atlas 2024 sensitivity assessment",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35352387.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35352387.v1",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35352387.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-c851494bbd6f94507b79",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Additional file 10 of Digital infrastructure and psychiatrist workforce scarcity in 15 middle eastern and South Asian countries: an ecological analysis with a WHO atlas 2024 sensitivity assessment",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35352384.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35352384.v1",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35352384.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-b72454fc5317f66603cc",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Additional file 8 of Digital infrastructure and psychiatrist workforce scarcity in 15 middle eastern and South Asian countries: an ecological analysis with a WHO atlas 2024 sensitivity assessment",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35352378.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35352378.v1",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35352378.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-9d8fde6450920c28da48",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Additional file 6 of Digital infrastructure and psychiatrist workforce scarcity in 15 middle eastern and South Asian countries: an ecological analysis with a WHO atlas 2024 sensitivity assessment",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35352372",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35352372",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35352372",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-6906f1cea51b8cbc14f5",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Additional file 3 of Digital infrastructure and psychiatrist workforce scarcity in 15 middle eastern and South Asian countries: an ecological analysis with a WHO atlas 2024 sensitivity assessment",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35352363.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35352363.v1",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35352363.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-b2f04da3d09c1a95ac9d",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Additional file 2 of Digital infrastructure and psychiatrist workforce scarcity in 15 middle eastern and South Asian countries: an ecological analysis with a WHO atlas 2024 sensitivity assessment",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35352360",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35352360",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35352360",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-36dcd4c6e9502aef54f5",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Additional file 1 of Digital infrastructure and psychiatrist workforce scarcity in 15 middle eastern and South Asian countries: an ecological analysis with a WHO atlas 2024 sensitivity assessment",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35352357.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35352357.v1",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35352357.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-e0098f7a284ca08f4243",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "A spatial approach to evaluating the multiple benefits of Sustainable Drainage Systems using blue-green infrastructure",
+    "summary": "Research dataset · University of Nottingham (2017).",
+    "url": "https://doi.org/10.17639/nott.59",
+    "source": "https://api.datacite.org/dois/10.17639/nott.59",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.59",
+      "year": 2017,
+      "publisher": "University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-2d1aeb336a51d003aaa1",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Recognising barriers to implementation of Blue-Green Infrastructure: a Newcastle case study",
+    "summary": "Research dataset · University of Nottingham (2017).",
+    "url": "https://doi.org/10.17639/nott.39",
+    "source": "https://api.datacite.org/dois/10.17639/nott.39",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.39",
+      "year": 2017,
+      "publisher": "University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-58c4e017534264cefcd4",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Data and code for: Hidden winter deficits in public electric vehicle charging infrastructure",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24687078",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24687078",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24687078",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f8f75c15db86a535f443",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Replication Data and Code for Electricity Prices, Connection Delays and Investment Viability in European AI Infrastructure",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/mctbh2cg5r.1",
+    "source": "https://api.datacite.org/dois/10.17632/mctbh2cg5r.1",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/mctbh2cg5r.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-ab4cf5904e0ff1a9929e",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Quantum-Adaptive Neural-Blockchain Defense Grid (QANBDG) A Defensive-Only, Post-Quantum Reference Architecture for Securing Operational and Classified Critical Infrastructure (FAIR-D Canon )",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.18128389",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.18128389",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.18128389",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-100f2d76fdc7bed3a64c",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "OpenStorm US: an open benchmark and schema crosswalk of municipal stormwater infrastructure data (v1.0.1)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25279083",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25279083",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25279083",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4fa91d74a1eb6591e2df",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Source data and code for: Open monitoring infrastructure decides whose air pollution exposure is seen",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25212661",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25212661",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25212661",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-36a7bd384278405e5437",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "A FAIR2 mental health survey dataset from Kilifi County, Kenya: demonstrating AI-ready data standards for data infrastructure in Africa",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25231486",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25231486",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25231486",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1ed78db7112ba6e50e1e",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "OpenStorm US: an open benchmark and schema crosswalk of municipal stormwater infrastructure data (v1.0.0)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23608127",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23608127",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23608127",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ab0505e060e310784e1b",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Model inputs, test cases and supporting data for \"Parametric Assessment of Urban Green Infrastructure and Physical Barriers on Highway Traffic Pollution Dispersion\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25256708",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25256708",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25256708",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c1605d45f7dad11b18dc",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Revenue and investment data for rural drinking water infrastructure in Africa 2021-2024",
+    "summary": "Research dataset · Dryad (2026).",
+    "url": "https://doi.org/10.5061/dryad.7pvmcvf7r",
+    "source": "https://api.datacite.org/dois/10.5061/dryad.7pvmcvf7r",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5061/dryad.7pvmcvf7r",
+      "year": 2026,
+      "publisher": "Dryad"
+    }
+  },
+  {
+    "id": "datacite-c6d7a5ea74a90ac0bea1",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Persistent Cognitive Infrastructure for Physical AI: Open Navigation Robotics Workload Evaluation",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25057968",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25057968",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25057968",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-24590155ca7c7de59a5f",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Asset Recovery and Infrastructure Financing in the Republic of Kazakhstan: The Public Finance Framework of the Special State Fund, Financial Traceability and Assessment of Public Infrastructure Projects",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25252765",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25252765",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25252765",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4b122646e7deb27bf2bf",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Main Analysis Sample, 2006–2024: Green and Gray Infrastructure and Carbon Emission Intensity in 279 Chinese Prefecture-Level Cities",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24559952",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24559952",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24559952",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7d401ee11e9572d01970",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Digital infrastructure for the inclusion of Small and Medium Enterprises (SMEs) in design for distributed manufacturing and assembly construction ecosystems",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33995372.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33995372.v1",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33995372.v1",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-2046c46cadc98f3bad2d",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Replication Package for \"Chinese Infrastructure Finance, Debt Accumulation, and Economic Performance: Comparative Evidence from Belt and Road Economies\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25233990",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25233990",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25233990",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-baa20c37310101259b77",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Text Service Infrastructure: Jean Paul Briefe DB + SRC [STABLE]",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.17482832",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.17482832",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.17482832",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2539ba0c577f215b8be8",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Text Service Infrastructure: Kant DB + SRC [STABLE]",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.18952593",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.18952593",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.18952593",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d49701919acada77a6bd",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Text Service Infrastructure: Epigraphic Database Heidelberg DB + SRC [STABLE]",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.17131435",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.17131435",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.17131435",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bd2ccba0d87853820335",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Replication Data for: Digital Infrastructure in Thin Markets: Evidence from a Tribal-Led Broadband Rollout",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/qvgpnz",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/qvgpnz",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/qvgpnz",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-52bbbca9937fe8e18668",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Extended data for: A bilingual criteria-based framework for significance assessment of water infrastructure: benchmarked aggregation, validated weight scale, and instrument-anchored recommendations",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25109109",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25109109",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25109109",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ecfc7c3e672aa7e38871",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Data and supplementary material for Who Finances Orbital Infrastructure and Why It Matters",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25203743",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25203743",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25203743",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6ce0d71f93096abea80a",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Data and code for: From single instruments to coordinated control of debt service coverage: a systematic review and framework for financial resilience in infrastructure public–private partnerships",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/7k93k2479r.1",
+    "source": "https://api.datacite.org/dois/10.17632/7k93k2479r.1",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/7k93k2479r.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-e8cf30ff22b112cbe7d9",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Replication Data for Inflation Risk Sharing in Infrastructure PPPs: A Dynamic Contractual Framework under Government Financing Constraints",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/xvw9knh2sx.1",
+    "source": "https://api.datacite.org/dois/10.17632/xvw9knh2sx.1",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/xvw9knh2sx.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-8d694df37a545d7c3749",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Supplementary material for \"What is Openscholar? Open evidence infrastructure for the Global South\"",
+    "summary": "Research dataset · Openscholar (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25199267",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25199267",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25199267",
+      "year": 2026,
+      "publisher": "Openscholar"
+    }
+  },
+  {
+    "id": "datacite-514f087e665668b248d3",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Detecting digital dependence: Inferring government use of hyperscale cloud from internet infrastructure data",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25196930",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25196930",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25196930",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d8bcc0fc5a794549a9ed",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Replication Package: Trust Infrastructure for Global Research-Funding Data - Building, Auditing, and Hardening a Multi-Source Evidence Array",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23803319",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23803319",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23803319",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-987180671fea58137dfb",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Artificial Intelligence for Electric Vehicle Charging Infrastructure: A Critical Survey of Technologies, Challenges, and Future Directions",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25178666",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25178666",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25178666",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7e00c928cf3535b525ee",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Replication Data for \"Public agricultural data infrastructure and boundary-breaking agricultural technological innovation: evidence from China's agricultural and rural big data platform policy\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25180647",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25180647",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25180647",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5bde87b759e9a03e774a",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "CORE: An AI Compute Pricing, Infrastructure, and Energy Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24790779",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24790779",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24790779",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cca32d1b4d33bd4797b9",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Local Health Department Infrastructure Study, 1999-2000: [United States]",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr03185.v2",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr03185.v2",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr03185.v2",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-0efd0d25a0e665d3685f",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Exploratory UAVDT vehicle-counting results for Beyond Detection Accuracy: Reliable Real-Time Infrastructure-Based Traffic Perception Under Domain Shift",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25164776",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25164776",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25164776",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7219012b8c473c5ab498",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Aggregate evaluation results for Beyond Detection Accuracy: Reliable Real-Time Infrastructure-Based Traffic Perception Under Domain Shift",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25147329",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25147329",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25147329",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-365b85e77e1f5d20c791",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "2027 US Cloud Infrastructure & DevTools Sales OTE & Consumption Quota Benchmarks",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25144199",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25144199",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25144199",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7b273584b9693144fda6",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Color Infrastructure: research materials for a critical review of urban colour governance",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24273487",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24273487",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24273487",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-60e536d6fa0189cd07c9",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Irrigation access and agricultural market participation amid infrastructure constraints and climate shocks in Somalia: a cross-sectional analysis of national household survey data",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25125694",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25125694",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25125694",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-19e49758ac7cc55a016d",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Replication package: Security of LLM-Based Agentic Systems: A Systematic Review and Attack-by-Defence Evidence Map with a Critical-Infrastructure Perspective",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25114468",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25114468",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25114468",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-de5a4fe22b2f71bbaa48",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Proximity to Transportation and Residential Infrastructure as a Primary Driver of Microplastic Accumulation in Agricultural Soils A Case Study in Central Luzon Philippines (DATASET)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25109291",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25109291",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25109291",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-87b85cfdd194fbc1eca5",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Dataset 3: Q5-GSE Resilient Smart Educational Infrastructure Audit Matrix (24-Indicator ISO 21001:2025 &amp; Smart Campus Diagnostic Workbook)",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/hkmtbz86bt",
+    "source": "https://api.datacite.org/dois/10.17632/hkmtbz86bt",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/hkmtbz86bt",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-6c1f73acc69658148ac6",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Calculation sheet for: Denominator Choice and Cost Boundary in Design-Stage Unit Indicators for Wastewater Infrastructure: A Three-Case Disclosure Audit",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25090392",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25090392",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25090392",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7642f12c725f0507e614",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "CIP Citation Map v1.0: Journals, Articles and Citations of Humanities and Social Sciences Journals in Open Scholarly Infrastructure, Global North and South (December 2026)",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/bh27o2",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/bh27o2",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/bh27o2",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-f1a989c5a944574cd5da",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Data Files for \"The 2030 National Charging Network: Estimating U.S. Light-Duty Demand for Electric Vehicle Charging Infrastructure\"",
+    "summary": "Research dataset · National Renewable Energy Laboratory (2026).",
+    "url": "https://doi.org/10.15483/3376965",
+    "source": "https://api.datacite.org/dois/10.15483/3376965",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15483/3376965",
+      "year": 2026,
+      "publisher": "National Renewable Energy Laboratory"
+    }
+  },
+  {
+    "id": "datacite-2fe4ca67a978ec0d9b37",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "EVI-X Electric Vehicle Infrastructure Toolbox",
+    "summary": "Research dataset · National Renewable Energy Laboratory (2026).",
+    "url": "https://doi.org/10.15483/3376964",
+    "source": "https://api.datacite.org/dois/10.15483/3376964",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15483/3376964",
+      "year": 2026,
+      "publisher": "National Renewable Energy Laboratory"
+    }
+  },
+  {
+    "id": "datacite-df19c99aa96e1ba7ecdf",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Data Files for 'The 2030 National Charging Network: Estimating U.S. Light-Duty Demand for Electric Vehicle Charging Infrastructure'",
+    "summary": "Research dataset · National Renewable Energy Laboratory (2026).",
+    "url": "https://doi.org/10.15483/1996812",
+    "source": "https://api.datacite.org/dois/10.15483/1996812",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15483/1996812",
+      "year": 2026,
+      "publisher": "National Renewable Energy Laboratory"
+    }
+  },
+  {
+    "id": "datacite-e8f0fad683a9d51f0e3c",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Cooperative Automated Cohort Driving on Connected Infrastructure, Arterial Roadways, and Highways: Final Project Demonstration and System-of-Systems Model Correlation",
+    "summary": "Research dataset · National Renewable Energy Laboratory (2026).",
+    "url": "https://doi.org/10.15483/2290330",
+    "source": "https://api.datacite.org/dois/10.15483/2290330",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15483/2290330",
+      "year": 2026,
+      "publisher": "National Renewable Energy Laboratory"
+    }
+  },
+  {
+    "id": "datacite-09323d8800daaa929687",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Leveraging Europe's petrochemical infrastructure to mitigate carbon emissions and enhance strategic autonomy",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24344032",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24344032",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24344032",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-43afa3ec012f5373985e",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Dataset for \"OllamaDrama: Designing and Deploying a Honeypot to Measure Attacks on Exposed LLM Infrastructure\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25042114",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25042114",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25042114",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4a480721c40fdfd320f8",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Species richness of vascular plants, butterflies and bumblebees in linear infrastructure habitats and the historical and present grassland cover in a 2 km buffer surrounding each habitat",
+    "summary": "Research dataset · Swedish University of Agricultural Sciences (2023).",
+    "url": "https://doi.org/10.5878/et9j-1p32",
+    "source": "https://api.datacite.org/dois/10.5878/et9j-1p32",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5878/et9j-1p32",
+      "year": 2023,
+      "publisher": "Swedish University of Agricultural Sciences"
+    }
+  },
+  {
+    "id": "datacite-939ed2db6fc0d7cbea92",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Data on Digital Infrastructure, Financial Inclusion and Fiscal Capacity",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25050641",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25050641",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25050641",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3025194e1bbe897b18ce",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "High-tech exports and knowledge stocks in AI and ICT in the European Union: The role of e-government and telecommunications infrastructure",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25047856",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25047856",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25047856",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2318316e7e52e34198f7",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Hungary payment infrastructure: accounts, cards, ATMs and POS (Magyar Nemzeti Bank)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25039587",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25039587",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25039587",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9061cc316a3c6d943d70",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Auditing Runtime Selection of Post-Quantum Cryptography Profiles in Three Critical Infrastructure Workload Models",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25030693",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25030693",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25030693",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-28fc8386d0df2cc74e17",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Replication Data and Code for Beyond Billions Committed: Infrastructure Delivery Gaps, Energy Access and Climate Accountability in Chinese Energy Finance in Africa",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25030697",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25030697",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25030697",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-87c80a254a90bca97f68",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Replication Data and Code for: Digital Public Infrastructure and Sustainable Development: Net Effects and Multiple Causal Pathways of the GovTech Ecosystem",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25024276",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25024276",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25024276",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9721e3d00555a1aa978a",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Infrastructure-critical weather and climate variables for the United States, 1979–2100",
+    "summary": "Research dataset · Stanford Digital Repository (2026).",
+    "url": "https://doi.org/10.25740/xz676qm0434",
+    "source": "https://api.datacite.org/dois/10.25740/xz676qm0434",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25740/xz676qm0434",
+      "year": 2026,
+      "publisher": "Stanford Digital Repository"
+    }
+  },
+  {
+    "id": "datacite-0f465db9b73aea72f143",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Solar PV and Energy Storage: Grid Challenges, Engineering Responses and the Protection of Storage as Critical Infrastructure",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25021239",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25021239",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25021239",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-256a2bd90be1967d2782",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Digital trust infrastructure for cross-border renewable hydrogen markets: coding matrix, architecture rubric, synthetic evidence graph and reproducibility code",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24942754",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24942754",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24942754",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8eb72118fdcab1eb0430",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "CARAVAN ROUTES AND TRADE INFRASTRUCTURE OF KHOREZM IN THE 9TH–12TH CENTURIES",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25009983",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25009983",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25009983",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6c800382b9dcd1619b7f",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Practical Assessment of School Infrastructure Resilience under Multiple Hazards: Evidence from Schools in Guwahati, India",
+    "summary": "Research dataset · ASCE (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25008038",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25008038",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25008038",
+      "year": 2026,
+      "publisher": "ASCE"
+    }
+  },
+  {
+    "id": "datacite-fb1490d6a95d19b4f785",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Supplementary Materials for [A Systematic Review on Building Information Modelling Adoption Barriers in Post-Construction Infrastructure Asset Management]: Quality Assessment Scores, and Data Extraction Matrix",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24991214",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24991214",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24991214",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-46a10a8d93e3425b28f5",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Flood-driven cascading failure diagnostics for managing infrastructure interdependencies in underground transportation hubs",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24432311",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24432311",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24432311",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c867df793ca99c6874af",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "COAST-HF-Marel-Iroise buoy’s time series (French Research Infrastructure ILICO) : long-term high-frequency monitoring of the Bay of Brest and Iroise sea hydrology",
+    "summary": "Research dataset · SEANOE (2026).",
+    "url": "https://doi.org/10.17882/74004",
+    "source": "https://api.datacite.org/dois/10.17882/74004",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17882/74004",
+      "year": 2026,
+      "publisher": "SEANOE"
+    }
+  },
+  {
+    "id": "datacite-9bde7f16a66f25dc0e7f",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "High Frequency measurement of the coastal environment in the eastern English Channel. Data from MAREL CARNOT - COAST-HF (Coastal ocean observing system - High frequency) monitoring programme within the Research Infrastructure ILICO",
+    "summary": "Research dataset · SEANOE (2026).",
+    "url": "https://doi.org/10.17882/39754",
+    "source": "https://api.datacite.org/dois/10.17882/39754",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17882/39754",
+      "year": 2026,
+      "publisher": "SEANOE"
+    }
+  },
+  {
+    "id": "datacite-ba06c9d255c9eba6c655",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Infrastructure, drainage failure and gully erosion in Aduwawa, Benin City: processed climate data, affected-area outline and analysis scripts",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24970082",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24970082",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24970082",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bad701aaf3c93d031644",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Dataset and Replication Code for: Statutory Enclaves, Infrastructure Delivery, and Spatial Scale in Place-Based Industrial Policy",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24775474",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24775474",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24775474",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-218dc8ca68dc9c610fb7",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Harmonised Database of Carbon-Enabled Cementitious Composites for Multifunctional Infrastructure",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/wn2zcpbvkb.2",
+    "source": "https://api.datacite.org/dois/10.17632/wn2zcpbvkb.2",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/wn2zcpbvkb.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-64f569ea658d2ab0fd2a",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Computational Data and Models for the Lifecycle Economics of Alternative Net-Zero Energy Infrastructure Architectures",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/3y9j7xfy4n.1",
+    "source": "https://api.datacite.org/dois/10.17632/3y9j7xfy4n.1",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/3y9j7xfy4n.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-531abe89113e3b4314dd",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "SpecStream PG243 114: Enterprise DNS Verified Tech Stack and Cloud Infrastructure Lists",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24941555",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24941555",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24941555",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-abc3f818533727f32f51",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "SpecStream PG243 074: Enterprise DNS Verified Tech Stack and Cloud Infrastructure Lists",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24941539",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24941539",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24941539",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9010491f192e11a2a2cb",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "SpecStream PG243 034: Enterprise DNS Verified Tech Stack and Cloud Infrastructure Lists",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24941497",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24941497",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24941497",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8084ae52266559ef8d95",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "SpecStream PG243 144: Enterprise DNS Verified Tech Stack and Cloud Infrastructure Lists",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24941419",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24941419",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24941419",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-65d16d1de8b6f8e9ff20",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "SpecStream PG243 134: Enterprise DNS Verified Tech Stack and Cloud Infrastructure Lists",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24941401",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24941401",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24941401",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-57d6d85dfe89e008ee66",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "SpecStream PG243 124: Enterprise DNS Verified Tech Stack and Cloud Infrastructure Lists",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24941375",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24941375",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24941375",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e82d658e6c7534793ba9",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "SpecStream PG243 104: Enterprise DNS Verified Tech Stack and Cloud Infrastructure Lists",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24941300",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24941300",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24941300",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bad57fb21c38b5ff497c",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "SpecStream PG243 094: Enterprise DNS Verified Tech Stack and Cloud Infrastructure Lists",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24941277",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24941277",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24941277",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9e5f3edb3bfea1ee07ff",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "SpecStream PG243 084: Enterprise DNS Verified Tech Stack and Cloud Infrastructure Lists",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24941253",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24941253",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24941253",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-496a8a90c070581c07b0",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "SpecStream PG243 064: Enterprise DNS Verified Tech Stack and Cloud Infrastructure Lists",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24941164",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24941164",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24941164",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d66fab453e1032b584e3",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "SpecStream PG243 054: Enterprise DNS Verified Tech Stack and Cloud Infrastructure Lists",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24941139",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24941139",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24941139",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b6843e5f45bc9769ae19",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "SpecStream PG243 044: Enterprise DNS Verified Tech Stack and Cloud Infrastructure Lists",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24941121",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24941121",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24941121",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0a6e1b903ef63fc4ae72",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "SpecStream PG243 024: Enterprise DNS Verified Tech Stack and Cloud Infrastructure Lists",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24941004",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24941004",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24941004",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-80744b94018b49d492dd",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "SpecStream PG243 014: Enterprise DNS Verified Tech Stack and Cloud Infrastructure Lists",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24940984",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24940984",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24940984",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cac71c2ee88af7e120ce",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "SpecStream PG243 004: Enterprise DNS Verified Tech Stack and Cloud Infrastructure Lists",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24940977",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24940977",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24940977",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c9593f6c421337dbea56",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "A Cycling-Infrastructure Dataset for Oriented Object Detection in Aerial Imagery (Sevilla, PNOA 2022)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24925656",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24925656",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24925656",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c3ad5a536f7580083906",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "CliFin Energy: An open asset-level framework for climate-related financial risk and bankability assessment of energy infrastructure",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24887662",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24887662",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24887662",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-43b4a5b8d220188a8a06",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Replication dataset for: How Long Does a Repeatedly Failing CI Job Survive? Fix and Removal Times in the Run History of Public Infrastructure Repositories",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24912994",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24912994",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24912994",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f5d6dd7f356f6aebe443",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Replication dataset for: Still Maintained? Release and Versioning Practices of Published Infrastructure GitHub Actions",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24912962",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24912962",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24912962",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0eb02ffbcc7548fc9d40",
+    "type": "dataset",
+    "domain": "infrastructure",
+    "name": "Replication dataset for: How Long Do Old Release Lines Stay Alive? Line Overlap After a Successor Ships in Public Infrastructure Projects",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24912969",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24912969",
+    "tags": [
+      "infrastructure",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24912969",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  }
+]

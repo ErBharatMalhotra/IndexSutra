@@ -1,0 +1,3215 @@
+[
+  {
+    "id": "datacite-798c21daa02fc8cb268d",
+    "type": "dataset",
+    "domain": "science",
+    "name": "SciSpace: Towards a Serverless-Style Cloud Service for Scientific Data Lifecycle Management",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.06904",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.06904",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.06904",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-bd54987623a2931f789c",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Research on the influence of scientific and technological innovation on new quality productivity--Mechanism analysis based on technological breakthroughs and factor allocation",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00289.00107",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00289.00107",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00289.00107",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d4c3ec5a5bf28c1077d3",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Constructing a Norm for Children's Scientific Drawing: Distribution Features Based on Semantic Similarity of Large Language Models",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.10928",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10928",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10928",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8fbc3510f56878ca65dd",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Supervised Multi-Domain Scientific and Technology Entities in Short Texts",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.22518",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.22518",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.22518",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f632e24d87409dd4e210",
+    "type": "dataset",
+    "domain": "science",
+    "name": "A daily hydrological dataset of Guangdong Nanling Forest Ecosystem National Field Scientific Observation and Research Station during 2021–2023",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.10057",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.10057",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.10057",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-de3695bceea977b5e824",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Dataset for AI-Driven Transformation of Scientific Knowledge Production: Evidence from the “Robotic AI-Chemist” Case Study",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00289.00467",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00289.00467",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00289.00467",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-64d0b97a0bdbaa0fc30a",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Mechanical response observation dataset of semi-rigid asphalt pavement at RIOHTrack of National Field Scientific Observation and Research Station of Beijing Dadushe Highway Material Corrosion and Engineering Safety from 2017 to 2018",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.j00001.00904",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00001.00904",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00001.00904",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-5c01fe62c512fb23d373",
+    "type": "dataset",
+    "domain": "science",
+    "name": "A dataset of meteorological observations at Hulunbuir Grassland Ecosystem National Field Scientific Observation and Research Station, Inner Mongolia (2006–2023)",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.j00001.01016",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00001.01016",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00001.01016",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f201e734075ce610d415",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Guidelines for Abstracts to be presented at the China Scientific Data",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.36614",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.36614",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.36614",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-7ff14a99adf02c17e699",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Supplementary materials for \"Open science indicator compliance by Spanish scientific journals\"",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.27766",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.27766",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.27766",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a0d0f2fcba8c52675045",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Survey Questionnaire on the Impact of Large Model Technology on Chinese Scientific Journals and Policy Research",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.o00130.01649",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.o00130.01649",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.o00130.01649",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-73b013455dfcf744494e",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Scientific Analysis and Characteristics Study of Flambé-Glazed Porcelain from the Yangtze River Estuary No. 2 Shipwreck",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.46013",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.46013",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.46013",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e2bd7e649260ed2b3c13",
+    "type": "dataset",
+    "domain": "science",
+    "name": "PRESERVING MODEL STRUCTURE AND CONSTRAINTS IN SCIENTIFIC COMPUTING",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.33869",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.33869",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.33869",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-966b38f3c905bd21a5a6",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Norm of Science or the Scientific Confidence of Nation? Exploring Citation Behavior of National Self-Reference",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.13725",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.13725",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.13725",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-42abc3322eafa22d9605",
+    "type": "dataset",
+    "domain": "science",
+    "name": "VMST:A Chinese Dataset for Training AI Models to Assess Procedural Accuracy and Scientific Compliance in Virtual Medical Simulation",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.43424",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.43424",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.43424",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a01e3d46037f36d3bfc5",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Practical Exploration and Future Outlook of Data Publishing: The Case of China Scientific Data",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.31223",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.31223",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.31223",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-eaa399442f1ed010bb4f",
+    "type": "dataset",
+    "domain": "science",
+    "name": "A Survey of Large Language Model-Driven Scientific Hypothesis Generation - Bibliographic List of References Included in the Analysis",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00133.00662",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00133.00662",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00133.00662",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-38e3515028646893279a",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Research Data: The Relationship Between the Dissemination of National Scientific and Technological Achievements and College Students’ National Pride: A Grounded Theory Approach",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.36428",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.36428",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.36428",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-63388a395bdcb2fbd5e3",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Scientific Analysis of Beads Unearthed from Tomb M38 at Changshannan Cemetery, Huaibei City, Anhui Province, China",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.37384",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.37384",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.37384",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a2775c96339d75b58d9f",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Research data supporting the vertical zonation of multiple energy resources in the SK-2 scientific drilling well, Songliao Basin",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21912599",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21912599",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21912599",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6fac92b2b0d7b8cff947",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Astronomical Observation and Scientific Research of Popular Science Telescope Dataset",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.11201",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.11201",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.11201",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a53ec2e7cddb70743e74",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Penguin sample analysis for the 41st Chinese Antarctic Scientific Expedition",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.0104t",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.0104t",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.0104t",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e96c99f0b9298afa99d2",
+    "type": "dataset",
+    "domain": "science",
+    "name": "A dataset of shipborne automatic meteorological station observe data from Chinese 1st-10th Arctic scientific expedition during 1999-2019",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.j00001.00833",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00001.00833",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00001.00833",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-87747ca6371517d494ce",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Data for Reviewer Group Recommendation for Scientific Research Projects",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.j00133.00300",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00133.00300",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00133.00300",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e2600b4658e1e8a758dd",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Scientific research on glass Jue found in the Iron Age of Southeast Asia",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.09896",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.09896",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.09896",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-27956f3e71a4011f9fd0",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Experience and Enlightenment of Scientific Instrument R&amp;D Project Management in Japan",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.01810",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.01810",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.01810",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-c531dcd661631fdb0a59",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Scientific Frontiers and Emerging Themes in Acupuncture for Stroke: A Bibliometric Analysis",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.010sn",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.010sn",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.010sn",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d17700e270e2dfe6594d",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Practice and Innovation of Empowering Open Sharing of Large-Scale Scientific Research Instruments with Shared Fund",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.40241",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.40241",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.40241",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b9c125f6aef6511fc98f",
+    "type": "dataset",
+    "domain": "science",
+    "name": "The Impact of Industry-University-Research Collaboration on Regional Patent Scale: The Threshold Effects Analysis of Scientific and Technological Human Capital",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00289.00099",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00289.00099",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00289.00099",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e1212dbb30b1c1b149ec",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Application research of a hybrid data- and knowledge-driven artificial intelligence scientific computing model in neutron diffusion calculation for nuclear reactors",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.28488",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.28488",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.28488",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-26be566cb4bb2ec768f7",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Appendix of the paper on construction of scientific data APIs for plant diversity",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.33786",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.33786",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.33786",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-0505d3cc3a9a71059bd2",
+    "type": "dataset",
+    "domain": "science",
+    "name": "DEVELOPING STUDENTS' SCIENTIFIC RESEARCH SKILLS THROUGH THE SORPTION-SPECTROPHOTOMETRIC DETERMINATION OF HEAVY d-METAL IONS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25588599",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25588599",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25588599",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0a87c5de59800106f502",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Global scientific academies Dataset V1",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.14674",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.14674",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.14674",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-1ab41878af7640f2b118",
+    "type": "dataset",
+    "domain": "science",
+    "name": "data of scientific paper \"Transport simulation of EAST long-pulse H-mode discharge with integrated modeling\"",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.04806",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.04806",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.04806",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-31428a3a7380e4ea1f0f",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Experimental dataset for generating solutions of scientific research problems",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00133.00651",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00133.00651",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00133.00651",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-11d4b3aea7c11c398efd",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Data and code for: The scientific value of accurate and minimally invasive tree-age determination",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.014ru",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.014ru",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.014ru",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e83add0283e262666d64",
+    "type": "dataset",
+    "domain": "science",
+    "name": "CTD observation dataset from Chinese Arctic scientific expedition during 1999-2021",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.j00001.01156",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00001.01156",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00001.01156",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-fa31024dc4c404fc7e49",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Replication package for \"Large language model use distorts the scientific record with hallucinated citations\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24733016",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24733016",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24733016",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4580652317775d279c4c",
+    "type": "dataset",
+    "domain": "science",
+    "name": "A Manually Curated and Automatically Scraped Corpus of English Scientific Articles in the Field of Agroecology",
+    "summary": "Research dataset · CIRAD Dataverse (2025).",
+    "url": "https://doi.org/10.18167/dvn1/m3w53d",
+    "source": "https://api.datacite.org/dois/10.18167/dvn1/m3w53d",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.18167/dvn1/m3w53d",
+      "year": 2025,
+      "publisher": "CIRAD Dataverse"
+    }
+  },
+  {
+    "id": "datacite-ce550142f2671465e573",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Scientific Report Karakaya Dam Data",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24106766",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24106766",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24106766",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c4424b40ad982c8fdabe",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Heterocyclic Scaffold Priority Index and Molecular Contributions (1950–1967): The Scientific Work of Hekmat B. Antaki",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20799279",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20799279",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20799279",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a33cadaf34cbea43e7cc",
+    "type": "dataset",
+    "domain": "science",
+    "name": "SCIENTIFIC FOUNDATIONS FOR THE STORAGE AND DELIVERY OF MEDICINAL PRODUCTS IN FIELD CONDITIONS (MODERN LOGISTICS OF MEDICAL SUPPLY)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25567206",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25567206",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25567206",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-558e4992059039a74da4",
+    "type": "dataset",
+    "domain": "science",
+    "name": "SCIENTIFIC AND THEORETICAL FOUNDATIONS OF INDUSTRIAL DIVERSIFICATION IN THE REGIONAL ECONOMY AND FORMING LONG-TERM COMPETITIVE ADVANTAGE OF ENTERPRISES",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25565309",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25565309",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25565309",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b18b271ad2bd42d64f9d",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Ilava ni Navakavu: a checklist of scientific and local names of the finfishes of the Vanua Navakavu, Fiji",
+    "summary": "Research dataset · ChecklistBank (2023).",
+    "url": "https://doi.org/10.48580/ddnlw.v28",
+    "source": "https://api.datacite.org/dois/10.48580/ddnlw.v28",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/ddnlw.v28",
+      "year": 2023,
+      "publisher": "ChecklistBank"
+    }
+  },
+  {
+    "id": "datacite-c5aadc3e29043d93639d",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Ilava ni Navakavu: a checklist of scientific and local names of the finfishes of the Vanua Navakavu, Fiji",
+    "summary": "Research dataset · The University of the South Pacific (2023).",
+    "url": "https://doi.org/10.15468/wwn8cw",
+    "source": "https://api.datacite.org/dois/10.15468/wwn8cw",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/wwn8cw",
+      "year": 2023,
+      "publisher": "The University of the South Pacific"
+    }
+  },
+  {
+    "id": "datacite-da74ca6994a2cd9704ad",
+    "type": "dataset",
+    "domain": "science",
+    "name": "PRAXIS embeds structured scientific judgment in AI agents for biological research",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25473711",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25473711",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25473711",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5fd556fbf0c97c86372d",
+    "type": "dataset",
+    "domain": "science",
+    "name": "The relationship between the interdisciplinary activation of children's scientific concepts and their mastery of basic knowledge",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.02067",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.02067",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.02067",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-1fff6cd07cb6cdf34425",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Notes on spiders of the genus Scytodes Latreille (Arachnida, Araneae, Scytodidae) from the Ferreira Penna Scientific Station, Pará, Brazil",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d44sf",
+    "source": "https://api.datacite.org/dois/10.48580/d44sf",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d44sf",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-458691f927ef97bba163",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Catalogue of the available scientific species­group names for lizards of the genus Phrynocephalus Kaup, 1825 (Reptilia, Sauria, Agamidae)",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d43ly",
+    "source": "https://api.datacite.org/dois/10.48580/d43ly",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d43ly",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-02c04bb2bf8d718b031c",
+    "type": "dataset",
+    "domain": "science",
+    "name": "An annotated checklist of the praYing mantises (Mantodea) of Borneo, including the results of the 2008 scientific expedition to Lanjak Entimau Wildlife SanctuarY, Sarawak",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3wdw",
+    "source": "https://api.datacite.org/dois/10.48580/d3wdw",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3wdw",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-d4d1b911ffb4e9182a40",
+    "type": "dataset",
+    "domain": "science",
+    "name": "An example of the importance of labels and fieldbooks in scientific collections: A freshwater sponge misunderstood for a marine new genus and species",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3npf",
+    "source": "https://api.datacite.org/dois/10.48580/d3npf",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3npf",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-a8eb27bdb2e13e07a200",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Revised scientific names of the genus Hemileia (Pucciniales) based on the new ICN",
+    "summary": "Research dataset · Pensoft via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3ghs",
+    "source": "https://api.datacite.org/dois/10.48580/d3ghs",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3ghs",
+      "year": 2025,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-bedafc67bdb93d548e0b",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Three new species of Lecteria Osten Sacken, 1888 (Diptera: Tipulidae) from a scientific survey in Mitaraka (French Guiana)",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/dytc",
+    "source": "https://api.datacite.org/dois/10.48580/dytc",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/dytc",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-050de6775ca0a18975a5",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Joaquim José da Silva (c. 1755 - 1810): his life, natural history collecting activities, and involvement in the so-called first scientific expedition in the interior of Angola",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/dv9k",
+    "source": "https://api.datacite.org/dois/10.48580/dv9k",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/dv9k",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-e834660c8eccb8c4e9e6",
+    "type": "dataset",
+    "domain": "science",
+    "name": "The type material of spider wasps (Hymenoptera, Pompilidae) deposited in the Federal Scientific Center of the East Asia Terrestrial Biodiversity, Russian Academy of Sciences, Vladivostok, Russia",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/dtwb",
+    "source": "https://api.datacite.org/dois/10.48580/dtwb",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/dtwb",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-e43ebe21dab4ab7822f3",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Joaquim José da Silva (c. 1755 - 1810): his life, natural history collecting activities, and involvement in the so-called first scientific expedition in the interior of Angola",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/3zja4p",
+    "source": "https://api.datacite.org/dois/10.15468/3zja4p",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/3zja4p",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-3e6840b97f9ec694db6f",
+    "type": "dataset",
+    "domain": "science",
+    "name": "The type material of spider wasps (Hymenoptera, Pompilidae) deposited in the Federal Scientific Center of the East Asia Terrestrial Biodiversity, Russian Academy of Sciences, Vladivostok, Russia",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/jmvkje",
+    "source": "https://api.datacite.org/dois/10.15468/jmvkje",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/jmvkje",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-09d48ba8b4533f68bade",
+    "type": "dataset",
+    "domain": "science",
+    "name": "List of Natural Language Queries for a Hybrid System for Ontology-Driven Processing of Scientific Publications",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35307343",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35307343",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35307343",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-b4df9240c912e67d8e1e",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Dataset for\"An autonomous system for theoretical research with persistent scientific memory\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24735988",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24735988",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24735988",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0fb2cd87163dd56d150d",
+    "type": "dataset",
+    "domain": "science",
+    "name": "A traceable GRACE/GRACE-FO Level-1C scientific dataset (2002-2026) for reproducible mass-change analysis (KBRR)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25227980",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25227980",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25227980",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-159d9f5cc33833fe9e54",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Replication record for: The global transfer of scientific reputation: registered journal transfers, inherited standing and the limits of reputational capture, 2013 to 2024",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25510950",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25510950",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25510950",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-55bab028d904a2ddf9ac",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Barriers to the Adoption of AI in Scientific Research",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24407145",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24407145",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24407145",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4715b136179d28876a47",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Compiled data files and images for Scientific Reports 2024 submission",
+    "summary": "Research dataset · Texas Data Repository (2026).",
+    "url": "https://doi.org/10.18738/t8/yttnqw",
+    "source": "https://api.datacite.org/dois/10.18738/t8/yttnqw",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.18738/t8/yttnqw",
+      "year": 2026,
+      "publisher": "Texas Data Repository"
+    }
+  },
+  {
+    "id": "datacite-7420f2027f8a57e66c42",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Phenomenological Atlas of Essential Transe (AFTE): Public Scientific Data Register",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25500239",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25500239",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25500239",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8b9f30135dc2a8ec5420",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Appendix to the scientific paper of Abdulsalam Aljumah \"FROM DIGITAL MONITORING TO QUIET QUITTING: A SCOPING REVIEW OF ELECTRONIC PERFORMANCE MONITORING, MOTIVATION, AND TRUST WITH A FOCUS ON THE SAUDI ARABIA CONTEXT\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25496907",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25496907",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25496907",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f91e04bff817650371d8",
+    "type": "dataset",
+    "domain": "science",
+    "name": "The Coaches' Attitudes toward the Use of Scientific Evidence in Practice (CASEP)",
+    "summary": "Research dataset · Rīga Stradiņš University Institutional Repository Dataverse (2026).",
+    "url": "https://doi.org/10.48510/fk2/kmpo9h",
+    "source": "https://api.datacite.org/dois/10.48510/fk2/kmpo9h",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48510/fk2/kmpo9h",
+      "year": 2026,
+      "publisher": "Rīga Stradiņš University Institutional Repository Dataverse"
+    }
+  },
+  {
+    "id": "datacite-84f61b6790266f66b226",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Arctic ship-based scientific operations: code, model weights and data for AIS-based identification north of 65°N (April 2022 – December 2025)",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35451952.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35451952.v1",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35451952.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-88a8c334292f23520f07",
+    "type": "dataset",
+    "domain": "science",
+    "name": "METODO SCIENTIFICO DIGITALE TOLA (MSDT) — MSDT & MSDT Academy Co-Authored Scientific & Technical Report",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25490560",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25490560",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25490560",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c01e9a5c0aca61cb7189",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Scientific Use File of ReGES Refugee Cohort 1: Children",
+    "summary": "Research dataset · Leibniz Institute for Educational Trajectories (2026).",
+    "url": "https://doi.org/10.5157/reges%3Arc1%3Asuf%3A4.0.0",
+    "source": "https://api.datacite.org/dois/10.5157/reges%3Arc1%3Asuf%3A4.0.0",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5157/reges:rc1:suf:4.0.0",
+      "year": 2026,
+      "publisher": "Leibniz Institute for Educational Trajectories"
+    }
+  },
+  {
+    "id": "datacite-e1beb8af564ec4adaef2",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Scientific Use File of ReGES Refugee Cohort 2: Adolescents",
+    "summary": "Research dataset · Leibniz Institute for Educational Trajectories (2026).",
+    "url": "https://doi.org/10.5157/reges%3Arc2%3Asuf%3A4.0.0",
+    "source": "https://api.datacite.org/dois/10.5157/reges%3Arc2%3Asuf%3A4.0.0",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5157/reges:rc2:suf:4.0.0",
+      "year": 2026,
+      "publisher": "Leibniz Institute for Educational Trajectories"
+    }
+  },
+  {
+    "id": "datacite-02664ac43f0db205ec2b",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Supplemental Material for: Bridging 400 Years of Empirical and Scientific Evidence for Regulatory Assessments: A Systematic Appraisal of Arnica montana Using the Pragmatic Historical Assessment (PHA) Tool",
+    "summary": "Research dataset · Karger Publishers (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33474739.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33474739.v1",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33474739.v1",
+      "year": 2026,
+      "publisher": "Karger Publishers"
+    }
+  },
+  {
+    "id": "datacite-45ddde6e429d8a966f76",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Data for \"Hallucination Detection Across Domains: Evaluating LLM Detectors on General-Knowledge and Scientific Text\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25460666",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25460666",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25460666",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-126a379ff49eb6620af2",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Scientific Addendum to the Zhonghe Tang Medical Paradigm: Hydrological Dynamics, Geochemical Kinetics, and Human Blood pH Homeostasis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22911650",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22911650",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22911650",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-33fe60303499bad4e829",
+    "type": "dataset",
+    "domain": "science",
+    "name": "StepPrior: A Dataset for Fine-Grained Evidence Attribution in Scientific Novelty Assessment",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25455495",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25455495",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25455495",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b2645c4fe44be70cf20d",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Scientific Connoisseurship and Material Archive of Zhang Daqian's 1944 Heavy-Color Masterpiece \" Mandarin Ducks under the Lotus Shadow\" in the Zhonghe Tang Collection(中和堂典藏張大千1944年盛年重彩巨製《荷蔭鴛鴦圖》科學鑑定與學術文獻檔案)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21496951",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21496951",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21496951",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d41037d3c9a8641346e3",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Scientific Connoisseurship Case and Academic Documentary Archive of Zhang Daqian's 1947-1948 Peak-Career Custom-Tailored Masterpiece \"Lotus Pond after the Rain\" Secured via Panoramic Multi-Spectral Material Stratigraphy, Geopolitical Contextual Reconstruction, and Hand-Delivered Seal Matrix Analysis / 中和堂典藏張大千1947-1948年盛年重彩頂級重器《池塘過雨圖》之多光譜全景分層物證與地緣政治與硃砂印章當面授印物理鑑定學術論文",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21316131",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21316131",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21316131",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ce7604f49b0bfa1d37d8",
+    "type": "dataset",
+    "domain": "science",
+    "name": "中和堂典藏張大千1946年重彩筆墨重器《沒骨紅荷圖》之多光譜全景分層物證與地緣文獻鑑定學術論文 Scientific Connoisseurship Case and Academic Documentary Archive of Zhang Daqian's May 1946 Peak-Career Masterpiece \"Splashed-Color Red Lotus\" Secured via Panoramic Multi-Spectral Material Stratigraphy",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21350731",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21350731",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21350731",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2f774e0f93d587d5796b",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Scientific White Paper Case on heavy-color masterpiece matrix (1944-1946) preserved in the Zhonghe Tang Collection: Biometrical alignment of \"The Literary Gathering\" figure face against prominent Republican financier Professor Yang Shihu's Tsinghua University archival photograph, Art history contextualization of \"Water-Moon Avalokitesvara\" as the master's Type II heavy-color re-creation for bank manager Yang Xiaoci, and Material forensics under localized UV-light at the Taipei ACC live demonstra",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20274270",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20274270",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20274270",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ec780296ea13049a704e",
+    "type": "dataset",
+    "domain": "science",
+    "name": "The Christmas Discount Theory of Knowledge: Publication Fees, Deadline Pressure and the Economics of Scientific Verification (Supplementary Materials)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25452051",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25452051",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25452051",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8c339ed5f3adfd4fd9a1",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Derived dataset for: Research content, collaboration patterns, and documentation practices of data papers in Scientific Data, 2014–2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25446796",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25446796",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25446796",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f57d8c975cecb9da71fb",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Linked collectors and determiners for: The occurrences of the Scientific Bulletin of Natural Sciences (Biological Sciences).",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.18128472",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.18128472",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.18128472",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-047c91052e43e6f1fd18",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Data and code: IoT monitoring platforms and scientific-grade heritage microclimate data",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25442349",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25442349",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25442349",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-560a6ef44c52ebf55021",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Innovation Technologies and Economic Mechanisms in Agricultural Enterprises: A Dataset of 39 Scientific Publications (2020–2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25428735",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25428735",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25428735",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8d896c9f633106bd3e3c",
+    "type": "dataset",
+    "domain": "science",
+    "name": "EviReview: A Criterion-Guided Multi-Agent Framework for Scientific Paper Assessment",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25243815",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25243815",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25243815",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9893c5e5d10e3c549099",
+    "type": "dataset",
+    "domain": "science",
+    "name": "STRUCTURAL AND SEMANTIC ANALYSIS OF IT LEXICAL UNITS IN LLM-ERA SCIENTIFIC DISCOURSE: A CORPUS-BASED STUDY",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25412549",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25412549",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25412549",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f6124eabaabca0b979de",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Reproducibility Package and Benchmark Artifacts for \"AI-Assisted Comparative Research as a Method of Scientific Discovery\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25410108",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25410108",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25410108",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c3ac8ad8ce63f0e329d1",
+    "type": "dataset",
+    "domain": "science",
+    "name": "ZERO TRUNCATION RAW Parallel Inquiry, Total Relational Observation, and the Recursive Operaexgenesis of Scientific Operational Shapes",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25155812",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25155812",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25155812",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e80955e55f7fee9aa28c",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Doc2Validate research records and code for human–AI pre-ingest curation of scientific datasets",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25366022",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25366022",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25366022",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-be026d3cb37151d027e1",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Dados de replicação para: Strategies to promote use of scientific evidence in health decision-making: a synthesis of evidence for policies",
+    "summary": "Research dataset · SciELO Data (2026).",
+    "url": "https://doi.org/10.48331/scielodata.hugopq",
+    "source": "https://api.datacite.org/dois/10.48331/scielodata.hugopq",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48331/scielodata.hugopq",
+      "year": 2026,
+      "publisher": "SciELO Data"
+    }
+  },
+  {
+    "id": "datacite-583289c55c82b66a8670",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Replication data for: The Dismantling of Scientific Governance at the NIH Under Trump",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25396547",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25396547",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25396547",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e806004022ceaa49c24e",
+    "type": "dataset",
+    "domain": "science",
+    "name": "SCIENTIFIC AND METHODOLOGICAL FOUNDATIONS OF PEDAGOGICAL RESEARCH METHODS AND ORGANIZATION OF EXPERIMENTAL WORK",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25396247",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25396247",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25396247",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cd4b9aa0f1dd53875211",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Adaptation of representatives of the Ukrainian scientific diaspora to the Polish labour market: Aggregate survey data and supporting documentation",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25328737",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25328737",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25328737",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0da92293171d8ff7e166",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Football Related Biomechanics and Sports Performance Research A Bibliometric Analysis of Scientific Trends and Knowledge Structure (2020–2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25379508",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25379508",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25379508",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d6520e0d10cda202d2ef",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Scientific Article Development Files - Version 2",
+    "summary": "Research dataset · B2SHARE (2026).",
+    "url": "https://doi.org/10.23728/b2share.p8jkj-kvt66",
+    "source": "https://api.datacite.org/dois/10.23728/b2share.p8jkj-kvt66",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23728/b2share.p8jkj-kvt66",
+      "year": 2026,
+      "publisher": "B2SHARE"
+    }
+  },
+  {
+    "id": "datacite-ddb0a54fc196584176e1",
+    "type": "dataset",
+    "domain": "science",
+    "name": "The Conclusion-Impact Pyramid: Error Severity Across Six Scientific Audits (2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25336936",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25336936",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25336936",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-11a194eb8bafdf56a45a",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Aggregate Scientific Results and Reproducibility Tables for AVIRIS-NG and Random Forest Lithological Mapping in the Sittampundi Anorthosite Complex, Southern India",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25286757",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25286757",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25286757",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7ce34b7953996d8ba081",
+    "type": "dataset",
+    "domain": "science",
+    "name": "A bibliometric approach to worldwide scientific production of familial hypophosphataemic rickets in Scopus (2000–2022)",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/mcrj3mxcvy.1",
+    "source": "https://api.datacite.org/dois/10.17632/mcrj3mxcvy.1",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/mcrj3mxcvy.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-1d740a3a80cc6f63c010",
+    "type": "dataset",
+    "domain": "science",
+    "name": "How public audiences consume scientific content online: A scoping review of empirical studies",
+    "summary": "Research dataset · Zenodo (2023).",
+    "url": "https://doi.org/10.5281/zenodo.25295413",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25295413",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25295413",
+      "year": 2023,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-26a7344ff53e4339d79d",
+    "type": "dataset",
+    "domain": "science",
+    "name": "METHODS OF DEVELOPING A SCIENTIFIC WORLDVIEW: PRINCIPLES, APPROACHES, AND EDUCATIONAL PRACTICES",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25281190",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25281190",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25281190",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3e4fefd4179db6ac88f0",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Scientific evaluation and retrospective DESI DR2 test of evolving dark energy from inherited causal history",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25277163",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25277163",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25277163",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-040ae1b6d3dc19b67bad",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Comprehensive Data Package of GASPOL SAINS: An Integrated Scientific Reasoning Model to Foster Scientific Literacy in Indonesian Schools",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25273077",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25273077",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25273077",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d472ec06241c16e9dba4",
+    "type": "dataset",
+    "domain": "science",
+    "name": "A traceable GRACE/GRACE-FO Level-1C scientific dataset (2002-2026) for reproducible mass-change analysis (ACC)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24246421",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24246421",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24246421",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-87204afc0a108caef8ce",
+    "type": "dataset",
+    "domain": "science",
+    "name": "A traceable GRACE/GRACE-FO Level-1C scientific dataset (2002-2026) for reproducible mass-change analysis (LGD)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24580428",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24580428",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24580428",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b5edf7c72e2a17c20d21",
+    "type": "dataset",
+    "domain": "science",
+    "name": "A traceable GRACE/GRACE-FO Level-1C scientific dataset (2002-2026) for reproducible mass-change analysis (NEQ)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24642308",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24642308",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24642308",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0be6cbcf8a5eb5dab88e",
+    "type": "dataset",
+    "domain": "science",
+    "name": "A traceable GRACE/GRACE-FO Level-2 scientific dataset (2002-2026) for reproducible mass-change analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24680160",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24680160",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24680160",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-52c79f6ccccb459d60eb",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Data and analysis output for \"AI-related research bridges scientific fields while concentrating participation and credit\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22648576",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22648576",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22648576",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b4ba874b1ef5a0f9fc6f",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Supplementary validation of the EU-27 regional scientific complexity database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25127478",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25127478",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25127478",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bbd5f47156c6bc04b2b0",
+    "type": "dataset",
+    "domain": "science",
+    "name": "A database of regional scientific specialisation and complexity in the European Union, 2000–2024",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25126833",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25126833",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25126833",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c81e169e145091fb0427",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Supplementary data refering to the study \"Scientific output on Alpinia zerumbet (Pers.) B.L.Burtt &amp; R.M.Sm. (1966–2026): a scientometric analysis of its evolution, collaboration, and conceptual structure\"",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/csafsn",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/csafsn",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/csafsn",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-c74b40b9c2e159721796",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Epistemology of Shad Darshan to Facilitate Scientific Attitude and Rationality: Revisiting Ancient Indian Knowledge System",
+    "summary": "Research dataset · The Akhila Bharatiya Samskrit Parishad Education Society (2024).",
+    "url": "https://doi.org/10.82471/nnq6y-ktn60",
+    "source": "https://api.datacite.org/dois/10.82471/nnq6y-ktn60",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.82471/nnq6y-ktn60",
+      "year": 2024,
+      "publisher": "The Akhila Bharatiya Samskrit Parishad Education Society"
+    }
+  },
+  {
+    "id": "datacite-166f904403d11fdcf1a9",
+    "type": "dataset",
+    "domain": "science",
+    "name": "THE ROLE OF INTERPRETATION IN INTERNATIONAL SCIENTIFIC CONFERENCES: CHALLENGES AND PROFESSIONAL EXPERIENCE",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25248832",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25248832",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25248832",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-93e0a5eaad1646d1c849",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Frozen export, computation programs and score tables for the prevalence, keyness and salience-weight indicators of the Arabic Scientific Writing Bank",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/tj257tw5x2.2",
+    "source": "https://api.datacite.org/dois/10.17632/tj257tw5x2.2",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/tj257tw5x2.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-6d86d6dde1d07a640abd",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Query datasets and run results related to scientific articles about Semantic Embeddings and RAG for Sanctions Name Screening",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22106481",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22106481",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22106481",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-df696b828c0e31703c82",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Scientific literature on carbon dioxide removal",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25235430",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25235430",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25235430",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fc1bfaadb1b15de8b422",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Biodiversity occurrence records published in the scientific publications of Ukrainian natural history museums",
+    "summary": "Research dataset · Ukrainian Nature Conservation Group (NGO) (2026).",
+    "url": "https://doi.org/10.15468/cvy5bz",
+    "source": "https://api.datacite.org/dois/10.15468/cvy5bz",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/cvy5bz",
+      "year": 2026,
+      "publisher": "Ukrainian Nature Conservation Group (NGO)"
+    }
+  },
+  {
+    "id": "datacite-18944c299d7d2a9a7baf",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Social Sciences and Humanities Professional / Scientific Societies in the Arab Region, December 2026",
+    "summary": "Research dataset · ACSS Dataverse (2021).",
+    "url": "https://doi.org/10.25825/fk2/hvkm4z",
+    "source": "https://api.datacite.org/dois/10.25825/fk2/hvkm4z",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25825/fk2/hvkm4z",
+      "year": 2021,
+      "publisher": "ACSS Dataverse"
+    }
+  },
+  {
+    "id": "datacite-d8187621c764b9fed783",
+    "type": "dataset",
+    "domain": "science",
+    "name": "SCIENTIFIC AND PEDAGOGICAL FOUNDATIONS FOR DEVELOPING HEALTHY LIFESTYLE SKILLS AMONG UNIVERSITY STUDENTS THROUGH INDEPENDENT LEARNING",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25227181",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25227181",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25227181",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f87980fb71c9b893f282",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Buffio: A Dataset of Scientific Discoveries Made by AI",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24802897",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24802897",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24802897",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8ed9bbc5c8370181a0a5",
+    "type": "dataset",
+    "domain": "science",
+    "name": "A ROR Persistent Identifier for the WATOC organisation – helping to make scientific connections.",
+    "summary": "Research dataset · Imperial College London (2023).",
+    "url": "https://doi.org/10.14469/hpc/12363",
+    "source": "https://api.datacite.org/dois/10.14469/hpc/12363",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.14469/hpc/12363",
+      "year": 2023,
+      "publisher": "Imperial College London"
+    }
+  },
+  {
+    "id": "datacite-22e6461d98a0af55387f",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Chemical datuments as scientific enablers",
+    "summary": "Research dataset · Imperial College London (2022).",
+    "url": "https://doi.org/10.14469/hpc/10997",
+    "source": "https://api.datacite.org/dois/10.14469/hpc/10997",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.14469/hpc/10997",
+      "year": 2022,
+      "publisher": "Imperial College London"
+    }
+  },
+  {
+    "id": "datacite-e763aa73c719d3839a49",
+    "type": "dataset",
+    "domain": "science",
+    "name": "The past, present and future of Scientific discourse",
+    "summary": "Research dataset · Imperial College London (2022).",
+    "url": "https://doi.org/10.14469/hpc/10990",
+    "source": "https://api.datacite.org/dois/10.14469/hpc/10990",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.14469/hpc/10990",
+      "year": 2022,
+      "publisher": "Imperial College London"
+    }
+  },
+  {
+    "id": "datacite-85c0379ce2e501260491",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Species occurrence records from the Scientific Bulletin of Prypiat–Stokhid National Nature Park (2011–2022)",
+    "summary": "Research dataset · Ukrainian Nature Conservation Group (NGO) (2026).",
+    "url": "https://doi.org/10.15468/g8e8qz",
+    "source": "https://api.datacite.org/dois/10.15468/g8e8qz",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/g8e8qz",
+      "year": 2026,
+      "publisher": "Ukrainian Nature Conservation Group (NGO)"
+    }
+  },
+  {
+    "id": "datacite-20632ec44af078246623",
+    "type": "dataset",
+    "domain": "science",
+    "name": "SCIENTIFIC AND METHODOLOGICAL FOUNDATIONS OF EFFECTIVE",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25202931",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25202931",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25202931",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0d8502851799987d1467",
+    "type": "dataset",
+    "domain": "science",
+    "name": "PaperHunter: An Agentic Architecture for Auditable Scientific Survey Generation — Dataset and Reproducibility Package",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25195644",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25195644",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25195644",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-181cb28fc8c5e95e73c2",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Open-source reuse and refinement for widespread decarbonization of scientific computing",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23855465",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23855465",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23855465",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-19cfbc97164cb8544e8a",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Wikidata gold set for name-to-gender inference of scientific authors",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24744930",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24744930",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24744930",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c424d6311951752d0ee3",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Replication Package: Imprints Stratify — The Asymmetric Rigidity of Institutionalized Risk Grammar in Scientific Labor Markets (Anonymous Deposit)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23494466",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23494466",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23494466",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-619d65928752f5dc32b0",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Replication materials: Accountability Externalization in Scientific-Misconduct Sanctions (H1-H4 analyses)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23466332",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23466332",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23466332",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b7bd79b8adb9ea745166",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Replication package: Dynamic GNNs for OpenAlex Scientific Collaboration Networks (frozen corpus v4)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22976922",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22976922",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22976922",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-05a42678996787e8f86c",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Replication package: Accountability Externalization in Scientific-Misconduct Sanctions (H1-H4 analyses)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23716861",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23716861",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23716861",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7e7daa59e210c21e6139",
+    "type": "dataset",
+    "domain": "science",
+    "name": "The secret SOSS: Contributor Stability, Core Entry, and Succession Risk in Scientific Open Source Software",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25189895",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25189895",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25189895",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-543c7d504ae0b8ac2958",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Reproduction data for \"Finding scientific opportunities for artificial intelligence\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24740746",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24740746",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24740746",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1c8d8967441d303d518c",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Checklist of extant Isoptera (termites): Latin scientific names with Chinese standard names（现存等翅下目拉丁学名—中文正名对照名录）",
+    "summary": "Research dataset · Extant Isoptera Checklist (2026).",
+    "url": "https://doi.org/10.48580/dh229",
+    "source": "https://api.datacite.org/dois/10.48580/dh229",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/dh229",
+      "year": 2026,
+      "publisher": "Extant Isoptera Checklist"
+    }
+  },
+  {
+    "id": "datacite-a73845feed73c162b7df",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Scientific Applications of Unmanned Vehicles in Svalbard",
+    "summary": "Research dataset · SIOS (2026).",
+    "url": "https://doi.org/10.5281/zenodo.5659103",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.5659103",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.5659103",
+      "year": 2026,
+      "publisher": "SIOS"
+    }
+  },
+  {
+    "id": "datacite-28c18beec0aae41226f9",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Scientific Applications of Unmanned Vehicles in Svalbard",
+    "summary": "Research dataset · SIOS (2022).",
+    "url": "https://doi.org/10.5281/zenodo.5659104",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.5659104",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.5659104",
+      "year": 2022,
+      "publisher": "SIOS"
+    }
+  },
+  {
+    "id": "datacite-bb43bd1fb5a1ff19ea3d",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Scientific Use File of NEPS Starting Cohort 6: Adults",
+    "summary": "Research dataset · Leibniz Institute for Educational Trajectories (2026).",
+    "url": "https://doi.org/10.5157/neps%3Asc6%3A17.1.0",
+    "source": "https://api.datacite.org/dois/10.5157/neps%3Asc6%3A17.1.0",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5157/neps:sc6:17.1.0",
+      "year": 2026,
+      "publisher": "Leibniz Institute for Educational Trajectories"
+    }
+  },
+  {
+    "id": "datacite-a2b52803b752c8d1e4cc",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Data and code for: Do teaching notebooks survive library upgrades? An execution audit of public course notebooks across the 2024–2026 scientific Python transition",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25175862",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25175862",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25175862",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b4c9e7c2fb95796217a7",
+    "type": "dataset",
+    "domain": "science",
+    "name": "An Open Dataset of Chinese Name-to-Gender Associations for Gender Prediction in Broad Scientific Research",
+    "summary": "Research dataset · Harvard Dataverse (2025).",
+    "url": "https://doi.org/10.7910/dvn/uaaryy",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/uaaryy",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/uaaryy",
+      "year": 2025,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-b7d21e09fd43a0c1daf0",
+    "type": "dataset",
+    "domain": "science",
+    "name": "XDA28030301 (Sub-project 3.3.1, responsible person: Li Demao) Other scientific and technological resources",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.002dd",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.002dd",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.002dd",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b652294062dc0d07fbac",
+    "type": "dataset",
+    "domain": "science",
+    "name": "MagBridge-Battery v1.0: A Synthetic Magnetic-Signature Dataset with Electrochemical Degradation Labels for Lithium-Ion Batteries - Accepted by Scientific Data (Nature Portfolio)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20260147",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20260147",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20260147",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6a0e8277b1feec816e29",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Scientific data for MOUSE: analytic tight-binding derivatives for potential energy surface exploration, multilevel calculations, and molecular spectroscopy",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25160487",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25160487",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25160487",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4ff6524b14fddfed7bb3",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Theoretical Foundations for the Study of Character Lexis in Contrastive Linguistics: Scientific Approaches and Theories",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25151034",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25151034",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25151034",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-14b6922cc50e48baa5cd",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Holistix Open Biohacking Data Project v1.6.0: Scientific Remediation",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25130817",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25130817",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25130817",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-59d82f9d3ca38ce9f833",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Interventions to increase scientific output of residents: systematic review search materials",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25130495",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25130495",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25130495",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-08e5e9a7b7367434a3eb",
+    "type": "dataset",
+    "domain": "science",
+    "name": "SCIENTIFIC AND METHODOLOGICAL FOUNDATIONS FOR DEVELOPING A TECHNOLOGY OF PRODUCING MODIFIED POLYMER COATINGS FOR EXTERNAL CORROSION PROTECTION OF OIL AND GAS PIPELINES",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25125727",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25125727",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25125727",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1c5c835ca41431047728",
+    "type": "dataset",
+    "domain": "science",
+    "name": "THE SCIENTIFIC AND SPIRITUAL HERITAGE OF EASTERN THINKERS AS A SOURCE OF THE INTELLECTUAL CULTURE OF FUTURE TEACHERS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25120597",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25120597",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25120597",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-dde653add9269ff869f4",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Data and code for What to retain and when to stop in scientific computation",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25115080",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25115080",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25115080",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b6c4bda734486466c3f5",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Prevalence, keyness, and salience-weight indicators for the Arabic Scientific Writing Bank: parameters, category statistics, correlations, and stability checks",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25107298",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25107298",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25107298",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2f3b0be1c58d74bf5d60",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Verification runs of the Scientific Construction Lab: retrieval-grounded Arabic research-writing tool (9 December 2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25107257",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25107257",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25107257",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c0dabaf5b41f0976a244",
+    "type": "dataset",
+    "domain": "science",
+    "name": "DEVELOPING PRIMARY SCHOOL STUDENTS' SCIENTIFIC LITERACY BASED ON INTERNATIONAL ASSESSMENT CRITERIA",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25098952",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25098952",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25098952",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f7f7bec6e4d5fecbad0d",
+    "type": "dataset",
+    "domain": "science",
+    "name": "THE FORMATION AND DEVELOPMENT OF ARCHAEOLOGY IN UZBEKISTAN: SOVIET-ERA SCIENTIFIC LEGACY AND THE REFORMS OF NEW UZBEKISTAN",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25096339",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25096339",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25096339",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7e0e66ed8f51f646526c",
+    "type": "dataset",
+    "domain": "science",
+    "name": "Checklist of extant Isoptera (termites): Latin scientific names with Chinese standard names (version 2026.12.11)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25093898",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25093898",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25093898",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4ebd2198ce5bdbece51a",
+    "type": "dataset",
+    "domain": "science",
+    "name": "THE ROLE OF GxP EDUCATION IN PHARMACEUTICAL HIGHER EDUCATION AND PROFESSIONAL WORKFORCE DEVELOPMENT: INTEGRATING REGULATORY PRINCIPLES, SCIENTIFIC KNOWLEDGE, AND INDUSTRIAL PRACTICE",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25095172",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25095172",
+    "tags": [
+      "science",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25095172",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  }
+]

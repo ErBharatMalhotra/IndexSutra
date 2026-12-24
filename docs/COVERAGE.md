@@ -10,6 +10,7 @@ IndexSutra indexes resources across all configured topics together. The taxonomy
 - `data/indexes/wikidata.json` uses [Wikidata structured data](https://www.wikidata.org/wiki/Wikidata:Licensing), available under CC0. It selects English labels, official website statements and optional English descriptions for configured classes. Each entry links its Wikidata item. Queries are capped at 500 rows per class, not a complete census. Wikidata snapshots record query dates.
 - `data/indexes/official-resources.json` contains manually selected public reference sites. They remain subject to link and pricing checks.
 - `data/indexes/papers-*.json` contains Crossref journal-article metadata selected by topic and title match. Titles, DOI and journal/year are bibliographic facts. Abstracts and article text are not imported. Records do not certify peer review, open access or scientific validity. The initial query is capped at 500 results per topic. See [Crossref metadata licensing](https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-metadata-license-information/).
+- `data/indexes/datacite-*.json` contains DataCite dataset titles, DOI, publisher and year, selected by domain title queries capped at 300 results. [DataCite metadata is CC0](https://support.datacite.org/docs/harvesting-datacite-doi-metadata). This does not establish the dataset's own license or access rights. The DOI metadata is checked during import.
 
 ## Evidence
 
@@ -24,5 +25,7 @@ Pricing evidence is separate from list access and repository licenses. Unknown p
 ## Refresh and review
 
 Run `npm ci` before importing. Use `npm run import:curated`, `npm run import:selfhosted`, then `npm run import:wikidata -- --refresh`. Run `npm run audit:curated -- --refresh` and `npm run audit:links` to refresh evidence. For an initial full GitHub check, omit `--refresh`. For all eligible HTTPS links, use `npm run audit:links -- --all`. GitHub checks require an authenticated `gh` CLI or `GITHUB_TOKEN`.
+
+Run `npm run import:datacite -- --refresh` to refresh one rotating DataCite domain. Use `--resume` on an initial import to reuse recent locally cached responses.
 
 The scheduled workflow creates a draft PR. Check source terms, source changes, duplicate URLs and evidence before merging. Repository search candidates are balanced across domains and remain unreviewed until approved. Publication requires a merge. Counts can change when upstream records change or become unavailable.

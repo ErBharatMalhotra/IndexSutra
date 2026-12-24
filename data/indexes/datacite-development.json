@@ -1,0 +1,3446 @@
+[
+  {
+    "id": "datacite-22b2b3ca36ec88f4deb1",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Software Copyright Data Set for the Monitoring and Management System for Farmland Soil Improvement in White Clay Soil Areas",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.001ji",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.001ji",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.001ji",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-bf72caa4b816d6839e4e",
+    "type": "dataset",
+    "domain": "development",
+    "name": "XDA28080500 Changchun Demonstration Zone Multi‑factor Stereoscopic Monitoring and Model Application Evaluation‑Patents and Software Copyrights",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.0017g",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.0017g",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.0017g",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-62c36f5c9e0ecff1dc30",
+    "type": "dataset",
+    "domain": "development",
+    "name": "A computational framework for testing temporal memory in irradiated cells — Reproducibility data and software",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25593764",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25593764",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25593764",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4093ecf080468f3cf1ba",
+    "type": "dataset",
+    "domain": "development",
+    "name": "The software architecture of the pellet injection control system",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.03857",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.03857",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.03857",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-09e20b132dc9683fe8fe",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Data processing software for Metastable Helium Lidar Measurements in the Thermosphere and Lower Exosphere",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.space.01120",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.space.01120",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.space.01120",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f32e52e985eacf0b538b",
+    "type": "dataset",
+    "domain": "development",
+    "name": "CT Batch Standardisation Pre-processing Software",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.36700",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.36700",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.36700",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3ed99fbe6a8f605aee36",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Characterizing Operating System Interaction Bugs in Open-source Software: An Empirical Study",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25601113",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25601113",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25601113",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d09e5d6abd491f991b0c",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Data center software package",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.licpdata.00022",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.licpdata.00022",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.licpdata.00022",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-971515ac7844e178ecb1",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Blastp search data against the NCBI nr database using Diamond software for six entomopathogenic nematodes.",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.06629",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.06629",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.06629",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-5fcd0d3b76b8e7fe6d46",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Simulation records, ground software timings and selected code for \"From Approval to Dispatch at UAV Crossings with Uncertain Start Times\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25596081",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25596081",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25596081",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-30eef155cb8ecb0313da",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Medical Imaging Resampling Software",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.36698",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.36698",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.36698",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-468241dc21f0a303fedf",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Data and software for \"Decision-guided verification for comparing air quality screening rules under incomplete monitoring\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25597534",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25597534",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25597534",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-307ddf7eea88d2df11b0",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Replication package for: Digital Transformation and Software Engineering Process Changes: A Longitudinal Pre–Post Study Using Hybrid Machine Learning",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25598162",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25598162",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25598162",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-350d6bbbb85d10a36db9",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Software Copyright Registration Certificate for the Regional Farmland Ecosystem Health Assessment and Management System V1.0",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.001ab",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.001ab",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.001ab",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-1530e17049c9c5081f38",
+    "type": "dataset",
+    "domain": "development",
+    "name": "What Must Remain Unchanged: Mining Software Modification Restrictions in AI Agent Skills",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25596011",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25596011",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25596011",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f7dda5e2b1a0b43efe42",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Software for magnetosheath jets at Mercury",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.space.01983",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.space.01983",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.space.01983",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2b1bf2347a2d0c5c2535",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Free Windows software available through winget: 6,198 programs with licenses and winget IDs",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25527586",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25527586",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25527586",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d6ad87b7366cb1e8e886",
+    "type": "dataset",
+    "domain": "development",
+    "name": "The CEPC visualization software dataset",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00186.00936",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00186.00936",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00186.00936",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-c2cec24bd36a174abbd9",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Patents and Software Copyrights of Sub‑project XDA28050401",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.001fk",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.001fk",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.001fk",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-4c5e459c05ddcbf65e47",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Software for Evaluating Medical NifTI Image Label Processing and Segmentation Performance",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.37095",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.37095",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.37095",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d43b39c2c7a1556deaf4",
+    "type": "dataset",
+    "domain": "development",
+    "name": "XDA28050301‑Patents and Software Copyrights for Key Achievement Research Task",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.001f4",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.001f4",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.001f4",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-1f0a0b4177d1b339cf1d",
+    "type": "dataset",
+    "domain": "development",
+    "name": "What Must Remain Unchanged: Mining software modification restrictions in AI coding agent skills",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25582586",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25582586",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25582586",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d87816c551cc91156124",
+    "type": "dataset",
+    "domain": "development",
+    "name": "False Discovery Rate under Structured Dependence: Computational Evidence and Verification Software",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25301568",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25301568",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25301568",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7ed4645c6701ba73c837",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Software Fault-Count Data Sets for \"A Unified Approach for Zero-truncated and/or Zero-inflated Software Reliability Modeling and Its Validation\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25594274",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25594274",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25594274",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-98850e29ccf61b9aac90",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Open Software Pricing Benchmarks (2027 Edition): Studio, Club & Event Management Software",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25593040",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25593040",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25593040",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d9f70ca874f20666b5c5",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Medical Imaging Label Alignment Correction Software",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.36699",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.36699",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.36699",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e4739d2dfb01c6db87b0",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Dataset for preliminary verification and test of thermal-hydraulic module of DAYU3D software",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.j00186.00848",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00186.00848",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00186.00848",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-beee925cd433366afa28",
+    "type": "dataset",
+    "domain": "development",
+    "name": "How Are AI Policies Maintained in Open-Source Software? A Preliminary Study",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25566695",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25566695",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25566695",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5b2622e6152091c972b9",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Always, Never, Unless: Software Design Decisions in Coding Agent Skills",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25589492",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25589492",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25589492",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cacff7c3c30ac416ce53",
+    "type": "dataset",
+    "domain": "development",
+    "name": "LUCENT — Data and software for \"Tracing genetic risk loci to spatially resolved ligand–receptor hypotheses\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25295626",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25295626",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25295626",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-302f26e24103c1976c5c",
+    "type": "dataset",
+    "domain": "development",
+    "name": "TraGamma-A Digital Service for Validating Gamma-Ray Spectrometry Analysis Software",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.33808",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.33808",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.33808",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-041c4606b84f236259f8",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Test Benchmark and Application Case Data for MultiDisruptor Software",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.00zo1",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.00zo1",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.00zo1",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3674e4ce0e7156a7f536",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Software Artifacts for State-Guided Control Testing",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.46084",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.46084",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.46084",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d589078ed813e67de6db",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Data and code for \"Budget-Constrained Risk Prioritisation in Software Supply Chains\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24950831",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24950831",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24950831",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d8d4a254f7a695c1bb7d",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Predictability of software projects",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.36995",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.36995",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.36995",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a2b2baed9f225e50fce8",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Replication Package for Contract-Oriented Testing of Probabilistic Software: Feedback Witnesses and Numerical Regression Oracles",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25575680",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25575680",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25575680",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a3004ac83a84b48a22b5",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Cranial CT Registration &amp; Quality Evaluation Software",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.011xc",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.011xc",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.011xc",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-c8780cf4f9c71b137e7f",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Key Data of Intelligent Search-and-Secure Software Utilizing Machine Vision",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.j00186.00491",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00186.00491",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00186.00491",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f3ba9f91470f2a8d7516",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Statistical Inference for Software Reliability Constrained by the Shape of the Mean Value Function",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00207.00038",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00207.00038",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00207.00038",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3cebecb3b909b0ffa8b7",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Replication package for \"Mapping Agent Skills to Software Engineering Practices\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25584254",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25584254",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25584254",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-540489c48e692c19ba25",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Replication package for \"Parallel, Yet Trustworthy: Measuring Runtimes for Software Engineering Experiments\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24985434",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24985434",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24985434",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-21087a15fee5d52eb00f",
+    "type": "dataset",
+    "domain": "development",
+    "name": "CEP Fictício por Cidade para Testes de Software (Brasil)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25577974",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25577974",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25577974",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-495053ef1e7740d0b378",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Replication package for \"Automated Program Repair for Software Defects: A Systematic Literature Review of Errors, Bugs, and Vulnerabilities\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25446307",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25446307",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25446307",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-34dcb792793b8de3c38c",
+    "type": "dataset",
+    "domain": "development",
+    "name": "PAVE: A Python Package Download and Software Release Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25470842",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25470842",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25470842",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d0dbec292639e19875c2",
+    "type": "dataset",
+    "domain": "development",
+    "name": "REF Typicality (Dataset and software for \"Typicality as a double-edged sword: the limits of legibility in research evaluation\")",
+    "summary": "Research dataset · University of Salford (2026).",
+    "url": "https://doi.org/10.17866/rd.salford.35479720.v1",
+    "source": "https://api.datacite.org/dois/10.17866/rd.salford.35479720.v1",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17866/rd.salford.35479720.v1",
+      "year": 2026,
+      "publisher": "University of Salford"
+    }
+  },
+  {
+    "id": "datacite-ca55b01615e03e5c15e9",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Improving Automated Software Release-Approval Tests: A Fault Masking and Observability-Based Approach - Reproducibility Package",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25341798",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25341798",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25341798",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9c1b1b86df2dfe75e25a",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Dataset and processing software for \"Embodied self-models let robots tell their own dynamics from the world they touch in any orientation\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25571909",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25571909",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25571909",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6b5651cd4a8b4dc8dcd3",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Application of Nondental 3D Software in Dentistry: A Scoping Review - reproducibility archive",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33900364.v13",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33900364.v13",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33900364.v13",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-49918dca08e275e8edbf",
+    "type": "dataset",
+    "domain": "development",
+    "name": "MitViDi Criteria 2.0: Environmental Sustainability Criteria for Public Software Procurement",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25302978",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25302978",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25302978",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-67e5d06193a8d0ead57c",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Global Enterprise Carbon Management Software Market 2025 – 2034",
+    "summary": "Research dataset · Custom Market Insights (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25560637",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25560637",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25560637",
+      "year": 2026,
+      "publisher": "Custom Market Insights"
+    }
+  },
+  {
+    "id": "datacite-1f5dcdd10410184586c7",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Technical Debt Risks in AI-Assisted Software Development: Insights from Practitioners",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25558835",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25558835",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25558835",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8679d01d7615085cc6b0",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Run-Level Simulation Data for Service-Quality and Resource-Efficiency Trade-offs in Adaptive Software Systems",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25556097",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25556097",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25556097",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fccce18c9852bd5c214e",
+    "type": "dataset",
+    "domain": "development",
+    "name": "System pre-processing analysis software (SPAS) for PCE-AHP and user manual (English version)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.01eyr",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.01eyr",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.01eyr",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2ce6178aaf1b1d3ead33",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Data for Towards fourth-generation water-system modelling software for AI agents",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25551229",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25551229",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25551229",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b2e19e7d3e42b9da38b7",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Measured server requirements of self-hosted software",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25550822",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25550822",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25550822",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-dbaacdc981eb871e7523",
+    "type": "dataset",
+    "domain": "development",
+    "name": "AI answers to software questions cited Reddit 19.8% of the time: 2,880 answers from 5 AI tools (December 2026)",
+    "summary": "Research dataset · 1Alexander (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25550348",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25550348",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25550348",
+      "year": 2026,
+      "publisher": "1Alexander"
+    }
+  },
+  {
+    "id": "datacite-4f9ae21a7316bf3ab0fd",
+    "type": "dataset",
+    "domain": "development",
+    "name": "BeamPivot: Software and research data for strength-constrained multi-objective design of continuous reinforced concrete beams considering concrete and reinforcing steel costs",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25548802",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25548802",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25548802",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bb057f7ca9a64a1eafaf",
+    "type": "dataset",
+    "domain": "development",
+    "name": "The Law Changed on Sunday: How Time-Zone Rule Changes Reach, and Miss, Software",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25548631",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25548631",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25548631",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5e7e01f5867a8904cf37",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Replication materials for Cost, Latency, and Compatibility in LLM-Assisted Software Maintenance on OnToGraPh",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25541106",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25541106",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25541106",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cf590edf57316f71a953",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Software reverse engineering and the verification of recovered knowledge — Replication data for a tertiary mapping study of 115 reviews",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25538472",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25538472",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25538472",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-419b54fe73970579c401",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Software reverse engineering and the verification of recovered knowledge — Replication data for a tertiary mapping study of 116 reviews",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25538473",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25538473",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25538473",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7dce5d40bdd288d203d2",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Beyond Code: Authentic Assessment of Software Engineering Competencies through an AI-Assisted Multidisciplinary Hackathon",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25185186",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25185186",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25185186",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4f7cdb3f824151256bdf",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Outbound Sales Software Pricing (38 Vendors) & B2B Sales-Tech Email Authentication Adoption (180 Vendors) Open Dataset (December 2026)",
+    "summary": "Research dataset · Outbound Index (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25506629",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25506629",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25506629",
+      "year": 2026,
+      "publisher": "Outbound Index"
+    }
+  },
+  {
+    "id": "datacite-49bb7f2606bb626a59ef",
+    "type": "dataset",
+    "domain": "development",
+    "name": "A CBOM dataset of critical open-source software and cryptography-related PyPI packages (CBOMKit + cdxgen)",
+    "summary": "Research dataset · e-cienciaDatos (2026).",
+    "url": "https://doi.org/10.21950/94kzdq",
+    "source": "https://api.datacite.org/dois/10.21950/94kzdq",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.21950/94kzdq",
+      "year": 2026,
+      "publisher": "e-cienciaDatos"
+    }
+  },
+  {
+    "id": "datacite-86852b7e6bf69bee1a84",
+    "type": "dataset",
+    "domain": "development",
+    "name": "GD&amp;T CONTROL FEATURES INPUT FROM 3D CAD TO METROLOGY SOFTWARE",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.33878",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.33878",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.33878",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-afd875311773dda7fcc2",
+    "type": "dataset",
+    "domain": "development",
+    "name": "C-HSI: A Compact, Affordable End-to-End Open-Source Hyperspectral Imaging Platform from Acquisition to Analysis [Software]",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/g4f3zg9ty8.2",
+    "source": "https://api.datacite.org/dois/10.17632/g4f3zg9ty8.2",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/g4f3zg9ty8.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-27669df189de3cbc9c87",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Data, models and software for Effects of size and calcite distribution on light scattering by Gephyrocapsa huxleyi in a scalar refractive index model",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23617004",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23617004",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23617004",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-974e6d9264b4fafaedd3",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Software Simulation Data and Code for Memory-Banded and Event-Triggered Scheduling of Automotive GNSS Test Streams",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24710371",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24710371",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24710371",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a349ccc909ca26b42297",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Reproducibility data and code for likelihood-based enclosures and threshold decisions in NHPP software reliability growth",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25470383",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25470383",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25470383",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5fda09f63363908072be",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Replication data and software for \"Choosing serverless keep-alive timeouts from per-minute invocation counts: exact bounds and a forward test\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25161483",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25161483",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25161483",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7fdac1d3e8f29caffc7e",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Open Electronics, Pro Audio, Photography, Gaming &amp; Software Spec Datasets (Snapshot 2026-12-22)",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35459230",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35459230",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35459230",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-39464a631e1cba73277f",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Dataset for Designing and simulating realistic spatial frequency domain imaging systems using open-source 3D rendering software",
+    "summary": "Research dataset · The University of Nottingham (2023).",
+    "url": "https://doi.org/10.17639/nott.7298",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7298",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7298",
+      "year": 2023,
+      "publisher": "The University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-af3ed561152a19b02fa7",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Software and Data for manuscript 'Parameterizing Subglacial Discharge in Modelling Buoyancy Driven Flow in Tidewater Glacier Fjords'",
+    "summary": "Research dataset · Zenodo (2023).",
+    "url": "https://doi.org/10.5281/zenodo.8192838",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.8192838",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.8192838",
+      "year": 2023,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-18599cce73fef3736244",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Synthetic data and software for plane-selection dependence and information limits of two-dimensional bladder volumetry",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25508646",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25508646",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25508646",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-155eda655cd7d9741321",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Replication package for \"Exploring AI-Generated Code Evaluation and the Role of Trust: A Survey of Software Professionals\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25301732",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25301732",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25301732",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-50aaa696510afe90fd54",
+    "type": "dataset",
+    "domain": "development",
+    "name": "releasetrain: community feedback on software updates",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25339903",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25339903",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25339903",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-33dbb29e9c0d894ace09",
+    "type": "dataset",
+    "domain": "development",
+    "name": "releasetrain: software release and vulnerability update dataset",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25506568",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25506568",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25506568",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b3224c201955d2925fa7",
+    "type": "dataset",
+    "domain": "development",
+    "name": "2026 Outbound Sales Software Pricing Dataset (38 Vendors Verified)",
+    "summary": "Research dataset · Outbound Index (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25506630",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25506630",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25506630",
+      "year": 2026,
+      "publisher": "Outbound Index"
+    }
+  },
+  {
+    "id": "datacite-4bd5fa63fa58ce8fcc4b",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Experimental Dataset and Artifacts for Multi-Layer Linux Observability in Memory-Related Software Aging Diagnosis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25506260",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25506260",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25506260",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8196c7c761011c5321c3",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Validity Of Two Automatic Artifact Reduction Software Methods In Ictal Eeg Interpretation. Dataset 1",
+    "summary": "Research dataset · NEMAR (Neuroelectromagnetic Data Archive and Tools Resource) (2026).",
+    "url": "https://doi.org/10.82901/nemar.nm001798",
+    "source": "https://api.datacite.org/dois/10.82901/nemar.nm001798",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.82901/nemar.nm001798",
+      "year": 2026,
+      "publisher": "NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)"
+    }
+  },
+  {
+    "id": "datacite-3da0e7612d979f78e7d6",
+    "type": "dataset",
+    "domain": "development",
+    "name": "The Multi-Scale Profile (MSP) and Adaptive Multi-Interval Scale (AMIS): Validation Datasets, Python Software Code, and Supplementary Materials for Heterogeneous Data Integration",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/29ugyu",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/29ugyu",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/29ugyu",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-d4d2976980d5444a5e23",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Manually (Verlauf-software) and automatically analyzed (PollyNET Processing Chain) lidar profiles from the CADEX campaign (2015–2016)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21023987",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21023987",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21023987",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9f8372d1d88afcf016de",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Voyager-TPF v1.5 evaluation run data (software release v1.5.2)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25501517",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25501517",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25501517",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e89805be19965a245d47",
+    "type": "dataset",
+    "domain": "development",
+    "name": "A Unified Namespace Architecture for Edge Software Agents in Industrial IoT: Measuring Telemetry and Alert Delivery",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25501116",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25501116",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25501116",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-da6f445eebddb42279c2",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Replication Package: Separating Search Guidance from Scaffold Effects in LLM-Based Software Repair: A Controlled Empirical Study",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25496217",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25496217",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25496217",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9154b8a4ca9b4b22df9c",
+    "type": "dataset",
+    "domain": "development",
+    "name": "EVALUATING PROBABILISTICALLY CHECKABLE PROOF IN SOFTWARE UPDATE PROCEDURES AND FUNCTIONAL CHECKS",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.33868",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.33868",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.33868",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-606365b104dba8018659",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Does Probability Calibration Improve Software Defect Inspection Beyond Threshold Adjustment and Size-Based Ranking?",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25473024",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25473024",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25473024",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0c9e8b1da819235009b3",
+    "type": "dataset",
+    "domain": "development",
+    "name": "2026 Global Software, AI, Cybersecurity & Fintech Role Taxonomy and Compensation Matrix (104 Specializations)",
+    "summary": "Research dataset · Wigiwork Inc. PBC (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25037512",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25037512",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25037512",
+      "year": 2026,
+      "publisher": "Wigiwork Inc. PBC"
+    }
+  },
+  {
+    "id": "datacite-552f900b21453051a0d5",
+    "type": "dataset",
+    "domain": "development",
+    "name": "2026 European, UK & US Remote Software, AI and Fintech Engineering Rate Benchmarks",
+    "summary": "Research dataset · Wigiwork Inc. PBC (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24643470",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24643470",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24643470",
+      "year": 2026,
+      "publisher": "Wigiwork Inc. PBC"
+    }
+  },
+  {
+    "id": "datacite-5cc452df151743627886",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Replication Package: From Scientific Knowledge to Code: Mining Specification-Driven Development in Scientific Software Ecosystems",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25473870",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25473870",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25473870",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f4b6730f9ea88231c77d",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Supplementary Software for annotation-resource disagreement and the resolution limit of family-level copy-number comparison in the protein-homeostasis system of Ophiocordyceps sinensis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25477381",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25477381",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25477381",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b598af08f08905197c18",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Reproducibility materials for \"Bounding expected additional software faults by likelihood-based scale contraction\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25470384",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25470384",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25470384",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fac5b1eae0c00c225776",
+    "type": "dataset",
+    "domain": "development",
+    "name": "AIBuilder Marketplace: dated software pricing dossiers",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23345612",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23345612",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23345612",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-302af6007db5e874f752",
+    "type": "dataset",
+    "domain": "development",
+    "name": "A Survey of the State-of-the-Art Approaches for Evaluating Trust in Software Ecosystems",
+    "summary": "Research dataset · Utrecht University - Yoda (2025).",
+    "url": "https://doi.org/10.24416/uu01-msq77i",
+    "source": "https://api.datacite.org/dois/10.24416/uu01-msq77i",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.24416/uu01-msq77i",
+      "year": 2025,
+      "publisher": "Utrecht University - Yoda"
+    }
+  },
+  {
+    "id": "datacite-49749e8eb7f5da5ba6df",
+    "type": "dataset",
+    "domain": "development",
+    "name": "A Systematic Literature Review on Trust in the Software Ecosystem",
+    "summary": "Research dataset · Utrecht University - Yoda (2025).",
+    "url": "https://doi.org/10.24416/uu01-ctlztj",
+    "source": "https://api.datacite.org/dois/10.24416/uu01-ctlztj",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.24416/uu01-ctlztj",
+      "year": 2025,
+      "publisher": "Utrecht University - Yoda"
+    }
+  },
+  {
+    "id": "datacite-2f8d55724a9ba18d7af4",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Public Dataset for Software Development Effort Estimation",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25472857",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25472857",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25472857",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7d03587cc70acadda585",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Simulation Data and Software for Magnetic Effects on the Production and Propagation of Terrestrial Gamma-Ray Flashes",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25472641",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25472641",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25472641",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6630b29aa86d5a03cee0",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Data and code for: When the fix becomes the fault: Software change, root-cause coding and recall closure in U.S. medical device recalls, 2013–2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25471495",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25471495",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25471495",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f00bda114e84f4af6661",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Replication Package of From Scientific Knowledge to Code: Mining Specification-Driven Development in Scientific Software Ecosystems",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25466748",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25466748",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25466748",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f2af355f0fdf02ed61f4",
+    "type": "dataset",
+    "domain": "development",
+    "name": "DHT20 Temperature and Relative Humidity Readings (January 2026) with Software-Injected Sensor Anomalies",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24238722",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24238722",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24238722",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-725927d5eb5e03ae1853",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Local Meteorological Data Quick Management System Software V1.1",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.002f8",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.002f8",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.002f8",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-c4d33580be547133f0de",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Automatic Calculation Software V1.0 for Vegetation Coverage Based on MODIS Remote Sensing Images",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.002f6",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.002f6",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.002f6",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d2f249ca17838858f0f1",
+    "type": "dataset",
+    "domain": "development",
+    "name": "System pre-processing analysis software (SPAS-zh) for PCE-AHP and user manual (Chinese version)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.01exg",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.01exg",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.01exg",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-4f9124af41a439278cd7",
+    "type": "dataset",
+    "domain": "development",
+    "name": "System structure – function – evolution analysis software (SSFEAS-zh) for PCE-AHP and user manual (Chinese version)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.01ex5",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.01ex5",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.01ex5",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-7172c875af1922c06b7a",
+    "type": "dataset",
+    "domain": "development",
+    "name": "System structure – function – evolution analysis software (SSFEAS) for PCE-AHP and user manual (English version)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.01eyp",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.01eyp",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.01eyp",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2cb6375ec9042d4819f9",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Replication Package for Explainable AI for Software Engineering",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22814205",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22814205",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22814205",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2de6d882f9e1f22b0e8f",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Software architecture energy benchmarks under relative load and fixed demand: Data and reproduction package",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22017926",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22017926",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22017926",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8b4235899669a60e891d",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Auscult: per-node runtime telemetry of ROS 2 service robots with injected software faults",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25203649",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25203649",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25203649",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f7694b0bda535f0c1a3f",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Machine Labor Atlas: tracing machine-assisted software changes across projects",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25456606",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25456606",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25456606",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b25759fba7eb9bf78c66",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Coding tables and reproduction script for \"How Often Do Pre-Specified Improvement Ideas Hold? An Audit of the Decision-Rule Ledger of a Lung Cancer Screening Software\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25457016",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25457016",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25457016",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-550d5d7c2f080e30c06f",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Born into human text: articles, editions for software, questions, answers, grades and code",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25456861",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25456861",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25456861",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-915f93b7dab9038c2507",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Streamlining Conformity Assessment of Software Applying Large Language Models",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.33865",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.33865",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.33865",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-27d93daee6166fd4808f",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Expert Ratings: Can LLM Agents Evaluate Software Architectures? Comparing an Agentic Tradeoff Analysis with Expert Judgment",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25448285",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25448285",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25448285",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3b3e3cc21d362e8c9fd9",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Additional material for Exploring the Use of LLMs for Software Architecture Design Decisions",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25429996",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25429996",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25429996",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f4880ebae6b4404b68ea",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Supplementary Material for \"Surfacing Professional Dispositions in a Software Engineering Work-Based Learning Program\"",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34755981.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34755981.v1",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34755981.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-83b66200ce23dd2d7615",
+    "type": "dataset",
+    "domain": "development",
+    "name": "A Software-in-the-Loop Testbed for Public-Building Maintenance Policies: Paired Monte Carlo Evaluation",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25421144",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25421144",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25421144",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d125c0f3be7101eb731e",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Replication package for \"Perishable Intelligence: Why Frontier AI Labs Do Not Have Software Economics\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25441760",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25441760",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25441760",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-64f5aeb7d3581ba50083",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Search strategy, term-merging rules, software parameters and derived aggregate data for a bibliometric analysis of anastomotic leakage after esophageal cancer surgery (2000-2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25436289",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25436289",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25436289",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-97a46624aa89e90ada06",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Supplementary Materials for \"A Comprehensive Systematic Literature Review of RISC-V Microarchitectures through the Lens of Architectural Progression, Design Automation, Hardware–Software Co-Design, and Parallel Systems\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25432775",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25432775",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25432775",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-002d8bf4ba2ffc92efd9",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Replication Package for \"The Contemporary Landscape of Software Architecture and Performance Research: A Systematic Literature Review\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22074394",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22074394",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22074394",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b90550ac66e7e21a5a04",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Replication package: When AI Writes the Code: Rethinking the Software Engineering Curriculum",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25423869",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25423869",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25423869",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c4f59134dbeb32adae1e",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Data and Software for \"Source Identifiability in Chang'e-5 and Chang'e-6 Regolith: Limits on Separating Non-Mare and KREEP-Like Contributions\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25417634",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25417634",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25417634",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c318e43404164b4a48df",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Replication Package for Evidence-Grounded Post-Elicitation Requirements Gap Detection Across Software Artifacts: A Multi-Model Benchmark Study",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19561098",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19561098",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19561098",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-999b1f0ccf662fb658de",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Unified Software Maintenance Request Priority Dataset (Apache Jira and Mozilla Bugzilla) and Code for a Hybrid NLP Prioritization Framework",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25410994",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25410994",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25410994",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-52e42a6d440a2d4254be",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Teaching Experimentation in Software Engineering: A Mixed-Methods Survey of Practices and Challenges - Replication Package",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24980231",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24980231",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24980231",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6263aaa03897691b8a9f",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Textual Entailment Dataset for Software Requirements (training pairs from use case artifacts, evaluation pairs from SRS requirements)",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.28847369.v6",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.28847369.v6",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.28847369.v6",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-4a3268b934d2eb1c6fbc",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Dataset for \"Security-Relevant Software Changes Across Change Types: A Systematic Mapping Study",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25401339",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25401339",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25401339",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1d39076037aaa604db4f",
+    "type": "dataset",
+    "domain": "development",
+    "name": "McDonald_iConference_Data Privacy and Governance Challenges for Note-Taking Accommodation Software at American Universities_Institution A Contracts",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24406459",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24406459",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24406459",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-81bee9ee1514a77688e5",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Structure-Preserving Conservative Lattice Random Walks for Variational Thin-Film Dynamics: Research Software and Numerical Data",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/kq9vzl",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/kq9vzl",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/kq9vzl",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-7a63b739311573e8c3a3",
+    "type": "dataset",
+    "domain": "development",
+    "name": "The software, input files, and data for dissolved oxygen transport across a heterogeneous rough bed",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35423761.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35423761.v1",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35423761.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-58ea7828d99663f4bc7b",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Structure quality versus journal impact factor: gap or no gap? - source data and software used in the analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25387386",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25387386",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25387386",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7bab5ad097ca72048d52",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Data and software for squirt-flow dispersion and attenuation in rocks with rough-walled cracks",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25374807",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25374807",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25374807",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2996e2b68fbf11fa6d11",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Information-time audit for cross-session motor imagery EEG decoding: software, data splits and results",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25153035",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25153035",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25153035",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a92e3da9c7b218e3b2ae",
+    "type": "dataset",
+    "domain": "development",
+    "name": "The EVerest Dataset for Secure Software Engineering",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20121295",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20121295",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20121295",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a4a4ae5906b80ecb1ff6",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Integrating deep learning models into MorphoGraphX for cell segmentation and quantitative tissue analysis: source data, models, and software",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24972514",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24972514",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24972514",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-714773161925078208c2",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Anonymized item-level data for JAIT-23361: perceived governance relationships in secure software development in startups (restricted access)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25386280",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25386280",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25386280",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f4b31480e8a7a31a7e89",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Large Language Models for Quantum Software Development: A Systematic Literature Review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25385321",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25385321",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25385321",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-62db7bb0e75037c81abd",
+    "type": "dataset",
+    "domain": "development",
+    "name": "alert-audit (Rev9-P2): Exact 2D cost–loss and ranking–action divergence audit software and benchmark datasets",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25243460",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25243460",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25243460",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2372486bbf0c77df2c08",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Open Electronics, Pro Audio, Photography, Gaming & Software Spec Datasets (Snapshot 2026-12-18)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25383347",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25383347",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25383347",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-92fd5eae4aa97f0077bf",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Replication Package for Towards Measuring Software Sovereignty: A Repository-Based Perspective",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35397925.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35397925.v1",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35397925.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-66749a51859dc1ed95b3",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Vibe Coding Still Needs Software Engineering: A Literature Survey - Replication Package",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35325652.v5",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35325652.v5",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35325652.v5",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-367cc524352da54dbc10",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Mobifree results - User values related to mobile software stack layers",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22918474",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22918474",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22918474",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-14bb531dd75b02809f75",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Replication dataset for Two-Dimensional Software Reliability Modelling in Distributed Development Environments.",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25303455",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25303455",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25303455",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a623c353c0d7e237220c",
+    "type": "dataset",
+    "domain": "development",
+    "name": "STAG traffic flow forecasting: software, experimental results and trained checkpoints",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25317294",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25317294",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25317294",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-86f2fc47605687ece866",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Consideration of Software Quality and Reusability in the Generation of Digital Calibration Certificates",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.33811",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.33811",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.33811",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d5000e6ee5c6653351e6",
+    "type": "dataset",
+    "domain": "development",
+    "name": "A Framework for Streamlining Digital Supply Chain Integration Through Software Interoperability Analysis",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.33813",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.33813",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.33813",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-428b9bc0b1eb983b227b",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Architecture-Dependent Software Optimization Metrics: Optimizing Kieker using Evolutionary Search - Artifacts",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22127494",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22127494",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22127494",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f9feb68c25c043d348c2",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Wide-area replay data and software for carbon-aware scheduling of stateful training with GreenMover",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/m6cm5mmt9h.2",
+    "source": "https://api.datacite.org/dois/10.17632/m6cm5mmt9h.2",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/m6cm5mmt9h.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-87406ac0f504b375263d",
+    "type": "dataset",
+    "domain": "development",
+    "name": "DT-CATGARD testbed dataset: software-defined network attacks with digital-twin state (Mininet, Open vSwitch, Ryu)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25326946",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25326946",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25326946",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8e070832bdcc0aa54fb3",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Replication Package: From Ambiguity to Assumption: Tracing Implicit Decisions Through Agentic Software Engineering Pipelines",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35361262.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35361262.v1",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35361262.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-67de8f02f40cea4ac539",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Software Quality Metrics for Python AI and non-AI projects",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.29262785.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.29262785.v1",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.29262785.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-665d9dcc919117d4cf2d",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Software quality metrics and code smells for Python projects",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.28322009",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.28322009",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.28322009",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-021555c128b588b2e66c",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Terrestrial lunar stereophotogrammetry: observations, reconstruction software and 3D point clouds",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25244013",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25244013",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25244013",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3590ec1793870d960032",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Thermoreflectance (TR) Analysis Software",
+    "summary": "Research dataset · National Institute of Standards and Technology (2026).",
+    "url": "https://doi.org/10.18434/mds2-4320",
+    "source": "https://api.datacite.org/dois/10.18434/mds2-4320",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.18434/mds2-4320",
+      "year": 2026,
+      "publisher": "National Institute of Standards and Technology"
+    }
+  },
+  {
+    "id": "datacite-dc8f9ae7b04093a9c7d4",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Task-Linked Knowledge Graph of Software and Data in Wind Resource Assessment Literature",
+    "summary": "Research dataset · Jülich DATA (2026).",
+    "url": "https://doi.org/10.26165/juelich-data/ibrdhl",
+    "source": "https://api.datacite.org/dois/10.26165/juelich-data/ibrdhl",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.26165/juelich-data/ibrdhl",
+      "year": 2026,
+      "publisher": "Jülich DATA"
+    }
+  },
+  {
+    "id": "datacite-46084ee0af4aa1e49a69",
+    "type": "dataset",
+    "domain": "development",
+    "name": "DIDACTIC POSSIBILITIES OF MODERN GRAPHIC SOFTWARE IN DEVELOPING STUDENTS' SPECIAL COMPETENCIES.",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25323381",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25323381",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25323381",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-169386e8023504451bd5",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Cloud-based Big Data Processing and Saline-Alkali Treatment Visualization Service Platform Software Copyright",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.002dv",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.002dv",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.002dv",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a25207dec86bef2a687a",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Dataset for \"Code Is Cheap, Checking Is Not\": queries, journal outputs and test-lane logs of an agentic software factory, W47–W50 2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25312883",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25312883",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25312883",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3d8a2323f63d14b47cea",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Replication Package for: From Decision Evidence to Decision Support: A Systematic Mapping of Software Architecture Selection",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25311538",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25311538",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25311538",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6e62d0d95fd8886b00f6",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Software implementation of the Test of Attention in Listening",
+    "summary": "Research dataset · The University of Nottingham (2018).",
+    "url": "https://doi.org/10.17639/nott.370",
+    "source": "https://api.datacite.org/dois/10.17639/nott.370",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.370",
+      "year": 2018,
+      "publisher": "The University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-d663646b046078656d38",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Software and supporting data for the article \"SpliSync: Genomic language model-driven splice site correction of long RNA sequencing reads\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20148683",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20148683",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20148683",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7d152f95d938f73a7742",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Replication Package for Evidence-Grounded Software Package Selection: A Knowledge Graph-Based Decision-Support Approach and Empirical Evaluation",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24667355",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24667355",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24667355",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-749598e633d54cd6f6df",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Secondary Studies in Software Engineering: A Tertiary Study (2021–2026) – Dataset",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24696034",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24696034",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24696034",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ef38774d9612491723a2",
+    "type": "dataset",
+    "domain": "development",
+    "name": "Expressions found by PySR software from dataset of equations of state for neutron star matter based on relativistic mean field model with a non-linear mesonic interaction",
+    "summary": "Research dataset · Zenodo (2025).",
+    "url": "https://doi.org/10.5281/zenodo.16367540",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.16367540",
+    "tags": [
+      "development",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.16367540",
+      "year": 2025,
+      "publisher": "Zenodo"
+    }
+  }
+]

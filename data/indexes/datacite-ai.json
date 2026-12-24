@@ -1,0 +1,2858 @@
+[
+  {
+    "id": "datacite-cede2c55d485a804481b",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Artificial intelligence enables the mechanism of whole-cycle precision diagnosis and treatment of gastrointestinal stromal tumor",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.xbyxb.00196",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.xbyxb.00196",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.xbyxb.00196",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3ddefdf96ffb81fd755f",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Sovereign Cognitive Infrastructure Agent (SCIA) v2: A Law-Native Architecture for Sovereign Artificial Intelligence, Governance-Oriented Cognitive Infrastructure, and Public Infrastructure Intelligence",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.18441426",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.18441426",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.18441426",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-37cecb46385f6c05922c",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Bibliographic Records from Web of Science Core Collection on Artificial Intelligence in Foreign Language Education and Language Teaching Research (n = 247)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.36507",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.36507",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.36507",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-4741be366be783eaadf9",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Datasets related to artificial intelligence, pollution abatement, and environmental regulations from 2012 to 2024.",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.011xs",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.011xs",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.011xs",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ac4551eaf596f3fd4b55",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Interview transcripts for research titled Ethical aspects of the adoption and use of artificial intelligence systems in Slovenian public administration",
+    "summary": "Research dataset · Zenodo (2025).",
+    "url": "https://doi.org/10.5281/zenodo.15376288",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.15376288",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.15376288",
+      "year": 2025,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-288fea4b2951d04219db",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "METHODOLOGY FOR DEVELOPING UNIVERSITY STUDENTS' MATHEMATICAL AND LOGICAL THINKING USING GENERATIVE ARTIFICIAL INTELLIGENCE TOOLS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25599785",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25599785",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25599785",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2a6688ff10254a947ea7",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Appendix-The impact of artificial intelligence on enterprise production capacity from the perspective of integrated innovation",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00289.00435",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00289.00435",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00289.00435",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-63cb1a6813430c11ebbe",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Analysis of bioelectrical signals of COVID-19 patients, hospitalized in intensive care units, using digital processing algorithms and artificial intelligence.",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.06956",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.06956",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.06956",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b476b8b4a609a88f9bdd",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Artificial Intelligence–Assisted Diagnosis of Major Histological Subtypes of Non–Small Cell Lung Cancer Using Rapid On-Site Cytology Specimens: A Retrospective Validation Study",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.xbyxb.0006p",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.xbyxb.0006p",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.xbyxb.0006p",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2d1cd08cc662dc666151",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "DEVELOPING STUDENTS' INDIVIDUAL LEARNING PATHWAYS THROUGH ARTIFICIAL INTELLIGENCE IN CHEMISTRY EDUCATION",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25595758",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25595758",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25595758",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-03334dce593133c37361",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Aggregated survey responses: perceptions of artificial intelligence among public servants in Uzbekistan",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22991181",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22991181",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22991181",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3bb0231e7584a833f458",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "The data of \"Artificial intelligence-based screening of dielectric properties in binary ionic‑doped yttrium iron garnets\"",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00273.0002k",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00273.0002k",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00273.0002k",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-13924fc9d654fe5d7daa",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Dataset for: Do fuzzy methods improve trust in Artificial Intelligence? A systematic review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25322700",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25322700",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25322700",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3e18642c5594bf7600d9",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Physician Responses to Patients Bringing Generative Artificial Intelligence to Medical Consultations: Codes and Sources of 43 WeChat Official Account Articles Cited in the Study (November–December 2026)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.01f81",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.01f81",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.01f81",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-7c5d0f5c961f9ad02141",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Sovereign Cognitive Infrastructure Agent (SCIA): A Law-Native, Governance-Grade Artificial Intelligence Architecture for Public Infrastructure, Sovereign Autonomy, and Global Democratic Order",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.18441427",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.18441427",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.18441427",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0efa990db6704b9c7383",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Research on the Innovation of Teaching Evaluation and Feedback Mechanism for Food Specialization Based on Generative Artificial Intelligence",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.27965",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.27965",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.27965",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-0aacb8da440fd0707b96",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Visual analysis of research hotspots and trends of artificial intelligence in the diagnosis and treatment of prostate cancer based on Cite Space and VOS viewer",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.dmh.00159",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.dmh.00159",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.dmh.00159",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b7eb35522f5eeca3cc91",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Humans vs Artificial Intelligence Creativity: an Exploration of Perceptions, Bias, and Their Influences Primary Dataset",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.j00052.00260",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00052.00260",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00052.00260",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9c4b54819471135bafcd",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Teaching Design and Exploration of Immunology Driven by Generative Artificial Intelligence",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.j00217.06649",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00217.06649",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00217.06649",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-91dc6713601265af2540",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Third–Party Responses to Unfair Decisions by Artificial Intelligence versus Humans",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.psych.00609",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.psych.00609",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.psych.00609",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9c1334f4274a3e52ff61",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Detection results set for text generation by artificial intelligence",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.09563",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.09563",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.09563",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-6850b1684217b5d90433",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Data element stickiness and its impact on the spatial distribution of artificial intelligence enterprises",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.0125h",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.0125h",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.0125h",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a5f0c43ce4ef4818abd8",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Dataset of Artificial Intelligence and Green Technology Innovation in China’s Manufacturing Industry, 2012–2024",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.40348",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.40348",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.40348",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ace1d6df645a0e16c18d",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Generative Artificial Intelligence on Creativity: A Dataset from Four Sequential Studies",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.psych.01038",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.psych.01038",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.psych.01038",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-10d1f4d299ee95247ef2",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Artificial Intelligence Trust Scale",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.psych.00810",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.psych.00810",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.psych.00810",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-bb21e4c491498de545a6",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Research on the “four chains” mechanism of how artificial intelligence empowerment reshapes enterprise market competitiveness",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.38526",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.38526",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.38526",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-c43aa33f1133915e60f5",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "The training datasets and models for Publication for Journal of Geophysical Research: Planets \"A two-step artificial intelligence approach for correcting space weathering effects in the Lunar Reconnaissance Orbiter Diviner Christiansen feature image\"",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.29190",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.29190",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.29190",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-5f62cbfcc609bcfbe70c",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "A systematic review and meta-analysis of artificial intelligence-diagnosed endoscopic remission in ulcerative colitis",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.11322",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.11322",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.11322",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9f1490cc3e06ab869a62",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Supplementary Materials for: Generative Artificial Intelligence in Mathematics Education: A Systematic Review of Research Trends, Emerging Themes, and Future Directions",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24520691",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24520691",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24520691",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6877ce302b33cf42ecda",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "The Impact of Artificial Intelligence Pilot Zones on Regional Digital Innovation Resilience",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.0194c",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.0194c",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.0194c",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-311e03569bf902d2a97b",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Attachment to the article “The impact of artificial intelligence applications on corporate competitive position”",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00289.00195",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00289.00195",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00289.00195",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-fda770a65174e3631d13",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Bibliometric and visual analysis of artificial intelligence applications in interstitial lung disease",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.012g8",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.012g8",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.012g8",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a4c070e21410c5683b6d",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Artificial intelligence research progress in pelvic floor ultrasound",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.12066",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.12066",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.12066",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-11fbf8cf6efc3609a2d3",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Patent data in the field of medical artificial intelligence from 1971 to 2022",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.j00053.00055",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00053.00055",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00053.00055",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9054c8a5a6df4c5f643a",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Bibliometric Analysis Research Project for Artificial Intelligence (AI) Social Robot in Marketing",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.27604",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.27604",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.27604",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f0544ed5efc9ea576a47",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Supplementary Materials and Raw Data for Generative Artificial Intelligence Empowering the Smart Transformation of English Language Teaching and Learning",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25586479",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25586479",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25586479",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d67aad289f44390fc43e",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "APPLICATION OF ARTIFICIAL INTELLIGENCE TECHNOLOGIES IN BIOLOGICAL RESEARCH: INNOVATIVE APPROACHES TO THE ANALYSIS OF MOLECULAR GENETIC PROCESSES, BIOLOGICAL DATA MODELING AND PREDICTION",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25581927",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25581927",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25581927",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ffbbc4ed03d759119217",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Data and analysis results for \"Mapping Forest Carbon Remote Sensing Research: The Growing Role of Artificial Intelligence\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25546736",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25546736",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25546736",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9802a840289908472b64",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "INNOVATIVE METHODS OF PERSONALIZING EDUCATION AND DEVELOPING STUDENTS' DIGITAL COMPETENCIES THROUGH ARTIFICIAL INTELLIGENCE TECHNOLOGIES",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25581103",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25581103",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25581103",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b304351cecf917bf5fbd",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Pedagogical Integration of Artificial Intelligence in Academic Writing Instruction: Methodological Frameworks, Classroom Workflows, and Integrity Safeguards",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25579971",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25579971",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25579971",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3dead8f8ce12fbde8496",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "ARTIFICIAL INTELLIGENCE IN HIGHER EDUCATION: TRANSFORMING TRADITIONAL LEARNING INTO PERSONALIZED, INCLUSIVE AND GLOBALLY CONNECTED EDUCATION",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25578652",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25578652",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25578652",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4cb5c52d8bd3bdf50151",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Artificial Intelligence and Expected Use of Financial Ratios: Replication Materials",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25573453",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25573453",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25573453",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ec95eb12b479ee8116bf",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Data for \"Environmental governance of artificial intelligence infrastructure across territories and sectors\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22876739",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22876739",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22876739",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-823ccaf69c18e6e28afb",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "The use of artificial intelligence in higher education: an umbrella review",
+    "summary": "Research dataset · University of Nottingham (2026).",
+    "url": "https://doi.org/10.17639/nott.25690",
+    "source": "https://api.datacite.org/dois/10.17639/nott.25690",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.25690",
+      "year": 2026,
+      "publisher": "University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-9c9188797d14eae4c563",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Data and code for \"Translational Readiness of Artificial Intelligence in Oral Squamous Cell Carcinoma across Detection, Surgical Margins and Nodal Metastasis: A Bibliometric Analysis and Structured Narrative Review\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25564713",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25564713",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25564713",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1010e2a4ae2b1cc34369",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "From census tables to individual buildings: seismic exposure in Morocco using satellite imagery and artificial intelligence (data)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24805837",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24805837",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24805837",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d2ef029bee5c7ae6960c",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Integrating Generative Artificial Intelligence and Parametric Modelling for Intelligent Architectural Design and Spatial Configuration",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25564285",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25564285",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25564285",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9476b02b27babb48f8b2",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Data and code for \"Reporting quality of imaging artificial intelligence research against CLAIM 2024: a preregistered audit of 486 articles in four radiology journals\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25559117",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25559117",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25559117",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-263555db4cae1151a0dd",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Questionnaire Dataset on Artificial Intelligence Use Characteristics, Academic Engagement, Academic Stress, Academic Anxiety, Academic Self-Efficacy, and Academic Achievement among College Students",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.01fuh",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.01fuh",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.01fuh",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-bb40ca36b0b99c16285f",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "ARTIFICIAL INTELLIGENCE TECHNOLOGIES FOR EARLY DIAGNOSIS OF CARDIOVASCULAR DISEASES AND PREDICTION OF THEIR COMPLICATIONS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25555532",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25555532",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25555532",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1efa70ab138e6ea03092",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Corpus Code Table for \"Patterns of Use and Health Risks of Generative Artificial Intelligence among Patients: A Content Analysis of Patient Experiences\"",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.01fwd",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.01fwd",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.01fwd",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2a10c3a18f33ef2213bf",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "THE ROLE OF ARTIFICIAL INTELLIGENCE IN THE DEVELOPMENT OF MODERN COMPUTATIONAL LINGUISTICS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25554785",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25554785",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25554785",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a994ea0f05d408752688",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Evaluation of the clinical applicability of artificial intelligence in determining systemic therapy indications and treatment selection in psoriasis",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.32748454.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32748454.v1",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.32748454.v1",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-6f77a817011a7caef5bb",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Artificial Intelligence Model Code for Skin Warts",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.29859",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.29859",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.29859",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-54be7337b5fa3b39fd28",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "ARTificial intelligence: show me a story about AI surveydataset",
+    "summary": "Research dataset · University of Nottingham (2027).",
+    "url": "https://doi.org/10.17639/nott.25393",
+    "source": "https://api.datacite.org/dois/10.17639/nott.25393",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.25393",
+      "year": 2027,
+      "publisher": "University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-18d7accdb5a239cf1797",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "VERA-6 evidence audit: derived data and reproducibility materials for generative artificial intelligence in engineering education",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25548694",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25548694",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25548694",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-649be3a27e2212d0deed",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Supplemental Materials for \"Artificial Intelligence in AEC Office Work: Current Applications, Challenges, and Future Opportunities\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25542808",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25542808",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25542808",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2657684f2dacb0427836",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Data package for: Artificial intelligence in logistics operations: a systematic review and bibliometric mapping of applied studies (2020–2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25526517",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25526517",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25526517",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7278102d056cc077f497",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "A Bibliometric Analysis of User Acceptance and Experience in Generative Artificial Intelligence and Large Language Models",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25537073",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25537073",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25537073",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d188ce53be7bfe0247cd",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "THE IMPACT OF ARTIFICIAL INTELLIGENCE ON ECONOMIC GROWTH AND LABOR PRODUCTIVITY: GLOBAL EVIDENCE AND PROSPECTS FOR UZBEKISTAN",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25537002",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25537002",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25537002",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c7d4dccdaa0acb3a3ad6",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Data and code package: artificial intelligence in perioperative neurocognitive disorders — a scoping review of model paradigms, data modalities and translational maturity, 2022–2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25534464",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25534464",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25534464",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-90c6fb1661afddf70521",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Logfiles of the Artificial Intelligence behind the winning entry to the 2019 AI Robotic Racing Competition",
+    "summary": "Research dataset · DataverseNL (2021).",
+    "url": "https://doi.org/10.34894/ckl4tq",
+    "source": "https://api.datacite.org/dois/10.34894/ckl4tq",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34894/ckl4tq",
+      "year": 2021,
+      "publisher": "DataverseNL"
+    }
+  },
+  {
+    "id": "datacite-06bfccb13cf045e73d95",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Supplemental material for: Generative artificial intelligence in physiology education: what the evidence shows, with recommendations and warnings for educators",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34333032.v2",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34333032.v2",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34333032.v2",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-291bf7191c94f704111d",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Dataset and Computational Reproducibility Package for Explainable Artificial Intelligence-Based Pearl Millet Yield Estimation in Rajasthan, India (2017–2023)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25528328",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25528328",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25528328",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-dd0741af86d3f68a1106",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Replication package for \"Artificial Intelligence and Labor Market Power\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25525346",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25525346",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25525346",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-569cf7309ce710aa9162",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Data and code for \"Artificial Intelligence for UAV-Based Crop Water Status Assessment: A Systematic Review of Physiological Responses and Model Validation\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25404047",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25404047",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25404047",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4aea181333f3f8ad27ef",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Data and code for: Diagnostic accuracy of artificial intelligence for detecting complications of type 2 diabetes: a systematic review and bivariate meta-analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25514505",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25514505",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25514505",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-679752a59cfdd747fa66",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Replication Data for: Public Perception of Artificial Intelligence and the Future of Work: A Sentiment and Thematic Analysis of YouTube Discourse",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25513508",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25513508",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25513508",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ff99eedada9e8316deff",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Multi-Layered Cognitive Governance Model and Artificial Intelligence Leverage within Combinatorial Processing Limits",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25472032",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25472032",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25472032",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-813592224036579786e2",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Supplementary Material: Interval Sums and Interval Products: Generalizing Sigma ($\\sum$) and Capital Pi ($\\prod$) Through Artificial Intelligence Efficiency--Fidelity Auditing, Student Cognitive Evaluation, and STEM Educator Validation",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35217379.v2",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35217379.v2",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35217379.v2",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-552914b334a9c39ff3f3",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Analysis archive for \"Artificial intelligence for residential and urban water conservation and demand management: a scoping review and evidence gap map\"",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/284675ww6w.1",
+    "source": "https://api.datacite.org/dois/10.17632/284675ww6w.1",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/284675ww6w.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-8b49df132c7420e65b8a",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Artificial Intelligence and Machine Learning-Driven Innovation in Technical Textiles: A Bibliometric Analysis of Research Evolution, Knowledge Networks, and Future Directions",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/k8pd4zx2tj.1",
+    "source": "https://api.datacite.org/dois/10.17632/k8pd4zx2tj.1",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/k8pd4zx2tj.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-88c6a660667c39a92e9d",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Generative Artificial Intelligence in the Preparation of U.S. Federal Resource Decisions",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/9tffr2tyjy.2",
+    "source": "https://api.datacite.org/dois/10.17632/9tffr2tyjy.2",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/9tffr2tyjy.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-d3330ea79a1f2b32284a",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Artificial Intelligence Disclosure Index (AIDI) Scores for Bursa Malaysia–Listed Companies, 2021–2025: Codebook, Stata Scripts, and Results",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/8gbz2g3gxt",
+    "source": "https://api.datacite.org/dois/10.17632/8gbz2g3gxt",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/8gbz2g3gxt",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-5698c37aa7de6c654134",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "\"A web-based artificial intelligence-driven virtual patient simulator versus actor-based simulation for teaching consultation skills: a multi-centre randomised cross-over study\"",
+    "summary": "Research dataset · University of Nottingham (2025).",
+    "url": "https://doi.org/10.17639/nott.7617",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7617",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7617",
+      "year": 2025,
+      "publisher": "University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-e6eb776b79c087337673",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Inter-ALTCAI: Interactive Agents with Literacy, Trust, and Comprehension-aware Artificial Intelligence",
+    "summary": "Research dataset · The University of Nottingham (2021).",
+    "url": "https://doi.org/10.17639/nott.7137",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7137",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7137",
+      "year": 2021,
+      "publisher": "The University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-5da1418b61e30c74b183",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Data deposit package — A bibliometric analysis of artificial intelligence and radiomics in prostate cancer medical imaging",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25507186",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25507186",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25507186",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3b6935f10265bb800692",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Near-universal use, uneven endorsement: generative artificial intelligence in research among public and private university communities in Bamako, Mali",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25502405",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25502405",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25502405",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9bf7578564e0c25f5151",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "ARTIFICIAL INTELLIGENCE IN THE BANKING SYSTEM: ADOPTION TRENDS, REGULATORY CHALLENGES AND EVIDENCE FROM MACHINE-LEARNING CREDIT SCORING",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25501678",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25501678",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25501678",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8d875a6924d722ba0644",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "ARTIFICIAL INTELLIGENCE AND THE FUTURE OF EMPLOYMENT: WILL MACHINES REPLACE HUMAN WORKERS?",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25501269",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25501269",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25501269",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5dc00aa9e05bb0387238",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "CONTEMPORARY VISUAL ART AND ARTIFICIAL INTELLIGENCE: TRANSFORMATIONS OF ARTISTIC CREATIVITY, AESTHETIC VALUES, AND HUMAN-TECHNOLOGY COLLABORATION",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25500503",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25500503",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25500503",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e567ddf2b2f4debe7e83",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Code and results of the paper: Reading Territorial Planning with Lefebvre and Artificial Intelligence: Territory and Risk in Ecuador after the 2016 Earthquake",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25498094",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25498094",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25498094",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6de23d440ecb01cf2c5d",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "PROBLEMS OF DETECTING SARCASM, IRONY, AND INDIRECT SPEECH THROUGH ARTIFICIAL INTELLIGENCE",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25498431",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25498431",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25498431",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6cce1b045834d982746c",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Data for \"A Nationwide Census of Artificial Intelligence Adoption in UK Acute Care\"",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35367010.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35367010.v1",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35367010.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-56d74775280cbf3ef87b",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Supplementary Data for a Systematic Review on University Teachers’ Competencies for Artificial Intelligence: PRISMA 2020 Checklist, Data Extraction Matrix and Quality Appraisal",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34737105.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34737105.v1",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34737105.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-a3ac222ac438c660c997",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Attitudes toward artificial intelligence: positive and negative evaluations, behavioural intention and use (Hungary, 2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25491507",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25491507",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25491507",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cac8827084f56f1dfbe5",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Status Quo of Artificial Intelligence- and Machine Learning-Supported Medical and Administrative Processes in Ambulatory Care Practice Management Systems: Systematic Review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25246740",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25246740",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25246740",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9e3028fda60ab6edad83",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Data for: Beyond benchmark skill: a systematic review of next-generation artificial intelligence for drought from hazard to impact",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25486962",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25486962",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25486962",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-626f06dce23f1e95e94a",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Can Artificial Intelligence Improve Macroeconomic Forecasting with Climate-Related Information? A Leakage-Free Out-of-Sample Evaluation for OECD Countries",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23340565",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23340565",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23340565",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-46db36c2d6b14be3f320",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Artificial Intelligence-Based Sign Language Recognition and Translation: A Review of Methods, Resources and Open Challenges",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25485433",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25485433",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25485433",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b9e11db5d0b857962876",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Numerical results underlying the figures and tables of \"Development of a theoretical model for integrating automatic control and artificial intelligence in a cottonseed delinting shop\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25481841",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25481841",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25481841",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bea3dcf0b3d2ca17ab73",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "PEDAGOGICAL MECHANISMS FOR DEVELOPING SYSTEMS THINKING AND SUSTAINING COGNITIVE ENGAGEMENT IN FUTURE TEACHERS IN THE ERA OF ARTIFICIAL INTELLIGENCE",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25480921",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25480921",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25480921",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1e8b65ef5d5c0b266a4e",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "HPV genotype data from Nigerian women, prepared for future artificial intelligence research",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22045150",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22045150",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22045150",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9ead66194434cf1226fb",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Sample-level HPV genotype data from Nigerian women, prepared for future artificial intelligence research (controlled access)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25295907",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25295907",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25295907",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-83e1ca5aa38d5639e26e",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Artificial intelligence in glaucoma diagnosis and management: a systematic review of the past decade (2015-2026)",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34949622.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34949622.v1",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34949622.v1",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-4c824f5a43e83425367f",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Artificial intelligence in glaucoma diagnosis and management: a systematic review of the past decade (2015–2026)",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34949622.v2",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34949622.v2",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34949622.v2",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-de78fca6278b0849efa3",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Appendix of Article Generative Artificial Intelligence in Secondary Mathematics in Indonesia",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35447869.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35447869.v1",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35447869.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-ebb3223744fa9e5efe70",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Additional file 1 of Artificial intelligence for early detection and prevention of ventilator-induced lung injury: a scoping review",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35445944.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35445944.v1",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35445944.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-953aeebb4b455c0c0470",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Artificial intelligence for screening bipolar disorder in electronic health records of patients with affective diagnoses: a diagnostic accuracy study",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33427255.v2",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33427255.v2",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33427255.v2",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-095933f5609bee2bd5b8",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Artificial intelligence in statistics and data science higher education: a scoping review of learning evidence and implications for instructional design",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25460509",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25460509",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25460509",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-91af9e8d30c2a453c864",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Solved screening, unsolved patterns: a systematic review of artificial intelligence for ANA pattern recognition on HEp-2 immunofluorescence",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35444816",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35444816",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35444816",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-cb9ddf2d9c6ec0e7652a",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Replication data and code for \"Will My Client Win? How Litigation Advice from Artificial Intelligence Depends on Who Asks and How They Ask\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25458416",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25458416",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25458416",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d525287ff0a6add3e0ed",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Saudi Arabia AI Statistics 2026: An Open Dataset of Official Artificial Intelligence Indicators",
+    "summary": "Research dataset · Knowledge Commons (2026).",
+    "url": "https://doi.org/10.17613/mbgma-k1c33",
+    "source": "https://api.datacite.org/dois/10.17613/mbgma-k1c33",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17613/mbgma-k1c33",
+      "year": 2026,
+      "publisher": "Knowledge Commons"
+    }
+  },
+  {
+    "id": "datacite-a175434071c6a9d0eb5a",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Smartphone-based Artificial Intelligence Tools for Rapid Identification of Medically Important Calyptrate Flies in Awka, Nigeria",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25453473",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25453473",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25453473",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ee73c8dc06a490e4c5b6",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Authentic Engineering Practice, Industrial Artificial Intelligence Literacy, and Career Readiness in Vocational Engineering Education: Evidence from Equipment-Manufacturing Students in China",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25327208",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25327208",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25327208",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e799d3bf8e4bc2009104",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Antecedents of Trust in Artificial Intelligence Among Open and Distance Learners Evidence from Bifactor and Multiverse Analyses",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35234938.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35234938.v1",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35234938.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-19a33c1fb7d14640594d",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Replication Data and Code for: Anchored Parity or Anticipatory Skill? Market-Price Artifacts, Calibration, and Extremizing in Artificial Intelligence and Human Forecasting",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25446888",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25446888",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25446888",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-34f3cfe4b24a752b3bae",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Attitudes toward artificial intelligence, academic AI use, and AI dependence among university students in the Peruvian Amazon: dataset and R code",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25435740",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25435740",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25435740",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-be6bc559710df5095856",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Supplementary data: Artificial Intelligence in Agricultural Education — A Systematic Review of Pedagogical Integration, Instructional Roles, and Learning Outcomes (2020–2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25433818",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25433818",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25433818",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-64e94086271ba39dcb30",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Research on Study of artificial intelligence (AI) and mathematical problem solving.",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25433280",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25433280",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25433280",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d983e8e117ddc3c1515c",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Reshaping the Night: A Scoping Review and Evidence Gap Map of Artificial Intelligence in 24-Hour-Economy Sectors of Low- and Middle-Income Countries",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.32316666.v5",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32316666.v5",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.32316666.v5",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-169608f2008ecc1b95d7",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "SELECTION OF MATERIALS FOR THE SPECIAL CLOTHING OF INTERNAL AFFAIRS OFFICERS BASED ON ARTIFICIAL INTELLIGENCE AND EVALUATION OF THEIR OPERATIONAL PROPERTIES",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25427646",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25427646",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25427646",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-12b356e06f1aa7263fd6",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "DEVELOPMENT OF A QR-CODE DIGITAL PASSPORT AND AN ARTIFICIAL INTELLIGENCE ASSISTANT FOR GARMENT PRODUCTS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25427493",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25427493",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25427493",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f1b0062d08e7adb5f7c9",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Data for: Artificial intelligence for direct air capture: a critical review from sorbent screening to energy-system integration",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25422106",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25422106",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25422106",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-54e3de161e2c7ec222af",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Supplementary data: Commercial artificial intelligence software versus radiologists for detecting pulmonary tuberculosis on chest radiographs - a systematic review and meta-analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25421822",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25421822",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25421822",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a9261a40a53fb073ba9b",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Artificial Intelligence-Enabled Personalised Learning and Student Engagement in Higher Education: The Mediating Role of Learning Motivation and the Moderating Effect of Digital Competence",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35439784.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35439784.v1",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35439784.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-0973eb312e05e9092d6d",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Data and code for: Artificial Intelligence for Identifying Normal Chest Radiographs: A Systematic Review and Diagnostic Accuracy Meta-analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25418194",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25418194",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25418194",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c58c81438d54dfd07d65",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Data and code for: Stable across Seeds, yet Sensitive to Choices: Verifying Document Selection in Sports Artificial Intelligence Patents",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25418097",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25418097",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25418097",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-48612934813c7154b5d7",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "THE ROLE OF ARTIFICIAL INTELLIGENCE IN ADULT LEARNING",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25409519",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25409519",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25409519",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f5d3ea835aca46d55d32",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Chatbot answers to questions about the Law of the Republic of Kazakhstan \"On Artificial Intelligence\": questions, reference answers, scores and analysis scripts",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25408869",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25408869",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25408869",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-27152dc1c083c9319dcf",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Replication package: Artificial Intelligence Readiness and Youth Development in Muslim-Majority SAARC Countries",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25404242",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25404242",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25404242",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7995e54844419064275e",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Data for \"Generative artificial intelligence for reconstructing neutron-star matter\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24480775",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24480775",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24480775",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8f6892fd6840c2bf1b99",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "From Promotion to Procurement: How South Korea’s AI Basic Act and Public AI Act Govern Artificial Intelligence Used by Government",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/kwcft45y5y.1",
+    "source": "https://api.datacite.org/dois/10.17632/kwcft45y5y.1",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/kwcft45y5y.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-737502e20977cdf81406",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Artificial Intelligence Professional Development and Teachers' AI-Related Outcomes: A Meta-Analysis of Heterogeneous Training Interventions",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/3s45n54sms.1",
+    "source": "https://api.datacite.org/dois/10.17632/3s45n54sms.1",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/3s45n54sms.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-37d6ab48cd23486292c7",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Artificial intelligence use among European enterprises buying cloud services and analysing data: survey aggregates, sensitivity bounds and replication code",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/4s9c66ym8g.3",
+    "source": "https://api.datacite.org/dois/10.17632/4s9c66ym8g.3",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/4s9c66ym8g.3",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-f1621080b96d30143c62",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Replication Package: Algorithmic Synthesis Versus Spirit-Led Exegesis: Artificial Intelligence, Pneumatic Hermeneutics, and Pastoral Authority in Contemporary Pentecostal Ministry",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25389622",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25389622",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25389622",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-23c9256d15c092e58d31",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Replication Package for: The Rise of Artificial Intelligence Innovation in China’s Enterprise National Key Laboratories",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/rwr2c83yzg.1",
+    "source": "https://api.datacite.org/dois/10.17632/rwr2c83yzg.1",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/rwr2c83yzg.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-808742fb232e4c3c6032",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Generative Artificial Intelligence in Food Science from Industry 4.0 Toward Industry 5.0: A Critical Review of Applications and Evidence",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35399039.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35399039.v1",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35399039.v1",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-9a5e9825c3f9bbee1b25",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Replication data for: The Redistribution of Cognitive Burden: A Systematic Review of How Generative Artificial Intelligence Assistants Change Cognitive Load and Learning in Software Development",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25377284",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25377284",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25377284",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d5afbcb380a6244434ba",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Supplementary Materials for \"Measurement Properties and Measurement Invariance of Instruments Assessing Anxiety and Attitudes Toward Artificial Intelligence in General: A COSMIN Systematic Review\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23585934",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23585934",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23585934",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-150b8af8bb88650cfc01",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Supplementary materials for: Artificial intelligence in science, technology, engineering, and mathematics education research",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25112933",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25112933",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25112933",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a1a6a58137319e3d5ac4",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Data and code for \"What Artificial Intelligence Optimizes in Advanced Oxidation and What Water Treatment Needs\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25373600",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25373600",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25373600",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5e2773e95e1feeff61af",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Academic Use of Generative Artificial Intelligence and Positive Attention-Deficit/Hyperactivity Disorder Screening Among Healthcare Student",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35392285",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35392285",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35392285",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-f4e0787a8b2500974616",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Artificial Intelligence and E-Commerce in West Africa: Research Dataset (2010–2024)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25370618",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25370618",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25370618",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-45ade9bdcfcc807b813f",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "Generative artificial intelligence and adolescents' science-related career expectations: A comparison of 2022 and 2025",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25368681",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25368681",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25368681",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-10e13b948db4be58260b",
+    "type": "dataset",
+    "domain": "ai",
+    "name": "ARTIFICIAL INTELLIGENCE IN EDUCATION AND SCHOOLS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25369733",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25369733",
+    "tags": [
+      "ai",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25369733",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  }
+]

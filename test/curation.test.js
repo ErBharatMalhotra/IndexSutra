@@ -48,6 +48,10 @@ test('large source adapters retain distinct provenance without article text', as
   assert.ok(wiki.length > 100);
   assert.ok(wiki.every(e => e.source === 'https://www.wikidata.org/wiki/' + e.wikidataSource.item));
   assert.ok(entries.some(e => e.curatedSource?.license === 'CC-BY-SA-3.0'));
+  const datasets = entries.filter(e => e.dataciteSource);
+  assert.ok(datasets.length > 100);
+  assert.ok(datasets.every(e => e.type === 'dataset' && e.source.startsWith('https://api.datacite.org/dois/') &&
+    e.url.startsWith('https://doi.org/') && e.pricing === 'unknown'));
 });
 test('static pages escape content and sitemap uses absolute URLs', () => {
   const entry = {id:'example',name:'<script>',summary:'A & B',type:'tool',domain:'ai',url:'https://example.org/',source:'https://example.org/'};

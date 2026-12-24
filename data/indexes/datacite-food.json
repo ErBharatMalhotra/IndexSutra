@@ -1,0 +1,3488 @@
+[
+  {
+    "id": "datacite-4c79470f05a9ef1e7082",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Chinese Food Images for Full-cycle Nutrition Analysis Towards Diabetes Management",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.28012",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.28012",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.28012",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-27a91071b316ff2ea745",
+    "type": "dataset",
+    "domain": "food",
+    "name": "sarcopenia and nutrition",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.25886",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.25886",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.25886",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b02e2a79f4e79d0ad09f",
+    "type": "dataset",
+    "domain": "food",
+    "name": "The active corporation of root bacteria and Arabidopsis promotes P nutrition and plant growth",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.017p6",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.017p6",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.017p6",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-983af5c4c80e3206584f",
+    "type": "dataset",
+    "domain": "food",
+    "name": "A Dataset of the Statistics on Food Consumption and Nutrition-related Health of Rural Residents in Shaanxi Rural Areas in 2022",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.agriculture.00039",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.agriculture.00039",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.agriculture.00039",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-da61a0302f7c3dda841f",
+    "type": "dataset",
+    "domain": "food",
+    "name": "checksave-ru-nutrition-bench: Russian Nutrition, Household Units and Food-Logging Evaluation Benchmark",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25566730",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25566730",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25566730",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-08b762980fb8d4cafbbb",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Data Management and Sharing Plan for: The distribution of molar lipoprotein(a) [Lp(a)] and the residual ASCVD risk in the National Health and Nutrition Examination Survey (2007-2010)",
+    "summary": "Research dataset · UNC Dataverse (2026).",
+    "url": "https://doi.org/10.15139/s3/xmqjtu",
+    "source": "https://api.datacite.org/dois/10.15139/s3/xmqjtu",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15139/s3/xmqjtu",
+      "year": 2026,
+      "publisher": "UNC Dataverse"
+    }
+  },
+  {
+    "id": "datacite-b2c959f8d547cab50343",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Open Baby, Pet, Beauty, Nutrition, Wellness, Carry &amp; Watch Spec Datasets (Snapshot 2026-12-21)",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35449132.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35449132.v1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35449132.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-c7a4c7a8cb79ede2de54",
+    "type": "dataset",
+    "domain": "food",
+    "name": "FOODSECURE - Food and nutrition security in long term perspective",
+    "summary": "Research dataset · European Commission, Joint Research Centre (2026).",
+    "url": "https://doi.org/10.2905/jrc.4w12e80",
+    "source": "https://api.datacite.org/dois/10.2905/jrc.4w12e80",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.2905/jrc.4w12e80",
+      "year": 2026,
+      "publisher": "European Commission, Joint Research Centre"
+    }
+  },
+  {
+    "id": "datacite-35b18a4d602afed15b98",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Supplemental Material: The impacts of pre-weaning plane of nutrition and heat abatement on mammary gland development of dairy calves",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/9y7mkbwzcx.2",
+    "source": "https://api.datacite.org/dois/10.17632/9y7mkbwzcx.2",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/9y7mkbwzcx.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-2b019abee1203a05ad40",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Open Baby, Pet, Beauty, Nutrition, Wellness, Carry & Watch Spec Datasets (Snapshot 2026-12-18)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25383651",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25383651",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25383651",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bcb1e0ca8606e98b0a74",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Dataset - Barcelona Baseline Health and Nutrition Survey - FoodCLIC project",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.18336211",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.18336211",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.18336211",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9c4b0238b5128f04d69e",
+    "type": "dataset",
+    "domain": "food",
+    "name": "MisInfoDiet: Operationalizing Dietary Guidelines as Computable Biomedical Knowledge for Evidence-Grounded Nutrition Claim Assessment",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21435384",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21435384",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21435384",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ebf5d0994a7ee236715a",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Is nutrition a missing dimension of environmental peacebuilding?_SuppMaterial_DataMethodResults",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/2gz2m5b4jv.1",
+    "source": "https://api.datacite.org/dois/10.17632/2gz2m5b4jv.1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/2gz2m5b4jv.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-66fe961cf5444090ea7f",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Nitrogen nutrition and yield variability in temperate paddy rice systems: Evidence from Swiss low-input production using chlorophyll-based sensing",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24687071",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24687071",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24687071",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c0d9cfab71e7ded8db53",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Social Safety Net Interlinking Nutrition and Workfare Impact Evaluation 2014 [2014, Djibouti]",
+    "summary": "Research dataset · World Bank, Development Data Group (2015).",
+    "url": "https://doi.org/10.48529/013x-ak56",
+    "source": "https://api.datacite.org/dois/10.48529/013x-ak56",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48529/013x-ak56",
+      "year": 2015,
+      "publisher": "World Bank, Development Data Group"
+    }
+  },
+  {
+    "id": "datacite-53dc39065eb5b59af229",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Social Safety Net Interlinking Nutrition and Workfare Impact Evaluation 2015-2016, Endline Survey [2015-2016, Djibouti]",
+    "summary": "Research dataset · World Bank, Development Data Group (2023).",
+    "url": "https://doi.org/10.48529/c7ka-sc21",
+    "source": "https://api.datacite.org/dois/10.48529/c7ka-sc21",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48529/c7ka-sc21",
+      "year": 2023,
+      "publisher": "World Bank, Development Data Group"
+    }
+  },
+  {
+    "id": "datacite-c1ecee8bd035eada9fd3",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Processed untargeted LC-MS feature-abundance matrix and putative metabolite annotations for the rice phyllosphere under ammonium and nitrate nutrition",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35336725.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35336725.v1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35336725.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-f8d5c9d2acd1cb2aa6ac",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Dataset: A Design Study of Nutrition Interfaces in 3D Virtual Supermarkets (N = 20 formative evaluation)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25249828",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25249828",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25249828",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3bcfcaf5eed3b95229d9",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Replication Data for: Reliability of Large Language Model Decisions Across Task Contexts: Evidence from Nutrition Claim Assessment",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/8hoony",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/8hoony",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/8hoony",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-80cc82761e3127430b43",
+    "type": "dataset",
+    "domain": "food",
+    "name": "NutriQA-ArEn: An LLM-Assisted Pipeline for Constructing a Bilingual Arabic–English Nutrition QA Dataset from Heterogeneous Sources",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24091301",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24091301",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24091301",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a50d18dbe410b24d9be0",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Data and code for \"Foliar Mineral Nutrition of Horticultural Crops Under Abiotic Stress: Mechanisms, Evidence Base and Design Requirements\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25217768",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25217768",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25217768",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a338889dd1caf2855d2c",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Data and code for \"Foliar Mineral Nutrition of Horticultural Crops Under Abiotic Stress: Mechanisms, Evidence Base and Design Requirements",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25217769",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25217769",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25217769",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4e36a84b860c268fa5b5",
+    "type": "dataset",
+    "domain": "food",
+    "name": "COAST-Nutrition Extended Data",
+    "summary": "Research dataset · Imperial College London (2021).",
+    "url": "https://doi.org/10.14469/hpc/8370",
+    "source": "https://api.datacite.org/dois/10.14469/hpc/8370",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.14469/hpc/8370",
+      "year": 2021,
+      "publisher": "Imperial College London"
+    }
+  },
+  {
+    "id": "datacite-3377022a87af9c69566e",
+    "type": "dataset",
+    "domain": "food",
+    "name": "SPIRIT Checklist: Children’s Oxygen Administration Strategies And Nutrition Trial (COAST-Nutrition): protocol for a Phase II randomised controlled trial",
+    "summary": "Research dataset · Imperial College London (2021).",
+    "url": "https://doi.org/10.14469/hpc/8369",
+    "source": "https://api.datacite.org/dois/10.14469/hpc/8369",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.14469/hpc/8369",
+      "year": 2021,
+      "publisher": "Imperial College London"
+    }
+  },
+  {
+    "id": "datacite-1fe786eda1cf28b2d22a",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Antenatal Care Client Experience of Care for Laos Maternal Child Health and Nutrition Project",
+    "summary": "Research dataset · figshare (2025).",
+    "url": "https://doi.org/10.6084/m9.figshare.29505407.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.29505407.v1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.29505407.v1",
+      "year": 2025,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-ebfdd912b94a769067e4",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Antenatal Care Client Experience of Care for Laos Maternal Child Health and Nutrition Project",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.29505407",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.29505407",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.29505407",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-67494289286ad49e5a5a",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Multi-omics insights into the hepatic response to pre-weaning nutrition in Holstein heifer calves",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25194870",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25194870",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25194870",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e1f7443595bf60e426e8",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Archive for \"Threshold Effects Without Uncertainty: A Random-Sample Audit of Breakpoint Reporting in National Health and Nutrition Examination Survey Threshold-Effect Papers\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25178892",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25178892",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25178892",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-be7e7139b3003117cbca",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Evaluation of the Texas State Public School Nutrition Policy Change on Student Food Selection and Sales, School Years 2003-2004 and 2004-2005",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr20966",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr20966",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr20966",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-d808fd70318e62bace47",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Supplementary information files for \"Heat preparation and nutrition strategies for a 100-mile ultramarathon in extreme heat: A questionnaire study at the Western States Endurance Run\"",
+    "summary": "Research dataset · Loughborough University (2026).",
+    "url": "https://doi.org/10.17028/rd.lboro.35289415",
+    "source": "https://api.datacite.org/dois/10.17028/rd.lboro.35289415",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17028/rd.lboro.35289415",
+      "year": 2026,
+      "publisher": "Loughborough University"
+    }
+  },
+  {
+    "id": "datacite-21432638c9b108faf65c",
+    "type": "dataset",
+    "domain": "food",
+    "name": "National Health and Nutrition Examination Survey (NHANES) for Dementia Researchers, 2011-2014",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2021).",
+    "url": "https://doi.org/10.3886/e151621v1-226339",
+    "source": "https://api.datacite.org/dois/10.3886/e151621v1-226339",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e151621v1-226339",
+      "year": 2021,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-5ab446d3bd5479847304",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Data deposit for the review \"Towards AI-driven precision nutrition: a comprehensive review of functional food databases and their applications\" (Journal of Nutrition and Health, manuscript JNH-26-0046)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25040019",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25040019",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25040019",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a3f2ec66410007a86ec9",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Statistical dataset and reproducibility materials for the review \"Ammonium and nitrate nutrition in soybean and their relationships with nodulation, nitrogen acquisition and carbon partitioning\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25028072",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25028072",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25028072",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5ff1fb702aebc25e45e9",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Boron Nutrition in Horticultural Fruit Crops: Agronomic, Physiological, and Molecular Responses: A Review",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35250760.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35250760.v1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35250760.v1",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-36afc810ea1f9120140d",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Minimal dataset: Psychometric evaluation of the Spanish version of the Food and Nutrition Literacy questionnaire (FNLIT-S) in secondary school adolescents",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24945957",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24945957",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24945957",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-89483de31154c119df71",
+    "type": "dataset",
+    "domain": "food",
+    "name": "The Coach Score Index (2026): US Restaurant Chains Nutrition & Nutrient-Density Dataset (50 Chains, 2,059 Items)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24942401",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24942401",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24942401",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b682d4da51ae97c3b3b2",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Dataset and Experimental Instrument: Algorithmic Food Marketing, Front-of-Pack Nutrition Labelling, and Ultra-Processed Food Choices in Nigeria (N = 265)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24940458",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24940458",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24940458",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fb479cb2976c052563c0",
+    "type": "dataset",
+    "domain": "food",
+    "name": "NutriMeta (v0.1.1-demo): Pilot for a Living Nutrition Clinical Trial Database (Chronic LNCSB Cardiometabolic RCTs)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24938790",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24938790",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24938790",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fce3159f48e28f4958df",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Data from: Promoting sustained behavior change and nutrition security in medicaid-enrolled individuals with stage 2 cardiovascular kidney metabolic syndrome (CKMS): Protocol of the SUSTAIN study",
+    "summary": "Research dataset · Dryad (2026).",
+    "url": "https://doi.org/10.5061/dryad.51c59zwqm",
+    "source": "https://api.datacite.org/dois/10.5061/dryad.51c59zwqm",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5061/dryad.51c59zwqm",
+      "year": 2026,
+      "publisher": "Dryad"
+    }
+  },
+  {
+    "id": "datacite-b2df3afd140994f073d9",
+    "type": "dataset",
+    "domain": "food",
+    "name": "China Animal Nutrition, Veterinary Vaccines & Smart Precision Farming (2026) Open Research Index",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24924672",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24924672",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24924672",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-97740b051f83717da2dc",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Supplementary File S1 (scripts and data) for \"Measurement uncertainty of carbohydrate by difference and energy, and the European nutrition labelling tolerances\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24921146",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24921146",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24921146",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1573ecd80caddc5ae126",
+    "type": "dataset",
+    "domain": "food",
+    "name": "FIE-sLLM Benchmark v1.5: ontology-constrained decoding for small open language models on clinical nutrition abstracts (code, results, raw outputs)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22911104",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22911104",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22911104",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-52a0d7e4dbfb4a1cb237",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Applebee's Menu Prices & Nutrition Dataset (2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24889815",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24889815",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24889815",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-102ce04ec35176954088",
+    "type": "dataset",
+    "domain": "food",
+    "name": "CocktailsABC nutrition index: 1291 recipes with calorie data (snapshot 2026-12-05)",
+    "summary": "Research dataset · CocktailsABC (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24869954",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24869954",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24869954",
+      "year": 2026,
+      "publisher": "CocktailsABC"
+    }
+  },
+  {
+    "id": "datacite-de806a8404d8a878d2ab",
+    "type": "dataset",
+    "domain": "food",
+    "name": "CocktailsABC calorie & nutrition index: 1,291 recipes with calories, prep time, effort and style (open data)",
+    "summary": "Research dataset · CocktailsABC (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24869846",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24869846",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24869846",
+      "year": 2026,
+      "publisher": "CocktailsABC"
+    }
+  },
+  {
+    "id": "datacite-77192d398072de0807a7",
+    "type": "dataset",
+    "domain": "food",
+    "name": "RIP-Carryover: data and code for a meta-analysis of the carryover of growing-phase nutrition to finishing performance and carcass of zebu and zebu-crossbred beef cattle",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24835375",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24835375",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24835375",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-aa3deb5aa5d9cf17c0e2",
+    "type": "dataset",
+    "domain": "food",
+    "name": "DS-02-14 — Potassium nutrition of banana: uptake and reference ranges · Dataset of «Ácidos húmicos y sustancias húmicas»",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24830624",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24830624",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24830624",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-66e49d9f06f0cbaa3515",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Decision tables of Hass avocado in the mountain tropics: foundations, establishment, nutrition, canopy, health and business — Tables of chapters 1 to 25 and 28 of the book Hass Avocado in the Mountain Tropics: Scientific Foundations and Management",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24824362",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24824362",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24824362",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-752c9e9f09f5aa920c9d",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Verified magnitudes of passion fruit in the tropics: master table and detailed nutrition record",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24809480",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24809480",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24809480",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a6c8162c6e0d86e7493d",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Verified magnitudes of common lemon and mandarin lemon cultivation: identity, HLB, nursery, water, nutrition, geography, spacings, pests, destination and rootstock — supplementary data for the book «El limón común y el mandarino»",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24809469",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24809469",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24809469",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8b24e70e7975cb9b949d",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Applied plant nutrition — Register of governing magnitudes and summary programmes by crop (Annexes A and B)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24805923",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24805923",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24805923",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0fb8327ada5b31ef537a",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Governing magnitudes of maize in the tropics: production, thermal time, water, stress, densities, nutrition, Bt refuge, silage, mycotoxins and costs of Colombia (Annex B of El cultivo científico del maíz en el trópico)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24805299",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24805299",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24805299",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-da082106358c90ebeb1d",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Replication Package for: SPOON: Continuous Program to Improve Nutrition: Baseline Survey Results in Baja Verapaz, Guatemala",
+    "summary": "Research dataset · Inter-American Development Bank (2023).",
+    "url": "https://doi.org/10.60966/p7wx1c1d",
+    "source": "https://api.datacite.org/dois/10.60966/p7wx1c1d",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.60966/p7wx1c1d",
+      "year": 2023,
+      "publisher": "Inter-American Development Bank"
+    }
+  },
+  {
+    "id": "datacite-71b94ccdbc84ae9fa6b7",
+    "type": "dataset",
+    "domain": "food",
+    "name": "THE IMPORTANCE OF PROTEINS IN NUTRITION, THEIR DIGESTION AND ABSORPTION. GENERAL PATHWAYS OF AMINO ACID METABOLISM AND FEATURES OF INTESTINAL PUTREFACTION",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24758268",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24758268",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24758268",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e0d40cac9bba49db46ae",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Minute level step counts and physical activity data from the National Health and Nutrition Examination Survey (NHANES) 2011-2014",
+    "summary": "Research dataset · PhysioNet (2026).",
+    "url": "https://doi.org/10.13026/ram4-kc89",
+    "source": "https://api.datacite.org/dois/10.13026/ram4-kc89",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.13026/ram4-kc89",
+      "year": 2026,
+      "publisher": "PhysioNet"
+    }
+  },
+  {
+    "id": "datacite-dd572c47dabada2e23d0",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Dataset - Barcelona Endline Health and Nutrition Survey - FoodCLIC project",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24284923",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24284923",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24284923",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-beb8fb4ecfd332ee9aa6",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Synthetic Taiwanese nutrition-label benchmark with known cell readability: images, ground truth and vision-language model outputs",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24739512",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24739512",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24739512",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-dcb4db5ada32610277ae",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Integration of Nutrition with Seasonal Malaria Chemoprevention to Combat Malaria and Malnutrition: A Children's Research Initiative (R21AI182714)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24485433",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24485433",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24485433",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5f79f33bb1a3f0812ef8",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Selective nutrition surveillance and heterogeneous national stunting trajectories: Reproducibility repository",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21606696",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21606696",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21606696",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fa51a872af0ab78677c1",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Integrative Carnivore Framework: A Unified Evolutionary, Ecological, Comparative, Biochemical, Neurobiological, Developmental, Functional, and Clinical Model of Human Nutrition",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21735364",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21735364",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21735364",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bd71bb9babafcb66be4a",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Visibilizing climate change impacts on nutrition and mental health among vulnerable populations in East African drylands to catalyze climate action at scale",
+    "summary": "Research dataset · African Population and Health Research Center (2025).",
+    "url": "https://doi.org/10.60719/aphrc-009",
+    "source": "https://api.datacite.org/dois/10.60719/aphrc-009",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.60719/aphrc-009",
+      "year": 2025,
+      "publisher": "African Population and Health Research Center"
+    }
+  },
+  {
+    "id": "datacite-ddf903f5d37381106cbc",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Anonymised data and reproducibility materials for a factorial trial of Nutri-Score and nutrition claims",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24525925",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24525925",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24525925",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-450586c47d8edc0fcece",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Data and reproducibility materials for a factorial trial of Nutri-Score and nutrition claims",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24528091",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24528091",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24528091",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ca911905ac1212a68fe8",
+    "type": "dataset",
+    "domain": "food",
+    "name": "South African National Health and Nutrition Examination Survey (SANHANES-1) 2011-12: Visiting point - All provinces",
+    "summary": "Research dataset · HSRC (2026).",
+    "url": "https://doi.org/10.14749/35131012",
+    "source": "https://api.datacite.org/dois/10.14749/35131012",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.14749/35131012",
+      "year": 2026,
+      "publisher": "HSRC"
+    }
+  },
+  {
+    "id": "datacite-57fa31a35765abe9c477",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Child Nutrition Factors based on parenting Quesionnaire",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24549614",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24549614",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24549614",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b2f6541d2f685b3fb8f4",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Association between self-reported severe headache or migraine and mortality among chronic kidney disease patients with or without obesity in the United States: a retrospective cohort study using data from the National Health and Nutrition Examination Survey (NHANES) 1999–2004",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35125230.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35125230.v1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35125230.v1",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-0049fe3194930f7d90a0",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Indian Food Nutrition Dataset: 63 Dishes, Recipe-Level, USDA-Sourced",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24542655",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24542655",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24542655",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-da1a8f0deea13b50353a",
+    "type": "dataset",
+    "domain": "food",
+    "name": "The influential role of cognition, vulnerability, and nutrition in the frailty status of older adults residing in low-population-density communities: a cross-sectional study conducted in Brazil",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.32060799.v2",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32060799.v2",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.32060799.v2",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-fce2c7a7d6d15959933f",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Jejunal versus gastric enteral nutrition in severe acute pancreatitis: a propensity score–balanced analysis of a real-world cohort",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/5k45jvzf5r.1",
+    "source": "https://api.datacite.org/dois/10.17632/5k45jvzf5r.1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/5k45jvzf5r.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-d19d7f4525bf0524be93",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Sweet Orange and Citrus Nutrition Benchmarks and Cultivar–Rootstock Profiles (Structured Annexes A and C)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24437047",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24437047",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24437047",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-849d8ff47925905378db",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Plant Nutrition: Master Table of Elements, Sources by Element, Interactions, Uptake Patterns by Crop and Source Barriers (Appendices A–D and G)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24437739",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24437739",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24437739",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5f2d05a043fd8ab0e404",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Effects of normocaloric vs. hypocaloric enteral nutrition on whole-body protein turnover in critically ill patients",
+    "summary": "Research dataset · Karolinska Institutet (2020).",
+    "url": "https://doi.org/10.5878/rc73-tp72",
+    "source": "https://api.datacite.org/dois/10.5878/rc73-tp72",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5878/rc73-tp72",
+      "year": 2020,
+      "publisher": "Karolinska Institutet"
+    }
+  },
+  {
+    "id": "datacite-7c13354a2d00de5c5aec",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Data for: Urban Food and Nutrition Security Resilience through Urban Farming: A Circular Economy Approach",
+    "summary": "Research dataset · University of Gothenburg (2025).",
+    "url": "https://doi.org/10.5878/sdpd-gd43",
+    "source": "https://api.datacite.org/dois/10.5878/sdpd-gd43",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5878/sdpd-gd43",
+      "year": 2025,
+      "publisher": "University of Gothenburg"
+    }
+  },
+  {
+    "id": "datacite-0049686bb7f91340617d",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Behavioural Factors Associated with Adolescents' Use of AI-Supported Nutrition Information in Ibadan, Nigeria: A Cross-Sectional Study",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24466225",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24466225",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24466225",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-946efeaf1ef542b121d1",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Supplementary Chinese and English Search Strategies for the Best-Evidence Summary of Enteral Nutrition Management in Adult ICU Patients With Sepsis",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.019zj",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.019zj",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.019zj",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-305db744805f68af933a",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Data and code for: How Often Are Prediction Models in Food Analysis, Food Safety and Nutrition Externally Validated? A Methodological Systematic Review of a Probability Sample",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24450019",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24450019",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24450019",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b652c6e33c610967ba38",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Deidentified data for ethnic differences in nutrition intake and malnutrition risk in hemodialysis patients",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22172438",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22172438",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22172438",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3eb62aee87dc3a4428ed",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Patient-, Nutrition- and Practice-Related Factors Associated with Failure to Achieve Prescribed Protein Requirements among Critically Ill Pediatric Patients Receiving Enteral Nutrition in the PICU: A Systematic Review",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35072137.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35072137.v1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35072137.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-1a5edeb4bf7437dcf349",
+    "type": "dataset",
+    "domain": "food",
+    "name": "The Prognostic Value of the Inflammation-Immunity-Nutrition Score in Advanced Non-Small Cell Lung Cancer Undergoing First-Line Immunotherapy: A 3-Year Retrospective Cohort Study",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35025009.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35025009.v1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35025009.v1",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-a5e4594c37ef53242acc",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Data Set: Bibliometric Analysis of Tribal and Indigenous Health and Nutrition Research",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/nwsv476djd.1",
+    "source": "https://api.datacite.org/dois/10.17632/nwsv476djd.1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/nwsv476djd.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-0f19c17fa7e88d7bff49",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Effects of Lunar Regolith Simulant on Potato Growth, Nutrition, and Gene Expression",
+    "summary": "Research dataset · NASA GeneLab (2026).",
+    "url": "https://doi.org/10.26030/w56j-2d69",
+    "source": "https://api.datacite.org/dois/10.26030/w56j-2d69",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.26030/w56j-2d69",
+      "year": 2026,
+      "publisher": "NASA GeneLab"
+    }
+  },
+  {
+    "id": "datacite-262c52be94742c2a67c3",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Community Nutrition Program in El Alto, Bolivia Data: 2014-2017",
+    "summary": "Research dataset · Inter-American Development Bank (2019).",
+    "url": "https://doi.org/10.60966/7yxk-5t52",
+    "source": "https://api.datacite.org/dois/10.60966/7yxk-5t52",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.60966/7yxk-5t52",
+      "year": 2019,
+      "publisher": "Inter-American Development Bank"
+    }
+  },
+  {
+    "id": "datacite-7bb4acbae995ec7e9b81",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Replication Data for Increased ureagenesis revealing metabolic intolerance to enhanced nutrition in the PICU: a secondary analysis of the PEPaNIC RCT",
+    "summary": "Research dataset · KU Leuven RDR (2026).",
+    "url": "https://doi.org/10.48804/nqt84b",
+    "source": "https://api.datacite.org/dois/10.48804/nqt84b",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48804/nqt84b",
+      "year": 2026,
+      "publisher": "KU Leuven RDR"
+    }
+  },
+  {
+    "id": "datacite-ef2ef0ac3c3fa618bc2c",
+    "type": "dataset",
+    "domain": "food",
+    "name": "NUTRITION-RELATED INSULIN RESISTANCE: HYGIENIC EVALUATION OF THE PREVENTIVE POTENTIAL OF LOCAL PHYTOPRODUCTS (ROSEHIP AND POMEGRANATE): A REVIEW",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24281385",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24281385",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24281385",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b8d351b0ad3b5b9df7ef",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Sustainable diets and post-harvest technologies for enhanced food and nutrition security in East Africa: a systematic review",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35023490.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35023490.v1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35023490.v1",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-06344f2b764715342224",
+    "type": "dataset",
+    "domain": "food",
+    "name": "5,000+ Indian Foods Nutrition and Macronutrient Dataset (CSV & JSON)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24242843",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24242843",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24242843",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-77bacccee356e1b69bd7",
+    "type": "dataset",
+    "domain": "food",
+    "name": "5000 Indian Foods Nutrition and Macro Dataset",
+    "summary": "Research dataset · Kaggle (2026).",
+    "url": "https://doi.org/10.34740/kaggle/dsv/22199840",
+    "source": "https://api.datacite.org/dois/10.34740/kaggle/dsv/22199840",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34740/kaggle/dsv/22199840",
+      "year": 2026,
+      "publisher": "Kaggle"
+    }
+  },
+  {
+    "id": "datacite-fbfa8dbf5a8cffeac59f",
+    "type": "dataset",
+    "domain": "food",
+    "name": "National Diet and Nutrition Survey: Diet and Physical Activity – a Follow-up Study during COVID-19, 2020",
+    "summary": "Research dataset · UK Data Service (2022).",
+    "url": "https://doi.org/10.5255/ukda-sn-8956-2",
+    "source": "https://api.datacite.org/dois/10.5255/ukda-sn-8956-2",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5255/ukda-sn-8956-2",
+      "year": 2022,
+      "publisher": "UK Data Service"
+    }
+  },
+  {
+    "id": "datacite-092c8da35cb01e3d3f32",
+    "type": "dataset",
+    "domain": "food",
+    "name": "National Diet and Nutrition Survey: England Sodium Survey, 2018-2019",
+    "summary": "Research dataset · UK Data Service (2020).",
+    "url": "https://doi.org/10.5255/ukda-sn-8640-1",
+    "source": "https://api.datacite.org/dois/10.5255/ukda-sn-8640-1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5255/ukda-sn-8640-1",
+      "year": 2020,
+      "publisher": "UK Data Service"
+    }
+  },
+  {
+    "id": "datacite-8e2780a270de14095025",
+    "type": "dataset",
+    "domain": "food",
+    "name": "National Diet and Nutrition Survey, Years 6 and 7, 2013/14 - 2014/15: Doubly Labelled Water Sub-Study",
+    "summary": "Research dataset · UK Data Service (2018).",
+    "url": "https://doi.org/10.5255/ukda-sn-8405-1",
+    "source": "https://api.datacite.org/dois/10.5255/ukda-sn-8405-1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5255/ukda-sn-8405-1",
+      "year": 2018,
+      "publisher": "UK Data Service"
+    }
+  },
+  {
+    "id": "datacite-7f2b2d3e7bc8426e3611",
+    "type": "dataset",
+    "domain": "food",
+    "name": "National Diet and Nutrition Survey: Assessment of Dietary Sodium in Adults, 2006/09 and 2011/15",
+    "summary": "Research dataset · UK Data Service (2020).",
+    "url": "https://doi.org/10.5255/ukda-sn-8233-7",
+    "source": "https://api.datacite.org/dois/10.5255/ukda-sn-8233-7",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5255/ukda-sn-8233-7",
+      "year": 2020,
+      "publisher": "UK Data Service"
+    }
+  },
+  {
+    "id": "datacite-a11980bdd25a6d4b2b40",
+    "type": "dataset",
+    "domain": "food",
+    "name": "National Diet and Nutrition Survey Years 1-15, 2008-2023",
+    "summary": "Research dataset · UK Data Service (2026).",
+    "url": "https://doi.org/10.5255/ukda-sn-6533-22",
+    "source": "https://api.datacite.org/dois/10.5255/ukda-sn-6533-22",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5255/ukda-sn-6533-22",
+      "year": 2026,
+      "publisher": "UK Data Service"
+    }
+  },
+  {
+    "id": "datacite-2e13777b95e512f093bc",
+    "type": "dataset",
+    "domain": "food",
+    "name": "National Diet and Nutrition Survey : Adults Aged 19 to 64 Years, 2000-2001",
+    "summary": "Research dataset · UK Data Service (2005).",
+    "url": "https://doi.org/10.5255/ukda-sn-5140-1",
+    "source": "https://api.datacite.org/dois/10.5255/ukda-sn-5140-1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5255/ukda-sn-5140-1",
+      "year": 2005,
+      "publisher": "UK Data Service"
+    }
+  },
+  {
+    "id": "datacite-b0f2dcc5737f6e4addd3",
+    "type": "dataset",
+    "domain": "food",
+    "name": "National Diet and Nutrition Survey : Young People Aged 4 to 18 Years, 1997",
+    "summary": "Research dataset · UK Data Service (2001).",
+    "url": "https://doi.org/10.5255/ukda-sn-4243-1",
+    "source": "https://api.datacite.org/dois/10.5255/ukda-sn-4243-1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5255/ukda-sn-4243-1",
+      "year": 2001,
+      "publisher": "UK Data Service"
+    }
+  },
+  {
+    "id": "datacite-a55aaa588f453e0b9068",
+    "type": "dataset",
+    "domain": "food",
+    "name": "National Diet and Nutrition Survey : People Aged 65 Years and Over, 1994-1995",
+    "summary": "Research dataset · UK Data Service (2001).",
+    "url": "https://doi.org/10.5255/ukda-sn-4036-1",
+    "source": "https://api.datacite.org/dois/10.5255/ukda-sn-4036-1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5255/ukda-sn-4036-1",
+      "year": 2001,
+      "publisher": "UK Data Service"
+    }
+  },
+  {
+    "id": "datacite-76e7b034fc4395016efa",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Double-edged leaves: Enhanced plant nutrition strengthens defenses but increases Fall armyworm attraction",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34809453.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34809453.v1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34809453.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-4e78d5074bc427053572",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Relationship between combined and individual lifestyle components and stress perception in employees: a cross-sectional study focusing on nutrition and physical activity",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24133250",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24133250",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24133250",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0ae7767c87b68610cc64",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Dataset for: Potential new bio-fortified potato varieties high in iron and zinc to contribute to food and nutrition security in Cusco, Peru (Participatory Varietal Selection).",
+    "summary": "Research dataset · International Potato Center (2019).",
+    "url": "https://doi.org/10.21223/p3/quikwk",
+    "source": "https://api.datacite.org/dois/10.21223/p3/quikwk",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.21223/p3/quikwk",
+      "year": 2019,
+      "publisher": "International Potato Center"
+    }
+  },
+  {
+    "id": "datacite-84d78ebb4e66757dcbe6",
+    "type": "dataset",
+    "domain": "food",
+    "name": "nutrition education review",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34962640.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34962640.v1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34962640.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-65f75113c39a333c9c84",
+    "type": "dataset",
+    "domain": "food",
+    "name": "KitchenPause: ingredient nutrition, measures and multilingual names (2026-11-04)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24093812",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24093812",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24093812",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d0dc65995c85f5c05a6c",
+    "type": "dataset",
+    "domain": "food",
+    "name": "PAID-D endline survey of nutrition knowledge, attitudes and practices, household agrobiodiversity, project assessment and anthropometry in Vihiga County, Kenya, 2016",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/1qtjul",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/1qtjul",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/1qtjul",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-7b6a2a402b49b561f16c",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Alkemos Open Assets Catalog — bilingual fitness & nutrition platform",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24080851",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24080851",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24080851",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-baa68051090c9a35d41b",
+    "type": "dataset",
+    "domain": "food",
+    "name": "BACTERIAL PHYSIOLOGY: CHEMICAL COMPOSITION, NUTRITION, GROWTH, REPRODUCTION, AND CULTURE MEDIA",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24073386",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24073386",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24073386",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8ab0c670d44c20435ced",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Data, code, and agent logs for: Gate the claim, not the tool — Why nutrition science should adopt AI openly and build verification for what follows",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24054363",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24054363",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24054363",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d51c0aa88bef4ff12c5b",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Data for Measures of abdominal obesity, metabolic dysfunction, and metabolic syndrome in United States adolescents — exploratory analysis using the National Health and Nutrition Examination Survey (NHANES) 2011-2014 data",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e260260v1",
+    "source": "https://api.datacite.org/dois/10.3886/e260260v1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e260260v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-eb82df58d10a82f8a08e",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Data — Urinary phthalate metabolites and metabolic syndrome in U.S. adolescents — cross-sectional results from the National Health and Nutrition Examination Survey (2003-2014) data",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e260217v1",
+    "source": "https://api.datacite.org/dois/10.3886/e260217v1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e260217v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-9da2b060cc59c4a969c9",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Malaria, diarrhoea and systemic inflammation distort micronutrient assessment in young children: Evidence from a high-burden setting in northern Ghana and implications for nutrition surveillance",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23990406",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23990406",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23990406",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-224324208a28f403b7b0",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Supplementary material – Nutrition and physical activity interventions in prediabetes: an overview of reviews;",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23985302",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23985302",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23985302",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b8a97c7fd13a2df46b0f",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Research data supporting: A competency standard for the nutrition workforce in Saudi Arabia",
+    "summary": "Research dataset · University of Southampton (2027).",
+    "url": "https://doi.org/10.5258/soton/pg/d244",
+    "source": "https://api.datacite.org/dois/10.5258/soton/pg/d244",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5258/soton/pg/d244",
+      "year": 2027,
+      "publisher": "University of Southampton"
+    }
+  },
+  {
+    "id": "datacite-d1fcc5f4312ec4bf7e32",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Dataset in support of PhD thesis titled \"Defining solutions for the improvement of food and nutrition security in the UK: parsnips as a case study for improving folate status through dietary intervention\"",
+    "summary": "Research dataset · University of Southampton (2026).",
+    "url": "https://doi.org/10.5258/soton/pg/d213",
+    "source": "https://api.datacite.org/dois/10.5258/soton/pg/d213",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5258/soton/pg/d213",
+      "year": 2026,
+      "publisher": "University of Southampton"
+    }
+  },
+  {
+    "id": "datacite-b2a1e6b258d71c536d69",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Dataset for: Nutrition supplementation enhanced with brain-directed nutrients and neurocognitive development in Bangladeshi children",
+    "summary": "Research dataset · Harvard Dataverse (2025).",
+    "url": "https://doi.org/10.7910/dvn/1do9ov",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/1do9ov",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/1do9ov",
+      "year": 2025,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-8c15543703a68f8ca709",
+    "type": "dataset",
+    "domain": "food",
+    "name": "FIE-sLLM Benchmark v1.4: ontology-constrained decoding for small open language models on clinical nutrition abstracts (code, results, raw outputs)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23982753",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23982753",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23982753",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-79a110563e56e8325d77",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Life history, developmental and morphometric data for individual flies from an experiment manipulating larval nutrition in female fruit flies (Drosophila melanogaster)",
+    "summary": "Research dataset · NERC EDS Environmental Information Data Centre (2021).",
+    "url": "https://doi.org/10.5285/90dee4ce-187c-4094-8895-b079d29922f5",
+    "source": "https://api.datacite.org/dois/10.5285/90dee4ce-187c-4094-8895-b079d29922f5",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5285/90dee4ce-187c-4094-8895-b079d29922f5",
+      "year": 2021,
+      "publisher": "NERC EDS Environmental Information Data Centre"
+    }
+  },
+  {
+    "id": "datacite-d103d0cac71420eac085",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Plant biomass, nutrition, carbon flux and soil nutrients in common alder (Alnus glutinosa) grown on home and away soil from Aberdeenshire, Scotland",
+    "summary": "Research dataset · NERC EDS Environmental Information Data Centre (2022).",
+    "url": "https://doi.org/10.5285/8816a55a-0e2e-4414-872f-3575170585dc",
+    "source": "https://api.datacite.org/dois/10.5285/8816a55a-0e2e-4414-872f-3575170585dc",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5285/8816a55a-0e2e-4414-872f-3575170585dc",
+      "year": 2022,
+      "publisher": "NERC EDS Environmental Information Data Centre"
+    }
+  },
+  {
+    "id": "datacite-5178901ee3558ee283e6",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Does nutrition information about the energy density of meals affect food intake in normal-weight women? A 2000 laboratory study",
+    "summary": "Research dataset · scholarsphere (2026).",
+    "url": "https://doi.org/10.26207/hq4j-g012",
+    "source": "https://api.datacite.org/dois/10.26207/hq4j-g012",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.26207/hq4j-g012",
+      "year": 2026,
+      "publisher": "scholarsphere"
+    }
+  },
+  {
+    "id": "datacite-ddd2febd676622bde700",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Data for: Integrating Co-Design into Formative Research for a SBCC Entry-Point Platform for Nutrition-Sensitive Social Protection Programs in Low- and Middle-Income Country Settings",
+    "summary": "Research dataset · Qualitative Data Repository (2025).",
+    "url": "https://doi.org/10.5064/f6m0t6go",
+    "source": "https://api.datacite.org/dois/10.5064/f6m0t6go",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5064/f6m0t6go",
+      "year": 2025,
+      "publisher": "Qualitative Data Repository"
+    }
+  },
+  {
+    "id": "datacite-626b85a51c6f43021cff",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Data for: Lessons Learned from Operationalizing the Integration of Nutrition-Specific and Nutrition-Sensitive Interventions in Rural Ethiopia",
+    "summary": "Research dataset · Qualitative Data Repository (2025).",
+    "url": "https://doi.org/10.5064/f6mtpvk7",
+    "source": "https://api.datacite.org/dois/10.5064/f6mtpvk7",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5064/f6mtpvk7",
+      "year": 2025,
+      "publisher": "Qualitative Data Repository"
+    }
+  },
+  {
+    "id": "datacite-cf72dd079508f9a9524c",
+    "type": "dataset",
+    "domain": "food",
+    "name": "FIE-sLLM Benchmark v1.3: ontology-constrained decoding for small open language models on clinical nutrition abstracts (code, results, raw outputs)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23908134",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23908134",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23908134",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6084604f20c768d4432d",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Genome evolution is associated with nutrition-responsive regulatory development in horned dung beetles",
+    "summary": "Research dataset · Dryad (2024).",
+    "url": "https://doi.org/10.5061/dryad.wdbrv15t8",
+    "source": "https://api.datacite.org/dois/10.5061/dryad.wdbrv15t8",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5061/dryad.wdbrv15t8",
+      "year": 2024,
+      "publisher": "Dryad"
+    }
+  },
+  {
+    "id": "datacite-4c57d756ef818979d953",
+    "type": "dataset",
+    "domain": "food",
+    "name": "\"KID-WELL: A Synthetic Dataset for Child Wellness Analysis Using Sleep, Physical Activity, Screen Time, and Nutrition Features\"",
+    "summary": "Research dataset · IEEE DataPort (2026).",
+    "url": "https://doi.org/10.21227/h59y-t806",
+    "source": "https://api.datacite.org/dois/10.21227/h59y-t806",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.21227/h59y-t806",
+      "year": 2026,
+      "publisher": "IEEE DataPort"
+    }
+  },
+  {
+    "id": "datacite-e7fee5abd514cc0c6766",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Quality and artificial intelligence features of Spanish-language mHealth apps for healthy lifestyles (nutrition, mindfulness and habit tracking): iSYScore and AI mapping dataset",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23833174",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23833174",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23833174",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ad382ca58a7bba1387aa",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Additional file 5 of Balancing adaptive delivery and implementation fidelity over time: a longitudinal mixed-methods study of a community health worker–led adolescent nutrition intervention in rural Uganda",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34873200.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34873200.v1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34873200.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-b79ceeccc1c9cdb34602",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Additional file 1 of Balancing adaptive delivery and implementation fidelity over time: a longitudinal mixed-methods study of a community health worker–led adolescent nutrition intervention in rural Uganda",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34873188.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34873188.v1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34873188.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-c8e61d832a4fa3bc8150",
+    "type": "dataset",
+    "domain": "food",
+    "name": "The Policy and Science for Health, Agriculture and Nutrition (PoSHAN) Seasonal Survey Datasets 2013-2015",
+    "summary": "Research dataset · Johns Hopkins Research Data Repository (2019).",
+    "url": "https://doi.org/10.7281/t1/em61ib",
+    "source": "https://api.datacite.org/dois/10.7281/t1/em61ib",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7281/t1/em61ib",
+      "year": 2019,
+      "publisher": "Johns Hopkins Research Data Repository"
+    }
+  },
+  {
+    "id": "datacite-24b07b409fe4000c9c3a",
+    "type": "dataset",
+    "domain": "food",
+    "name": "The Policy and Science for Health, Agriculture and Nutrition (PoSHAN) Annual Survey Datasets 2013-2016",
+    "summary": "Research dataset · Johns Hopkins Research Data Repository (2019).",
+    "url": "https://doi.org/10.7281/t1/umdmqk",
+    "source": "https://api.datacite.org/dois/10.7281/t1/umdmqk",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7281/t1/umdmqk",
+      "year": 2019,
+      "publisher": "Johns Hopkins Research Data Repository"
+    }
+  },
+  {
+    "id": "datacite-7c63ac7c0f773104dcdd",
+    "type": "dataset",
+    "domain": "food",
+    "name": "School Nutrition Dietary Assessment Study IV",
+    "summary": "Research dataset · USDA Food and Nutrition Administration, Office of Evidence, Analysis, and Regulatory Affairs (2026).",
+    "url": "https://doi.org/10.15482/usda.adc/34095813",
+    "source": "https://api.datacite.org/dois/10.15482/usda.adc/34095813",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15482/usda.adc/34095813",
+      "year": 2026,
+      "publisher": "USDA Food and Nutrition Administration, Office of Evidence, Analysis, and Regulatory Affairs"
+    }
+  },
+  {
+    "id": "datacite-fb5ec4459a784cef6731",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Proteomic repository: Linking immunity and nutrition: Vital DNA extracellular trap formation in Dictyostelium discoideum reveals an ancestral strategy for microbial management",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23778951",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23778951",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23778951",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2b2ec35f083bae5064cb",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Dataset for the thesis 'Optimising nutrition interventions for young people: the On-It study'",
+    "summary": "Research dataset · University of Southampton (2026).",
+    "url": "https://doi.org/10.5258/soton/d3408",
+    "source": "https://api.datacite.org/dois/10.5258/soton/d3408",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5258/soton/d3408",
+      "year": 2026,
+      "publisher": "University of Southampton"
+    }
+  },
+  {
+    "id": "datacite-2c1d026c2b0991c312b3",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Data for \"Flexible maternal foraging decisions link pollen diversity, nutrition, and sex allocation in Osmia cornifrons: Insights from automated monitoring and brood provisions\"",
+    "summary": "Research dataset · scholarsphere (2026).",
+    "url": "https://doi.org/10.26207/51nt-tp96",
+    "source": "https://api.datacite.org/dois/10.26207/51nt-tp96",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.26207/51nt-tp96",
+      "year": 2026,
+      "publisher": "scholarsphere"
+    }
+  },
+  {
+    "id": "datacite-d1d85989d371ad27a73e",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Data and analysis code for \"Clinical nutrition education exposure and knowledge performance among resident physicians: A cross-sectional study in Southwest China\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23723325",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23723325",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23723325",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9c6695651a501ab3e6e3",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Effectiveness of a Family-Based Integrated Nutrition and Early Childhood Development Intervention on Growth and Development Outcomes Among Stunted Children: A Quasi-Experimental Study",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23680498",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23680498",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23680498",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bb32d6826a1b7c84a023",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Data and code for Where the limits live: statute, regulation and coverage determination in Medicare's nutrition therapy benefit, with an analysis of fee-for-service claims for 2010 to 2025 (The Dietetics Workforce Reports, Report 3)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23044635",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23044635",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23044635",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f33120a5900ea9ff1993",
+    "type": "dataset",
+    "domain": "food",
+    "name": "ORGANIZATION OF PATIENT NUTRITION AND QUALITY CONTROL",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23562084",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23562084",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23562084",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5fb697e5b65cfb0fa04a",
+    "type": "dataset",
+    "domain": "food",
+    "name": "NutriHeal recipe nutrition evidence analysis code and derived results for manuscript revision v8.16",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23555186",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23555186",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23555186",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cc7d7b387be9aaf020f9",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Dataset supporting the review of fisheries and nutrition-related policy documents for Lake Victoria Dagaa in Tanzania",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23538758",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23538758",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23538758",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2e5a01ca252dccd68945",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Replication Data for:Vitamins E and C supplementation reduces hepatic lipid peroxidation and steatosis in neonatal Yucatan piglets receiving prolonged parenteral nutrition",
+    "summary": "Research dataset · Borealis (2026).",
+    "url": "https://doi.org/10.5683/sp4/le6tma",
+    "source": "https://api.datacite.org/dois/10.5683/sp4/le6tma",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5683/sp4/le6tma",
+      "year": 2026,
+      "publisher": "Borealis"
+    }
+  },
+  {
+    "id": "datacite-b9659af61720cdda7178",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Data from: Microalgae Replace Fishmeal and Fish Oil in Rainbow Trout Diets, Maintaining Growth, Nutrition, and Cost",
+    "summary": "Research dataset · Ag Data Commons (2026).",
+    "url": "https://doi.org/10.15482/usda.adc/32290524.v1",
+    "source": "https://api.datacite.org/dois/10.15482/usda.adc/32290524.v1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15482/usda.adc/32290524.v1",
+      "year": 2026,
+      "publisher": "Ag Data Commons"
+    }
+  },
+  {
+    "id": "datacite-4670404a4d15a7696c5c",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Data on Nurse-Led Nutrition Education in Secondary Prevention of Stable Coronary Artery Disease: Cross-Sectional Study",
+    "summary": "Research dataset · Jihočeská univerzita v Českých Budějovicích (2026).",
+    "url": "https://doi.org/10.48700/datst.d1erq-2tq82",
+    "source": "https://api.datacite.org/dois/10.48700/datst.d1erq-2tq82",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48700/datst.d1erq-2tq82",
+      "year": 2026,
+      "publisher": "Jihočeská univerzita v Českých Budějovicích"
+    }
+  },
+  {
+    "id": "datacite-d41e16cf8f54457959ac",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Protein database used in \"Selection and Evaluation of a Starter Culture for the Fermentation of Field Pea in Swine Nutrition\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23451006",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23451006",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23451006",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7f5765022b0b70335a5f",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Starbucks US menu nutrition data (October 2026): 217 items, 630 rows",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23376672",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23376672",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23376672",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c5c6276085f4a146b512",
+    "type": "dataset",
+    "domain": "food",
+    "name": "RELATIONSHIP BETWEEN ACADEMIC PERFORMANCE AND LIFESTYLE IN UNIVERSITY STUDENTS: FOCUS ON PHYSICAL ACTIVITY, NUTRITION, SMOKING, SLEEP AND BODY MASS INDEX",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23362476",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23362476",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23362476",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e17a8d9b6e47b1faad34",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Replication Data for: Nutrient composition of fresh produce—Assessing variability between European countries to substantiate nutrition and health claims",
+    "summary": "Research dataset · DataverseNL (2023).",
+    "url": "https://doi.org/10.34894/vebycj",
+    "source": "https://api.datacite.org/dois/10.34894/vebycj",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34894/vebycj",
+      "year": 2023,
+      "publisher": "DataverseNL"
+    }
+  },
+  {
+    "id": "datacite-e094c167417fe7fda3b1",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Examining the association between livestock ownership typologies and child nutrition in the Luangwa Valley, Zambia: Dataset",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e100869",
+    "source": "https://api.datacite.org/dois/10.3886/e100869",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e100869",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-2801489b0c255f4b6309",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Illustration of measurement error models for reducing biases in nutrition and obesity research using 2D body composition data",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e106966v1",
+    "source": "https://api.datacite.org/dois/10.3886/e106966v1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e106966v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-8638f506b34d81769dc0",
+    "type": "dataset",
+    "domain": "food",
+    "name": "ISPAN Early Care and Education Facility Survey on Nutrition and Physical Activity Environments and Practices",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e194043v1",
+    "source": "https://api.datacite.org/dois/10.3886/e194043v1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e194043v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-bb94720dc94b645413db",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Nutrition Literacy Colombian Women",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e206921",
+    "source": "https://api.datacite.org/dois/10.3886/e206921",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e206921",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-c5a1cd8952514d3ee67f",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Lagomorph Nutrition Initiative",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e208250v2",
+    "source": "https://api.datacite.org/dois/10.3886/e208250v2",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e208250v2",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-84832030ba4c69dbf9a7",
+    "type": "dataset",
+    "domain": "food",
+    "name": "A Food Pantry Nutrition Education Program RCT: Food Choices and Diet-Quality",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e216021",
+    "source": "https://api.datacite.org/dois/10.3886/e216021",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e216021",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-9fd4b0aa01c4cf4f59be",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Examining the Effect of Supplemental Nutrition Assistance Program Enrollment on Food Insecurity in College Students",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e219182v1",
+    "source": "https://api.datacite.org/dois/10.3886/e219182v1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e219182v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-b9d3ebb4c9134c192805",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Classification of Laws Associated with School Students (CLASS) School Nutrition-Environment State Policy Classification System (SNESPCS)",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e235041v1",
+    "source": "https://api.datacite.org/dois/10.3886/e235041v1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e235041v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-1e73f23736538fca7abc",
+    "type": "dataset",
+    "domain": "food",
+    "name": "The role of father involvement in mitigating impact of maternal depression on child nutrition: A cross-sectional study in rural Malawi",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e239662v1",
+    "source": "https://api.datacite.org/dois/10.3886/e239662v1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e239662v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-5791360e6e3ed9c097de",
+    "type": "dataset",
+    "domain": "food",
+    "name": "SENSE (Student Engagement in Nutrition and Sustainable Eating): Extended data and de-identified analytic dataset for preliminary validation",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23010781",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23010781",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23010781",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-672605a0c5671d116fe9",
+    "type": "dataset",
+    "domain": "food",
+    "name": "FIE-sLLM Benchmark v1.2: ontology-constrained decoding for small open language models on clinical nutrition abstracts (code, results, raw outputs)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23321566",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23321566",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23321566",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-39e34eaeccb2d6cc3201",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Measuring multisectoral nutrition intervention co-coverage for anemia, stunting, and vitamin A deficiency in Ethiopia",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/85erc0",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/85erc0",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/85erc0",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-b1be8b4fa7ec25ceb2d5",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Measuring multisectoral nutrition intervention co-coverage in Ethiopia",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/tmztyp",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/tmztyp",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/tmztyp",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-8775162f01f2e3840556",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Comprehensive review on Indian major carps: An integrated approach to pond cultivation, nutrition, and health management for sustainable aquaculture",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/dg9dh",
+    "source": "https://api.datacite.org/dois/10.48580/dg9dh",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/dg9dh",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-5f2a91432f8eb7e4fa94",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Replication Package for \"The Impact of Electronic Benefit Transfer on Participation in the Supplemental Nutrition Assistance Program\"",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr302838.v1",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr302838.v1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr302838.v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-834a16d25ff6f15efcb1",
+    "type": "dataset",
+    "domain": "food",
+    "name": "COEP Replication Package for \"Supplemental Nutrition Assistance Program and Food Expenditures: Evaluating California's Cash-out Policy\"",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e202066v1",
+    "source": "https://api.datacite.org/dois/10.3886/e202066v1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e202066v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-60637baf9a2099ef016e",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Exogenous nootkatone impairs nitrogen nutrition by promoting ammonium over nitrate uptake in Arabidopsis thaliana",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/tm87ksjy2k.1",
+    "source": "https://api.datacite.org/dois/10.17632/tm87ksjy2k.1",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/tm87ksjy2k.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-638fe02004f269169308",
+    "type": "dataset",
+    "domain": "food",
+    "name": "English-Nutrition and Oral Health KPA Unified Database.xlsx",
+    "summary": "Research dataset · Papyrus (2026).",
+    "url": "https://doi.org/10.57924/hqdxr7/j82jv2",
+    "source": "https://api.datacite.org/dois/10.57924/hqdxr7/j82jv2",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57924/hqdxr7/j82jv2",
+      "year": 2026,
+      "publisher": "Papyrus"
+    }
+  },
+  {
+    "id": "datacite-3e903cb26277e65e1ef5",
+    "type": "dataset",
+    "domain": "food",
+    "name": "English QUESTIONNAIRE ON NUTRITION AND DIETETICS IN DENTISTRY.docx",
+    "summary": "Research dataset · Papyrus (2026).",
+    "url": "https://doi.org/10.57924/hqdxr7/5ylezg",
+    "source": "https://api.datacite.org/dois/10.57924/hqdxr7/5ylezg",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57924/hqdxr7/5ylezg",
+      "year": 2026,
+      "publisher": "Papyrus"
+    }
+  },
+  {
+    "id": "datacite-0d783afdac596d69b2af",
+    "type": "dataset",
+    "domain": "food",
+    "name": "English-Nutrition and Oral Health KAP (Unvalidated attitudes).xlsx",
+    "summary": "Research dataset · Papyrus (2026).",
+    "url": "https://doi.org/10.57924/hqdxr7/gqofs3",
+    "source": "https://api.datacite.org/dois/10.57924/hqdxr7/gqofs3",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57924/hqdxr7/gqofs3",
+      "year": 2026,
+      "publisher": "Papyrus"
+    }
+  },
+  {
+    "id": "datacite-683335ec05d2f14ce9d2",
+    "type": "dataset",
+    "domain": "food",
+    "name": "English- Nutrition and Oral Health Attitudes V2 Unified Database.tab",
+    "summary": "Research dataset · Papyrus (2026).",
+    "url": "https://doi.org/10.57924/hqdxr7/byctqc",
+    "source": "https://api.datacite.org/dois/10.57924/hqdxr7/byctqc",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57924/hqdxr7/byctqc",
+      "year": 2026,
+      "publisher": "Papyrus"
+    }
+  },
+  {
+    "id": "datacite-9645fb0532d53a523fa7",
+    "type": "dataset",
+    "domain": "food",
+    "name": "English-Nutrition and Oral Health KP Unified Database.xlsx",
+    "summary": "Research dataset · Papyrus (2026).",
+    "url": "https://doi.org/10.57924/hqdxr7/wlawtw",
+    "source": "https://api.datacite.org/dois/10.57924/hqdxr7/wlawtw",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57924/hqdxr7/wlawtw",
+      "year": 2026,
+      "publisher": "Papyrus"
+    }
+  },
+  {
+    "id": "datacite-30f016bf3cf76e43b39d",
+    "type": "dataset",
+    "domain": "food",
+    "name": "JRC Overview of Front-Of-Pack (FOP) schemes providing nutrition information",
+    "summary": "Research dataset · European Commission, Joint Research Centre (2026).",
+    "url": "https://doi.org/10.2905/jrc.7mpbzxr",
+    "source": "https://api.datacite.org/dois/10.2905/jrc.7mpbzxr",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.2905/jrc.7mpbzxr",
+      "year": 2026,
+      "publisher": "European Commission, Joint Research Centre"
+    }
+  },
+  {
+    "id": "datacite-c9027720c19b6a0f0677",
+    "type": "dataset",
+    "domain": "food",
+    "name": "Bacteria_Unravelling the nutrition and reproduction mechanisms underlying the fructification of desert truffles (UNDERGROUND project)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21529031",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21529031",
+    "tags": [
+      "food",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21529031",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  }
+]

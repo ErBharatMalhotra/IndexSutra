@@ -1,0 +1,3488 @@
+[
+  {
+    "id": "datacite-0c11bd2f02f4a5b7eaaf",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "The psychological mechanisms underlying stress-induced gaming craving in individuals with Internet Gaming Disorder (IGD)_data",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.psych.00998",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.psych.00998",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.psych.00998",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-6814a0f4dff113f2ab0d",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "The data of compliance and alternative behaviors of heavy gamers to online gaming restriction policy",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.psych.00153",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.psych.00153",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.psych.00153",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-58e5bcc91179134b264a",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Data for \"Love at first glance: Imbalanced processing to gaming and natural rewards in internet gaming disorder\"",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.psych.00635",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.psych.00635",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.psych.00635",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-66a26b11f30a4b85b83b",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Metrological Validation of the Unreal Gaming Engine for Type Testing of Traffic Monitoring Devices",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.33806",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.33806",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.33806",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-0e2bc5df746fe67571e2",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Effects of reward and punishment motivation on working memory updating among college students at high risk of internet gaming disorder",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00052.00129",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00052.00129",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00052.00129",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-24e68662cd4727ee82a2",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "The Steam Dataset 2025: A Large-Scale, Multi-Modal Dataset of the Steam Gaming Platform",
+    "summary": "Research dataset · Zenodo (2025).",
+    "url": "https://doi.org/10.5281/zenodo.17266922",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.17266922",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.17266922",
+      "year": 2025,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-72dc93a8d1316d7dc2bc",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Is There a Convergent Neural Signature of Internet Gaming Disorder? Data, code and ALE maps of a coordinate-based meta-analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25485619",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25485619",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25485619",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-472d41557a7e01d9f938",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "GAMBench: a human-validated benchmark of maintainability-metric gaming, with the falsification protocol and reproduction package",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25445010",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25445010",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25445010",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-817ffeb834e7418095fc",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Gaming marketing evidence corpus: Codebook, campaign matrix and analysis script",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22249083",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22249083",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22249083",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7f0b2206de5b3bc1fa98",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Resources for BMF Collaborative Project 63: Gaming experience, isolation, social distancing, and disconnection from the outside world",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.10589211",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.10589211",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.10589211",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-55da7d5eb144cf9942ae",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Serverless Real-Time 3D Particle Rendering in Heavily Sandboxed Environments: SVG-Based Game Engines and Network Gaming on Constrained Hardware (Nintendo Switch)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25157266",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25157266",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25157266",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-79b79add9bddde3f4c6b",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Online Resource 1 for \"Gaming the Algorithmic Gatekeeper: A Systematic Review of Applicant Manipulation and Defences in AI-Based Résumé Screening\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25102248",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25102248",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25102248",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d3904440a82e1f7bdb9f",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Supplementary materials for \"Similarities and differences between regular gambling and video gaming participants in sensitivity to experimentally induced craving and state-compulsivity: A large-scale, preregistered, online replication\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24968830",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24968830",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24968830",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1977cbcb46286ccf1a00",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Data of pathological narcissism and internet gaming disorder",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/fwh3z8k3ms.2",
+    "source": "https://api.datacite.org/dois/10.17632/fwh3z8k3ms.2",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/fwh3z8k3ms.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-72262151a1431600dcd8",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "An In-Depth Security Evaluation of the Nintendo DSi Gaming Console",
+    "summary": "Research dataset · KU Leuven RDR (2024).",
+    "url": "https://doi.org/10.48804/h2dlbn",
+    "source": "https://api.datacite.org/dois/10.48804/h2dlbn",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48804/h2dlbn",
+      "year": 2024,
+      "publisher": "KU Leuven RDR"
+    }
+  },
+  {
+    "id": "datacite-a3b76450d8defb188e75",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Toxicity in Open Source: Does It Hit Gaming Projects Differently?",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24890321",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24890321",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24890321",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-77205777c4cfc824b745",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "What does computerized adaptive testing add to the Internet Gaming Disorder Scale–Short-Form (IGDS9-SF)? A simulation study in Chinese university students",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35234302.v2",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35234302.v2",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35234302.v2",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-69f5a42186570360f164",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Gaming And Video Streaming Traffic for 5G Research",
+    "summary": "Research dataset · IEEE DataPort (2025).",
+    "url": "https://doi.org/10.21227/sc72-x891",
+    "source": "https://api.datacite.org/dois/10.21227/sc72-x891",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.21227/sc72-x891",
+      "year": 2025,
+      "publisher": "IEEE DataPort"
+    }
+  },
+  {
+    "id": "datacite-cb277924f52940471ae6",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Data and code for: Beyond global self-control? Regulatory functions, academic procrastination and coping-related problematic gaming in university students",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24779269",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24779269",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24779269",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a933dfd0fad1d3d40cd8",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Trained agents and per-run records for \"Coupling an AI's Compute to Ecosystem Health Produces Gaming, Not Ecological Values\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24709232",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24709232",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24709232",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9f7bb64f7d00d2cc7737",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Supporting data for \"Accelerating Radio Interferometric Calibration through Hyperparameter Optimization, Gaming Curvature Information and Baseline Subsampling\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22938423",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22938423",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22938423",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ed8d609fa26c37d44b1d",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "2026 Global Digital Gaming Regulatory & Tax Benchmark Dataset",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24585730",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24585730",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24585730",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-04d0b126c1a2ccb420a3",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "What a gaming dollar pays: video terminals vs casinos across six states",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24575401",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24575401",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24575401",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fe89278c9f075910a06f",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "GTA VI &amp; Gaming Attention, Wikipedia Pageviews (Free Sample)",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/ehmrwm",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/ehmrwm",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/ehmrwm",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-b9119cb9b5533fbef7f5",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "From Gaming to Growth: Exploring the Connections between Educational Games and Psychological Capital in Chinese Higher Education",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/dkmc8nnfgc.1",
+    "source": "https://api.datacite.org/dois/10.17632/dkmc8nnfgc.1",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/dkmc8nnfgc.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-44e7747f497a369b6d23",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Masking Social Anxiety: A Scoping Review and Conceptual Model of Anonymity-Mediated Gaming Pathways in Adolescents",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35098792.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35098792.v1",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35098792.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-ac11b2b4b9553aa0e36a",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Use of gaming as an occupation in adults with upper limb impairment: a scoping review",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.32149680.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32149680.v1",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.32149680.v1",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-8358a1f8c33e52cbb256",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Enjoyment and engagement during virtual reality and active video gaming rehab in individuals with Parkinson disease: a systematic scoping review",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35043362",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35043362",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35043362",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-97dcfa1ef7b048d8612f",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Crystal Structure of an Enzyme Redesigned Through Multiplayer Online Gaming: CE6",
+    "summary": "Research dataset · Worldwide Protein Data Bank (2012).",
+    "url": "https://doi.org/10.2210/pdb3u0s/pdb",
+    "source": "https://api.datacite.org/dois/10.2210/pdb3u0s/pdb",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.2210/pdb3u0s/pdb",
+      "year": 2012,
+      "publisher": "Worldwide Protein Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3202d6c22a9db0497a6c",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "SlangLane ? Gaming, Streaming &amp; Internet Subcultures Lexicon (Vol. 4: Digital Third Places, 2026)",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/2um9oh",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/2um9oh",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/2um9oh",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-cf68afc4ac547b6dfadf",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "EEG Dataset for Dynamic Game Challenges across Gaming Experience Groups",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.0193z",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.0193z",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.0193z",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2e1a0e606d0459e75ac4",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Problematic Gaming, Aggression, and Cognitive Control: A Bibliometric Analysis Using CiteSpace",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24127775",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24127775",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24127775",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ede08a012dd7683b7740",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "REVELIO: Cognitive Gaming Public Set",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24060697",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24060697",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24060697",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ab1ea3ae7d12c577992a",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "REVELIO: Cognitive Gaming Private Set",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24076077",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24076077",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24076077",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9813e2768fe27df1ebbb",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Replication package for: Cycles of corrective reform in Italian academic recruitment: new algorithms for detecting indicator gaming, regime signatures and asymmetric filtering",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24101008",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24101008",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24101008",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-27e56d4efc438322981a",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Digital Generations and Online Gaming: A Comparative Study of FOMO and YOLO in Luxury Consumption",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24073288",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24073288",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24073288",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c0e244e46572c706d799",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Mobile Gaming QoE Dataset: Encrypted Network Traffic Captures and In-Game Ping Screenshots (Call of Duty: Mobile, Free Fire, PUBG Mobile, Guns of Boom)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24051689",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24051689",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24051689",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6aab749a1b00219d914b",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "FSD4126 Interviews of Actively Gaming Adults in Finland: 1st Year 2022-2024",
+    "summary": "Research dataset · Finnish Social Science Data Archive (FSD) (2026).",
+    "url": "https://doi.org/10.60686/t-fsd4126",
+    "source": "https://api.datacite.org/dois/10.60686/t-fsd4126",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.60686/t-fsd4126",
+      "year": 2026,
+      "publisher": "Finnish Social Science Data Archive (FSD)"
+    }
+  },
+  {
+    "id": "datacite-40ddca2ab173dc5999e8",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Replication package for: Tax-Base Concentration and Granular Fiscal Risk: Evidence from Macau's Gaming Sector",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/z6d2zpkzx2.2",
+    "source": "https://api.datacite.org/dois/10.17632/z6d2zpkzx2.2",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/z6d2zpkzx2.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-827154522af90270e71f",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "\"Gaming Habits and Impact on Academic Performance: A Student Survey Dataset This dataset contains student survey responses about\"",
+    "summary": "Research dataset · IEEE DataPort (2026).",
+    "url": "https://doi.org/10.21227/zc8q-f863",
+    "source": "https://api.datacite.org/dois/10.21227/zc8q-f863",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.21227/zc8q-f863",
+      "year": 2026,
+      "publisher": "IEEE DataPort"
+    }
+  },
+  {
+    "id": "datacite-7fd79da3e2094959375a",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Gaming venues by number of machines, Queensland",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23615062",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23615062",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23615062",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cd1666a30a4f1c4c2cdb",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Gaming machine data, Queensland totals",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23122745",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23122745",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23122745",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e77cad41843b8067e45a",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Gaming machine data for hotels, Queensland",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23615057",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23615057",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23615057",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3b8ec488dfde4aea85cb",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Gaming machine data for clubs, Queensland",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23122739",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23122739",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23122739",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2923619073269a412dc4",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Gaming machine data by SA4, Queensland",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23122737",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23122737",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23122737",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-02bba2cf535729e5cd88",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Gaming machine data by SA2, Queensland",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23122731",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23122731",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23122731",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bc958ffd5a90b0b8c298",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "SlangLane Digital Ethnography, Online Gaming Communities Streaming Lexicon Dataset (2026 — Volume 30)",
+    "summary": "Research dataset · DMPortal (2026).",
+    "url": "https://doi.org/10.34636/dmportal/c2kns6",
+    "source": "https://api.datacite.org/dois/10.34636/dmportal/c2kns6",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34636/dmportal/c2kns6",
+      "year": 2026,
+      "publisher": "DMPortal"
+    }
+  },
+  {
+    "id": "datacite-7970a9681592c8f07880",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "SlangLane Digital Ethnography, Online Gaming Communities Streaming Lexicon Dataset (2026 — Volume 30)",
+    "summary": "Research dataset · Telkom University Dataverse (2026).",
+    "url": "https://doi.org/10.34820/fk2/2v3ppn",
+    "source": "https://api.datacite.org/dois/10.34820/fk2/2v3ppn",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34820/fk2/2v3ppn",
+      "year": 2026,
+      "publisher": "Telkom University Dataverse"
+    }
+  },
+  {
+    "id": "datacite-5251cdaa5f280ac02842",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "SlangLane Digital Ethnography, Online Gaming Communities Streaming Lexicon Dataset (2026 — Volume 30)",
+    "summary": "Research dataset · openforestdata.pl (2026).",
+    "url": "https://doi.org/10.48370/ofd/jjqn9j",
+    "source": "https://api.datacite.org/dois/10.48370/ofd/jjqn9j",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48370/ofd/jjqn9j",
+      "year": 2026,
+      "publisher": "openforestdata.pl"
+    }
+  },
+  {
+    "id": "datacite-093a727dba381f6858cd",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Stylish Gaming Nickname Unicode Dataset: In-Game-Tested Character Maps for Free Fire Nicknames",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23548349",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23548349",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23548349",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-69cc4030e58db800a2a8",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Survey_ Gaming, Wellbeing, and Academic Outcomes among Saudi University Students",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23538643",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23538643",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23538643",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-244cfdaa09676e8d83e2",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Anjouan Gaming Authority licence register audit, 17 October 2026: entries past expiry still shown as \"valid\" (CSV/JSON)",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/c8xjx5j6wk.1",
+    "source": "https://api.datacite.org/dois/10.17632/c8xjx5j6wk.1",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/c8xjx5j6wk.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-b4dfdedd3da47e13e007",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Anjouan Gaming Authority licence register audit, 17 October 2026: entries past expiry still shown as \"valid\" (CSV/JSON)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23478207",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23478207",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23478207",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c49e32d1bdeaebf0461a",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Nihilistic Violent Extremism and the Targeting of Minors Across Gaming and Social Platforms: The NVE x Roblox and NVE Social Media Evidence Datasets",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23461846",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23461846",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23461846",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d4668b0cc4ab35e8a52f",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "PlayEnd: Console Play Sessions from a Kinshasa Gaming Room for End-of-Game Detection",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23159321",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23159321",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23159321",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-aea8321900dfb40c6896",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Avatar/Gaming/Embodiment Scale Study (AVES), 584 participants aged 18 to 29 years, United States and Germany",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e229683v1",
+    "source": "https://api.datacite.org/dois/10.3886/e229683v1",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e229683v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-9171b8f5724eb1b1f8ef",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Qualitative analysis of the reflection of the mathematical dimension of gambling in gaming online content",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e211962v2",
+    "source": "https://api.datacite.org/dois/10.3886/e211962v2",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e211962v2",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-0f0bb371cfbbe5b9b9ff",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "The Relationship Between Gamification User Types, Demographic Factors, and Gaming Habits",
+    "summary": "Research dataset · Taylor & Francis (2025).",
+    "url": "https://doi.org/10.6084/m9.figshare.28303092",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.28303092",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.28303092",
+      "year": 2025,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-5c34481375e037ab8b96",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Liquor and gaming licences, South Australia, September 2018",
+    "summary": "Research dataset · Zenodo (2018).",
+    "url": "https://doi.org/10.5281/zenodo.23116532",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23116532",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23116532",
+      "year": 2018,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b9803eb2a56d6dc9d8da",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Yono Gameyou – Explore Mobile Gaming & Entertainment Platform",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23096312",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23096312",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23096312",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-275b70909b52c1e708fa",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Casino Gaming and Local Employment Trends",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr1297",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr1297",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr1297",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-9748ed379b05dde5d8bb",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Vietnamese Gaming and Football Glossary",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23066811",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23066811",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23066811",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f3c336432a420fb5e5d7",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Retrieval Practice in the Wild: Comparing Different Multiple-Choice Question Formats on a Children's TV Gaming Site",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23035644",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23035644",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23035644",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-43c696a79d4dbdcb53fd",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Reward Hacking and Specification Gaming in AI — Historical Record Archive",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.32051700.v5",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32051700.v5",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.32051700.v5",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-6d3847b88f6b87d42f71",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "\"Quantifying Latency-Induced Performance Degradation and Player Behaviour in FPS Gaming: A Large-Scale Experimental Study\"",
+    "summary": "Research dataset · IEEE DataPort (2026).",
+    "url": "https://doi.org/10.21227/hcx8-z964",
+    "source": "https://api.datacite.org/dois/10.21227/hcx8-z964",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.21227/hcx8-z964",
+      "year": 2026,
+      "publisher": "IEEE DataPort"
+    }
+  },
+  {
+    "id": "datacite-3dfd61de07be6cc23073",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "CHASING: Challenging Speech training in neurological patients by interactive gaming",
+    "summary": "Research dataset · Radboud University (2026).",
+    "url": "https://doi.org/10.34973/a1mc-h069",
+    "source": "https://api.datacite.org/dois/10.34973/a1mc-h069",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34973/a1mc-h069",
+      "year": 2026,
+      "publisher": "Radboud University"
+    }
+  },
+  {
+    "id": "datacite-b4fd8c65a89f363fead6",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Supporting Data and Reproducibility Materials for \"Third-Party Service Categories in Android Mobile Gaming Apps: A Static Empirical Analysis\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22844779",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22844779",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22844779",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e00e6f20c504620d23ec",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Gaming motivation among college students",
+    "summary": "Research dataset · Dryad (2026).",
+    "url": "https://doi.org/10.5061/dryad.hx3ffbgvs",
+    "source": "https://api.datacite.org/dois/10.5061/dryad.hx3ffbgvs",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5061/dryad.hx3ffbgvs",
+      "year": 2026,
+      "publisher": "Dryad"
+    }
+  },
+  {
+    "id": "datacite-9b8b709215f5ecca9564",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "The Capacity of Cognitive Control in Action Video Game Players: The Role of Gaming Device",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.31006926.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.31006926.v1",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.31006926.v1",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-3987890e36936db7dcea",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Exploring Leisure Gaming as a Meaningful Occupation in Pediatric Inpatient Rehabilitation",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33880423.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33880423.v1",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33880423.v1",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-9fc0ab4858422838ba94",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Replication Data for Gaming the Marketplace: Consumer Opportunism and Beliefs about Societal Hierarchy",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/iifn9k",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/iifn9k",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/iifn9k",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-1da5a30217ff99278826",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Data for Gaming country rankings: consultancies as knowledge brokers for global benchmarks",
+    "summary": "Research dataset · University of Warwick (2026).",
+    "url": "https://doi.org/10.82444/warw.33834979.v1",
+    "source": "https://api.datacite.org/dois/10.82444/warw.33834979.v1",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.82444/warw.33834979.v1",
+      "year": 2026,
+      "publisher": "University of Warwick"
+    }
+  },
+  {
+    "id": "datacite-94cd2ba2634cddaa9e4f",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "From Global ESG Templates to Local Political Contracts: Longitudinal Evidence from Macau Gaming Concessionaires, 2011–2025",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33779635",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33779635",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33779635",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-25d1a2e4b2cbea6ecee1",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Additional file 1 of Problematic gaming, problematic social media use, and psychological well-being in adolescents: exploring networks of symptoms in 10 European countries",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33770422.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33770422.v1",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33770422.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-8ec8650a3031a3f76e11",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Additional file 2 of Problematic gaming, problematic social media use, and psychological well-being in adolescents: exploring networks of symptoms in 10 European countries",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33770425",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33770425",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33770425",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-a4ce5c634aa99f73fae9",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Mobile Battle Royale Gaming Statistics 2026: Free Fire and PUBG Mobile Comparison",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33628564.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33628564.v1",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33628564.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-84f2f0b0eed2543d5b4b",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "VR Gaming Dataset",
+    "summary": "Research dataset · Zenodo (2025).",
+    "url": "https://doi.org/10.5281/zenodo.13365882",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.13365882",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.13365882",
+      "year": 2025,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9f01618e88e25060fee8",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Ni “Gaming” ni “Gambling”: riesgos psicológicos y sociales de los juegos de “caja de botín”",
+    "summary": "Research dataset · OSF (2025).",
+    "url": "https://doi.org/10.17605/osf.io/74ywa",
+    "source": "https://api.datacite.org/dois/10.17605/osf.io/74ywa",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17605/osf.io/74ywa",
+      "year": 2025,
+      "publisher": "OSF"
+    }
+  },
+  {
+    "id": "datacite-55348ae0b4ab1a03cf72",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Viking Gaming Piece",
+    "summary": "Research dataset · Zenodo (2020).",
+    "url": "https://doi.org/10.5281/zenodo.10341440",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.10341440",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.10341440",
+      "year": 2020,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a591ca426f223df4ad0d",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "10276 2 Bone Gaming Piece",
+    "summary": "Research dataset · Zenodo (2017).",
+    "url": "https://doi.org/10.5281/zenodo.10325811",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.10325811",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.10325811",
+      "year": 2017,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-da92eaa7e3edb694fbbd",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Synthetic dataset and analysis code for AI-enabled digital phenotyping in Internet Gaming Disorder risk stratification",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21116631",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21116631",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21116631",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7a99208cf8d60ebebb99",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Survey Dataset of Psychometric Determinants and Gaming Addiction Among Female Players of Bangladesh",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22260236",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22260236",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22260236",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a6eb649de1c303dd7b36",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Mind-to-Play: User Intent Decoding in Neuroadaptive Virtual Reality Gaming with Eye Gaze and Passive Brain-Computer Interfaces",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21204030",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21204030",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21204030",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1060a8846c4c7758c795",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "External Uncertainty, Balance-Sheet Vulnerability, and Stock Volatility: Evidence from Macau Gaming Firms",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/7rntd2g6mg.2",
+    "source": "https://api.datacite.org/dois/10.17632/7rntd2g6mg.2",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/7rntd2g6mg.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-4609cab638d1b568331b",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Cross-Title Player Behavior Dataset (PC Gaming)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19956437",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19956437",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19956437",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fa808c6b431333838d45",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Qualitative Analysis of the Reflection of the Mathematical Dimension of Gambling in Gaming Online Content, 2022-2025",
+    "summary": "Research dataset · UK Data Service (2026).",
+    "url": "https://doi.org/10.5255/ukda-sn-857724",
+    "source": "https://api.datacite.org/dois/10.5255/ukda-sn-857724",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5255/ukda-sn-857724",
+      "year": 2026,
+      "publisher": "UK Data Service"
+    }
+  },
+  {
+    "id": "datacite-cec7f4406b7406a2a51d",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Reproducibility Package for Metric Divergence and Anti-Gaming Diagnostics for Streaming Acoustic Echo Cancellation",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19949876",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19949876",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19949876",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cf54203647bca410e136",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Gaming Axe - Game ready Model",
+    "summary": "Research dataset · Zenodo (2017).",
+    "url": "https://doi.org/10.5281/zenodo.10349000",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.10349000",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.10349000",
+      "year": 2017,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-32193b8f1f15225bd949",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Exploring the Nature of Gaming Language Through A Multi-Layer Semiotic Analysis of Gaming Lexemes",
+    "summary": "Research dataset · University of Rostock (2026).",
+    "url": "https://doi.org/10.18453/rosdok_id00005768",
+    "source": "https://api.datacite.org/dois/10.18453/rosdok_id00005768",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.18453/rosdok_id00005768",
+      "year": 2026,
+      "publisher": "University of Rostock"
+    }
+  },
+  {
+    "id": "datacite-fbdd2b87e3e8d810f7cf",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "7959 2 Bone Gaming Piece",
+    "summary": "Research dataset · Zenodo (2017).",
+    "url": "https://doi.org/10.5281/zenodo.10345895",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.10345895",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.10345895",
+      "year": 2017,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7a643ef3fcfcad2c0ecc",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Gaming Exposure, Developmental Vulnerability, and School Violence in Generation Alpha: A Systematic Review and Meta-Analysis of Risk Pathways and Educational Responses",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/yyptkx2kgy.1",
+    "source": "https://api.datacite.org/dois/10.17632/yyptkx2kgy.1",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/yyptkx2kgy.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-a48ae1858e3bc9a9dbe5",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Harvesting E-Commerce Data for Multimedia Recommendation Systems in the Gaming Industry",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.15691209",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.15691209",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.15691209",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a0532fb63ed1f84900a4",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Data from: Comparing exercise with virtual reality gaming on gait and cognition in relapsing-remitting multiple sclerosis: a randomized controlled trial",
+    "summary": "Research dataset · Dryad (2026).",
+    "url": "https://doi.org/10.5061/dryad.x69p8czzx",
+    "source": "https://api.datacite.org/dois/10.5061/dryad.x69p8czzx",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5061/dryad.x69p8czzx",
+      "year": 2026,
+      "publisher": "Dryad"
+    }
+  },
+  {
+    "id": "datacite-ecb1daa42f7b52636ec0",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "11294 1 Bone Gaming Piece",
+    "summary": "Research dataset · Zenodo (2017).",
+    "url": "https://doi.org/10.5281/zenodo.10288032",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.10288032",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.10288032",
+      "year": 2017,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fdbc71bc940998ed6dbe",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Supplemental Material for: Comorbidity in Internet Gaming Disorder: An Embedding-Based Topic Modeling Analysis",
+    "summary": "Research dataset · Karger Publishers (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33296883",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33296883",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33296883",
+      "year": 2026,
+      "publisher": "Karger Publishers"
+    }
+  },
+  {
+    "id": "datacite-7224e144f6aac2dde9fd",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "9177 1 Bone Gaming Piece",
+    "summary": "Research dataset · Zenodo (2017).",
+    "url": "https://doi.org/10.5281/zenodo.10346982",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.10346982",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.10346982",
+      "year": 2017,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c8cafd4e842f184b2809",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Gaming Optimal Experience Scale (GOES) - Instrumentos Completos e Curtos (PT-BR / EN)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20379364",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20379364",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20379364",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-74942bccd3c01ecf33c5",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "A psychometric comparison of four approaches to the Gaming Addiction Scale (GAS)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19669025",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19669025",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19669025",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c09f0cf1a0b1472d1f16",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Database for AI in an Online Multiplayer Gaming: A Systematic Literature Review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20762851",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20762851",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20762851",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-05f3825504efb61c4eec",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Evaluating the Biometric and Age Verification System on Online Gaming Platforms",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20800397",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20800397",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20800397",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-687abdc6cfe304df11a1",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "The process and mechanisms of territorial spatial gaming in Jiangsu province from the perspective of major function-oriented zoning",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00100.00071",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00100.00071",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00100.00071",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ad49e9f0793bca933211",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Effects of Content Updates and Discounts on Player Loyalty in Digital Gaming",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20379506",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20379506",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20379506",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-750f7343dbff497c176f",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "\"Multi-Modal Gaming Biometric Stress Dataset: A Tactical FPS Case Study\"",
+    "summary": "Research dataset · IEEE DataPort (2026).",
+    "url": "https://doi.org/10.21227/jcem-ef94",
+    "source": "https://api.datacite.org/dois/10.21227/jcem-ef94",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.21227/jcem-ef94",
+      "year": 2026,
+      "publisher": "IEEE DataPort"
+    }
+  },
+  {
+    "id": "datacite-7a3764a201a2e387e125",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Supplemental Material for: Identify candidate intervention and prevention targets for internet gaming disorder: Evidence from network analysis and simulation interventions",
+    "summary": "Research dataset · Karger Publishers (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33197157",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33197157",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33197157",
+      "year": 2026,
+      "publisher": "Karger Publishers"
+    }
+  },
+  {
+    "id": "datacite-323e19b6b191433a4d23",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Concept Notes: Proxy Optimization, Metric Gaming, and Signal Distortion",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.31697038",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.31697038",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.31697038",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-6d5646c67b6e2c7f5178",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Data supporting the study ''Consumer Behavior in Digital and Traditional Gaming: A Comparative Analysis of Player Engagement and Behavioral Typologies''",
+    "summary": "Research dataset · 4TU.ResearchData (2026).",
+    "url": "https://doi.org/10.4121/dc7cb496-186f-4f13-95a2-938b820175f3.v1",
+    "source": "https://api.datacite.org/dois/10.4121/dc7cb496-186f-4f13-95a2-938b820175f3.v1",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.4121/dc7cb496-186f-4f13-95a2-938b820175f3.v1",
+      "year": 2026,
+      "publisher": "4TU.ResearchData"
+    }
+  },
+  {
+    "id": "datacite-71f96f2fdd252c355949",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Gaming Research Group 2016",
+    "summary": "Research dataset · DANS Data Station Social Sciences and Humanities (2021).",
+    "url": "https://doi.org/10.17026/dans-zk5-csqj",
+    "source": "https://api.datacite.org/dois/10.17026/dans-zk5-csqj",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17026/dans-zk5-csqj",
+      "year": 2021,
+      "publisher": "DANS Data Station Social Sciences and Humanities"
+    }
+  },
+  {
+    "id": "datacite-4223ca38bc7482c43d62",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Internet Gaming Disorder among Polish adolescents (2018)",
+    "summary": "Research dataset · DANS Data Station Social Sciences and Humanities (2018).",
+    "url": "https://doi.org/10.17026/dans-x9a-xgem",
+    "source": "https://api.datacite.org/dois/10.17026/dans-x9a-xgem",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17026/dans-x9a-xgem",
+      "year": 2018,
+      "publisher": "DANS Data Station Social Sciences and Humanities"
+    }
+  },
+  {
+    "id": "datacite-8ae89a6c83a46b959d5e",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Internet Gaming Research Group 3: Internet Gaming Disorder (IGD) Psychopathology &amp; Culture",
+    "summary": "Research dataset · DANS Data Station Social Sciences and Humanities (2020).",
+    "url": "https://doi.org/10.17026/dans-x3e-4452",
+    "source": "https://api.datacite.org/dois/10.17026/dans-x3e-4452",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17026/dans-x3e-4452",
+      "year": 2020,
+      "publisher": "DANS Data Station Social Sciences and Humanities"
+    }
+  },
+  {
+    "id": "datacite-b4a725bc423393017b33",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Automated tissue detection for enhancing efficiency in navigating whole-slide images on a gaming device",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/t0rxdn",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/t0rxdn",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/t0rxdn",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-a3b215847e6e66d31862",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Cooperative Roles during Dyadic Gaming are Dynamically Reflected by Brain Oscillations and Event-related Potentials",
+    "summary": "Research dataset · University of Konstanz (2026).",
+    "url": "https://doi.org/10.48606/f2g5kr6u63djbk37",
+    "source": "https://api.datacite.org/dois/10.48606/f2g5kr6u63djbk37",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48606/f2g5kr6u63djbk37",
+      "year": 2026,
+      "publisher": "University of Konstanz"
+    }
+  },
+  {
+    "id": "datacite-97f5adbb26df40d03d25",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Gaming Disorder Risk, Gaming Time, and Student Life Satisfaction among Japanese Students: A Pilot Cross-Sectional Study Using the GADIS-A",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/wmz2hnrkt4.2",
+    "source": "https://api.datacite.org/dois/10.17632/wmz2hnrkt4.2",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/wmz2hnrkt4.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-1c1ae6393a63eefee49b",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Data underlying the publication: Gaming the Unknown: Learning to differentiate and respond to uncertainty through a serious game",
+    "summary": "Research dataset · 4TU.ResearchData (2026).",
+    "url": "https://doi.org/10.4121/fac2f69c-850e-4836-a76e-b38d65ebda17.v3",
+    "source": "https://api.datacite.org/dois/10.4121/fac2f69c-850e-4836-a76e-b38d65ebda17.v3",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.4121/fac2f69c-850e-4836-a76e-b38d65ebda17.v3",
+      "year": 2026,
+      "publisher": "4TU.ResearchData"
+    }
+  },
+  {
+    "id": "datacite-601c063e7b494706e8da",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Data for: Joint Trajectories of Internet Gaming Disorder and Social Media Addiction",
+    "summary": "Research dataset · RMIT University (2026).",
+    "url": "https://doi.org/10.25439/rmt.32928866",
+    "source": "https://api.datacite.org/dois/10.25439/rmt.32928866",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25439/rmt.32928866",
+      "year": 2026,
+      "publisher": "RMIT University"
+    }
+  },
+  {
+    "id": "datacite-dd3e7679c0b0d23d3f52",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Qualitative analysis of the reflection of the mathematical dimension of gambling in gaming online content",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/v8536j99r5.7",
+    "source": "https://api.datacite.org/dois/10.17632/v8536j99r5.7",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/v8536j99r5.7",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-18bd2570c2310c67eec5",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Qualitative analysis of the reflection of the mathematical dimension of gambling in gaming online content",
+    "summary": "Research dataset · Harvard Dataverse (2025).",
+    "url": "https://doi.org/10.7910/dvn/7siwoz",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/7siwoz",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/7siwoz",
+      "year": 2025,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-05d0b863ac2a2c1c2fd6",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "An exploratory study of sexism in online gaming communities: Mapping contested digital terrain",
+    "summary": "Research dataset · University of Salento (2018).",
+    "url": "https://doi.org/10.1285/i24212113v4i2p119",
+    "source": "https://api.datacite.org/dois/10.1285/i24212113v4i2p119",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.1285/i24212113v4i2p119",
+      "year": 2018,
+      "publisher": "University of Salento"
+    }
+  },
+  {
+    "id": "datacite-ef291619d20a9ab82b43",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Additional file 2 of Normative modeling reveals functional connectivity heterogeneity in internet gaming disorder",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.32768122",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32768122",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.32768122",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-5b5fc1528c695291bcf8",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Data Matrix from the Research on Risks Associated with Gambling, Gaming, and Other Play-Related Practices among Adolescents",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.32747688.v4",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32747688.v4",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.32747688.v4",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-ad0f5dbc14224afa789c",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Supplementary Material for: Decreased Specific Pavlovian-to-Instrumental Transfer Effect in Internet Gaming Disorder Following Short-Term Abstinence from Gaming",
+    "summary": "Research dataset · Karger Publishers (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.32665389",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32665389",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.32665389",
+      "year": 2026,
+      "publisher": "Karger Publishers"
+    }
+  },
+  {
+    "id": "datacite-18f36369aa2ea30b7141",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Casino Gaming and Local Employment Trends",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2004).",
+    "url": "https://doi.org/10.3886/icpsr01297",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr01297",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr01297",
+      "year": 2004,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-b74f913b232ccde7ec2f",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Panel Data for Economic Policy Uncertainty and Cash Holdings of Casino and Gaming Firms",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.32597619",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32597619",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.32597619",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-f9c81695f6b6cc9b0bc0",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Effect of CBT IA Combined with Parent Psychoeducation on Improving Psychosocial Wellbeing among Adolescents with Internet Gaming Disorder",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/d2z4r5bv7g.1",
+    "source": "https://api.datacite.org/dois/10.17632/d2z4r5bv7g.1",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/d2z4r5bv7g.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-237e727aa8e332843568",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "sj-xlsx-1-nms-10.1177_14614448211027175 – Supplemental material for Loot boxes, problem gambling and problem video gaming: A systematic review and meta-synthesis",
+    "summary": "Research dataset · SAGE Journals (2021).",
+    "url": "https://doi.org/10.25384/sage.15000491",
+    "source": "https://api.datacite.org/dois/10.25384/sage.15000491",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25384/sage.15000491",
+      "year": 2021,
+      "publisher": "SAGE Journals"
+    }
+  },
+  {
+    "id": "datacite-5e245674842fd009363e",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "GamingAlone_DoFile – Supplemental material for Gaming alone: Videogaming and sociopolitical attitudes",
+    "summary": "Research dataset · SAGE Journals (2020).",
+    "url": "https://doi.org/10.25384/sage.11954865",
+    "source": "https://api.datacite.org/dois/10.25384/sage.11954865",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25384/sage.11954865",
+      "year": 2020,
+      "publisher": "SAGE Journals"
+    }
+  },
+  {
+    "id": "datacite-90f14d53e22ac5372617",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "SERNA Checklist SC183 v1.0 — Mental Health in Professional Gaming (SC-MHP)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19403251",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19403251",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19403251",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4666b74458dc18cff284",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "SERNA Checklist SC83 v1.0 — Mental Health in Online Gaming",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19400635",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19400635",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19400635",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-92cebfc32a576200ddce",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Associations Between Gaming-Related Risk and Student Life Satisfaction Among Japanese University Students: A Cross-Sectional Survey",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/wmz2hnrkt4.1",
+    "source": "https://api.datacite.org/dois/10.17632/wmz2hnrkt4.1",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/wmz2hnrkt4.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-facd86ca87ae27f29aec",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Exploring Potential Benefits of Visualizing Canopy Cover Change in 3D Gaming Engine Environment",
+    "summary": "Research dataset · The University of British Columbia (2024).",
+    "url": "https://doi.org/10.14288/1.0441389",
+    "source": "https://api.datacite.org/dois/10.14288/1.0441389",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.14288/1.0441389",
+      "year": 2024,
+      "publisher": "The University of British Columbia"
+    }
+  },
+  {
+    "id": "datacite-4560f82f2186a8ed0b4f",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Replication Data for: \"Investigating Flow State and Cardiac Pre-ejection Period During Electronic Gaming Machine Use\"",
+    "summary": "Research dataset · The University of British Columbia (2020).",
+    "url": "https://doi.org/10.14288/1.0388621",
+    "source": "https://api.datacite.org/dois/10.14288/1.0388621",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.14288/1.0388621",
+      "year": 2020,
+      "publisher": "The University of British Columbia"
+    }
+  },
+  {
+    "id": "datacite-cb72d2ac029c0b0262f9",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "PAN-00189231 - handmade pottery gaming piece",
+    "summary": "Research dataset · DANS Data Station Archaeology (2026).",
+    "url": "https://doi.org/10.17026/ar/agdsal",
+    "source": "https://api.datacite.org/dois/10.17026/ar/agdsal",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17026/ar/agdsal",
+      "year": 2026,
+      "publisher": "DANS Data Station Archaeology"
+    }
+  },
+  {
+    "id": "datacite-6baaba088c472ef4e707",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "PAN-00189234 - handmade pottery gaming piece",
+    "summary": "Research dataset · DANS Data Station Archaeology (2026).",
+    "url": "https://doi.org/10.17026/ar/zf4bny",
+    "source": "https://api.datacite.org/dois/10.17026/ar/zf4bny",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17026/ar/zf4bny",
+      "year": 2026,
+      "publisher": "DANS Data Station Archaeology"
+    }
+  },
+  {
+    "id": "datacite-1d5b60ce2cce6944f8f3",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "PAN-00188328 - handmade pottery gaming piece",
+    "summary": "Research dataset · DANS Data Station Archaeology (2026).",
+    "url": "https://doi.org/10.17026/ar/cajb3h",
+    "source": "https://api.datacite.org/dois/10.17026/ar/cajb3h",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17026/ar/cajb3h",
+      "year": 2026,
+      "publisher": "DANS Data Station Archaeology"
+    }
+  },
+  {
+    "id": "datacite-b58b994a3da358f666ab",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Cross-Title Player Behavior Dataset (PC Gaming)",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.32145565",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32145565",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.32145565",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-ae29ab225efcd587d9ba",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "PAN-00187956 - handmade pottery gaming piece",
+    "summary": "Research dataset · DANS Data Station Archaeology (2026).",
+    "url": "https://doi.org/10.17026/ar/d6lba5",
+    "source": "https://api.datacite.org/dois/10.17026/ar/d6lba5",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17026/ar/d6lba5",
+      "year": 2026,
+      "publisher": "DANS Data Station Archaeology"
+    }
+  },
+  {
+    "id": "datacite-424393045927e5b6962a",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "PAN-00187951 - simple bone/antler gaming piece",
+    "summary": "Research dataset · DANS Data Station Archaeology (2026).",
+    "url": "https://doi.org/10.17026/ar/pg6hy5",
+    "source": "https://api.datacite.org/dois/10.17026/ar/pg6hy5",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17026/ar/pg6hy5",
+      "year": 2026,
+      "publisher": "DANS Data Station Archaeology"
+    }
+  },
+  {
+    "id": "datacite-64bc04b032a504252657",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "PAN-00187950 - handmade pottery gaming piece",
+    "summary": "Research dataset · DANS Data Station Archaeology (2026).",
+    "url": "https://doi.org/10.17026/ar/fm6l8i",
+    "source": "https://api.datacite.org/dois/10.17026/ar/fm6l8i",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17026/ar/fm6l8i",
+      "year": 2026,
+      "publisher": "DANS Data Station Archaeology"
+    }
+  },
+  {
+    "id": "datacite-6c7f3b59588eb87185d4",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "PAN-00005797 - simple metal gaming piece",
+    "summary": "Research dataset · DANS Data Station Archaeology (2026).",
+    "url": "https://doi.org/10.17026/ar/n5tb7l",
+    "source": "https://api.datacite.org/dois/10.17026/ar/n5tb7l",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17026/ar/n5tb7l",
+      "year": 2026,
+      "publisher": "DANS Data Station Archaeology"
+    }
+  },
+  {
+    "id": "datacite-5ddfcb52344e4d8142d7",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Facilitators of and barriers to adaptive video gaming participation among individuals with physical disabilities",
+    "summary": "Research dataset · Taylor & Francis (2025).",
+    "url": "https://doi.org/10.6084/m9.figshare.30053358.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.30053358.v1",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.30053358.v1",
+      "year": 2025,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-0de985a6f995530abffb",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Prevalence and Determinants of Online Gaming Addiction among Secondary Students",
+    "summary": "Research dataset · Harvard Dataverse (2025).",
+    "url": "https://doi.org/10.7910/dvn/xr1pqd",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/xr1pqd",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/xr1pqd",
+      "year": 2025,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-d535856d4579335672d7",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Replication Data for: Boehmke, Frederick J. and Richard Witmer. 2020. \"Representation and Lobbying by Indian Nations in California: Is All Tribal Lobbying About Gaming?\" Interest Groups and Advocacy 9: 80–101.",
+    "summary": "Research dataset · Harvard Dataverse (2021).",
+    "url": "https://doi.org/10.7910/dvn/x5krpt",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/x5krpt",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/x5krpt",
+      "year": 2021,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-0955df126fbbc9f2dad8",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Replication data for: Close Enough for Comfort: A Spatial Analysis of Gaming Initiatives in California",
+    "summary": "Research dataset · Harvard Dataverse (2012).",
+    "url": "https://doi.org/10.7910/dvn/wnv1p0",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/wnv1p0",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/wnv1p0",
+      "year": 2012,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-921cf248ffb7e107e555",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Replication Data for: Gaming Country Rankings: Consultancies as Knowledge Brokers for Global Benchmarks",
+    "summary": "Research dataset · Harvard Dataverse (2021).",
+    "url": "https://doi.org/10.7910/dvn/uvssnn",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/uvssnn",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/uvssnn",
+      "year": 2021,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-7d3ec40fce04ada3b545",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Do Smoking Bans Always Hurt the Gaming Industry? Differentiated Impacts on the Market Value of Casino Firms in Macao (China)",
+    "summary": "Research dataset · Harvard Dataverse (2016).",
+    "url": "https://doi.org/10.7910/dvn/tbomyn",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/tbomyn",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/tbomyn",
+      "year": 2016,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-d78689cfe646dc40986e",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Replication Data for: Boehmke, Frederick J.; Regina Branton; and Richard Witmer. N.d. \"Proximity, Perceived Costs and Benefits, and Public Support for Indian Gaming.\" Political Research Quarterly (forthcoming).",
+    "summary": "Research dataset · Harvard Dataverse (2025).",
+    "url": "https://doi.org/10.7910/dvn/iwxqpf",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/iwxqpf",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/iwxqpf",
+      "year": 2025,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-937c209d4394ca3aae94",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Digital Games in Gaming History: a Comprehensive Analysis",
+    "summary": "Research dataset · Harvard Dataverse (2023).",
+    "url": "https://doi.org/10.7910/dvn/eejdzg",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/eejdzg",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/eejdzg",
+      "year": 2023,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-9dce8d124190f08a1b63",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Doctoral physical therapy students’ increased confidence following exploration of active video gaming systems in a problem-based learning curriculum in the United States: a pre-and post-intervention study",
+    "summary": "Research dataset · Harvard Dataverse (2022).",
+    "url": "https://doi.org/10.7910/dvn/auyste",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/auyste",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/auyste",
+      "year": 2022,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-7e4088f0baabc58f957e",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Dataset 1. Students’ response to survey questionnaires before and after participating in the active gaming system.",
+    "summary": "Research dataset · Harvard Dataverse (2022).",
+    "url": "https://doi.org/10.7910/dvn/83iphd",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/83iphd",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/83iphd",
+      "year": 2022,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-d4dc4cb1d446714ddfad",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Advanced Intelligence Gaming–Modeling &amp; Simulation Lossless Knowledge Graph",
+    "summary": "Research dataset · Harvard Dataverse (2025).",
+    "url": "https://doi.org/10.7910/dvn/7cdqvn",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/7cdqvn",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/7cdqvn",
+      "year": 2025,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-6794bbc6936b86a698bc",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Gaming Stones morphological data",
+    "summary": "Research dataset · Harvard Dataverse (2016).",
+    "url": "https://doi.org/10.7910/dvn/1copoz",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/1copoz",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/1copoz",
+      "year": 2016,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-2544a5b0a99dea90d3d5",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Genetics Gaming Detector",
+    "summary": "Research dataset · DataShop (2013).",
+    "url": "https://doi.org/10.60710/dataset-651",
+    "source": "https://api.datacite.org/dois/10.60710/dataset-651",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.60710/dataset-651",
+      "year": 2013,
+      "publisher": "DataShop"
+    }
+  },
+  {
+    "id": "datacite-6aca02228dd856cefe10",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Baker - Closing the Loop on Gaming - Hopewell Spring 2011",
+    "summary": "Research dataset · DataShop (2011).",
+    "url": "https://doi.org/10.60710/dataset-479",
+    "source": "https://api.datacite.org/dois/10.60710/dataset-479",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.60710/dataset-479",
+      "year": 2011,
+      "publisher": "DataShop"
+    }
+  },
+  {
+    "id": "datacite-02900ff50f3c70e88979",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Middle School Gaming the System (2 schools, 4 lessons) 2002-2005 v2",
+    "summary": "Research dataset · DataShop (2004).",
+    "url": "https://doi.org/10.60710/dataset-456",
+    "source": "https://api.datacite.org/dois/10.60710/dataset-456",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.60710/dataset-456",
+      "year": 2004,
+      "publisher": "DataShop"
+    }
+  },
+  {
+    "id": "datacite-cac09f70c658bf3310f6",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Middle School Gaming the System (2 schools, 4 lessons) 2002-2005 v1",
+    "summary": "Research dataset · DataShop (2001).",
+    "url": "https://doi.org/10.60710/dataset-379",
+    "source": "https://api.datacite.org/dois/10.60710/dataset-379",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.60710/dataset-379",
+      "year": 2001,
+      "publisher": "DataShop"
+    }
+  },
+  {
+    "id": "datacite-abd926ee37685aa4247e",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Data and Code for \"Turbocharging Profits? Contract Gaming and Revenue Allocation in Healthcare\"",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/e232602v1",
+    "source": "https://api.datacite.org/dois/10.3886/e232602v1",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/e232602v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-5ae1129f12e1b96ca247",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Replication Data for: Masculinity in Chinese Gaming: The QingLang Campaign and Shifting Male Character Aesthetics in Genshin Impact",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/i9gooq",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/i9gooq",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/i9gooq",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-9ea12addebc7b4ac6650",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Climate change and simulation/gaming: Learning for survival",
+    "summary": "Research dataset · figshare (2016).",
+    "url": "https://doi.org/10.6084/m9.figshare.3144952",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.3144952",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.3144952",
+      "year": 2016,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-768f35dfd8785f7614f2",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Gaming and Mental Health",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/gnmkhkbxty.1",
+    "source": "https://api.datacite.org/dois/10.17632/gnmkhkbxty.1",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/gnmkhkbxty.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-f684d9afd99a7277de54",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Replication Data and Methodology for: Cartographic Vandalism in the Era of Geo-Gaming -The Case of OpenStreetMap and Pokémon GO",
+    "summary": "Research dataset · FIU Research Data Portal (2020).",
+    "url": "https://doi.org/10.34703/gzx1-9v95/9mnf1n",
+    "source": "https://api.datacite.org/dois/10.34703/gzx1-9v95/9mnf1n",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34703/gzx1-9v95/9mnf1n",
+      "year": 2020,
+      "publisher": "FIU Research Data Portal"
+    }
+  },
+  {
+    "id": "datacite-0bbaca6aae316c4c70f7",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Gaming Laptops 2026",
+    "summary": "Research dataset · Kaggle (2026).",
+    "url": "https://doi.org/10.34740/kaggle/dsv/14995484",
+    "source": "https://api.datacite.org/dois/10.34740/kaggle/dsv/14995484",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34740/kaggle/dsv/14995484",
+      "year": 2026,
+      "publisher": "Kaggle"
+    }
+  },
+  {
+    "id": "datacite-394f043a905c42d454db",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Depression–Anxiety Relationships with Internet Gaming Disorder among Health Sciences Students",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.31398081.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.31398081.v1",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.31398081.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-00ebbeade8477493ec21",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Brain-Computer Gaming Control through Imagined Speech Commands Dataset",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/skw8hhmjnx.2",
+    "source": "https://api.datacite.org/dois/10.17632/skw8hhmjnx.2",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/skw8hhmjnx.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-b140bca954b1360124fd",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "The statistics of gaze during VR gaming",
+    "summary": "Research dataset · Dryad (2022).",
+    "url": "https://doi.org/10.6078/d1bb16",
+    "source": "https://api.datacite.org/dois/10.6078/d1bb16",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6078/d1bb16",
+      "year": 2022,
+      "publisher": "Dryad"
+    }
+  },
+  {
+    "id": "datacite-b74a14162100b6845600",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Stepping into the Wildeverse: Evaluating the impact of augmented reality mobile gaming on pro-conservation behaviours",
+    "summary": "Research dataset · Dryad (2021).",
+    "url": "https://doi.org/10.5061/dryad.5hqbzkh6n",
+    "source": "https://api.datacite.org/dois/10.5061/dryad.5hqbzkh6n",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5061/dryad.5hqbzkh6n",
+      "year": 2021,
+      "publisher": "Dryad"
+    }
+  },
+  {
+    "id": "datacite-75872d1c93b431e9b682",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Data from: “Gaming the System”: a qualitative study on the price of drugs for multiple sclerosis",
+    "summary": "Research dataset · Dryad (2020).",
+    "url": "https://doi.org/10.5061/dryad.vn5js14",
+    "source": "https://api.datacite.org/dois/10.5061/dryad.vn5js14",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5061/dryad.vn5js14",
+      "year": 2020,
+      "publisher": "Dryad"
+    }
+  },
+  {
+    "id": "datacite-31b846bc491f0b8cd7d5",
+    "type": "dataset",
+    "domain": "gaming",
+    "name": "Raw Data_Social Loneliness and Internet Gaming Addiction Among Chinese Adolescents",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.18334815",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.18334815",
+    "tags": [
+      "gaming",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.18334815",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  }
+]

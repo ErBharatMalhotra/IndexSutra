@@ -1,0 +1,3362 @@
+[
+  {
+    "id": "datacite-75142841e84a0cbb14e5",
+    "type": "dataset",
+    "domain": "education",
+    "name": "INCLUSIVE HIGHER EDUCATION AS A DRIVER OF SUSTAINABLE DEVELOPMENT: THEORETICAL AND METHODOLOGICAL PERSPECTIVES",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25603727",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25603727",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25603727",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3fa7616f644105e05ba8",
+    "type": "dataset",
+    "domain": "education",
+    "name": "DIGITAL TRANSFORMATION AND SUSTAINABLE DEVELOPMENT IN HIGHER EDUCATION: SCIENTIFIC AND PEDAGOGICAL FOUNDATIONS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25603590",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25603590",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25603590",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-83b7806fa89f7d009ae0",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Questionnaire Dataset on Factors Influencing the Effectiveness of Music Education in Higher Education under Digital Transformation",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.38305",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.38305",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.38305",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-5fb9e5a5904875f67187",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Ethnic Fractionalization and Public Education in the United States",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.33027",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.33027",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.33027",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-4dd63e1bbad46e652dd3",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Data for Cogent Education",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.36557",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.36557",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.36557",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-c4afbe463ed0f3c9be63",
+    "type": "dataset",
+    "domain": "education",
+    "name": "When Does Guidance Still Help? Separating Scaffolding Effects from Answer-Leakage Effects in Higher-Education Cryptography Instruction - A Simulation Study",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.013zp",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.013zp",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.013zp",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-fb5059bef5ad03cb4721",
+    "type": "dataset",
+    "domain": "education",
+    "name": "This working paper and accompanying open dataset present a comprehensive, evidence-based cross-sectoral audit of India's 2026-27 socio-economic, fiscal, governance, and institutional frameworks, contrasted with global benchmarks and sub-national data from Uttar Pradesh. Key Analytical Dimensions: 1. Macro-Fiscal & Defence Budget Disaggregation: Analyzes India's ₹53.47 lakh crore Union Budget (2026-27) and ₹7,84,678 crore Defence Budget (14.67% of total expenditure), highlighting the structural i",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24658347",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24658347",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24658347",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-66f2a86c249898200d9f",
+    "type": "dataset",
+    "domain": "education",
+    "name": "DEVELOPING OBSERVATION, ANALYSIS, AND CONCLUSION-DRAWING SKILLS IN PRIMARY EDUCATION BASED ON THE GREEN APPROACH",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25595742",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25595742",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25595742",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3908f85cc1997c134c44",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Papers about environmental education research from 2013 to 2022 from WoS",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.12696",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.12696",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.12696",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-de4c4ad1d5f793e94c6f",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Empirical Data for the Paper：Research on the Impact of Innovation and Entrepreneurship Education in Higher",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.32597",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.32597",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.32597",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b954cdec1b4c278df75f",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Data of primary education student teacher motivation and identity (China)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.11701",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.11701",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.11701",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2c74883cbf06ee2eb9df",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Dataset of AI reliance in higher education",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.37055",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.37055",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.37055",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-0350b113322bae07a967",
+    "type": "dataset",
+    "domain": "education",
+    "name": "INTERACTIVE METHODS FOR DEVELOPING COMPLEX THINKING THROUGH ENVIRONMENTAL PROBLEMS IN PRIMARY EDUCATION",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25593892",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25593892",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25593892",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-34e676c38f33271091d4",
+    "type": "dataset",
+    "domain": "education",
+    "name": "The Integration of Inclusive Education and Sustainable Development: Psychological and Pedagogical Foundations of Students' Personal Self-Realization",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25593631",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25593631",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25593631",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d029961159b7949ee9a6",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Predictive data analysis techniques for higher1 education students dropout",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.07909",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.07909",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.07909",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-efd40268b45e56e2a8f0",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Survey and research on the environmental conditions of elementary school students' family enlightenment education",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.14420",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.14420",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.14420",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ab6f50250e28ceb9d309",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Analysis code and derived tables for: Achievement, Confidence, and Enjoyment in Primary Mathematics: Cross-Lagged Panel Networks in Nine Education Systems",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24793746",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24793746",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24793746",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d712391ff479c5a5fdf4",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Data, materials and code for: Can Synthetic Student Voices Replace Self-Reports? A Within-Subject Comparison of LLM-Generated and Human Survey Responses in Higher Education",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.01enf",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.01enf",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.01enf",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3053784e35af7f9bc72b",
+    "type": "dataset",
+    "domain": "education",
+    "name": "3.The Driving Effect of Transformation Policies on Industry-Academia-Education Integration in Applied Undergraduate Universities: Mechanism Tests, Spatial Spillovers, and Long-Term Dynamics—An Empirical Study Based on a Multi-Period DID Model",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.34374",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.34374",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.34374",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-6ac5f44ada1f71795b03",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Skills Mismatch in Journalism Education in China: A Quantitative Analysis of the Gap between Higher Education and Industry Demand",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.21417",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.21417",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.21417",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8f02429531eca72c0b4c",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Summary table of Innovative Design Research on a Desktop Interactive Projector for Family Education Scenarios",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.30332",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.30332",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.30332",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b96b1ef3ec21d9e974a4",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Education for Sustainable Development: Data for Bibliometric Review",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.07919",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.07919",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.07919",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ab6e894e29e09da1cc1d",
+    "type": "dataset",
+    "domain": "education",
+    "name": "University Students Adoption of Online Education Platforms",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.30537",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.30537",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.30537",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d582e2f6d0e573d723c6",
+    "type": "dataset",
+    "domain": "education",
+    "name": "A Pilot Study of Self-Care Education in Therapists",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.xbyxb.00020",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.xbyxb.00020",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.xbyxb.00020",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-19e09e3606fceef27257",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Rentier Graduates in the Age of AI: Employer Expectations, Skill Gaps, and the Structural Limits of Higher Education in the Gulf Cooperation Council",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.29057",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.29057",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.29057",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b2d8db7d27d029677ef0",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Additional file 2 of Integrating virtual gaming simulation into nursing higher education: learning outcomes and student perceptions in a TPACK-informed learning design",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35485365.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35485365.v1",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35485365.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-8c7fdee7ef41ed8b07b7",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Continuity, Definite Integral, Physics Education, Mathematical Physics, CVC Rule, Conceptual Understanding",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.28020",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.28020",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.28020",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-33f5a0ffb7d044f28fbc",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Analysis code and de-identified records for \"Play to Practice: Adaptive Question Selection and Review Scheduling in Arcade Games for Engineering Education\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25586680",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25586680",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25586680",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ab3a27e8b6089514af07",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Data Analysis Parenting Stress, Education, Knowledge, and attitude",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.16444",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.16444",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.16444",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-811ed72399f6f05e20cf",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Data and code for: Quality or compliance? An exploratory institutional case study of virtual classroom audits and faculty performance evaluation in higher education",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25587700",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25587700",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25587700",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2221a817d025685218df",
+    "type": "dataset",
+    "domain": "education",
+    "name": "veraPDF 1.28.2 PDF/UA-1 Clause-Level Benchmark of 25 Tagged U.S. Higher-Education PDFs (Word and InDesign, December 2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25586704",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25586704",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25586704",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b81c6d7878a5090d1b8b",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Health and safety requirements in the standards of non-medical higher education in Ukraine: dataset",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25583588",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25583588",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25583588",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a52134438cd1ea4de787",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Dataset: Jigsaw technique versus lecture for pressure ulcer education in nursing students – a randomized controlled trial",
+    "summary": "Research dataset · TÜBİTAK ULAKBİM Aperta (2026).",
+    "url": "https://doi.org/10.48623/aperta.304232",
+    "source": "https://api.datacite.org/dois/10.48623/aperta.304232",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48623/aperta.304232",
+      "year": 2026,
+      "publisher": "TÜBİTAK ULAKBİM Aperta"
+    }
+  },
+  {
+    "id": "datacite-04a4ffb391ac86809d73",
+    "type": "dataset",
+    "domain": "education",
+    "name": "THE TRANSFORMATİVE PARADİGM OF ARTİFİCİAL INTELLİGENCE İN EDUCATİON: OPPORTUNİTİES, CHALLENGES, AND ETHİCAL IMPERATİVES",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25580870",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25580870",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25580870",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-046f04a7a4242d25d36b",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Oral Communication Priorities in Business Education Data",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23088123",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23088123",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23088123",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4cfd2cd53cd014af13e4",
+    "type": "dataset",
+    "domain": "education",
+    "name": "EDUCATION AND TECHNOLOGY · LANGUAGE LEARNING",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25576311",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25576311",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25576311",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d1c5b98657539686d03c",
+    "type": "dataset",
+    "domain": "education",
+    "name": "FACTORS DETERMINING THE EFFECTIVENESS OF ELECTIVE COURSES AND SPORT CLUBS IN UNIVERSITY PHYSICAL EDUCATION",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25575524",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25575524",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25575524",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cd9b0022114ee82bca98",
+    "type": "dataset",
+    "domain": "education",
+    "name": "SCIENTIFIC-THEORETICAL AND DIDACTIC FOUNDATIONS FOR DEVELOPING GRAPHIC IMAGERY AND SPATIAL THINKING IN DRAWING EDUCATION",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25575058",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25575058",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25575058",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d86528f4a55d5725df68",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Quadrivium: Reconstructive Harmonization of U.S. Higher-Education Survey Data",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20404785",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20404785",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20404785",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c1aa4977c64f592450c0",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Evaluating Large Language Models for Education on Pollinators",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23735959",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23735959",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23735959",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f9ac9bfbe4f953aa4692",
+    "type": "dataset",
+    "domain": "education",
+    "name": "De-identified and normalized dataset for: Beyond the mean and beyond the sample: predictive dispersion and external-validity transportability of autonomy-supportive physical education",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25565550",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25565550",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25565550",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-adc7acd69e9ec7c780c5",
+    "type": "dataset",
+    "domain": "education",
+    "name": "PEDAGOGICAL AND METHODOLOGICAL BARRIERS TO DEVELOPING STUDENTS' COMMUNICATIVE COMPETENCE IN EFL HIGHER EDUCATION: CHALLENGES AND STRATEGIC SOLUTIONS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25565000",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25565000",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25565000",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a7c8779c396f54fdef81",
+    "type": "dataset",
+    "domain": "education",
+    "name": "EVOLUTION AND MODERN PARADIGMS OF \"METHODOLOGICAL COMPETENCE\" IN PRESETT ENGLISH LANGUAGE TEACHER EDUCATION",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25562213",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25562213",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25562213",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-07379f3ba75a41e2e13b",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Supporting materials for Interpreting Pro-environmental Behavior in Secondary Education: A Situated-Action Alignment Framework",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25521364",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25521364",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25521364",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7f6ba8009cf1c2f7a80a",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Replication data for: Early-Career Academics’ Well-Being in Higher Education: A Systematic Review of Individual, Interpersonal, and Organisational Interventions",
+    "summary": "Research dataset · CORA.Repositori de Dades de Recerca (2026).",
+    "url": "https://doi.org/10.34810/data3834",
+    "source": "https://api.datacite.org/dois/10.34810/data3834",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34810/data3834",
+      "year": 2026,
+      "publisher": "CORA.Repositori de Dades de Recerca"
+    }
+  },
+  {
+    "id": "datacite-b1ab2180ae1b1bda0fb5",
+    "type": "dataset",
+    "domain": "education",
+    "name": "AN INTEGRATED PEDAGOGICAL APPROACH TO DEVELOPING STUDENTS' COMMUNICATIVE COMPETENCE IN EFL HIGHER EDUCATION",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25557198",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25557198",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25557198",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e5c44c16e515d89a361b",
+    "type": "dataset",
+    "domain": "education",
+    "name": "ADULT LEARNING IN THE USA: OPPORTUNITIES, CHALLENGES AND THE IMPORTANCE OF LIFELONG EDUCATION",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25556717",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25556717",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25556717",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-aec0d2c18e61a909da91",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Do professional identity measures address career exploration? An analysis of 549 items for health professions education — Reproducibility data and code",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24917087",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24917087",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24917087",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-363b169e99a6aba46872",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Post-quantum TLS readiness of government, education and national websites in the South Caucasus, Türkiye and Central Asia: data and code",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25246870",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25246870",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25246870",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0fac6a22b2f1c9c67ce5",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Exploring Competence Dimensions and Metacognitive Level in Translation Proficiency within Translation Education",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25552493",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25552493",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25552493",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6ee91c5a2567305a3302",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Students’ perceived confidence and challenges to TMD predoctoral education across educational models in U.S. dental schools",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.32829850",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32829850",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.32829850",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-3de42e659dc86768b0b9",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Extended Data - Reconfiguring Collaborative Supervision for Inclusive Education",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25552371",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25552371",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25552371",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e0aa169f0ca87fe9616e",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Data and code for: Decoupling of AI-use disclosure from LLM-assisted writing in medical education journals: a theory-informed longitudinal bibliometric study",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25549503",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25549503",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25549503",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-dc244a6e1c50e8333741",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Gendered experiences of refugee education in Europe: a scoping review protocol",
+    "summary": "Research dataset · The University of Nottingham (2023).",
+    "url": "https://doi.org/10.17639/nott.7306",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7306",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7306",
+      "year": 2023,
+      "publisher": "The University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-7fed27f10dcc702a3faa",
+    "type": "dataset",
+    "domain": "education",
+    "name": "HERE’s what we know about early childhood education and care for refugee children in Europe",
+    "summary": "Research dataset · The University of Nottingham (2025).",
+    "url": "https://doi.org/10.17639/nott.7578",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7578",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7578",
+      "year": 2025,
+      "publisher": "The University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-53a82fc6ef9cc8a9ba86",
+    "type": "dataset",
+    "domain": "education",
+    "name": "AI/CS + Edu Papers: A Bilingual List of Education Papers from AI and CS Venues",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25547801",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25547801",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25547801",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5d3c976b0358a8f4d1fe",
+    "type": "dataset",
+    "domain": "education",
+    "name": "HIED-AuthLog: A Higher Education Institution Authentication Log Dataset for Anomaly Detection",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/27svcwxtdj",
+    "source": "https://api.datacite.org/dois/10.17632/27svcwxtdj",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/27svcwxtdj",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-6024b9c03d0991b40672",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Educational Values, Academic Engagement, Academic Burnout, and Subjective Academic Achievement: Research Dataset of Peruvian Higher Education Students",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25544877",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25544877",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25544877",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9ebf80f6a9d8023ccc0f",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Marine Education Society of Australasia",
+    "summary": "Research dataset · Atlas of Living Australia (2026).",
+    "url": "https://doi.org/10.15468/w4fe9d",
+    "source": "https://api.datacite.org/dois/10.15468/w4fe9d",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/w4fe9d",
+      "year": 2026,
+      "publisher": "Atlas of Living Australia"
+    }
+  },
+  {
+    "id": "datacite-71136bb22bfaf90f4767",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Replication package for \"Secondary analysis of higher education surveys during armed conflict: a reuse audit\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25530019",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25530019",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25530019",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-61e74ef53258c062f8d4",
+    "type": "dataset",
+    "domain": "education",
+    "name": "EduGH: A GitHub Corpus of Education-Related Repositories",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22103314",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22103314",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22103314",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0ac344636e2e2cc1f117",
+    "type": "dataset",
+    "domain": "education",
+    "name": "DEVELOPING ELECTRONIC METHODOLOGICAL SUPPORT FOR DRAWING EDUCATION THROUGH DIGITAL LEARNING RESOURCES",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25540877",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25540877",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25540877",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-21b53e2a371138f0eb7f",
+    "type": "dataset",
+    "domain": "education",
+    "name": "DEVELOPING STUDENTS' INDEPENDENT CREATIVE ACTIVITY THROUGH GRAPHIC ASSIGNMENTS IN DRAWING EDUCATION",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25540651",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25540651",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25540651",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-49ccf11e7ea136f3f332",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Learner Trust in AI is Largely a General Judgment Bifactor and Multiverse Evidence from Open and Distance Education",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35234938.v2",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35234938.v2",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35234938.v2",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-c1048e51a6efa5631f0e",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Digital Technologies in the Spiritual and Moral Education of Military Personnel: Socio-Philosophical Foundations and Pedagogical Potential",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25537771",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25537771",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25537771",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-97eab6a2f36af94b6a1f",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Rules on AI in the Bachelor's and Master's thesis at Swiss higher education institutions",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24745891",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24745891",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24745891",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2a29442ac2be97864ed2",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Rules on AI in the final-year project, dissertation and thesis at Irish higher education institutions",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24483864",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24483864",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24483864",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-89f59a6436ea2ca05075",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Esmond AI policy register: what higher education institutions say about AI in the thesis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24258917",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24258917",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24258917",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ae7190a7e21e465703f4",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Data and Code for Beyond Political Socialization: Student Agency, Cultural Identity, and the Reception of Ideological Education in Contemporary China—An Exploratory Secondary Analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25528432",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25528432",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25528432",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-67364de47b893f164da9",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Replication Files (Data and Codes): Government Spending on Education and Infrastructure in the US: A Short-Term Pain for a Long-Term Gain?",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/wrwgscp97n.1",
+    "source": "https://api.datacite.org/dois/10.17632/wrwgscp97n.1",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/wrwgscp97n.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-21ee8d25cc8cddd6d1da",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Dataset: Extending the Technology Acceptance Model for AI Adoption in Moroccan Teacher Education",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/cykzh7r56x.2",
+    "source": "https://api.datacite.org/dois/10.17632/cykzh7r56x.2",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/cykzh7r56x.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-6b61b03a5f931c141b6f",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Dataset and Reproducibility Materials for the Core–Shell Model of Algorithms and Data Structures Education for Web Developers",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25524633",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25524633",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25524633",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e1b0b9bf81da7fa128db",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Supplementary Material for GenAI and Students’ Non-cognitive Learning Outcomes in Higher Education: A Scoping Review",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/5yc56hfgzg.1",
+    "source": "https://api.datacite.org/dois/10.17632/5yc56hfgzg.1",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/5yc56hfgzg.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-abddd538c9e54f56258f",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Beyond meta-analytic means: distributional heterogeneity, institutional testing constraints, and the evidence-to-practice gap in autonomy-supportive physical education",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25523958",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25523958",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25523958",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e8cf7faf98fc59026a64",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Basic Data Adult Education Statistics 2018 - 2025",
+    "summary": "Research dataset · GESIS (2026).",
+    "url": "https://doi.org/10.4232/1.14858",
+    "source": "https://api.datacite.org/dois/10.4232/1.14858",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.4232/1.14858",
+      "year": 2026,
+      "publisher": "GESIS"
+    }
+  },
+  {
+    "id": "datacite-98f3377eb2e151f5ce0d",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Supplementary material of research manuscript entitled 'Enacting the Round Table: Sociodrama as a Learning Environment for Historical Empathy in Indonesian History Education'",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35463721.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35463721.v1",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35463721.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-6b3ca3f2e8138b93b6ea",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Open Education Studies Dataset",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35463271",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35463271",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35463271",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-3aab1893b62198e10303",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Open-Science Supplementary Package: Postoperative Recovery Experiences, Analgesia Barriers, and Topic Coverage in Chinese Online Communities and WeChat Education",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25519963",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25519963",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25519963",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8bf62dbe9ea7e64b9dec",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Basic Data Adult Education Statistics 2018 - 2025",
+    "summary": "Research dataset · GESIS (2025).",
+    "url": "https://doi.org/10.4232/1.14582",
+    "source": "https://api.datacite.org/dois/10.4232/1.14582",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.4232/1.14582",
+      "year": 2025,
+      "publisher": "GESIS"
+    }
+  },
+  {
+    "id": "datacite-99de3c57819f8ede1ea0",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Replication data and code for \"Policy without Capacity: The Slow Empirical Turn of Doctoral Research in Political Science under Turkey's Authoritarian Higher Education Regime\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23927151",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23927151",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23927151",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5b71337f856697f8af2f",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Digital Mentoring in Higher Education: Monte Carlo Simulation Code, Data and Reproducibility Materials",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25518853",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25518853",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25518853",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3f77e72d43cc8bc40e08",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Data and code for: Fostering Gender Equity in Science Education Through a Situated Marine Education Program: Student Perceptions in the Valparaíso Region",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25512587",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25512587",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25512587",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9757145f90b6269b781b",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Dataset Teacher judgement accuracy of technical abilities in primary education",
+    "summary": "Research dataset · Utrecht University - Yoda (2022).",
+    "url": "https://doi.org/10.24416/uu01-k6fcmi",
+    "source": "https://api.datacite.org/dois/10.24416/uu01-k6fcmi",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.24416/uu01-k6fcmi",
+      "year": 2022,
+      "publisher": "Utrecht University - Yoda"
+    }
+  },
+  {
+    "id": "datacite-14b27971e4d8154f7a25",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Supplementary materials: AI-Based Personalised Learning in Vocational Education: A Scoping Review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25513407",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25513407",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25513407",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2e89191b2d758b8b6d0e",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Replication package: reliability and coding data for a content analysis of Indonesian online news on education-technology research",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25371492",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25371492",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25371492",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-63df5c84ef2996da0fb1",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Bibliometric Dataset (Five Decades of Research on Vocational Education and Training for Students with Special Educational Needs: A Bibliometric Analysis (1976–2026))",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/jntc9b7n95.2",
+    "source": "https://api.datacite.org/dois/10.17632/jntc9b7n95.2",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/jntc9b7n95.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-6ea6b78151b17bf0a073",
+    "type": "dataset",
+    "domain": "education",
+    "name": "“A Permanent National Necessity...” Adult Education and Lifelong Learning for 21st Century Britain",
+    "summary": "Research dataset · University of Nottingham School of Education (2019).",
+    "url": "https://doi.org/10.17639/nott.7027",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7027",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7027",
+      "year": 2019,
+      "publisher": "University of Nottingham School of Education"
+    }
+  },
+  {
+    "id": "datacite-9445b79eb99e9cced7ab",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Post-examination waithood consequences of delayed selection after the Certificate of Secondary Education Examination in rural Tanzania",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/pkp9xkf8rn.1",
+    "source": "https://api.datacite.org/dois/10.17632/pkp9xkf8rn.1",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/pkp9xkf8rn.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-550265983b90b166f1ca",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Dual Academic Cycles and Lifelong Intellectual Reciprocity in Higher Education: Research Data, Documentary Evidence and Supplementary Scientific Materials (2026)",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/pckfwr4fk6.1",
+    "source": "https://api.datacite.org/dois/10.17632/pckfwr4fk6.1",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/pckfwr4fk6.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-98346af8ddbe754689ed",
+    "type": "dataset",
+    "domain": "education",
+    "name": "METHODOLOGY FOR DEVELOPING STUDENTS' CREATIVE DESIGN COMPETENCIES THROUGH THE USE OF THE CLAUSURA METHOD IN INTERIOR DESIGN EDUCATION",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25508535",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25508535",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25508535",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-26f372b176ba6d6deb14",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Supplementary Dataset for \"Is Soil Disappearing? Soil Education in Brazil's National Curriculum Frameworks\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25503441",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25503441",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25503441",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-abf7f6c35fe43c3a4081",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Replication package for \"Impact assessment of a nationwide daily physical education mandate on adolescent physical activity and socioeconomic inequalities in Hungary: a difference-in-differences natural experiment\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25504767",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25504767",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25504767",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6adb0066cbf5938d2034",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Service Learning in Nursing Education: A step forward to Humanize Healthcare",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22055746",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22055746",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22055746",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2de5c992a7ea56847ada",
+    "type": "dataset",
+    "domain": "education",
+    "name": "PEDAGOGICAL MODEL FOR IMPROVING STUDENTS' MORAL EDUCATION BASED ON THE INTEGRATION OF NATIONAL AND UNIVERSAL VALUES",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25499087",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25499087",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25499087",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6763bb5674b39fd2e0af",
+    "type": "dataset",
+    "domain": "education",
+    "name": "A Dataset on the Evolution of Geography Education Policies, Curriculum Standards, and Teaching Materials in China(1898-2026)",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/kwt846gv33.3",
+    "source": "https://api.datacite.org/dois/10.17632/kwt846gv33.3",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/kwt846gv33.3",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-2fcf11d517df845ded34",
+    "type": "dataset",
+    "domain": "education",
+    "name": "From Models to Policy Design Configurations: Reconceptualising Peer Observation of Teaching in Higher Education",
+    "summary": "Research dataset · University of Northampton (2026).",
+    "url": "https://doi.org/10.24339/f11ba07a-c50e-4e28-8b60-ec0d4fafce29",
+    "source": "https://api.datacite.org/dois/10.24339/f11ba07a-c50e-4e28-8b60-ec0d4fafce29",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.24339/f11ba07a-c50e-4e28-8b60-ec0d4fafce29",
+      "year": 2026,
+      "publisher": "University of Northampton"
+    }
+  },
+  {
+    "id": "datacite-3085f9562ead688b7356",
+    "type": "dataset",
+    "domain": "education",
+    "name": "ADAPTATION PROBLEMS OF FIRST-YEAR UNIVERSITY STUDENTS IN THE TRANSITION FROM SCHOOL TO HIGHER EDUCATION",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25493197",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25493197",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25493197",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-49cd8ff832de09e7d106",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Translating Ceramic Craft Grammar: Debiased Computational Evidence from Archival Practice and Design-Education Research Discourse",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25489258",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25489258",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25489258",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b38a283d2d5fcb6a19a5",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Large Language Models for Perioperative Anal Fistula Education: A CHART-Guided Evaluation of Safety, Information Quality, and Stability",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35450288",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35450288",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35450288",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-3f3528711587fd6cfc00",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Assessment of bioethics education, ethical awareness, and training needs among physicians in Jordan",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33455084",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33455084",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33455084",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-34d1f1972a361e716525",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Advanced Education | Learner Formula Suppression: Corpus Evidence from EFL Bachelor's Theses",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25478115",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25478115",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25478115",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ebf426b8f9cbc0c4385c",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Microgames in inclusive education: pre/post survey data and qualitative codebook",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25478885",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25478885",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25478885",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-169aaa00f8150a7239e1",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Cyber Threats of Shadow IT in Dutch Higher Education and Research",
+    "summary": "Research dataset · Utrecht University - Yoda (2025).",
+    "url": "https://doi.org/10.24416/uu01-qo7e8v",
+    "source": "https://api.datacite.org/dois/10.24416/uu01-qo7e8v",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.24416/uu01-qo7e8v",
+      "year": 2025,
+      "publisher": "Utrecht University - Yoda"
+    }
+  },
+  {
+    "id": "datacite-904d2665e6d537d8a52e",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Evaluating Indian Higher Education via Student Reviews",
+    "summary": "Research dataset · IEEE DataPort (2026).",
+    "url": "https://doi.org/10.21227/62nr-4e22",
+    "source": "https://api.datacite.org/dois/10.21227/62nr-4e22",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.21227/62nr-4e22",
+      "year": 2026,
+      "publisher": "IEEE DataPort"
+    }
+  },
+  {
+    "id": "datacite-60da05994131f94a7f4c",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Reading play between the lines: recess, risk and outdoor school life in Australian public education policy",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34995552",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34995552",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34995552",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-48c2dafb83f0acf2c734",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Food Safety Education and Kitchen Compliance Among Vocational Culinary Students",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25470638",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25470638",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25470638",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f0b25f959ccd7d97db0b",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Research Dataset on Recursive Verification Logic in China’s Higher Education Digitalisation Governance: Policy Documents, Documentary Relationships, and Provision-Level Adjudication Data (2012–2026)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.013bd",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.013bd",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.013bd",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e4eb49a6c29f0b4c5f57",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Assessing Generative AI Literacy in Initial Teacher Education: Psychometric Evidence and the Diagnostic Value of Item-Level Confidence",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25466657",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25466657",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25466657",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-dbd7ea4031d6c951d8cc",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Reporting Checklists (STROBE and GRAMMS) for a Mixed-Methods Evaluation of Comic-Based Leprosy Education in Latuhalat Village, Indonesia",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25464710",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25464710",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25464710",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c1cc77320703f3333c2b",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Dataset; Declining Educational Performance Among 15-Year-Old Students in Europe: OECD Evidence and the Dutch Secondary Education Case",
+    "summary": "Research dataset · Cicero Insight journalists (2026).",
+    "url": "https://doi.org/10.17613/cnbwm-9aa04",
+    "source": "https://api.datacite.org/dois/10.17613/cnbwm-9aa04",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17613/cnbwm-9aa04",
+      "year": 2026,
+      "publisher": "Cicero Insight journalists"
+    }
+  },
+  {
+    "id": "datacite-f784359a8233dbabfe36",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Replication package for \"Evaluating a nationwide daily physical education mandate on adolescent physical activity and socioeconomic inequalities in Hungary: a difference-in-differences natural experiment\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25461962",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25461962",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25461962",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3d20b40748736e1e4df9",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Analysis code for: [Symptom Network Analysis of Health Anxiety in Medical Education]",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25458454",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25458454",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25458454",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fbe109378f7108bb2e59",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Gender Differences in Generative AI Adoption among Pre-Service Teachers in a Nigerian College of Education: The Explanatory Roles of AI Literacy and Academic Self-Efficacy",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25455350",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25455350",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25455350",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-18782bab2f6ecfa0d11c",
+    "type": "dataset",
+    "domain": "education",
+    "name": "THE SCHOOL EXPERIMENT IN CHEMISTRY EDUCATION AND ITS IMPORTANCE IN DEVELOPING STUDENTS' KNOWLEDGE, SKILLS AND COMPETENCES",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25451299",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25451299",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25451299",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1898fb8c7546b6e9d70a",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Supplementary Materials and Retrospective Protocol: Embodied Intelligent Agents in Education (Umbrella Review)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25447809",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25447809",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25447809",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a457e6e1412d61c16e81",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Data and code for: What Drives Digital Literacy in Uzbekistan? Survey Evidence on Age, Education and Mobile Access",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25446864",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25446864",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25446864",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-162603b920cdf5c46525",
+    "type": "dataset",
+    "domain": "education",
+    "name": "METHODOLOGY FOR IMPROVING VOCATIONAL EDUCATION TEXTBOOKS THROUGH DIGITAL TECHNOLOGIES",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25445683",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25445683",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25445683",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ea90eb3c17f427ca2e46",
+    "type": "dataset",
+    "domain": "education",
+    "name": "LEARN: A Cross-National Education Infrastructure and Indicators Database",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25392631",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25392631",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25392631",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d16bd3e9a869a79d3651",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Supplementary materials for the doctoral dissertation \"Actions for developing teachers' digital competences in Brazilian public basic education systems: a scoping review\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24201500",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24201500",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24201500",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1c0c686e1fb5b263b1b7",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Dataset. Virtual laboratories: a systematic review and their potential in science museums for high school education.",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25435606",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25435606",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25435606",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3885ef9cc578e5f7063b",
+    "type": "dataset",
+    "domain": "education",
+    "name": "TECHNOLOGY-MEDIATED HYFLEX FLIPPED LEARNING IN UNDERGRADUATE VIDEO-PRODUCTION EDUCATION: A QUASI-EXPERIMENTAL STUDY OF COLLABORATIVE CREATIVE PERFORMANCE",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35277202.v2",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35277202.v2",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35277202.v2",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-4b60f30b2c58a53e0de8",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Data, crawl artefacts and analysis code for: Auditing the accessibility of university websites as digital gateways to higher education in wartime Ukraine",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24529070",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24529070",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24529070",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4fa5736833b60f4a46f5",
+    "type": "dataset",
+    "domain": "education",
+    "name": "《孫真人大醫習業講義》(喜多村直寬,江戶學訓堂,千葉大學附屬圖書館亥鼻分館,國書 300055458) / Sonshinjin daii shūgyō kōgi — Lectures on Medical Education and Ethics in Edo Japan (1849)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25428234",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25428234",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25428234",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5f598c8007b6f40411a4",
+    "type": "dataset",
+    "domain": "education",
+    "name": "National Deaf Education Data Index, Virginia state file, version 2.0",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24117458",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24117458",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24117458",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3c42fb21455e17ef1605",
+    "type": "dataset",
+    "domain": "education",
+    "name": "National Deaf Education Data Index, Virginia state file, version 2.0: open summary",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24117461",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24117461",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24117461",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f415c9807a89ad83bb4c",
+    "type": "dataset",
+    "domain": "education",
+    "name": "National Deaf Education Data Index, Oklahoma state file, version 2.0",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24639284",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24639284",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24639284",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9a6eb6ea95158425c7df",
+    "type": "dataset",
+    "domain": "education",
+    "name": "National Deaf Education Data Index, Oklahoma state file, version 2.0: open summary",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24639285",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24639285",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24639285",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-71a51e7222f29bba7b93",
+    "type": "dataset",
+    "domain": "education",
+    "name": "National Deaf Education Data Index, Ohio state file, version 2.0",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24703401",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24703401",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24703401",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ca3e903167ad861f26cb",
+    "type": "dataset",
+    "domain": "education",
+    "name": "National Deaf Education Data Index, Ohio state file, version 2.0: open summary",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24703403",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24703403",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24703403",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-afe00dc7914fdc536031",
+    "type": "dataset",
+    "domain": "education",
+    "name": "National Deaf Education Data Index, Oregon state file, version 2.0",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24639292",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24639292",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24639292",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-65f89b1520ffa7fb40df",
+    "type": "dataset",
+    "domain": "education",
+    "name": "National Deaf Education Data Index, Oregon state file, version 2.0: open summary",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24639293",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24639293",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24639293",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-64f039f5e8fa19317dd0",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Data and code for: Reporting person-centered mixture models: A methodological review of applications in mathematics education research",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25420972",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25420972",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25420972",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-05a0df33b666f4e56913",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Anonymised dataset for \"Multigrade and monograde classrooms in primary education: A comparative study\"",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35441443",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35441443",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35441443",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-47b25a65ea2f85af4a83",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Replication package: re-analysis of a state attestation in computer science teacher education under martial law (Ukraine, June 2025)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25417799",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25417799",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25417799",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f7308e45a0d1c371daca",
+    "type": "dataset",
+    "domain": "education",
+    "name": "THE ESSENCE OF MULTİCULTURAL EDUCATİON AND THEORETİCAL-PEDAGOGİCAL FOUNDATİONS OF ITS APPLİCATİON İN LİTERATURE TEACHİNG",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25415409",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25415409",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25415409",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-885aa11fe52732eb3a71",
+    "type": "dataset",
+    "domain": "education",
+    "name": "DIGITAL EDUCATION: NEW SKILLS IN THE HIGHER EDUCATION SYSTEM IN THE 21ST CENTURY",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25412539",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25412539",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25412539",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9e6246dfd8b6c47a1c9b",
+    "type": "dataset",
+    "domain": "education",
+    "name": "TOLERANCE, AZERBAİJANİSM, AND CULTURAL DİVERSİTY: A CONCEPTUAL ANALYSİS İN THE CONTEXT OF MODERN LİTERATURE AND EDUCATİON",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25411852",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25411852",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25411852",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-80a1c9abee56f979af34",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Data for \"Hackathons as a Strategy for Education and Engagement in the Energy Transition\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25133645",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25133645",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25133645",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b09a2acc012a4cb37e39",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Differentiating Science and Technology education - Survey",
+    "summary": "Research dataset · Radboud University (2026).",
+    "url": "https://doi.org/10.34973/k7xv-by12",
+    "source": "https://api.datacite.org/dois/10.34973/k7xv-by12",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34973/k7xv-by12",
+      "year": 2026,
+      "publisher": "Radboud University"
+    }
+  },
+  {
+    "id": "datacite-f0bee96f227199764598",
+    "type": "dataset",
+    "domain": "education",
+    "name": "U.S. University Teacher Education Syllabi: Source Documents and Analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25400918",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25400918",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25400918",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1cfb6337a6fa1eff6e18",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Models of the Impact of Socio-Economic Shocks on Higher Education Development",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25398566",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25398566",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25398566",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-06b353e191f38be1852f",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Distributed Documentary Architecture of Scholarly Communication Governance in Indonesian Higher Education: Research Dataset (2018-2026)",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35435521.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35435521.v1",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35435521.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-77cb45ed90fc8556e225",
+    "type": "dataset",
+    "domain": "education",
+    "name": "School education and endogenous development: a systematic review of territorial links, local knowledge, autonomy and educational transformation.",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25387893",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25387893",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25387893",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0853f512556c0c887933",
+    "type": "dataset",
+    "domain": "education",
+    "name": "A Living Database of AI in Higher Education Evidence Syntheses",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25398557",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25398557",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25398557",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1f073fb8802cec3c6e45",
+    "type": "dataset",
+    "domain": "education",
+    "name": "THE LANGUAGE COMPONENT OF MATHEMATICS EDUCATION IN SPECIALISED PRIMARY CLASSES: A METHODOLOGY FOR DEVELOPING PUPILS' MATHEMATICAL DISCOURSE IN PRIVATE SCHOOLS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25398402",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25398402",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25398402",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0cd561fc31b5c274f031",
+    "type": "dataset",
+    "domain": "education",
+    "name": "AI in education social acceptance",
+    "summary": "Research dataset · Kaggle (2026).",
+    "url": "https://doi.org/10.34740/kaggle/dsv/24504899",
+    "source": "https://api.datacite.org/dois/10.34740/kaggle/dsv/24504899",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34740/kaggle/dsv/24504899",
+      "year": 2026,
+      "publisher": "Kaggle"
+    }
+  },
+  {
+    "id": "datacite-d2b082391dae89eac105",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Data on gender in French higher education",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25392921",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25392921",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25392921",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7655653f41efb5e04fe0",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Replication Package: Executable Courseware as Code: An Architectural Framework and Verification Topology for Reproducible Computing Education",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25389163",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25389163",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25389163",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6d4ab8b50138830b4f18",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Social representations of formation, being a rural teacher and rural education among students of peasant and rural education in Colombia: anonymised dataset",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25388494",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25388494",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25388494",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5ad4b97e5b4e0a009603",
+    "type": "dataset",
+    "domain": "education",
+    "name": "FSD4148 Digitalisation in Pre-primary and Basic Education: Education Providers 2024",
+    "summary": "Research dataset · Finnish Social Science Data Archive (FSD) (2026).",
+    "url": "https://doi.org/10.60686/t-fsd4148",
+    "source": "https://api.datacite.org/dois/10.60686/t-fsd4148",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.60686/t-fsd4148",
+      "year": 2026,
+      "publisher": "Finnish Social Science Data Archive (FSD)"
+    }
+  },
+  {
+    "id": "datacite-9ba0dd354c0b1270e622",
+    "type": "dataset",
+    "domain": "education",
+    "name": "The other gender gap: Boys' distance from care occupations in 90 education systems",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25387582",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25387582",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25387582",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-033216e66f844e1bfb2b",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Supplementary material for \"Bridging the Attainment Gap: Transforming Education in Africa in the 21st Century\"",
+    "summary": "Research dataset · Openscholar (2025).",
+    "url": "https://doi.org/10.5281/zenodo.25381370",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25381370",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25381370",
+      "year": 2025,
+      "publisher": "Openscholar"
+    }
+  },
+  {
+    "id": "datacite-64574c6d559e233d4b03",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Dataset: Primary Teachers' Perceptions of Generative AI and Inclusive Education in Spain (n = 480)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23362978",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23362978",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23362978",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2115aa1d2ef9b346019b",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Teachers’ change trajectories during a professional development program on differentiated instruction in elementary science and technology education",
+    "summary": "Research dataset · Radboud University (2026).",
+    "url": "https://doi.org/10.34973/zwk2-yy34",
+    "source": "https://api.datacite.org/dois/10.34973/zwk2-yy34",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34973/zwk2-yy34",
+      "year": 2026,
+      "publisher": "Radboud University"
+    }
+  },
+  {
+    "id": "datacite-0489b66ccd5ac8865573",
+    "type": "dataset",
+    "domain": "education",
+    "name": "IRGEE Public Dataset: Teaching Geography in Higher Education: Pedagogical Approaches, Critical Thinking, and Territorial Understanding of Contemporary Problems",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22714347",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22714347",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22714347",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-db0f643aaf6173afbc2e",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Dual Academic Cycles and Lifelong Intellectual Reciprocity in Higher Education: Research Data, Documentary Evidence and Supplementary Scientific Materials (2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24933406",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24933406",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24933406",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-22a4399545d30bcc8b6e",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Learner Data Mobility in Vocational Education: Anonymised Research Data and Replication Materials",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24175845",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24175845",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24175845",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f6472845542a70cd4056",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Institutional AI Governance, Neutralization, and Shadow AI: A Vignette Experiment in Higher Education",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25371330",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25371330",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25371330",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a58a93c5175a9a3d97ca",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Assessing Collaborative AI Metacognition in Higher Education: Psychometric Evaluation and Associations with AI Self-Efficacy, Attitudes, and AI Engagement",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25250116",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25250116",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25250116",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-dfe3409e5fd801f66ed2",
+    "type": "dataset",
+    "domain": "education",
+    "name": "Simulation-Based Learning and Nursing Clinical Outcomes: The Moderating Role of Cognitive Interface in Clinical Education",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25370091",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25370091",
+    "tags": [
+      "education",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25370091",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  }
+]

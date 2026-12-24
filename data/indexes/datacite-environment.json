@@ -1,0 +1,3866 @@
+[
+  {
+    "id": "datacite-8a02b30165244bf65920",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Dataset 1 of RegCM5 ensemble climate change projections over mid-high latitudes Northern Asia",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.16469",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.16469",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.16469",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ecb12dd5bd5343e8b3cb",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Data and code for: Grid carbon traps and water penalties reshape global aquaculture climate mitigation",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25604221",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25604221",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25604221",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6998b8af3f0180fa164b",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Dataset 3 of RegCM5 ensemble climate change projections over mid-high latitudes Northern Asia",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.19651",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.19651",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.19651",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ff411486acdc6592740a",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Mixed-Precision Computing in the GRIST Dynamical Core for Weather and Climate Modeling",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.28545",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.28545",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.28545",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b5ff5a085645d1211cb3",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Data for: Sustained gains in China's afforestation potential under climate warming",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25512303",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25512303",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25512303",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f406b3d8f4587d3e92f8",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Earth Vital Signs - Daily Climate Indicators",
+    "summary": "Research dataset · Kaggle (2026).",
+    "url": "https://doi.org/10.34740/kaggle/dsv/24945139",
+    "source": "https://api.datacite.org/dois/10.34740/kaggle/dsv/24945139",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34740/kaggle/dsv/24945139",
+      "year": 2026,
+      "publisher": "Kaggle"
+    }
+  },
+  {
+    "id": "datacite-29a369626aa4886422e0",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Dataset for response of winter wheat yield to climate change in Southwest China during 1980-2008",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.06746",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.06746",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.06746",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-225b514e53b119301142",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "1 km Corn Climate Resource Utilization Dataset in Liaoning Province (1960-2010)",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.00689",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.00689",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.00689",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-357568b44419a427e7a0",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Climatic Niche Dynamics and Projected Suitable Habitats of Datura stramonium under Future Climate Change",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.cjae.000ah",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.cjae.000ah",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.cjae.000ah",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2724e9164b55ae99fbb6",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Caryopteris mongholica distribution sites and climate",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.09070",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.09070",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.09070",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-5e5fd42b12445c01f6ef",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Code and data for: Land-based climate mitigation lowers projected stream nitrogen export across Europe",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25519287",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25519287",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25519287",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5f17d8f1ea81c73af4a8",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Species-specific climatic drivers and asymmetric range expansion of subterranean termites under climate change",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25529446",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25529446",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25529446",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5516f336444cd407c821",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Dengue, chikungunya, and Zika case notification data from Brazil at the weekly- and municipality-level over 2013-2020, with matched socioeconomic, human connectivity, climate, and meteorological conditions",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25378741",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25378741",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25378741",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1504500b25e5d46499c9",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Dataset for response of maize yield to climate change in Southwest mountains and hill during 1980-2008",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.06750",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.06750",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.06750",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-afc565a7408a0a992d13",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Climate-Driven Aeolian Dispersal and Water Scarcity as Drivers of Human Brucellosis Transmission in the Semi-Arid Region of Xinjiang, China, 2014–2025",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.43647",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.43647",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.43647",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-0fa135a9bc0fcf55054f",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "A dataset of climate extreme indices at 0.1° resolution in China (1979–2018)",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.23295",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.23295",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.23295",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a87ff105aade09a92181",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Dubai climate at home: balcony evenings, hot nights, humidity, cooling degree days and sea temperature since 1940",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25601559",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25601559",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25601559",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6cc0000bc3b85679bb4b",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Distributional responses to climate change of three maple species in China: The Qinghai-Tibetan Plateau provides a potential future refugium",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.07282",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.07282",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.07282",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-59a774d307b3678707c0",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Quantification of the impacts of climate change and human agricultural activities on oasis water requirements in an arid region: a case study of the Heihe River basin, China",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.05847",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.05847",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.05847",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-6c8112e5c89744a6a51d",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Elevational demographic differences of two alpine cushion plants indicate divergent responses to climate changes",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.36172",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.36172",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.36172",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2b2f9cebbc0bfc4631a7",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Indicators of changes in the distribution of Rhododendron species in China under climate change",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.17893",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.17893",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.17893",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-6faee54166810aff0de2",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Dataset of 1km Rice Climate Production Potential in Heilongjiang Province (1960-2010)",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.00621",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.00621",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.00621",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f14f691da340b323efea",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Dataset of Quantifying the changes in soil moisture caused by vegetation greening and climate change across different drought gradient in China",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.23929",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.23929",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.23929",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8ced30ceddb5b3794bf8",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Climate-Driven Distribution Modelling of the Glacial Apollo Butterfly (Parnassius glacialis) for Biodiversity Conservation",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.32885",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.32885",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.32885",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-88a973c670eb75d9fc6b",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Raw experimental data for the paper “FOOD WEB SIMPLIFICATION AND SURFACE RUNOFF PULSE ON MACROZOOBENTHOS COMMUNITY STRUCTURE AND DIVERSITY UNDER CLIMATE WARMING”",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.40150",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.40150",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.40150",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e80ff65f232a132a1369",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Loess Plateau NPP Data and Climate Data",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.cjae.00035",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.cjae.00035",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.cjae.00035",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-35223786c6df81e98664",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "The data for climate‑driven critical transition analysis of global soil microbial carbon dynamics",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.45793",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.45793",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.45793",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-72074d06cf3554faf4f5",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Dataset of 1 km Soybean Climate Resource Utilization Efficiency in Heilongjiang Province (1960-2010)",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.00628",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.00628",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.00628",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-7622f3d20c25efc55382",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Dataset for response of single season rice yield to climate change in Northeast China during 1980-2008",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.01921",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.01921",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.01921",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3a49182fa62bf6fc87db",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Climate change constrains the yield gains of triploid oysters in the blue food system",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.29689",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.29689",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.29689",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b3de95bd1a6c9191f3c4",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Forecasting Volatility of the Stock Market in Materials Sector via Climate Risk Online Concern: An Empirical Study Based on Multi-Class Machine Learning Models",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00214.00185",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00214.00185",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00214.00185",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f1c7abd8d3baa4b86d12",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Potentially suitable habitat and conservation gaps of Getonia floribunda in China under climate change",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.cjae.000cm",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.cjae.000cm",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.cjae.000cm",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-58bf549c97548215fe23",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "GCBS-Gen: A probabilistic dataset of global carbon cycle responses under prescribed climate forcings (2024–2100)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.ecodb.0003o",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.ecodb.0003o",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.ecodb.0003o",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b52c7ecc7a8b10f11590",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Variance-constrained bias-corrected 3-hourly CMIP6 global dataset of the historical and SSP5-8.5 climate (1980–2099)",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.28321",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.28321",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.28321",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e42370b96281aa6506ef",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Dataset of 1km Rice Climate Production Potential in Liaoning Province (1960-2010)",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.00697",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.00697",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.00697",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d0f70fe809d4b6c90c7b",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "climate data for article :Prediction of flows using climate models for the assessment of the hydrological balance by 2050 in the Mé watershed (Côte d'Ivoire)",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.25395",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.25395",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.25395",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-81f817b95b5a2b2b7f54",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "BR-DCS6-MBCn: SSP2-4.5 2015-2100 — daily bias-adjusted and downscaled CMIP6 climate projections for Brazil at 0.1 degree (MBCn variant)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.017r9",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.017r9",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.017r9",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f7bcde03befb513e30f7",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Framing climate change adaptation: A framework for studying progress and regression of adaptation planning at the local level",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.28739",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.28739",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.28739",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-816af82b189db16da9dd",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Public Climate Change Concern Dataset for 296 Cities in China (2011–2023)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.30847",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.30847",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.30847",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-804f3ffc08e3bd619c00",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Climate change and dispersal capacity combine to determine the potential for coral range shifts to higher latitudes in the Indo-Pacific Ocean",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.21816",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.21816",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.21816",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-68d9f767133b58638f2a",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Hailun 1:250000 Climate Spatial Dataset (1978)",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.00733",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.00733",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.00733",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e407c3dcf2a4e940133e",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Annual 1 km Maize Planting Climate Suitability Index Dataset for Northeast China, 1951–2025",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.012lw",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.012lw",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.012lw",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-da67129f2013f17b9075",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Arctic Ocean dynamical downscaling data (ssp585) for understanding past and future climate change",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.16319",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.16319",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.16319",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-0f4cec8d002c4ba0c9f1",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "BR-DCS6-R2D2: historical 1961-2014 — daily bias-adjusted and downscaled CMIP6 climate projections for Brazil at 0.1 degree (R2D2 variant)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.017oc",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.017oc",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.017oc",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9c41bfad1fbe5fcb63a3",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "The numerical experimental data for examining the impacts of surface sensible heating over the Tibetan Plateau based on FIO-ESM-2-0 climate model",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.iap.00013",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iap.00013",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iap.00013",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-eda9072440888730086c",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Terrain-dependent dynamics of soil organic carbon under climate change across the Sichuan Basin–Tibetan Plateau transition zone, China",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.012lz",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.012lz",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.012lz",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2527f20c0d2f0665f766",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Flexible Damage Function Parameters for Climate Impact Assessment",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23048638",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23048638",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23048638",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c96bf622eca1eae6a217",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "MaxEnt Batch Optimization and Future Climate Projection Scripts for Endemic Plant Species on the Qinghai-Tibet Plateau",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.34058",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.34058",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.34058",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-415c3493d6268d5698ec",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Influence of climate change and human activities on the water-salt relationship in Qarhan Salt Lake, Qaidam Basin",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.35635",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.35635",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.35635",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e0357ab9aa8d71e65443",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "A 1 km monthly dataset of historical and future climate changes over China",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.13546",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.13546",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.13546",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-82f89b397e92a0c8df27",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Predicting mosquito density and distribution in China under climate change",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.23020",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.23020",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.23020",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b03f23688aa36243c37a",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Climatic suitability projections of polar lichens under current and future climate scenarios",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.013cl",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.013cl",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.013cl",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-bc3d5511329df957fbc6",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "1990 Northeast Black Soil Region 1km Resolution Climate Dataset",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.00180",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.00180",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.00180",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-84bcc3510877c67bd2e5",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Arctic Ocean dynamical downscaling data (historical) for understanding past and future climate change",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.16206",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.16206",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.16206",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-64c8c535b7f80747d0e5",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Anonymized simulation datasets for operational net carbon flux and climate setpoint sensitivity in glass tomato greenhouses",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25593717",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25593717",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25593717",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8c47a92307ccdc4d6a69",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Predicted Potential Suitable Habitat of Azadinium spinosum in Chinese Marginal Seas and Its Response to Climate Change (2010–2020, 2040–2050, 2090–2100)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.cjae.00057",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.cjae.00057",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.cjae.00057",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-a98eb685f803c8cca6f2",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Jilin Province 1km Soybean Climate Production Potential Dataset (1960-2010)",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.00820",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.00820",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.00820",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-c332bd21c2d59f7511af",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "When AI Becomes a Teammate: Linking AI Integration to Employee Innovation through Human–AI Collaboration and Readiness Climate",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25593579",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25593579",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25593579",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a2b4d2633d6d44bb6756",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "No-tillage as a climate-resilient strategy for winter wheat enhances yield and water productivity by optimizing soil water balance: a long-term scenario simulation on the Loess Plateau",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.36418",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.36418",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.36418",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d99168d63ff996d10c2f",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Data Set for Climate Production Potential of Corn in Liaoning Province (1960-2010)",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.00690",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.00690",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.00690",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-489de1e90db2a150ab8b",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Dataset for response of wheat yield to climate change in Tibetan during 1980-2008",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.06734",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.06734",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.06734",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-5f526fb6acebde3120be",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Local Climate Zone (LCZ) Map of Xi'an, China (2024)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00266.00003",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00266.00003",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00266.00003",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-43cde6af21e986731746",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Radial growth responses of fir and spruce to climate change in Daocheng, western Sichuan",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.cjae.000h1",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.cjae.000h1",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.cjae.000h1",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f163adcf28fe4764462c",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Predicting the potential distribution of Taxillus chinensis in china under current and future climate scenarios using a MaxEnt Model integrated with host suitability factors",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.46301",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.46301",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.46301",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8c0e758d5fb5b2635ef6",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Code for: Future climate extremes enhance interannual variability of net primary production in Central Asia",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.ecodb.00308",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.ecodb.00308",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.ecodb.00308",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f1ea59cd75ad74dabee7",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "BR-DCS6-dOTC: SSP3-7.0 2015-2100 — daily bias-adjusted and downscaled CMIP6 climate projections for Brazil at 0.1 degree (dOTC variant)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.017w1",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.017w1",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.017w1",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-abbc56544cd156d35dbb",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Climate change indices time series in China during 1960-2021",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.01799",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.01799",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.01799",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-32faaac3093ba43e33c6",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Public Opinion on Climate Change (Updated Daily)",
+    "summary": "Research dataset · Kaggle (2026).",
+    "url": "https://doi.org/10.34740/kaggle/dsv/24915804",
+    "source": "https://api.datacite.org/dois/10.34740/kaggle/dsv/24915804",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34740/kaggle/dsv/24915804",
+      "year": 2026,
+      "publisher": "Kaggle"
+    }
+  },
+  {
+    "id": "datacite-0441774f1787f65709f9",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Replication Data and Python Code for Climate-Related Development Finance and Projected Mismanaged Plastic Waste in Coastal Africa: An Allocation Perspective on SDGs 12, 13 and 17",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25587650",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25587650",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25587650",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7b48903567acaa0f782d",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Climate-Driven Distribution Modelling of the Glacial Apollo Butterfly (Parnassius glacialis) for Biodiversity Conservation",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.41395",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.41395",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.41395",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9c23dd34bd3c8a85a6d0",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Analysis code, climate covariates and outputs for Moroccan INRA bread wheat multi-environment trials, 2016/17–2022/23 (le même titre que la référence",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24369493",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24369493",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24369493",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-462097751dfc880b9d90",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "SABERES municipal crop yield and climate dataset (Mexico, 2000–2024)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25590077",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25590077",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25590077",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-674c8d6c0c1b854a3398",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Tail risk contagion of climate policy uncertainty, power equipment and metal markets: A quantile connectedness approach",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.11693",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.11693",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.11693",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-6bfb7b06274c41a2d723",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Data and Scripts for: Translating High-Resolution Climate Projections into Planting-Date Decisions",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.19287500",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19287500",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.19287500",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-24343218969bf291e0ac",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Jilin Province 1km Corn Climate Resource Utilization Dataset (1960-2010)",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.00804",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.00804",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.00804",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d9978d16de13cc9f306c",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Supporting Evidence Database for a Global Systematic Review of Climate-Induced Loss and Damage (2010–2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25590669",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25590669",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25590669",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1336b984f06abc352f2c",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "China’s climate actions for power and heat supply, 2000-2023",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.37404",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.37404",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.37404",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e204a56e14f4c2a0a607",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Salt belt county data: road salt, winter climate and rust mentions in NHTSA owner complaints (US counties)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25121159",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25121159",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25121159",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a33b13f1d7cc7ee1017b",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "BR-DCS6-QDM: SSP3-7.0 2015-2100 — daily bias-adjusted and downscaled CMIP6 climate projections for Brazil at 0.1 degree (QDM variant)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.017ys",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.017ys",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.017ys",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-4b24fd7ace3eb8314c21",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Data for \"Climate mediates whether seed predators erode or support tropical tree diversity\"",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.17672",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.17672",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.17672",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-082b3826e0551479d96a",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "The attachment of the manuscript of Prioritization of biodiversity conservation for Near Threatened plants in China based on current conservation effectiveness and risk assessment under climate change",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.j00143.00024",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00143.00024",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00143.00024",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-211c90d1a68a48b9b019",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Redirecting post-harvest regeneration sustains forest carbon and slows compositional shifts under climate warming across an elevational gradient",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33685078.v2",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33685078.v2",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33685078.v2",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-98322868d300392ca257",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Climate-controlled fragmentation redefines the ecological role of soil microplastics",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.35244",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.35244",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.35244",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-0bef15d6610d205e8a3b",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Dataset of Green Investment Behavior under Climate Risk: Evidence from China's Mutual Fund",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.08167",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.08167",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.08167",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-31c86440ae994dc3addc",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "When Does Fossil Dependence Block Climate Legislation? Political Finance as a Marker of Weak Governance",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35485582.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35485582.v1",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35485582.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-368c591218e4610b7a13",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Simulated climate data for courtyards",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25589386",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25589386",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25589386",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-739342fcd945405e249c",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Population genomic data and analysis scripts for genetic differentiation and projected climate vulnerability in Albizia odoratissima",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.015f5",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.015f5",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.015f5",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-942cab110ad440c44f77",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "BR-DCS6-MBCn: historical 1961-2014 — daily bias-adjusted and downscaled CMIP6 climate projections for Brazil at 0.1 degree (MBCn variant)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.017o6",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.017o6",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.017o6",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8e60fb9ff182d88e0b37",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Climate variables, brGDGT fractional abundances (%), and proxy indices for Tibetan Plateau surface soils",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.39172",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.39172",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.39172",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-fc7e67dce026829d3a46",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Dataset for response of rice yield to climate change in Central China",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.06718",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.06718",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.06718",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-9899f38f1e178f3d322b",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Dataset of 1km Soybean Climate Production Potential in Heilongjiang Province (1960-2010)",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.00629",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.00629",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.00629",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-61e9afc721d764cc9abf",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Effects of Climate Change on Women's Socio-Economic Development in Mwea East Sub-County, Kirinyaga County, Kenya.",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.03191",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.03191",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.03191",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-c74570732de602d84c7f",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Comment on Multi-breadbasket failures, climate change, and risks for crop prices and regional consumption",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.015bj",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.015bj",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.015bj",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-c61fe571201bd242dbf2",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "2000 Northeast Black Soil Region 1km Resolution Climate Dataset",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.00051",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.00051",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.00051",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f1248fdfe12221dcdd8f",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Sea surface temperature data from 15 CMIP6 climate models",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.31520",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.31520",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.31520",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-652920c4f1afd25fba4b",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "The impact of climate change on Türkiye's forest trees: distribution models of 24 species from the national forest stand map — data, code and results (CCAGP611 ForClimaTUR)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25576708",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25576708",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25576708",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-787ccc6860e86c2c0b7d",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Dataset of Lake Sarez Basin Climate, Lake Area, and Lake Water Storage from 1992 to 2023​",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.24251",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.24251",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.24251",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f91b40e3d747b5795274",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Supplementary Appendix for “Climate Risk Prediction in the Insurance Industry: A Bilayer Network Analysis Framework Based on Improved GNN”",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.38266",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.38266",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.38266",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-5f1533d6af94baa3205b",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Assessment of threatened status of China's seed plants under the future climate change",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.14292",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.14292",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.14292",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-be0dc3978476baf35de3",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "2010 Northeast Black Soil Region 1km Resolution Climate Dataset",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.00122",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.00122",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.00122",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e86eff9f05d5dfd68d8e",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Input-Output, climate, irrigation data southern US",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.01815",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.01815",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.01815",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-fdc170ad70aaf6ead2d0",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Dataset for response of maize yield to climate change in Southern hills during 1980-2008",
+    "summary": "Research dataset · Science Data Bank (2022).",
+    "url": "https://doi.org/10.57760/sciencedb.06748",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.06748",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.06748",
+      "year": 2022,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3c7dad7ec1c9854d0f1f",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Climate Change Impacts on Parnassius glacialis (Lepidoptera: Papilionidae) Habitat Distribution for Biodiversity Conserva-tion in China",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.23424",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.23424",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.23424",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-392195bd9cf2893913ca",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "A four-decadal (1981–2024) quality-assured ground-based soybean phenology dataset from Northeast China：A FAIR-compliant resource for climate impact and agricultural adaptation studies",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.37245",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.37245",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.37245",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8778f53a35d360c4201c",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Code and derived data for: Shared geography accounts for most of the lineage structure in the projected climate exposure of vascular plants",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25585531",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25585531",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25585531",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f893350741e19a6fbdc3",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Data for: Natural climate-regulating benefits of mountain systems. Carbon stock, irrecoverable carbon and hot spot layers for the Yellowstone to Yukon region",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25532863",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25532863",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25532863",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-204b21ddfb4607c8cf32",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Monthly hospitalised dengue cases in Bangladesh (2017–2026) with division-level climate data, and code for leakage-free forecasting",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24486544",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24486544",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24486544",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3b7b029925d69008623b",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Data for \"Evaluating the radiative effects of dust aerosols in Middle Miocene climate simulations\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20016959",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20016959",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20016959",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e9c0b3de80d20b4a977d",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Code and state-level data for: Divergent climate hazards and northern structural vulnerability in Nigeria: development and child-health evaluation of a state-level index",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25575064",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25575064",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25575064",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-90902c3b394e9a783934",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "WeatherApex Climate Normals: Monthly Weather Averages for 188 World Cities (2006–2025)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25576869",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25576869",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25576869",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5c604c70db032e9aa5e0",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Monthly flood susceptibility of farmland in the Lower Siret Plain (Romania) at present and under CMIP6 climate scenarios: data and code",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25573665",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25573665",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25573665",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a256453cc91d2630dddb",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Source Data for Manuscript: \"Climate Regimes Shape Divergent Responses of Autumn Phenology across the Northern Hemisphere\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25508583",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25508583",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25508583",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1b88913fa7a9a4b38869",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Climate Change and Vaccine Claims Dataset",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.18892109",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.18892109",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.18892109",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3c4e1e7b88064632c3a8",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Physicochemical and climate data for 22 honeys from Minas Gerais and Espírito Santo, Brazil",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25569949",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25569949",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25569949",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-072cd2db19f63f9811d9",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Calibration data for: Modelling climate change impacts on maize yields under low nitrogen input conditions in sub-Saharan Africa",
+    "summary": "Research dataset · CIRAD Dataverse (2025).",
+    "url": "https://doi.org/10.18167/dvn1/cin8pb",
+    "source": "https://api.datacite.org/dois/10.18167/dvn1/cin8pb",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.18167/dvn1/cin8pb",
+      "year": 2025,
+      "publisher": "CIRAD Dataverse"
+    }
+  },
+  {
+    "id": "datacite-ea3b0afd2cb9e10f772b",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Data from: Vulnerability of cold-water fish habitats to climate change in western Mongolian endorheic river systems",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23918682",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23918682",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23918682",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b37fae6f5069bb3cdf19",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "BioClim Austria: Gridded climate indicators for 1961-1990 and 1991-2020 at 250m resolution",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.10887292",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.10887292",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.10887292",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-77c1c4234bbc9b481fa5",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Climate-adaptive physics + AI groundwater pesticide exposure model: code, minimal inputs, outputs and figure source data (Korea 101 sites, 880-site pool, 42 countries)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25552702",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25552702",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25552702",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bdba21f6f5da2a68ed56",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Differentiating Between Self-Selection and Psychological Effects of Participation — A Control Group Study with Four Deliberative University Mini-Publics Aiming at Climate Neutrality",
+    "summary": "Research dataset · KZfSS (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25563432",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25563432",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25563432",
+      "year": 2026,
+      "publisher": "KZfSS"
+    }
+  },
+  {
+    "id": "datacite-5f621a558036ca09e200",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Climate-smart agriculture adoption intensity and its nonlinear associations with maize productivity and livelihoods in Homa Bay County, Kenya",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25561697",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25561697",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25561697",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-61a4807f688f063564d1",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "SpringPrecip v0.2.6: Global 0.5° ERA5-Land Input Archive and Regional Climate Cubes (1981–2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25553445",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25553445",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25553445",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1c638856b6e3927e8a3c",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "US Federal Climate and Ecological Funding Mechanisms: An Institutional Inventory",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23037941",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23037941",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23037941",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-87ffde2cd1fd995fcadc",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Data and code for: Douglas-fir grows faster than Norway spruce in a mixed lowland stand: earlier xylem formation, a narrower summer climate window and event-dependent drought responses",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23447997",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23447997",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23447997",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a9d9a09948e301b7500a",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Public Preferences for Climate Adaptation Measures in Island Communities: Survey Data from Bangka-Belitung, Indonesia",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25559138",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25559138",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25559138",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d3d710838a694d0f8c22",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Distribution pattern of suitable habitat for Larix principis-rupprechtii populations under climate change",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25557206",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25557206",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25557206",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-39cfd810aa9ad3edf7d6",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Coupled climate modes increase Yellow River Basin flooding during the 2020–2022 Triple-Dip La Niña",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25402102",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25402102",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25402102",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2ca5ef06eaa72f398b73",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Climate Change Knowledge Graph (CCKG)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25557018",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25557018",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25557018",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0806d4406d55763898b7",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Forest harvest effects and climate pressures on headwater systems on Vancouver Island",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.35485",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.35485",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.35485",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3eefe2b9a833d06109f3",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "GPP, LAI, and climate data for the Qinling-Daba Mountains (2003–2020)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.cjae.00151",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.cjae.00151",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.cjae.00151",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b15f9761a35cd33b381c",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Data on Climate Change Understanding",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.35802",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.35802",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.35802",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e6f4a57a900ebe8624e3",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Data and code for: How much suitable habitat will Neotropical freshwater species lose? A multilevel meta-analysis of climate-driven species distribution projections",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25554877",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25554877",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25554877",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f192ef6dfc1f55d2c868",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Spatiotemporal variation of atmospheric CO2 concentration in China based on the Köppen-Geiger climate classification",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.cjae.00115",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.cjae.00115",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.cjae.00115",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f3982bb0bc347b22ccf8",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Low-ice conditions near Northern Sea Route ports: data and code for daily persistence, spatial uncertainty and monthly climate projections",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25553549",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25553549",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25553549",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b01e32e948e7cc33faff",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "African Multilateral Adaptation Finance Approvals, 2002–2023: Data and Code for Benchmarking Allocations by Climate Vulnerability",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35020906.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35020906.v1",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35020906.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-2e45de8298bdb9805887",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Climate-sensitive brain infections in India – A scoping review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25523300",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25523300",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25523300",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0a1508cf8201f02c469a",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Data underlying the figures and tables of \"From pollen counts to climate posteriors: a continental-scale Bayesian framework for pollen-based paleoclimate reconstruction\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25551788",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25551788",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25551788",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e0e10b73f6b9f15694c5",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Data and code for: Consistent Local Climate Zone Thermal Contrasts and Diurnal Wind Patterns in Seven Coastal Urban Areas of Java, Indonesia",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21456454",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21456454",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21456454",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f2ff2416f0d77e45c56a",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "CAMPO: Climate-Aware Mobility & Passability Observations",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25551176",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25551176",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25551176",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ad7d5b456cdbb5f87c59",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Potential indicator species of climate changes occurring in Québec, Part 1: the small brown lacewing fly Micromus posticus (Walker) (Neuroptera: Hemerobiidae)",
+    "summary": "Research dataset · ChecklistBank (2013).",
+    "url": "https://doi.org/10.48580/d45x5",
+    "source": "https://api.datacite.org/dois/10.48580/d45x5",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d45x5",
+      "year": 2013,
+      "publisher": "ChecklistBank"
+    }
+  },
+  {
+    "id": "datacite-4f5625fa4d33b857f672",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "A review of the African red – flanked skinks of the Lygosoma fernandi (BURTON, 1836) species group (Squamata: Scincidae) and the role of climate change in their speciation.",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3q3v",
+    "source": "https://api.datacite.org/dois/10.48580/d3q3v",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3q3v",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-5402d38369939727574e",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Source data for \"Revisiting the discrepancy between observed and model-projected tropical cyclone inner-core rain-rate trends\" in npj-Climate and Atmospheric Science",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25512204",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25512204",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25512204",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b996319b7a3b96e6f51c",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Simulated biomass and fishery catch under 30 land-use and climate change scenarios, Suwannee River estuary, Florida, 1997-2044: Ecopath with Ecosim and Ecospace model output",
+    "summary": "Research dataset · Harte Research Institute (2021).",
+    "url": "https://doi.org/10.7266/8kn40b1z",
+    "source": "https://api.datacite.org/dois/10.7266/8kn40b1z",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7266/8kn40b1z",
+      "year": 2021,
+      "publisher": "Harte Research Institute"
+    }
+  },
+  {
+    "id": "datacite-66b9c544c94ea20350b4",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Additions to the aphid fauna of Wrangel Island due to climate change with redescription of the oviparous female of Pterocomma groenlandicum Hille Ris Lambers, 1952 (Hemiptera, Aphidoidea)",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d34j4",
+    "source": "https://api.datacite.org/dois/10.48580/d34j4",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d34j4",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-71fbba8314e027d8d099",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "First fossil frog from Antarctica: implications for Eocene high latitude climate conditions and Gondwanan cosmopolitanism of Australobatrachia",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/dy5f",
+    "source": "https://api.datacite.org/dois/10.48580/dy5f",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/dy5f",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-8fa6d8300741f156ebb4",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Poultry Production under Climate Stress: Physiological Impacts, Mitigation Strategies and Adaptation Pathways in Hot Environments",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25546051",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25546051",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25546051",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d66344176a34772aaf5a",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "INTERLAYER – Climate Change Projections and Climate Indicators",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25094927",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25094927",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25094927",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9ca4152bc913884d531a",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "New cyanobacterium Aliterella vladivostokensis sp. nov. (Aliterellaceae, Chroococcidiopsidales), isolated from temperate monsoon climate zone (Vladivostok, Russia)",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/d5ql",
+    "source": "https://api.datacite.org/dois/10.48580/d5ql",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d5ql",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-3ccbc1ea41604888d818",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Ice-nucleating particle data supporting \"First-Year Sea Ice Is a Reservoir of Microbially Produced Ice-Nucleating Particles With Potential Climate Impacts\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25544385",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25544385",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25544385",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-150054048442265ac9ce",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Climate Change Adaptation Research Program (CCARP) Database of Watering Requirements - Images",
+    "summary": "Research dataset · Office of Environment & Heritage (2026).",
+    "url": "https://doi.org/10.15468/tiih5n",
+    "source": "https://api.datacite.org/dois/10.15468/tiih5n",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/tiih5n",
+      "year": 2026,
+      "publisher": "Office of Environment & Heritage"
+    }
+  },
+  {
+    "id": "datacite-7d07cd71226e206fdddf",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Climate TRACE Emissions Inventory",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.15014790",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.15014790",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.15014790",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-97f32d68650e06d64bfa",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "CORDEX-ML-Bench: First Results From a Community Benchmark for Data-Driven Regional Climate Downscaling",
+    "summary": "Research dataset · Root (2026).",
+    "url": "https://doi.org/10.48577/jpl.wrdcla",
+    "source": "https://api.datacite.org/dois/10.48577/jpl.wrdcla",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48577/jpl.wrdcla",
+      "year": 2026,
+      "publisher": "Root"
+    }
+  },
+  {
+    "id": "datacite-6763bb15d64aed0c643b",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Applying Autonomous Research Trajectory Optimizations for Science (ARTOS) to Climate Downscaling with NASA’s Prithvi-WxC Foundation Model",
+    "summary": "Research dataset · Root (2026).",
+    "url": "https://doi.org/10.48577/jpl.kjjbey",
+    "source": "https://api.datacite.org/dois/10.48577/jpl.kjjbey",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48577/jpl.kjjbey",
+      "year": 2026,
+      "publisher": "Root"
+    }
+  },
+  {
+    "id": "datacite-a16c682124598ba70c7d",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "A climate-forced compartmental framework for drought transitions: warming is linked to faster onset and slower recovery in Central Anatolia, Türkiye, 1971–2020",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25132310",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25132310",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25132310",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c83bc24c6a0d99b7cefe",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Reproducibility evidence for coupled vertical structure of contrail climate benefits and clear-air turbulence safety",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25536238",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25536238",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25536238",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-84d1d5abf922ebfde3d9",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Remotely Piloted Aircraft Systems (RPAS) for Monitoring Archaeological Sites in Nunavik in the Face of a Changing Climate",
+    "summary": "Research dataset · Taylor & Francis (2025).",
+    "url": "https://doi.org/10.6084/m9.figshare.30924691",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.30924691",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.30924691",
+      "year": 2025,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-e88e395af5cb48f0db7f",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Coastal wetlands economic values for flood protection, blue carbon and recreation ecosystem services under climate, socio-economic and wetland change scenarios",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25537612",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25537612",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25537612",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fbfed4749be16cc5b40f",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Revised extents of neighborhood and climate population clusters for greater sage-grouse, western U.S. (ver. 1.1, December 2026)",
+    "summary": "Research dataset · U.S. Geological Survey (2025).",
+    "url": "https://doi.org/10.5066/p1jngeam",
+    "source": "https://api.datacite.org/dois/10.5066/p1jngeam",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5066/p1jngeam",
+      "year": 2025,
+      "publisher": "U.S. Geological Survey"
+    }
+  },
+  {
+    "id": "datacite-ddb54fe487fd2ec83ffc",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Province-year climate extreme exposure in China, 2012–2018",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25536066",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25536066",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25536066",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-69c7c72cda58cba9a4db",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Climate Adaptation",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35465320.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35465320.v1",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35465320.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-a0ecb361da87a91d0256",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Evaluating wildfire suppression as climate adaptation in South American forests",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21134498",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21134498",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21134498",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ba1097278ada185bf7f5",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Dataset for \"Humidity or Air-speed? A climate chamber investigation into adaptive thermal comfort potential\"",
+    "summary": "Research dataset · University of Bath (2024).",
+    "url": "https://doi.org/10.15125/bath-01414",
+    "source": "https://api.datacite.org/dois/10.15125/bath-01414",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15125/bath-01414",
+      "year": 2024,
+      "publisher": "University of Bath"
+    }
+  },
+  {
+    "id": "datacite-0a5d2fa921009867d61d",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Data and code for: Quantifying the Climate Benefits and Limits of Single-Use Plastic Bans: Regulatory Scope, Material Substitution and Reuse Under Uncertainty",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25527661",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25527661",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25527661",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-46f3fac06065f465e83f",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Aquatic Climate Vulnerability Index for freshwater ecosystems: framework development and application to river basins in southern Brazil",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24934775",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24934775",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24934775",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5dbc11205374d719e9cb",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Climate-Edu | Christmas mission #05 | Christmas with 40C",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25530413",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25530413",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25530413",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f38265c9cc005a0c64c3",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Code and derived results: climate change impact on rice and wheat land suitability and yield in Nepal's Terai",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25396870",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25396870",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25396870",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e84d91b29458b849ebab",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Separating climate change from variability in Sudan's rainfed breadbasket: observed trends (1981–2025) and CMIP6 projections to 2100 for adaptation, preparedness and mitigation policy in Gedaref State",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25501860",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25501860",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25501860",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7a944574f82fbc47a65a",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Data for: Potential distribution and invasion risk of Amaranthus retroflexus in China under current and future climate scenarios",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/r96tfmjcxx.2",
+    "source": "https://api.datacite.org/dois/10.17632/r96tfmjcxx.2",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/r96tfmjcxx.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-6ec7b6a73de6a7e40385",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Climate Variability and Rice Yield Dynamics in Bangladesh: An Econometric Investigation (2000–2025)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25528620",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25528620",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25528620",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e9352dca72e6f06ec8f4",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Simulation dataset and plotting scripts used for journal article \"Organic aerosol acidity is a missing driver of global sulfate formation and cloud climate forcing\" by Sengupta et al. (2025)",
+    "summary": "Research dataset · Zenodo (2025).",
+    "url": "https://doi.org/10.5281/zenodo.17427307",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.17427307",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.17427307",
+      "year": 2025,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-94dbd7b2815e9d7dd52b",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Elections Have Consequences: The Impact of Political Agency on Climate Policy and Asset Prices",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/nn8c63wccr.2",
+    "source": "https://api.datacite.org/dois/10.17632/nn8c63wccr.2",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/nn8c63wccr.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-17d04c3e1e38b0d8734a",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Code and data for: Accelerating Sea Ice Decline due to Cloud-Climate Feedbacks in the Weddell Sea",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20916087",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20916087",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20916087",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-15920db1c7f5cc479c67",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Eco-Anxiety in Young Adults: A Psychological Perspective on Climate Change Perception and Emotional Responses in Pakistan",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/fr26rm5tk8.1",
+    "source": "https://api.datacite.org/dois/10.17632/fr26rm5tk8.1",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/fr26rm5tk8.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-7cfebb2903bbaca7fc38",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Figure data and plotting code for: Precipitation-modulated cloud feedback shapes climate sensitivity",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24588238",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24588238",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24588238",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5e404c005c3f8fa580a7",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Dataset for: Does food trade buffer or amplify shocks? Compound climate and global food-price dynamics in West Africa",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/fj3rm4mfxx.1",
+    "source": "https://api.datacite.org/dois/10.17632/fj3rm4mfxx.1",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/fj3rm4mfxx.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-25c646bab670d91a5d25",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Data and code for \"Projected climatic changes and climate-informed surveillance planning for Bactrocera fruit flies in India\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25121183",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25121183",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25121183",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e8c2080233c16b788167",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Monthly satellite-derived shoreline positions and climate indices for West and Central Africa (Senegal to Gabon), 2014–2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25523902",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25523902",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25523902",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-48090c60513d268ae9c1",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Replication data and code: Climate shocks and African macroeconomies, 1970–2024, with projections to 2063",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25524153",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25524153",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25524153",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-670081524e088fbec67a",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Climate driven changes in productivity and biodiversity of grasslands in northern China: insights from regional studies",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.21370892",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21370892",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.21370892",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0f51c53023e49a572d9a",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Replication package: Disasters Raise Attention to the Hazard, Not to Climate Change: Climate Framing in News Coverage and Public Search After 203 Climate Disasters, 2015-2024",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25521066",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25521066",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25521066",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2a3f79a2bcf263d05166",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Codes for \"Climate mode interactions shorten the ENSO period under greenhouse warming\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25519926",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25519926",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25519926",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-24a840b6f4dc4eaa0f9f",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Data used in manuscript Evaluating the long-term CO2 balance of an urban park under two contrasting climate scenarios by combining life cycle assessment and ecosystem carbon dynamics",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22703108",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22703108",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22703108",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ce2876714067d6b3cd42",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Current Questions on Climate Protection (June 2026)",
+    "summary": "Research dataset · GESIS (2026).",
+    "url": "https://doi.org/10.4232/1.14880",
+    "source": "https://api.datacite.org/dois/10.4232/1.14880",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.4232/1.14880",
+      "year": 2026,
+      "publisher": "GESIS"
+    }
+  },
+  {
+    "id": "datacite-6b830681f5d95ece1601",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "Minimal dataset for \"Climate Change and Mental Health in a Small Island Developing State: A Qualitative Study from Belize\" [Data set].",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25516852",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25516852",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25516852",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7a3057eca07da73ef0fb",
+    "type": "dataset",
+    "domain": "environment",
+    "name": "WHACS: Wave Hindcast for the Australian Climate Service",
+    "summary": "Research dataset · CSIRO (2024).",
+    "url": "https://doi.org/10.25919/n6d6-v843",
+    "source": "https://api.datacite.org/dois/10.25919/n6d6-v843",
+    "tags": [
+      "environment",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25919/n6d6-v843",
+      "year": 2024,
+      "publisher": "CSIRO"
+    }
+  }
+]

@@ -1,0 +1,3446 @@
+[
+  {
+    "id": "datacite-32777f3b41cac6faa54c",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Museum-omics opens a new avenue for investigating honey bee host-microbiome coevolution",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.zoology.00012",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.zoology.00012",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.zoology.00012",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-184cd6e5ae18ec8eea2c",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "islam.museum — an open digital museum of Islam",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23692511",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23692511",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23692511",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-42d013ebabfd0ff2d732",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "THE ROLE OF MUSEUM SERVICES IN SOCIAL EFFICIENCY AND SHAPING VISITOR EXPERIENCE",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25601145",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25601145",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25601145",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2ba86539671edd0f7768",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Dataset for: Visual guidance ensures arrival, non-visual guidance promotes memory — de-identified data from a VR museum navigation experiment",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24716360",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24716360",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24716360",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cab5524f3c0be9218a3b",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "East Bohemian Museum Specimens",
+    "summary": "Research dataset · The East Bohemia Museum in Pardubice (2026).",
+    "url": "https://doi.org/10.15468/mqm2e2",
+    "source": "https://api.datacite.org/dois/10.15468/mqm2e2",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/mqm2e2",
+      "year": 2026,
+      "publisher": "The East Bohemia Museum in Pardubice"
+    }
+  },
+  {
+    "id": "datacite-a80743ed886a1c946ffa",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Erbario generale del Museo di Storia naturale di Firenze | General Herbarium of the Natural History Museum of Florence",
+    "summary": "Research dataset · Università degli Studi di Firenze, Sistema Museale di Ateneo (2026).",
+    "url": "https://doi.org/10.15468/4eusqq",
+    "source": "https://api.datacite.org/dois/10.15468/4eusqq",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/4eusqq",
+      "year": 2026,
+      "publisher": "Università degli Studi di Firenze, Sistema Museale di Ateneo"
+    }
+  },
+  {
+    "id": "datacite-63cfb523d810d559975f",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Collections and observation data National Museum of Natural History Luxembourg",
+    "summary": "Research dataset · National Museum of Natural History Luxembourg (2026).",
+    "url": "https://doi.org/10.15468/s2iu7d",
+    "source": "https://api.datacite.org/dois/10.15468/s2iu7d",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/s2iu7d",
+      "year": 2026,
+      "publisher": "National Museum of Natural History Luxembourg"
+    }
+  },
+  {
+    "id": "datacite-7e135f721ac367377900",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Consumer Reviews of Museum-inspired Home Products from Chinese E-commerce Platforms (2023-2025): A Dataset for Perceived Value Analysis via Text Mining",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.24947",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.24947",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.24947",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b02cf9ecb3ccfe8c992e",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Supporting Research Data for Towards XR-Enhanced Museum Learning: From Metadata to Educational Experiences",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25593844",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25593844",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25593844",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b118de24df7aa0a65d61",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Regional Museum of Lapland",
+    "summary": "Research dataset · Regional Museum of Lapland (2026).",
+    "url": "https://doi.org/10.15468/xzuqg5",
+    "source": "https://api.datacite.org/dois/10.15468/xzuqg5",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/xzuqg5",
+      "year": 2026,
+      "publisher": "Regional Museum of Lapland"
+    }
+  },
+  {
+    "id": "datacite-5576f59947fc0c5c3ade",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Porvoo Museum / Vascular Plant Collections",
+    "summary": "Research dataset · Porvoo Museum (2026).",
+    "url": "https://doi.org/10.15468/smnyn3",
+    "source": "https://api.datacite.org/dois/10.15468/smnyn3",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/smnyn3",
+      "year": 2026,
+      "publisher": "Porvoo Museum"
+    }
+  },
+  {
+    "id": "datacite-95e20be045463a4782c8",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Porvoo Museum / Main Insect Collection",
+    "summary": "Research dataset · Porvoo Museum (2026).",
+    "url": "https://doi.org/10.15468/uhdyfp",
+    "source": "https://api.datacite.org/dois/10.15468/uhdyfp",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/uhdyfp",
+      "year": 2026,
+      "publisher": "Porvoo Museum"
+    }
+  },
+  {
+    "id": "datacite-4d233e4ccec204291488",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Porvoo museum / Osteological Collection",
+    "summary": "Research dataset · Porvoo Museum (2026).",
+    "url": "https://doi.org/10.15468/cfx5un",
+    "source": "https://api.datacite.org/dois/10.15468/cfx5un",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/cfx5un",
+      "year": 2026,
+      "publisher": "Porvoo Museum"
+    }
+  },
+  {
+    "id": "datacite-8612db6f28ec9195fb96",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Query on the Natural History Museum Data Portal (data.nhm.ac.uk) (2743310 records)",
+    "summary": "Research dataset · Natural History Museum (2026).",
+    "url": "https://doi.org/10.5519/qd.ty772cw6",
+    "source": "https://api.datacite.org/dois/10.5519/qd.ty772cw6",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5519/qd.ty772cw6",
+      "year": 2026,
+      "publisher": "Natural History Museum"
+    }
+  },
+  {
+    "id": "datacite-38d8af4e73fa870f3d38",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Query on the Natural History Museum Data Portal (data.nhm.ac.uk) (6343174 records)",
+    "summary": "Research dataset · Natural History Museum (2026).",
+    "url": "https://doi.org/10.5519/qd.mw09myqj",
+    "source": "https://api.datacite.org/dois/10.5519/qd.mw09myqj",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5519/qd.mw09myqj",
+      "year": 2026,
+      "publisher": "Natural History Museum"
+    }
+  },
+  {
+    "id": "datacite-7439917a566b7f88a280",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Query on the Natural History Museum Data Portal (data.nhm.ac.uk) (861584 records)",
+    "summary": "Research dataset · Natural History Museum (2026).",
+    "url": "https://doi.org/10.5519/qd.gtdyb50s",
+    "source": "https://api.datacite.org/dois/10.5519/qd.gtdyb50s",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5519/qd.gtdyb50s",
+      "year": 2026,
+      "publisher": "Natural History Museum"
+    }
+  },
+  {
+    "id": "datacite-9c0e1be96a81f3c4ed9a",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Query on the Natural History Museum Data Portal (data.nhm.ac.uk) (1 records)",
+    "summary": "Research dataset · Natural History Museum (2026).",
+    "url": "https://doi.org/10.5519/qd.rkguw8s6",
+    "source": "https://api.datacite.org/dois/10.5519/qd.rkguw8s6",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5519/qd.rkguw8s6",
+      "year": 2026,
+      "publisher": "Natural History Museum"
+    }
+  },
+  {
+    "id": "datacite-ebc4db659edeaaafc1bd",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Query on the Natural History Museum Data Portal (data.nhm.ac.uk) (54 records)",
+    "summary": "Research dataset · Natural History Museum (2026).",
+    "url": "https://doi.org/10.5519/qd.ybd6gqu5",
+    "source": "https://api.datacite.org/dois/10.5519/qd.ybd6gqu5",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5519/qd.ybd6gqu5",
+      "year": 2026,
+      "publisher": "Natural History Museum"
+    }
+  },
+  {
+    "id": "datacite-eea379b9a1e1672b7b5d",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Query on the Natural History Museum Data Portal (data.nhm.ac.uk) (217 records)",
+    "summary": "Research dataset · Natural History Museum (2026).",
+    "url": "https://doi.org/10.5519/qd.6yncmruo",
+    "source": "https://api.datacite.org/dois/10.5519/qd.6yncmruo",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5519/qd.6yncmruo",
+      "year": 2026,
+      "publisher": "Natural History Museum"
+    }
+  },
+  {
+    "id": "datacite-1f84d21ad00f6f931691",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Canadian Museum of Nature Herbarium",
+    "summary": "Research dataset · Canadian Museum of Nature (2026).",
+    "url": "https://doi.org/10.15468/kowta4",
+    "source": "https://api.datacite.org/dois/10.15468/kowta4",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/kowta4",
+      "year": 2026,
+      "publisher": "Canadian Museum of Nature"
+    }
+  },
+  {
+    "id": "datacite-629d4c1ae14b1f5a98a6",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Query on the Natural History Museum Data Portal (data.nhm.ac.uk) (8 records)",
+    "summary": "Research dataset · Natural History Museum (2026).",
+    "url": "https://doi.org/10.5519/qd.m7qo0ugu",
+    "source": "https://api.datacite.org/dois/10.5519/qd.m7qo0ugu",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5519/qd.m7qo0ugu",
+      "year": 2026,
+      "publisher": "Natural History Museum"
+    }
+  },
+  {
+    "id": "datacite-5950e6e7496657c4400a",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Notes on the diatom collection of the Natural History Museum, London (BM) VII: An account of some original specimens of Pyrgodiscus (Bacillariophyta) with notes on Stephanogonia (Bacillariophyta)",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/dctxr",
+    "source": "https://api.datacite.org/dois/10.48580/dctxr",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/dctxr",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-153b0ab885b8682e457c",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Type Specimens of Non-fossil Mammals in the Australian Museum, Sydney",
+    "summary": "Research dataset · Plazi (2026).",
+    "url": "https://doi.org/10.48580/dchzy",
+    "source": "https://api.datacite.org/dois/10.48580/dchzy",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/dchzy",
+      "year": 2026,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-302b8fcea6b187aca5e0",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "On the Paraguayan specimens of Nothura darwinii (Aves: Tinamidae) and Glaucis hirsutus (Aves: Trochilidae) in the collection of the Natural History Museum of Geneva (Switzerland), with a review of South Brazilian reports of the latter",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/dchsq",
+    "source": "https://api.datacite.org/dois/10.48580/dchsq",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/dchsq",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-ac4e44eba28261e4b777",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Notes on the diatom collection of the Natural History Museum, London (BM) VII: An account of some original specimens of Pyrgodiscus (Bacillariophyta) with notes on Stephanogonia (Bacillariophyta)",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/8jv8sc",
+    "source": "https://api.datacite.org/dois/10.15468/8jv8sc",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/8jv8sc",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-4dccd7f813cb00cab310",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "On the Paraguayan specimens of Nothura darwinii (Aves: Tinamidae) and Glaucis hirsutus (Aves: Trochilidae) in the collection of the Natural History Museum of Geneva (Switzerland), with a review of South Brazilian reports of the latter",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/css7zp",
+    "source": "https://api.datacite.org/dois/10.15468/css7zp",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/css7zp",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-25c922fc1c09b70cb348",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Type specimens of birds in the collections of the Natural History Museum of Geneva",
+    "summary": "Research dataset · Plazi (2026).",
+    "url": "https://doi.org/10.48580/db5sy",
+    "source": "https://api.datacite.org/dois/10.48580/db5sy",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/db5sy",
+      "year": 2026,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-5864da930fc15455a356",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Science Museum of Minnesota Paleontology Collection",
+    "summary": "Research dataset · Science Museum of Minnesota (2026).",
+    "url": "https://doi.org/10.15468/gwwjag",
+    "source": "https://api.datacite.org/dois/10.15468/gwwjag",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/gwwjag",
+      "year": 2026,
+      "publisher": "Science Museum of Minnesota"
+    }
+  },
+  {
+    "id": "datacite-3da9d593accf18aa3754",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Type specimens of birds in the collections of the Natural History Museum of Geneva",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2026).",
+    "url": "https://doi.org/10.15468/tfarat",
+    "source": "https://api.datacite.org/dois/10.15468/tfarat",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/tfarat",
+      "year": 2026,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-84b286aaa6b5ef01bf7c",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Complete mitochondrial genomes from museum specimens clarify millipede evolution in the Eastern Arc Mountains",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/d8r98",
+    "source": "https://api.datacite.org/dois/10.48580/d8r98",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d8r98",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-f66ea84c6118f729fe1c",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Complete mitochondrial genomes from museum specimens clarify millipede evolution in the Eastern Arc Mountains",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/hv2f8j",
+    "source": "https://api.datacite.org/dois/10.15468/hv2f8j",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/hv2f8j",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-41af2ae89b7281662832",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Critical revision of Trichiales (Myxomycetes) at the Natural History Museum London (BM)",
+    "summary": "Research dataset · Plazi (2026).",
+    "url": "https://doi.org/10.48580/d8gmc",
+    "source": "https://api.datacite.org/dois/10.48580/d8gmc",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d8gmc",
+      "year": 2026,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-39942aa9d74af224a371",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Critical revision of Trichiales (Myxomycetes) at the Natural History Museum London (BM)",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2026).",
+    "url": "https://doi.org/10.15468/t4uvv4",
+    "source": "https://api.datacite.org/dois/10.15468/t4uvv4",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/t4uvv4",
+      "year": 2026,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-d780d761e0e06b812c5d",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Checklist of Edible insect specimens available at the Natural History Museum Bulawayo",
+    "summary": "Research dataset · Madamba D. (2022).",
+    "url": "https://doi.org/10.48580/d653s",
+    "source": "https://api.datacite.org/dois/10.48580/d653s",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d653s",
+      "year": 2022,
+      "publisher": "Madamba D."
+    }
+  },
+  {
+    "id": "datacite-2887722e29697dcefa10",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "A catalogue of the types of rove beetles (Coleoptera: Staphylinidae) deposited in the collection of Johan Heinrich Hochhuth in the National Museum of Natural History of the National Academy of Sciences of Ukraine",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d5ywl",
+    "source": "https://api.datacite.org/dois/10.48580/d5ywl",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d5ywl",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-9712098ca415a765f095",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "New data on the Oriental Xantholinini. 43. New species and new records from Thailand in the Naturhistorisches Museum of Basel (Coleoptera Staphylinidae) 281 ° contribution to the knowledge of the Staphylinidae",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/d5qgm",
+    "source": "https://api.datacite.org/dois/10.48580/d5qgm",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d5qgm",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-860dda292b0322f7f613",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Checklist of Edible insect specimens available at the Natural History Museum Bulawayo",
+    "summary": "Research dataset · Natural History Museum of Zimbabwe (2022).",
+    "url": "https://doi.org/10.15468/aq65yt",
+    "source": "https://api.datacite.org/dois/10.15468/aq65yt",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/aq65yt",
+      "year": 2022,
+      "publisher": "Natural History Museum of Zimbabwe"
+    }
+  },
+  {
+    "id": "datacite-87bb73392420c9e72638",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "The helminth endoparasite type specimens of the Museum Zoologicum Bogoriense Indonesia",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d5hkq",
+    "source": "https://api.datacite.org/dois/10.48580/d5hkq",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d5hkq",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-7b13aa01c4c500474768",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "A catalogue of the types of rove beetles (Coleoptera: Staphylinidae) deposited in the collection of Johan Heinrich Hochhuth in the National Museum of Natural History of the National Academy of Sciences of Ukraine",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/skujzm",
+    "source": "https://api.datacite.org/dois/10.15468/skujzm",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/skujzm",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-bff07d4cf405d0e36c56",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "New data on the Oriental Xantholinini. 43. New species and new records from Thailand in the Naturhistorisches Museum of Basel (Coleoptera Staphylinidae) 281 ° contribution to the knowledge of the Staphylinidae",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/dvbbrs",
+    "source": "https://api.datacite.org/dois/10.15468/dvbbrs",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/dvbbrs",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-689a515f65e89574d246",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "The helminth endoparasite type specimens of the Museum Zoologicum Bogoriense Indonesia",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/8k476b",
+    "source": "https://api.datacite.org/dois/10.15468/8k476b",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/8k476b",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-1766001e6309aad445c5",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Type specimens of birds in the Natural History Museum, University of Oslo, Norway",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d4v8l",
+    "source": "https://api.datacite.org/dois/10.48580/d4v8l",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d4v8l",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-30fbc0d1faaddf9d1908",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Type specimens of birds in the Natural History Museum, University of Oslo, Norway",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/39sy2q",
+    "source": "https://api.datacite.org/dois/10.15468/39sy2q",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/39sy2q",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-764b3f543d30d9a419ac",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Notes on some type specimens of the Natural History Museum of Pirassununga São Paulo, Brazil",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d4dfk",
+    "source": "https://api.datacite.org/dois/10.48580/d4dfk",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d4dfk",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-329cb6c0361a9a9c04cb",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Illustrated catalogue of sphaeromatoid isopods (Crustacea, Malacostraca) in the Canadian Museum of Nature (CMN)",
+    "summary": "Research dataset · Pensoft via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d4d97",
+    "source": "https://api.datacite.org/dois/10.48580/d4d97",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d4d97",
+      "year": 2025,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-119344bb1b2d3f6d5903",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "New insights gained from museum collections: new deep-sea species of Typhlotanais (Tanaidacea, Typhlotanaidae) from Brazil",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/d4by8",
+    "source": "https://api.datacite.org/dois/10.48580/d4by8",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d4by8",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-b26ac14ef8fa9fa82716",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Types of Cuyabasa Bechyné, Palmaraltica Bechyné and Rhynchasphaera Bechyné (Coleoptera: Chrysomelidae: Galerucinae: Alticini: Oedionychina) of the Naturhistorisches Museum, Basel, with keys to species and descriptions of genitalia, and new combinations for species transferred to the oedionychine",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2026).",
+    "url": "https://doi.org/10.48580/d4bwy",
+    "source": "https://api.datacite.org/dois/10.48580/d4bwy",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d4bwy",
+      "year": 2026,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-a9b59a709c6247eb02ff",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Notes on some type specimens of the Natural History Museum of Pirassununga São Paulo, Brazil",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/gavuz2",
+    "source": "https://api.datacite.org/dois/10.15468/gavuz2",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/gavuz2",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-7bd8bed0e18f2c80e5ca",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Illustrated catalogue of sphaeromatoid isopods (Crustacea, Malacostraca) in the Canadian Museum of Nature (CMN)",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/6at47j",
+    "source": "https://api.datacite.org/dois/10.15468/6at47j",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/6at47j",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-1f82baed196c5b6c583b",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "New insights gained from museum collections: new deep-sea species of Typhlotanais (Tanaidacea, Typhlotanaidae) from Brazil",
+    "summary": "Research dataset · European Journal of Taxonomy (2025).",
+    "url": "https://doi.org/10.15468/qn5fhv",
+    "source": "https://api.datacite.org/dois/10.15468/qn5fhv",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/qn5fhv",
+      "year": 2025,
+      "publisher": "European Journal of Taxonomy"
+    }
+  },
+  {
+    "id": "datacite-76ba2fc50fcdd9501a37",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Types of Cuyabasa Bechyné, Palmaraltica Bechyné and Rhynchasphaera Bechyné (Coleoptera: Chrysomelidae: Galerucinae: Alticini: Oedionychina) of the Naturhistorisches Museum, Basel, with keys to species and descriptions of genitalia, and new combinations for species transferred to the oedionychine",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2026).",
+    "url": "https://doi.org/10.15468/e4wupx",
+    "source": "https://api.datacite.org/dois/10.15468/e4wupx",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/e4wupx",
+      "year": 2026,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-88699e6770f4ce2ad450",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Types of the New World Stigmoderini (Coleoptera: Buprestidae) deposited in Finnish Museum of Natural History, Helsinki (Buprestidae: Buprestinae: Stigmoderini)",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d4b4n",
+    "source": "https://api.datacite.org/dois/10.48580/d4b4n",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d4b4n",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-b18868c6e0a58f7d9d02",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Revision of the type species of some cheilostome bryozoan genera in the collection of the Swedish Museum of Natural History",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2026).",
+    "url": "https://doi.org/10.48580/d49nx",
+    "source": "https://api.datacite.org/dois/10.48580/d49nx",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d49nx",
+      "year": 2026,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-3839cdaf5a2ad5340ec4",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Types of the New World Stigmoderini (Coleoptera: Buprestidae) deposited in Finnish Museum of Natural History, Helsinki (Buprestidae: Buprestinae: Stigmoderini)",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/qetw7k",
+    "source": "https://api.datacite.org/dois/10.15468/qetw7k",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/qetw7k",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-9f1f43e2a8565417f379",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Revision of the type species of some cheilostome bryozoan genera in the collection of the Swedish Museum of Natural History",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2026).",
+    "url": "https://doi.org/10.15468/d8aqkr",
+    "source": "https://api.datacite.org/dois/10.15468/d8aqkr",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/d8aqkr",
+      "year": 2026,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-83a62e83fef13f27548c",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "An annotated type catalogue of the Cerambycidae (Insecta: Coleoptera) in the Zoological Museum Hamburg",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/d48mz",
+    "source": "https://api.datacite.org/dois/10.48580/d48mz",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d48mz",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-a9af7d55948c348c0907",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "A small collection of rare and new chitons (Mollusca: Polyplacophora) from the Tasmanian Museum and Art Gallery",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d48l8",
+    "source": "https://api.datacite.org/dois/10.48580/d48l8",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d48l8",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-448d960731464009b7b3",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Three new species of Neotropical Ceraleurodicus Hempel (Hemiptera: Aleyrodidae) found in the Natural History Museum (London) collection, with notes and a puparial key to species",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d48bz",
+    "source": "https://api.datacite.org/dois/10.48580/d48bz",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d48bz",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-13a7dd6b8f04f7b5d739",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "An annotated type catalogue of the Cerambycidae (Insecta: Coleoptera) in the Zoological Museum Hamburg",
+    "summary": "Research dataset · European Journal of Taxonomy (2025).",
+    "url": "https://doi.org/10.15468/d4myev",
+    "source": "https://api.datacite.org/dois/10.15468/d4myev",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/d4myev",
+      "year": 2025,
+      "publisher": "European Journal of Taxonomy"
+    }
+  },
+  {
+    "id": "datacite-21308c13e0e797477513",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "On the types of Bolboceratidae (Coleoptera: Scarabaeoidea) in the Swedish Museum of Natural History in Stockholm",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d488f",
+    "source": "https://api.datacite.org/dois/10.48580/d488f",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d488f",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-23eedf25b7fba4dd0209",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "A small collection of rare and new chitons (Mollusca: Polyplacophora) from the Tasmanian Museum and Art Gallery",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/zkswtu",
+    "source": "https://api.datacite.org/dois/10.15468/zkswtu",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/zkswtu",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-ee8910b01623cf16554b",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Three new species of Neotropical Ceraleurodicus Hempel (Hemiptera: Aleyrodidae) found in the Natural History Museum (London) collection, with notes and a puparial key to species",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/bg7q6j",
+    "source": "https://api.datacite.org/dois/10.15468/bg7q6j",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/bg7q6j",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-653f5f153133ff895509",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "On the types of Bolboceratidae (Coleoptera: Scarabaeoidea) in the Swedish Museum of Natural History in Stockholm",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/b8ryyx",
+    "source": "https://api.datacite.org/dois/10.15468/b8ryyx",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/b8ryyx",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-120f65c6440b4c0317ea",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "The ants collected by the American Museum Congo Expedition.",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/d4764",
+    "source": "https://api.datacite.org/dois/10.48580/d4764",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d4764",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-c53fc1371a4370f2f20b",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "List of the specimens of British animals in the collection of the British Museum. Part VI. - Hymenoptera Aculeata.",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/d46zp",
+    "source": "https://api.datacite.org/dois/10.48580/d46zp",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d46zp",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-ca5e051ef75941b6f653",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "The ants collected by the American Museum Congo Expedition.",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/nmogdd",
+    "source": "https://api.datacite.org/dois/10.15468/nmogdd",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/nmogdd",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-274b95b737daffca88d1",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "List of the specimens of British animals in the collection of the British Museum. Part VI. - Hymenoptera Aculeata.",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/7vfwg4",
+    "source": "https://api.datacite.org/dois/10.15468/7vfwg4",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/7vfwg4",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-9b764ac255949c8336bf",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Catalogue of the hymenopterous insects in the collection of the British Museum. Part VI. Formicidae.",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/d46nx",
+    "source": "https://api.datacite.org/dois/10.48580/d46nx",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d46nx",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-15692127c51be543f2c8",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "A catalogue of the fishes held in the Istanbul University, Science Faculty, Hydrobiology Museum.",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d46md",
+    "source": "https://api.datacite.org/dois/10.48580/d46md",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d46md",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-d3577e45433eeab710c0",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Catalogue of the hymenopterous insects in the collection of the British Museum. Part VI. Formicidae.",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/37imep",
+    "source": "https://api.datacite.org/dois/10.15468/37imep",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/37imep",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-6931a988b9e1393aaab1",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Beitrag zur Kenntnis der Höhlen-Oribatiden der Schweiz (Acari: Oribatida) (Neue und interessante Milben aus dem Genfer Museum LI)",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/d46dm",
+    "source": "https://api.datacite.org/dois/10.48580/d46dm",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d46dm",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-ac5fa7bab995676e0ff1",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "A catalogue of the fishes held in the Istanbul University, Science Faculty, Hydrobiology Museum.",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/vxooba",
+    "source": "https://api.datacite.org/dois/10.15468/vxooba",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/vxooba",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-ac6f726151335cffb405",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "A redescription of the species of Eupolybothrus Verhoeff s. str. preserved in the British Museum (Natural History) and the Hope departement of Zoology Oxford (Chilopoda Lithobiomorpha)",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/d4646",
+    "source": "https://api.datacite.org/dois/10.48580/d4646",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d4646",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-d09588350e8098b1fa1c",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Beitrag zur Kenntnis der Höhlen-Oribatiden der Schweiz (Acari: Oribatida) (Neue und interessante Milben aus dem Genfer Museum LI)",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/cdn2gw",
+    "source": "https://api.datacite.org/dois/10.15468/cdn2gw",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/cdn2gw",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-dc3b33a79ea176ef76c8",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "A redescription of the species of Eupolybothrus Verhoeff s. str. preserved in the British Museum (Natural History) and the Hope departement of Zoology Oxford (Chilopoda Lithobiomorpha)",
+    "summary": "Research dataset · Plazi.org taxonomic treatments database (2025).",
+    "url": "https://doi.org/10.15468/wirn5o",
+    "source": "https://api.datacite.org/dois/10.15468/wirn5o",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/wirn5o",
+      "year": 2025,
+      "publisher": "Plazi.org taxonomic treatments database"
+    }
+  },
+  {
+    "id": "datacite-d52a341a848ff1021388",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "List of the specimens of dipterous insects in the collection of the British Museum",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/d45jp",
+    "source": "https://api.datacite.org/dois/10.48580/d45jp",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d45jp",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-705da75ab30fbe01027f",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Karawajew’s ant type specimens (Hymenoptera, Formicidae) in the National Museum of Natural History of the National Academy of Sciences of Ukraine",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d457q",
+    "source": "https://api.datacite.org/dois/10.48580/d457q",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d457q",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-787a43d98a05a491fca0",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Leuconidae (Crustacea: Cumacea) from the collections of the Museum Victoria, Australia",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d44tx",
+    "source": "https://api.datacite.org/dois/10.48580/d44tx",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d44tx",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-74745c9bdde2ea2f8136",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "A review of fungus gnats in the tribe Exechiini (Diptera, Mycetophilidae) from the J. W. Zetterstedt collection at the Museum of Zoology in Lund, Sweden",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d44rx",
+    "source": "https://api.datacite.org/dois/10.48580/d44rx",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d44rx",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-7ad3413b172c39d18cd2",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Two new relict Syncordulia species found during museum and field studies of threatened dragonflies in the Cape Floristic Region (Odonata: Corduliidae)",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d4362",
+    "source": "https://api.datacite.org/dois/10.48580/d4362",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d4362",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-2f98a51ae283b549d361",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Type specimens of “ insectivoran ” mammals at the Museum für Naturkunde, Berlin",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d4357",
+    "source": "https://api.datacite.org/dois/10.48580/d4357",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d4357",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-201e0bf425cc762059ed",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Type specimens of amphibians in the National Museum of Natural History, Leiden, The Netherlands",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d432s",
+    "source": "https://api.datacite.org/dois/10.48580/d432s",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d432s",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-bb295c1857ea58a69fd6",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Palaearctic Xantholinini of the Museum of Zoology in Lund, Sweden, with description of two new species (Coleoptera, Staphylinidae). 182 ° contribution to the knowledge of the Staphylinidae",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d426t",
+    "source": "https://api.datacite.org/dois/10.48580/d426t",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d426t",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-b54f16c301136a237414",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "New records of West Palaearctic Limoniidae, Pediciidae and Cylindrotomidae (Diptera) from the collections of the Zoological Museum, Amsterdam",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3ztd",
+    "source": "https://api.datacite.org/dois/10.48580/d3ztd",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3ztd",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-dc08bfcc4f4f69c68f6c",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Taxonomic revision of the type specimens of Ethiopian Nippostrongylinae (Nematoda) deposited at the Natural History Museum of London",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3z7m",
+    "source": "https://api.datacite.org/dois/10.48580/d3z7m",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3z7m",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-5e6e2c8ab41a4280eed3",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "On some rhopalodinid sea cucumbers in the collections of the Natural History Museum, U. K. (Echinodermata: Holothuroidea: Dactylochirotida)",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3y3b",
+    "source": "https://api.datacite.org/dois/10.48580/d3y3b",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3y3b",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-fbb4f10761f384f4ccba",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Nomenclatural notes on some checkered beetle (Coleoptera: Cleridae) types of the Natural History Museum, London (BMNH)",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3xcp",
+    "source": "https://api.datacite.org/dois/10.48580/d3xcp",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3xcp",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-1bf25b7ea771f04706cd",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Check-list of North Korean Orthoptera Based on the Specimens Deposited in the Hungarian Natural History Museum",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3vyk",
+    "source": "https://api.datacite.org/dois/10.48580/d3vyk",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3vyk",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-8e23e9823e3671b495ae",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "On some Palaearctic click beetles deposited in the Hungarian Natural History Museum, 2 (Coleoptera: Elateridae) *",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3vnd",
+    "source": "https://api.datacite.org/dois/10.48580/d3vnd",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3vnd",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-795a9f0b0fcde20136df",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "A reevaluation of specimens of Mesocoelium monas (Platyhelminthes: Digenea: Mesocoeliidae) from the Natural History Museum, UK and the United States National Parasite Collection, USA",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3tdd",
+    "source": "https://api.datacite.org/dois/10.48580/d3tdd",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3tdd",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-7aa70600b034d9198115",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "The type specimens of Tenthredo Linnaeus, 1758 (Hymenoptera: Tenthredinidae) deposited in the Hungarian Natural History Museum",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3t4b",
+    "source": "https://api.datacite.org/dois/10.48580/d3t4b",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3t4b",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-7d3e6d15723f142aceaa",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Catalogue of the Krantz Brachiopod Collection at the Science Museum of the University of Coimbra (Portugal)",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3sng",
+    "source": "https://api.datacite.org/dois/10.48580/d3sng",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3sng",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-a045a3fadce703631020",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "The mammal type specimens at the Natural History Museum, University of Oslo, Norway",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3rxz",
+    "source": "https://api.datacite.org/dois/10.48580/d3rxz",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3rxz",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-9f34f87babaeb7711859",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Onciderini Thomson, 1860 (Coleoptera: Cerambycidae: Lamiinae) types of The Natural History Museum (BMNH)",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3rn8",
+    "source": "https://api.datacite.org/dois/10.48580/d3rn8",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3rn8",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-5ffffc7d5cc74428b4a8",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Hydroids of the genus Sertularella (Cnidaria: Hydrozoa: Sertulariidae) from the Pacific coast of Canada in the collection of the Royal Ontario Museum, with descriptions of four new species",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3qwl",
+    "source": "https://api.datacite.org/dois/10.48580/d3qwl",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3qwl",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-4d7ab02586a1791a5dfe",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Type specimens in the Port Elizabeth Museum, South Africa, including the historically important Albany Museum collection. Part 1: Amphibians",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3qrw",
+    "source": "https://api.datacite.org/dois/10.48580/d3qrw",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3qrw",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-c197385b8f0bdf02133a",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "An annotated catalogue of the type material of Elateroidea Leach, 1815 (Coleoptera) deposited in the Coleoptera collection of the Museum of Zoology of the University of São Paulo, Brazil",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3qnb",
+    "source": "https://api.datacite.org/dois/10.48580/d3qnb",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3qnb",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-beb8f837ce44b66e65e7",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "The Tanytarsini (Diptera: Chironomidae) in the collection of the Museum of Amber Inclusions, University of Gdańsk",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3qdd",
+    "source": "https://api.datacite.org/dois/10.48580/d3qdd",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3qdd",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-86957178fed9a767bc6e",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "New species of Bombylioidea in Mario Bezzi’s Unpublished Hungarian Museum Manuscript",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3qcd",
+    "source": "https://api.datacite.org/dois/10.48580/d3qcd",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3qcd",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-25408082de91539f0666",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Catalogue of the type specimens in the fish collection of the National Zoological Museum, Institute of Zoology, Chinese Academy of Sciences, Beijing, China",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3pvn",
+    "source": "https://api.datacite.org/dois/10.48580/d3pvn",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3pvn",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-7ae64f470a3b05a25fa5",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "A redescription of Metopa species (Amphipoda, Stenothoidae) based on the type material. 1. Zoological Museum, Copenhagen (ZMUC)",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3psr",
+    "source": "https://api.datacite.org/dois/10.48580/d3psr",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3psr",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-b5ec4f80b1e516e218d7",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Long-legged flies (Diptera: Dolichopodidae) in the collection of the Natal Museum: A review of C. H. Curran’s types, new synonyms, and new combinations",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3pdy",
+    "source": "https://api.datacite.org/dois/10.48580/d3pdy",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3pdy",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-c3e380afa6c415417c47",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Redescription of Periclimenes brockii (De Man, 1888) (Decapoda: Caridea: Pontoniinae) and other De Man’s type specimens deposited in the collection of the Senckenberg Natural History Museum (SMF), Frankfurt-at-Maine, Germany",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3nzm",
+    "source": "https://api.datacite.org/dois/10.48580/d3nzm",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3nzm",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-36d93bc5e78a66790bfa",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Four new species of the family Lithodidae (Decapoda: Anomura) from the collections of the National Museum of Natural History, Smithsonian Institution",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3nyw",
+    "source": "https://api.datacite.org/dois/10.48580/d3nyw",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3nyw",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-63582bead93dbb3ba456",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Notes on holotypes of hermit crabs (Decapoda: Anomura: Paguroidea) deposited in the collection of Zoological Museum of RAS (Saint-Petersburg, Russia) with remarks on hermit crab diversity along the Russian coast of the Sea of Japan",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3nxt",
+    "source": "https://api.datacite.org/dois/10.48580/d3nxt",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3nxt",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-856b2fecda1386b29b17",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "A redescription of Metopa species (Amphipoda, Stenothoidae) based on the type material. 2. The United States National Museum of Natural History (NMNH)",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3nxv",
+    "source": "https://api.datacite.org/dois/10.48580/d3nxv",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3nxv",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-6e4b0b3594daa4e34126",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "The Linsenmaier Chrysididae collection housed in the Natur-Museum Luzern (Switzerland) and the main results of the related GBIF Hymenoptera Project (Insecta)",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3ndq",
+    "source": "https://api.datacite.org/dois/10.48580/d3ndq",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3ndq",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-b01a895bc6aedcfaf5eb",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "The type material of Calopterygidae in the Museum für Naturkunde in Berlin (Odonata)",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3m92",
+    "source": "https://api.datacite.org/dois/10.48580/d3m92",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3m92",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-f08108ee1629b5592de3",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Rediscovery of the 220 - year-old holotype of the Banded Iguana, Brachylophus fasciatus (Brongniart, 1800) in the Paris Natural History Museum",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3lv2",
+    "source": "https://api.datacite.org/dois/10.48580/d3lv2",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3lv2",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-45e8a0fc9e9e9e27f346",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Species of Coenosia Meigen (Diptera, Muscidae) described by Fritz van Emden from the British Museum Ruwenzori Expedition of 1934 – 1935",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3lqf",
+    "source": "https://api.datacite.org/dois/10.48580/d3lqf",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3lqf",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-a8686b34940202915da8",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "The Peacock Spiders (Araneae: Salticidae: Maratus) of the Queensland Museum, including six new species",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2026).",
+    "url": "https://doi.org/10.48580/d3llt",
+    "source": "https://api.datacite.org/dois/10.48580/d3llt",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3llt",
+      "year": 2026,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-404a3c370217f7439c3b",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "The types of Phasmida in the Natural History Museum, London, UK",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2026).",
+    "url": "https://doi.org/10.48580/d3l5c",
+    "source": "https://api.datacite.org/dois/10.48580/d3l5c",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3l5c",
+      "year": 2026,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-20871f5f3870274b7a6c",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Formiciden aus dem Naturhistorischen Museum in Hamburg. II. Teil. Neueingaenge seit 1900 (PP)",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3klf",
+    "source": "https://api.datacite.org/dois/10.48580/d3klf",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3klf",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-7cb4024b5ea6b0e1d999",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Barnard’s Brachiella sp., Parabrachiella supplicans (Barnard, 1955) and Eubrachiella sublobulata (Barnard, 1955) (Copepoda: Siphonostomatoida: Lernaeopodidae) deposited in the Iziko South African Museum",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3k95",
+    "source": "https://api.datacite.org/dois/10.48580/d3k95",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3k95",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-b082ed1500007f7bba4f",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "A catalogue of the Chrysididae (Insecta, Hymenoptera) types deposited in the Zoological Museum, Moscow Lomonosov State University, Russia",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3jlh",
+    "source": "https://api.datacite.org/dois/10.48580/d3jlh",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3jlh",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-e790635336baafaf89f6",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Annotated type catalogue of the Bulimulidae (Mollusca, Gastropoda, Orthalicoidea) in the Natural History Museum, London",
+    "summary": "Research dataset · Pensoft via Plazi (2024).",
+    "url": "https://doi.org/10.48580/d3hzc",
+    "source": "https://api.datacite.org/dois/10.48580/d3hzc",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3hzc",
+      "year": 2024,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-14b2774a4edf07f43d05",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Annotated type catalogue of lymnaeid snails (Mollusca, Gastropoda) in the collection of the Natural History Museum, Berlin",
+    "summary": "Research dataset · Pensoft via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3hsb",
+    "source": "https://api.datacite.org/dois/10.48580/d3hsb",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3hsb",
+      "year": 2025,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-80ef4f07c771cd08cb27",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Taxonomic study on specimens of the genus Micrencaustes deposited in the Bernice P. Bishop Museum (Coleoptera, Erotylidae)",
+    "summary": "Research dataset · Pensoft via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3hqx",
+    "source": "https://api.datacite.org/dois/10.48580/d3hqx",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3hqx",
+      "year": 2025,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-235a49bfdd1f8c3766a2",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Annotated type catalogue of the Amphibulimidae (Mollusca, Gastropoda, Orthalicoidea) in the Natural History Museum, London",
+    "summary": "Research dataset · Pensoft via Plazi (2022).",
+    "url": "https://doi.org/10.48580/d3hbj",
+    "source": "https://api.datacite.org/dois/10.48580/d3hbj",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3hbj",
+      "year": 2022,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-8bba914180b6477f5e1e",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Annotated catalogue of the types of Triphoridae (Mollusca, Gastropoda) in the Museum fuer Naturkunde, Berlin, with lectotype designations",
+    "summary": "Research dataset · Pensoft via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3h4f",
+    "source": "https://api.datacite.org/dois/10.48580/d3h4f",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3h4f",
+      "year": 2025,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-795dcd3693515f7e1942",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "The type material of Mantodea (praying mantises) deposited in the National Museum of Natural History, Smithsonian Institution, USA",
+    "summary": "Research dataset · Pensoft via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3gy3",
+    "source": "https://api.datacite.org/dois/10.48580/d3gy3",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3gy3",
+      "year": 2025,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-48d58a416d6a738e442f",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "On the identity of some weevil species described by Johann Christian Fabricius (1745 - 1808) in the Museum of Zoology of Copenhagen (Coleoptera, Cucujoidea, Curculionoidea, Tenebrionoidea)",
+    "summary": "Research dataset · Pensoft via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3gx3",
+    "source": "https://api.datacite.org/dois/10.48580/d3gx3",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3gx3",
+      "year": 2025,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-bf846359aceab5c86b1f",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Annotated type catalogue of the Megaspiridae, Orthalicidae, and Simpulopsidae (Mollusca, Gastropoda, Orthalicoidea) in the Natural History Museum, London",
+    "summary": "Research dataset · Pensoft via Plazi (2022).",
+    "url": "https://doi.org/10.48580/d3gqs",
+    "source": "https://api.datacite.org/dois/10.48580/d3gqs",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3gqs",
+      "year": 2022,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-44f03bd767630397a27c",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "The collection of Nematomorpha in the Zoological Museum Hamburg, including description of a new species, Chordodesjelkae sp. n.",
+    "summary": "Research dataset · Pensoft via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3gc4",
+    "source": "https://api.datacite.org/dois/10.48580/d3gc4",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3gc4",
+      "year": 2025,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-f00c5b569e6ccde4b033",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "An annotated catalogue of type specimens of the land snail genus Cyclophorus Monfort, 1810 (Caenogastropoda, Cyclophoridae) in the Natural History Museum, London",
+    "summary": "Research dataset · Pensoft via Plazi (2022).",
+    "url": "https://doi.org/10.48580/d3g9m",
+    "source": "https://api.datacite.org/dois/10.48580/d3g9m",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3g9m",
+      "year": 2022,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-db50566e1419d3f0170b",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "The genus Aphidura (Hemiptera, Aphididae) in the collection of the Museum national d'Histoire naturelle of Paris, with six new species",
+    "summary": "Research dataset · Pensoft via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3g56",
+    "source": "https://api.datacite.org/dois/10.48580/d3g56",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3g56",
+      "year": 2025,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-ffbc180a3e1c1aa74c2b",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Fossil Platygastroidea in the National Museum of Natural History, Smithsonian Institution",
+    "summary": "Research dataset · Pensoft via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3g38",
+    "source": "https://api.datacite.org/dois/10.48580/d3g38",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3g38",
+      "year": 2025,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-15ce134675cd5540bb9b",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Illustrated type catalogue of Amphidromus Albers, 1850 in the Natural History Museum, London, and descriptions of two new species",
+    "summary": "Research dataset · Pensoft via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3fsr",
+    "source": "https://api.datacite.org/dois/10.48580/d3fsr",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3fsr",
+      "year": 2025,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-84ad5b4a972f32f78aba",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Annotated type catalogue of the Orthalicoidea (Mollusca, Gastropoda) in the Museum fuer Naturkunde, Berlin",
+    "summary": "Research dataset · Pensoft via Plazi (2022).",
+    "url": "https://doi.org/10.48580/d3f8t",
+    "source": "https://api.datacite.org/dois/10.48580/d3f8t",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3f8t",
+      "year": 2022,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-c2430b46da18a3dd25a6",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Annotated type catalogue of the Bothriembryontidae and Odontostomidae (Mollusca, Gastropoda, Orthalicoidea) in the Natural History Museum, London",
+    "summary": "Research dataset · Pensoft via Plazi (2022).",
+    "url": "https://doi.org/10.48580/d3f3h",
+    "source": "https://api.datacite.org/dois/10.48580/d3f3h",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3f3h",
+      "year": 2022,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-0a331f27883e61f06a06",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "An annotated catalogue of the types of Chrysididae (Hymenoptera) at the Swedish Museum of Natural History, Stockholm, with brief historical notes",
+    "summary": "Research dataset · Pensoft via Plazi (2023).",
+    "url": "https://doi.org/10.48580/d3dzq",
+    "source": "https://api.datacite.org/dois/10.48580/d3dzq",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3dzq",
+      "year": 2023,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-0f5ecf22cbe69568f7a7",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Annotated type catalogue of land snails collected from Taiwan (Formosa) in the Natural History Museum, London",
+    "summary": "Research dataset · Pensoft via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3dtz",
+    "source": "https://api.datacite.org/dois/10.48580/d3dtz",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3dtz",
+      "year": 2025,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-6de44f4a57327e48917f",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Type catalogue of Terebridae (Mollusca, Gastropoda, Conoidea) in the Natural History Museum, London, U. K.",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3dmm",
+    "source": "https://api.datacite.org/dois/10.48580/d3dmm",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3dmm",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-4cbd06efe425d8e4097b",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Making the mammalogy collection at the Natural History Museum of Zimbabwe accessible through GBIF by end of 2017 (BID-AF2015-0117-SMA).",
+    "summary": "Research dataset · ChecklistBank (2023).",
+    "url": "https://doi.org/10.48580/d3ddk",
+    "source": "https://api.datacite.org/dois/10.48580/d3ddk",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3ddk",
+      "year": 2023,
+      "publisher": "ChecklistBank"
+    }
+  },
+  {
+    "id": "datacite-d759d6fe1cee78b273f5",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "A catalogue of the scutigeromorph centipedes in the Museum fuer Naturkunde, Berlin",
+    "summary": "Research dataset · Pensoft via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3d6c",
+    "source": "https://api.datacite.org/dois/10.48580/d3d6c",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3d6c",
+      "year": 2025,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-a98d071034e61a477753",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "A checklist of beetles (Insecta: Coleoptera) from the Matobo World Heritage Site, deposited in the Natural History Museum of Zimbabwe",
+    "summary": "Research dataset · ChecklistBank (2023).",
+    "url": "https://doi.org/10.48580/d3d4p",
+    "source": "https://api.datacite.org/dois/10.48580/d3d4p",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3d4p",
+      "year": 2023,
+      "publisher": "ChecklistBank"
+    }
+  },
+  {
+    "id": "datacite-bc148a5538b3fbd3022f",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Auchenorrhyncha types (Hemiptera) deposited in Hayk Mirzayans Insect Museum",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2026).",
+    "url": "https://doi.org/10.48580/d3ct4",
+    "source": "https://api.datacite.org/dois/10.48580/d3ct4",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3ct4",
+      "year": 2026,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-860973157e0a2b9f11a0",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Making the mammalogy collection at the Natural History Museum of Zimbabwe accessible through GBIF by end of 2017 (BID-AF2015-0117-SMA).",
+    "summary": "Research dataset · Natural History Museum of Zimbabwe (2023).",
+    "url": "https://doi.org/10.15468/zajsed",
+    "source": "https://api.datacite.org/dois/10.15468/zajsed",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/zajsed",
+      "year": 2023,
+      "publisher": "Natural History Museum of Zimbabwe"
+    }
+  },
+  {
+    "id": "datacite-f36143784c83635c9435",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "A checklist of beetles (Insecta: Coleoptera) from the Matobo World Heritage Site, deposited in the Natural History Museum of Zimbabwe",
+    "summary": "Research dataset · Natural History Museum of Zimbabwe (2023).",
+    "url": "https://doi.org/10.15468/0kwrqm",
+    "source": "https://api.datacite.org/dois/10.15468/0kwrqm",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/0kwrqm",
+      "year": 2023,
+      "publisher": "Natural History Museum of Zimbabwe"
+    }
+  },
+  {
+    "id": "datacite-130c5a9232c4b9fc926d",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Rediscovery of the holotypes of Mustela africana stolzmanni Taczanowski, 1881 (Carnivora: Mustelidae) and Cuniculus taczanowskii Stolzmann, 1885 (Rodentia: Cuniculidae) at the Museum and Institute of Zoology Polish Academy of Sciences in Warsaw, Poland",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3cgg",
+    "source": "https://api.datacite.org/dois/10.48580/d3cgg",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3cgg",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-06c84e401e9f801d8ac3",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "E. E. Green’s collection of scale insects (Hemiptera: Sternorrhyncha: Coccomorpha) in The Natural History Museum, London, U. K.",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3c9j",
+    "source": "https://api.datacite.org/dois/10.48580/d3c9j",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3c9j",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-3eed3b79d3038d258d9b",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "An annotated type catalogue of the camel spiders (Arachnida: Solifugae) held in the Zoological Museum Hamburg",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d39t4",
+    "source": "https://api.datacite.org/dois/10.48580/d39t4",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d39t4",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-ce8c5bf77869f64e789c",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "An updated and detailed taxonomical account of the large Branchiopoda (Crustacea: Branchiopoda: Anostraca, Notostraca, Spinicaudata) from the Yale North India Expedition deposited in the Yale Peabody Natural History Museum",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d39bl",
+    "source": "https://api.datacite.org/dois/10.48580/d39bl",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d39bl",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-68822cc865e7808d8a65",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Two New Species of Bibloplectus Reitter (Coleoptera: Staphylinidae: Pselaphinae) from the Orlando Park Collection, Field Museum of Natural History",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d393f",
+    "source": "https://api.datacite.org/dois/10.48580/d393f",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d393f",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-45ccdf8387e4c27c9189",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Some Hydroids (Cnidaria, Hydrozoa) from the Great Australian Bight in the collection of the South Australian Museum",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d38zh",
+    "source": "https://api.datacite.org/dois/10.48580/d38zh",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d38zh",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-16c6f4a2c8160d64908d",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "A cybercatalogue of American sand fly types (Diptera, Psychodidae, Phlebotominae) deposited at the Natural History Museum, London",
+    "summary": "Research dataset · ChecklistBank (2018).",
+    "url": "https://doi.org/10.48580/d38sh",
+    "source": "https://api.datacite.org/dois/10.48580/d38sh",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d38sh",
+      "year": 2018,
+      "publisher": "ChecklistBank"
+    }
+  },
+  {
+    "id": "datacite-7180a155b6a721135854",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Catalogue of the type material in the entomological collection of the Natural History Museum of Denmark: basal hexapods",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d388n",
+    "source": "https://api.datacite.org/dois/10.48580/d388n",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d388n",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-60f406b13b905a3866d5",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "F. L. de Castelnau’s Norman River fishes housed in the Macleay Museum, University of Sydney",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2026).",
+    "url": "https://doi.org/10.48580/d37jb",
+    "source": "https://api.datacite.org/dois/10.48580/d37jb",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d37jb",
+      "year": 2026,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-8374a5cd04fd484dfc3a",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Fossil and Recent molluscan types in the Auckland War Memorial Museum. Part 2: Polyplacophora and Scaphopoda",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/d37br",
+    "source": "https://api.datacite.org/dois/10.48580/d37br",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d37br",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-5194b821d7dc72ac3e9b",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Revision and catalogue of worldwide staghorn corals Acropora and Isopora (Scleractinia: Acroporidae) in the Museum of Tropical Queensland",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3783",
+    "source": "https://api.datacite.org/dois/10.48580/d3783",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3783",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-a155e179442198538da0",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Catalogue of the types of the Scarabaeidae in the National Museum of Natural History of Luxembourg (Coleoptera)",
+    "summary": "Research dataset · Pensoft via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d3746",
+    "source": "https://api.datacite.org/dois/10.48580/d3746",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d3746",
+      "year": 2025,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-815e198449f558624e8e",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Rediscovery of Chamisso's type specimens of Hawaiian Psychotria (Rubiaceae, Psychotrieae) in the herbarium of the Natural History Museum, Vienna",
+    "summary": "Research dataset · Pensoft via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d36n4",
+    "source": "https://api.datacite.org/dois/10.48580/d36n4",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d36n4",
+      "year": 2025,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-8b86c3438c9553a954e7",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "A new genus of Compositae (Eupatorieae, Piqueriinae) from Peru, named Centenaria to honour the 100 th anniversary of the Natural History Museum of the National University Mayor of San Marcos",
+    "summary": "Research dataset · Pensoft via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d36my",
+    "source": "https://api.datacite.org/dois/10.48580/d36my",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d36my",
+      "year": 2025,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-a23a63a2278d17f266f4",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "An online photographic catalog of primary types of Platygastroidea (Hymenoptera) in the National Museum of Natural History, Smithsonian Institution",
+    "summary": "Research dataset · Pensoft via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d36lv",
+    "source": "https://api.datacite.org/dois/10.48580/d36lv",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d36lv",
+      "year": 2025,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-f2ff0eaada8ea4b578bc",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Catalogue of the type material of pseudoscorpions (Arachnida: Pseudoscorpiones) deposited in the Hungarian Natural History Museum, Budapest",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2026).",
+    "url": "https://doi.org/10.48580/d365h",
+    "source": "https://api.datacite.org/dois/10.48580/d365h",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d365h",
+      "year": 2026,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-d0c481cdd73eb49a45f2",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Re-examination of the type specimens of Lecithoceridae (Lepidoptera), deposited in the Royal Museum for Central Africa (RMCA), Belgium, with descriptions of ten new species from DR Congo belonging to Thubdora Park and Torodora Meyrick",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d363y",
+    "source": "https://api.datacite.org/dois/10.48580/d363y",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d363y",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-b4678c3722c3eefbcadb",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "On some miscellaneous sea cucumbers (Echinodermata: Holothuroidea) in the collections of the South African Museum with three new species",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d362b",
+    "source": "https://api.datacite.org/dois/10.48580/d362b",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d362b",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-ffd130853f240c8bd6f2",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Type specimens in the Port Elizabeth Museum, South Africa, including the historically important Albany Museum collection. Part 2: Reptiles (Squamata)",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d35r9",
+    "source": "https://api.datacite.org/dois/10.48580/d35r9",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d35r9",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-35f3db14222c866dc2dd",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "New Ptiliidae (Coleoptera) from Sarawak in the spirit collection of the Natural History Museum, London",
+    "summary": "Research dataset · Plazi (2025).",
+    "url": "https://doi.org/10.48580/d35ll",
+    "source": "https://api.datacite.org/dois/10.48580/d35ll",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d35ll",
+      "year": 2025,
+      "publisher": "Plazi"
+    }
+  },
+  {
+    "id": "datacite-4a7828f0d6f2029ef3df",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "Type designations for sap beetles in the subfamily Carpophilinae Erichson (Coleoptera: Nitidulidae) housed in the Natural History Museum, London",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d353n",
+    "source": "https://api.datacite.org/dois/10.48580/d353n",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d353n",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-343faf7f5fff3b5a13aa",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "An annotated type catalogue of seven genera of operculate land snails (Caenogastropoda, Cyclophoridae) in the Natural History Museum, London",
+    "summary": "Research dataset · Pensoft via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d34zy",
+    "source": "https://api.datacite.org/dois/10.48580/d34zy",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d34zy",
+      "year": 2025,
+      "publisher": "Pensoft via Plazi"
+    }
+  },
+  {
+    "id": "datacite-27bcf60c9366e0658cc4",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "A review of the Lecithoceridae (Lepidoptera: Gelechioidea) of southern Africa, based on type specimens deposited in the Ditsong National Museum of Natural History (TMSA), with descriptions of three new species",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d34g3",
+    "source": "https://api.datacite.org/dois/10.48580/d34g3",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d34g3",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-6a9e9e808fc9659fbfa6",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "A catalogue of the holotypes of chigger mites (Acariformes: Trombiculidae) at the Natural History Museum of Geneva",
+    "summary": "Research dataset · MagnoliaPress via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d34f9",
+    "source": "https://api.datacite.org/dois/10.48580/d34f9",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d34f9",
+      "year": 2025,
+      "publisher": "MagnoliaPress via Plazi"
+    }
+  },
+  {
+    "id": "datacite-19e5333eaf28b20bb84b",
+    "type": "dataset",
+    "domain": "arts",
+    "name": "A review of gorgonian coral species (Cnidaria, Octocorallia, Alcyonacea) held in the Santa Barbara Museum of Natural History research collection: focus on species from Scleraxonia, Holaxonia, Calcaxonia - Part III: Suborder Holaxonia continued, and suborder Calcaxonia",
+    "summary": "Research dataset · Pensoft via Plazi (2025).",
+    "url": "https://doi.org/10.48580/d349b",
+    "source": "https://api.datacite.org/dois/10.48580/d349b",
+    "tags": [
+      "arts",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/d349b",
+      "year": 2025,
+      "publisher": "Pensoft via Plazi"
+    }
+  }
+]

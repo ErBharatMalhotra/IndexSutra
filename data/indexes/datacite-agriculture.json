@@ -1,0 +1,3173 @@
+[
+  {
+    "id": "datacite-97adea5b2f4eff3bed8d",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "A Dataset of nuclear agriculture standards",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.agriculture.00033",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.agriculture.00033",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.agriculture.00033",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-7cd8be245cdffafae5c0",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Exploring Water Quality and Environmental Conservation Assessment through the Sustainable Intelligent Circular Agriculture System",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.17981",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.17981",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.17981",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-caf21dc1183ca67aa13e",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Supporting Information for Soil temperature fluctuations modulated millet agriculture evolution in Neolithic East Asia",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.43161",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.43161",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.43161",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-17a59d970eabfb71f33b",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Reed-mushroom-fertilizer ecological agriculture in wetlands: Harvesting reed to cultivate mushroom and returning waste substrates to restore salinealkaline marshes",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.001vs",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.001vs",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.001vs",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-06cf49f00c6bb832abd1",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Green manure plants enhance atrazine degradation in agriculture soilthrough modulating rhizosphere microbial communities",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.01298",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.01298",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.01298",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-27a09498847bc80caba8",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Data for \"Surface albedo and thermal radiation dynamics under conservation and conventional agriculture from two contrasting soils in sub-humid Zimbabwe\"",
+    "summary": "Research dataset · CIRAD Dataverse (2024).",
+    "url": "https://doi.org/10.18167/dvn1/f2t0gp",
+    "source": "https://api.datacite.org/dois/10.18167/dvn1/f2t0gp",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.18167/dvn1/f2t0gp",
+      "year": 2024,
+      "publisher": "CIRAD Dataverse"
+    }
+  },
+  {
+    "id": "datacite-f6fb3add119de05cc5cf",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Data for \"Mulch application as the overarching factor explaining increase in soil organic carbon stocks under conservation agriculture in two 8-year-old experiments in Zimbabwe\"",
+    "summary": "Research dataset · CIRAD Dataverse (2023).",
+    "url": "https://doi.org/10.18167/dvn1/vpochn",
+    "source": "https://api.datacite.org/dois/10.18167/dvn1/vpochn",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.18167/dvn1/vpochn",
+      "year": 2023,
+      "publisher": "CIRAD Dataverse"
+    }
+  },
+  {
+    "id": "datacite-7ad95a9cd8cb2f8a1100",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "DATA4C+ - A thesaurus to define land management practices in agriculture and forestry for soil carbon storage",
+    "summary": "Research dataset · CIRAD Dataverse (2022).",
+    "url": "https://doi.org/10.18167/dvn1/hmcpmf",
+    "source": "https://api.datacite.org/dois/10.18167/dvn1/hmcpmf",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.18167/dvn1/hmcpmf",
+      "year": 2022,
+      "publisher": "CIRAD Dataverse"
+    }
+  },
+  {
+    "id": "datacite-1ff6d8ed8308f1b01289",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "The Dataset of Does E-commerce Adoption Improve Land Use Efficiency in Chinese Agriculture",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25558260",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25558260",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25558260",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-79b4cc2065de989a6679",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "GreenCalculus — IPCC AFOLU (Agriculture, Forestry & Land-Use) Tier-1 Emission Factors",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20621657",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20621657",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20621657",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1a884e44dfd4b4e3be78",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "NutriNet Data: Nitrogen loss data from North American row-crop agriculture with corresponding field data",
+    "summary": "Research dataset · Ag Data Commons (2026).",
+    "url": "https://doi.org/10.15482/usda.adc/30916793.v1",
+    "source": "https://api.datacite.org/dois/10.15482/usda.adc/30916793.v1",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15482/usda.adc/30916793.v1",
+      "year": 2026,
+      "publisher": "Ag Data Commons"
+    }
+  },
+  {
+    "id": "datacite-572021fe216aa71ec551",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Invasive alien species in African agriculture: stakeholder survey and yield loss data, 2019",
+    "summary": "Research dataset · CABI (2026).",
+    "url": "https://doi.org/10.34857/7o01hzq5",
+    "source": "https://api.datacite.org/dois/10.34857/7o01hzq5",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34857/7o01hzq5",
+      "year": 2026,
+      "publisher": "CABI"
+    }
+  },
+  {
+    "id": "datacite-3db06a3da4188244ea8c",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Qualitative data on soil carbon certification schemes in agriculture and forestry",
+    "summary": "Research dataset · CIRAD Dataverse (2020).",
+    "url": "https://doi.org/10.18167/dvn1/04is0l",
+    "source": "https://api.datacite.org/dois/10.18167/dvn1/04is0l",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.18167/dvn1/04is0l",
+      "year": 2020,
+      "publisher": "CIRAD Dataverse"
+    }
+  },
+  {
+    "id": "datacite-d193a02c928875e1b85c",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "A Systematic Review of Edge Computing for the Detection and Monitoring of Invasive, Quarantine and Vector Insects in Agriculture, Forestry and Public Health",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24285391",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24285391",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24285391",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d08f2dbfe1ba85488a07",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Urban agriculture initiatives mapped in 11 EU and UK cities (Amsterdam, Birmingham, Dublin, Madrid, Marseille, Munich, Paris, Prague, Rome, Stockholm, Warsaw)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25493522",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25493522",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25493522",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1d96e9d8dae60cde6584",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "CocoaMOT: A Stratified Sim2Real Benchmark for Multi-Object Tracking in Tropical Agriculture",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23201171",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23201171",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23201171",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d6f75ae266d8a37844e8",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Data for: Conservation agriculture in Sub-Saharan Africa, crop yields from experiments",
+    "summary": "Research dataset · CIRAD Dataverse (2020).",
+    "url": "https://doi.org/10.18167/dvn1/dltqwr",
+    "source": "https://api.datacite.org/dois/10.18167/dvn1/dltqwr",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.18167/dvn1/dltqwr",
+      "year": 2020,
+      "publisher": "CIRAD Dataverse"
+    }
+  },
+  {
+    "id": "datacite-f16cf3a5772967011ce0",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Dataset to: Cereal yield, yield stability, and nitrous oxide release in European conservation agriculture: A meta-analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.18456262",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.18456262",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.18456262",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-92625c599f4c5f1aac7c",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Agriculture",
+    "summary": "Research dataset · Språkbanken (2024).",
+    "url": "https://doi.org/10.23695/hw6r-kd89",
+    "source": "https://api.datacite.org/dois/10.23695/hw6r-kd89",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23695/hw6r-kd89",
+      "year": 2024,
+      "publisher": "Språkbanken"
+    }
+  },
+  {
+    "id": "datacite-088f0925f11c71660baa",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Data from: Joint radiometric processing of RGB and multispectral UAV imagery for surface reflectance estimation in precision agriculture",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.18839793",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.18839793",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.18839793",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ccb9a56dce4cdbcb2d08",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "RESCUES: Supporting data for global supply chains transmit and buffer hydroclimate shocks in agriculture",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25408826",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25408826",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25408826",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-70e2af0d773a44f0ead5",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Linked collectors and determiners for: CDA - California Department of Food and Agriculture.",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25434931",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25434931",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25434931",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9e917533749664fa69a2",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "AmeriFlux AR-CCa Carlos Casares agriculture",
+    "summary": "Research dataset · INTA (2022).",
+    "url": "https://doi.org/10.17190/amf/1880910",
+    "source": "https://api.datacite.org/dois/10.17190/amf/1880910",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17190/amf/1880910",
+      "year": 2022,
+      "publisher": "INTA"
+    }
+  },
+  {
+    "id": "datacite-fd35b7f304e1466b82e8",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "The role of agriculture in energy and climate modelling",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23085143",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23085143",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23085143",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-97394ab1a09c2b0667f0",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Code and data for \"Dryland agriculture intensifies without crop migration across the Mediterranean and the Middle East\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25214020",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25214020",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25214020",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6cf748f34578ff20efdd",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Dataset for benchmarking SHAP for explaining LLMs in agriculture context",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25413314",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25413314",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25413314",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f673abc88f497767f317",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Dataset for Uncertainty-Aware Neuro-Symbolic AI and Blockchain for Explainable Crop Yield Prediction and Trustworthy Precision Agriculture",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25290245",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25290245",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25290245",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d37a1aa9a6dafb203970",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "PHASED study archive | U.S. Department of Agriculture | RUCC 2023.csv",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23128874",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23128874",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23128874",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a50395fe26bf3861b0cb",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "The state of digitalisation in EU agriculture - Insights from farm surveys",
+    "summary": "Research dataset · European Commission, Joint Research Centre (2026).",
+    "url": "https://doi.org/10.2905/jrc.fsd87fg",
+    "source": "https://api.datacite.org/dois/10.2905/jrc.fsd87fg",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.2905/jrc.fsd87fg",
+      "year": 2026,
+      "publisher": "European Commission, Joint Research Centre"
+    }
+  },
+  {
+    "id": "datacite-fe6119aae8df229810f0",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "SUPREMA - SUpport for Policy RElevant Modelling of Agriculture",
+    "summary": "Research dataset · European Commission, Joint Research Centre (2026).",
+    "url": "https://doi.org/10.2905/jrc.jf073rr",
+    "source": "https://api.datacite.org/dois/10.2905/jrc.jf073rr",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.2905/jrc.jf073rr",
+      "year": 2026,
+      "publisher": "European Commission, Joint Research Centre"
+    }
+  },
+  {
+    "id": "datacite-6df68484c62d1552f5db",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Scenar 2030 - Pathways for the European agriculture and food",
+    "summary": "Research dataset · European Commission, Joint Research Centre (2026).",
+    "url": "https://doi.org/10.2905/jrc.5h8q2fg",
+    "source": "https://api.datacite.org/dois/10.2905/jrc.5h8q2fg",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.2905/jrc.5h8q2fg",
+      "year": 2026,
+      "publisher": "European Commission, Joint Research Centre"
+    }
+  },
+  {
+    "id": "datacite-024476a8155b9f1def8c",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "FOODCITYBOOST D3.1 life cycle inventories of urban agriculture systems (open-air soil-based, open-air rooftop, integrated rooftop greenhouse and vertical farms)",
+    "summary": "Research dataset · CORA.Repositori de Dades de Recerca (2026).",
+    "url": "https://doi.org/10.34810/data4098",
+    "source": "https://api.datacite.org/dois/10.34810/data4098",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34810/data4098",
+      "year": 2026,
+      "publisher": "CORA.Repositori de Dades de Recerca"
+    }
+  },
+  {
+    "id": "datacite-b2f34b3b429dfc544660",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "FOODCITYBOOST D3.1 soil analyses of urban agriculture sites in the Living Labs of Almere (NL), Valladolid (ES) and Wrocław (PL)",
+    "summary": "Research dataset · CORA.Repositori de Dades de Recerca (2026).",
+    "url": "https://doi.org/10.34810/data4094",
+    "source": "https://api.datacite.org/dois/10.34810/data4094",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34810/data4094",
+      "year": 2026,
+      "publisher": "CORA.Repositori de Dades de Recerca"
+    }
+  },
+  {
+    "id": "datacite-d23f4d0ece61016608dc",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "The agriculture–growth nexus in post-conflict Somalia: assessing the roles of agricultural value added, capital formation and land, 1993–2023",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24980448",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24980448",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24980448",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-de92e9b616eba1f647e1",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Agriculture: Agricultural activities over the course of the year",
+    "summary": "Research dataset · COCOON - https://cocoon.huma-num.fr (Huma-Num - CNRS) (2022).",
+    "url": "https://doi.org/10.34847/cocoon.011701f6-a718-4181-9701-f6a718418107",
+    "source": "https://api.datacite.org/dois/10.34847/cocoon.011701f6-a718-4181-9701-f6a718418107",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34847/cocoon.011701f6-a718-4181-9701-f6a718418107",
+      "year": 2022,
+      "publisher": "COCOON - https://cocoon.huma-num.fr (Huma-Num - CNRS)"
+    }
+  },
+  {
+    "id": "datacite-321ce8439e3a6cf3fcd0",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Agriculture: Agricultural activities over the course of the year (version 2)",
+    "summary": "Research dataset · COCOON - https://cocoon.huma-num.fr (Huma-Num - CNRS) (2020).",
+    "url": "https://doi.org/10.34847/cocoon.1b239224-133d-4762-a392-24133dc7622a",
+    "source": "https://api.datacite.org/dois/10.34847/cocoon.1b239224-133d-4762-a392-24133dc7622a",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34847/cocoon.1b239224-133d-4762-a392-24133dc7622a",
+      "year": 2020,
+      "publisher": "COCOON - https://cocoon.huma-num.fr (Huma-Num - CNRS)"
+    }
+  },
+  {
+    "id": "datacite-11b923489e293c14f822",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Dataset of the Systematic Literature Review of Satellite Remote Sensing in Spanish Agriculture (1987–2026)",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/52x7jmrjns.1",
+    "source": "https://api.datacite.org/dois/10.17632/52x7jmrjns.1",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/52x7jmrjns.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-8f38a1fed30c5410d8da",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "The Impact of Artificial Intelligence Applications in Agriculture on Green Agricultural Development",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.30742064.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.30742064.v1",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.30742064.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-0deca4913fc84b2c4e05",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Additional file 2 of Consensus without implementation? Collaborative governance in Germany’s commission on the future of agriculture",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35352137",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35352137",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35352137",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-578f4589cbab7aa2b622",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "INDUSTRY AND AGRICULTURE IMPROVING THE ACCOUNTING OF VITICULTURE COSTS IN FARMS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25292950",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25292950",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25292950",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-70ca170f6b4c2cc7e92a",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Fuzzy Logic-Based Energy Management for Self-Powered Internet of Things Soil Monitoring Systems in Smart Agriculture",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25270850",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25270850",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25270850",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a67a61c91e548a6440ab",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Data of agriculture-related firms",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35336689",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35336689",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35336689",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-d53c3af17522eeb9a248",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Data for: Public Policies and Governance of the Use of Fire in Agriculture and Livestock Farming in Latin America: A Systematic Review of the Literature Published in 2021–2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24323855",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24323855",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24323855",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bc8cd8a702c86feab235",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Research artifacts: Breakpoint capacity and ZeroTier overhead of a CoAP edge server in smart agriculture",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25262154",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25262154",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25262154",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1d65d8c0596972089223",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Dataset for: Conservation agriculture trial in the locality of Licame, Chugay district, La Libertad - Peru (Second season 2023-2024)",
+    "summary": "Research dataset · International Potato Center (2024).",
+    "url": "https://doi.org/10.21223/wyoyan",
+    "source": "https://api.datacite.org/dois/10.21223/wyoyan",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.21223/wyoyan",
+      "year": 2024,
+      "publisher": "International Potato Center"
+    }
+  },
+  {
+    "id": "datacite-824aacae8e94e8ccf77d",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Dataset for: Organic agriculture trial in the locality of La Soledad, Chugay district, La Libertad - Peru (Second season 2023-2024)",
+    "summary": "Research dataset · International Potato Center (2024).",
+    "url": "https://doi.org/10.21223/tiowxr",
+    "source": "https://api.datacite.org/dois/10.21223/tiowxr",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.21223/tiowxr",
+      "year": 2024,
+      "publisher": "International Potato Center"
+    }
+  },
+  {
+    "id": "datacite-1fa835fd9ad7a51584dd",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Output of model simulations used for publication \"South Asian agriculture increasingly dependent on meltwater and groundwater\"",
+    "summary": "Research dataset · Utrecht University - Yoda (2022).",
+    "url": "https://doi.org/10.24416/uu01-by9o4s",
+    "source": "https://api.datacite.org/dois/10.24416/uu01-by9o4s",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.24416/uu01-by9o4s",
+      "year": 2022,
+      "publisher": "Utrecht University - Yoda"
+    }
+  },
+  {
+    "id": "datacite-72116f4a0c528a09c79a",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Estimating crop area where crop maps are unreliable: design-based inference, reference reproducibility and spatial support in fragmented mountain agriculture",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25225849",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25225849",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25225849",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1a07ef7baffdf4352541",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "BIOCHAR TROPICS: Dataset and analysis code for a multilevel meta-analysis of soil–plant–management interactions in tropical agriculture",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25215963",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25215963",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25215963",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1ab68a305dc2fb4d4302",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Artificial Intelligence and the Sustainability of Green Agriculture in China: Conditional Associations and Threshold Regimes--replication_package",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25218364",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25218364",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25218364",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-68170a584e40b9e980ab",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Evidence base on product testing with users in agriculture. An AI-ready synthesis of the literature",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25207171",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25207171",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25207171",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4ecc3426b6af8a95271f",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Open access sustainability: a cross-sectional study of fee-based agriculture and medicine journals in Argentina, Brazil and Mexico",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25195353",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25195353",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25195353",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-68bac8aceb71663e6cc1",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Low-intensity arable fields and grasslands in Transylvania show what agriculture can still offer wild bees",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22280793",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22280793",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22280793",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0404550521878f906d0e",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Agricultural education is expected to build the knowledge and attitudes on which environmental stewardship depends, yet learner-level evidence from southern Africa is scarce. This study assessed the environmental knowledge and attitudes of Grade 10 learners who had studied Agriculture since Grade 8 in Mafeteng District, Lesotho. In a cross-sectional survey of ten randomly selected secondary schools, 384 learners completed a 30-item syllabus-aligned knowledge test and the 15-item New Ecological P",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25155270",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25155270",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25155270",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-fe216571cde93466052e",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Agriculture, Critical Minerals, Fire Fuels, Water Resources, Water Quality and Other Applications of Global VSWIR Imaging Spectroscopy",
+    "summary": "Research dataset · Root (2026).",
+    "url": "https://doi.org/10.48577/jpl.dk2yaz",
+    "source": "https://api.datacite.org/dois/10.48577/jpl.dk2yaz",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48577/jpl.dk2yaz",
+      "year": 2026,
+      "publisher": "Root"
+    }
+  },
+  {
+    "id": "datacite-23dea1d74aceb811d0b9",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Research Evolution and Validation Gaps in AI-Enabled MOS Gas Sensing for Agriculture",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25087511",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25087511",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25087511",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-22f833757eb8615382d4",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Integrated Database of Environmental Data and Pollution in Agriculture (IDEPA)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25048485",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25048485",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25048485",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-16c9724dc50084684a21",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "LEXICAL AND SEMANTIC FEATURES OF REGENERATIVE AGRICULTURE TERMINOLOGY IN ENGLISH AND UZBEK",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25091934",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25091934",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25091934",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-30ef6d15d0351d727746",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Implications of Phthorimaea absoluta management on tomato safety, pest gut microbiome and sustainable agriculture in Kenya",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35289805",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35289805",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35289805",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-cdd2126444d827d60a96",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Dataset for the paper \"Cooling effect of urban rooftop agriculture and its response to scale\"",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.cjae.000gj",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.cjae.000gj",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.cjae.000gj",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-0c88c99b1aeab2c2cfed",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Replication Data for: Understanding Discrepancies Between Measured and Self-reported Climate Shocks in Small-scale Agriculture: An Application to Drought in Ethiopia and Malawi",
+    "summary": "Research dataset · Harvard Dataverse (2026).",
+    "url": "https://doi.org/10.7910/dvn/jllw3r",
+    "source": "https://api.datacite.org/dois/10.7910/dvn/jllw3r",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7910/dvn/jllw3r",
+      "year": 2026,
+      "publisher": "Harvard Dataverse"
+    }
+  },
+  {
+    "id": "datacite-e90807792f9c54b177a2",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Characteristics of Soil Microplastics and Their Relationships with Dissolved Organic Matter and Nitrogen Cycling Potential in Facility Agriculture Soils of Arid Oasis Regions",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/jrf75bs529.1",
+    "source": "https://api.datacite.org/dois/10.17632/jrf75bs529.1",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/jrf75bs529.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-be935410bbe0b26de730",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Scenario-level dataset of life cycle assessment studies on the global warming potential of controlled environment agriculture",
+    "summary": "Research dataset · University of Notre Dame (2026).",
+    "url": "https://doi.org/10.7274/35161060.v1",
+    "source": "https://api.datacite.org/dois/10.7274/35161060.v1",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.7274/35161060.v1",
+      "year": 2026,
+      "publisher": "University of Notre Dame"
+    }
+  },
+  {
+    "id": "datacite-9035f404062e68ad6299",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "XDA28020501 Sub-project Paper - Risk Assessment of Green Water Safety in Agriculture in Northeast China under Climate Change",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.002a0",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.002a0",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.002a0",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-32a53734fbf33f623a8f",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Entomo-aquaponics: Upcycling fish feces and plant residues through yellow mealworm (Tenebrio molitor) rearing for circular agriculture",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/sc6n3wkpb5.1",
+    "source": "https://api.datacite.org/dois/10.17632/sc6n3wkpb5.1",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/sc6n3wkpb5.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-d16fc9279b3d46715d91",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Linking agriculture pressures and water quality",
+    "summary": "Research dataset · European Commission, Joint Research Centre (2026).",
+    "url": "https://doi.org/10.2905/jrc.11yaf98",
+    "source": "https://api.datacite.org/dois/10.2905/jrc.11yaf98",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.2905/jrc.11yaf98",
+      "year": 2026,
+      "publisher": "European Commission, Joint Research Centre"
+    }
+  },
+  {
+    "id": "datacite-4fe411dd4f8f1066f45e",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Beyond boundaries :Multidisciplinary advances in agriculture and allied Sciences",
+    "summary": "Research dataset · Unpublished (2026).",
+    "url": "https://doi.org/10.13140/rg.2.2.19132.48008",
+    "source": "https://api.datacite.org/dois/10.13140/rg.2.2.19132.48008",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.13140/rg.2.2.19132.48008",
+      "year": 2026,
+      "publisher": "Unpublished"
+    }
+  },
+  {
+    "id": "datacite-fc851a438ff11846311e",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Utah Department of Agriculture and Food Entomology Collection",
+    "summary": "Research dataset · Utah Department of Agriculture and Food - Entomology Lab (2026).",
+    "url": "https://doi.org/10.15468/8trzeg",
+    "source": "https://api.datacite.org/dois/10.15468/8trzeg",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/8trzeg",
+      "year": 2026,
+      "publisher": "Utah Department of Agriculture and Food - Entomology Lab"
+    }
+  },
+  {
+    "id": "datacite-b797959aef31c619d4e5",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "THE ROLE OF GIS INTEGRATED WITH SATELLITE REMOTE SENSING, UAV AND ARTIFICIAL INTELLIGENCE IN EDUCATION, SCIENCE AND MONITORING OF ENVIRONMENT, AGRICULTURE AND WATER RESOURCES: EXPERIENCE FROM KHOREZM",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24942320",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24942320",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24942320",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-33e61b081710e474c58e",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Dataset: Expanding Water-Energy-Food Nexus Research Using Life Cycle Assessment: Environmental Performance of Community Supported Agriculture",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24922852",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24922852",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24922852",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1c8dcea0b0f6199c44c4",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Chinese Smart Agriculture, Crop Genetics & Precision Farming Open Intelligence Catalog",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24924054",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24924054",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24924054",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7204235ab28b914eedd8",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Data and Visualization Code for \"AIM-ALPHA v1.0: A partial equilibrium model of global agriculture and land use at basin-level resolution\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24918515",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24918515",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24918515",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-aae9981dccbd2cde0e8f",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Supplementary Tables S1–S2: Literature search log and included studies for \"A Proposed Multi-Omics and Precision Agriculture Framework for Sustainable Durian (Durio zibethinus) Nutrient Management: A Review\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24913512",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24913512",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24913512",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-eec23c9363134ba1bdb5",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Agriculture Foodtech Granted Patent Innovations 2024 v2",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24910415",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24910415",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24910415",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e9d4f015da38f4b91db7",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "California Department of Agriculture Federal Awards v2 2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24909964",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24909964",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24909964",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-617dd82fd76090ee8ab2",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Dataset Open Data for \"Geographic Information Systems in Indonesian Agriculture: A Systematic Literature Review, 2022–2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24893094",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24893094",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24893094",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-19fbfbf6688818309aae",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Input and result data for \"Photosynthetic and electro-agriculture bridge food security and grid evolution\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24853535",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24853535",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24853535",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bea4f331f8be3bdc4d32",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Data for \"A dual-win for agriculture: crop diversification synchronizes food yield and its stability\"",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35233789.v3",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35233789.v3",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35233789.v3",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-2a9e1c31a6f55c5047b7",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Data for \"Geographic Information Systems in Indonesian Agriculture: A Systematic Literature Review, 2022–2026\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24877348",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24877348",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24877348",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-495a67492480b6d07b4a",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Replication package for \"Frame borrowing in the climate regime: how the EU carbon border adjustment mechanism entered the COP31 agriculture negotiations\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24868532",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24868532",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24868532",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e0503a51a7e6e021d55b",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Does rural credit promote pasture recovery? Evidence from Brazil's Low-Carbon Agriculture Policy",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33977656.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33977656.v1",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33977656.v1",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-add6cbc25d9f521c34b3",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Foreign Direct Investment and Sectoral Value Added in Agriculture, Forestry and Fishing in Developing Economies",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35232013",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35232013",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35232013",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-68b9de371fbddc438615",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "University Entrepreneurship Education in the Context of Sustainable Agriculture: Educational Conditions and Early Venture Preparation among Agricultural Master's Students",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24829607",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24829607",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24829607",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-78738b373289ffa25714",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Record of diagnostic magnitudes with their six conditions (Maas–Hoffman salinity, FAO irrigation water, compaction and thresholds) — Compiled data from Annex B of the book The agronomic diagnosis in tropical agriculture",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24823734",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24823734",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24823734",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-381cdecf6d000037e202",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "al-ʿUlā Oasis Agriculture: Agronomic Survey Dataset (Saudi Arabia, 2019–2024)",
+    "summary": "Research dataset · CNRS, Zenodo (2025).",
+    "url": "https://doi.org/10.5281/zenodo.17011912",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.17011912",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.17011912",
+      "year": 2025,
+      "publisher": "CNRS, Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6a61857d47f9f7f7cc58",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Department of Agriculture Environment and Rural Affairs (DAERA) Marine and Fisheries Division Marine Survey Data",
+    "summary": "Research dataset · Centre for Environmental Data and Recording (2025).",
+    "url": "https://doi.org/10.15468/zqaqwm",
+    "source": "https://api.datacite.org/dois/10.15468/zqaqwm",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/zqaqwm",
+      "year": 2025,
+      "publisher": "Centre for Environmental Data and Recording"
+    }
+  },
+  {
+    "id": "datacite-785d591f13a94944e674",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Ledger of IoT equipment for agriculture: catalogue by function and prices verified on 2026-11-14",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24817797",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24817797",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24817797",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f760cf08da4a6600d750",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Food, Agriculture, and Sex Terminal Theory: Generative Intervals, Scale, Extinction, and Ecosystemic Total-Relational Hyperflat Analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22168062",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22168062",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22168062",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-89b05e0f7ec873c48b5c",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "[CODECS T2.2] Taxonomy of costs and benefits of digitalisation in agriculture, forestry and rural areas",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24777034",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24777034",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24777034",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-12e67801b0834e0e965b",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Data collection on farmers' preferences for integrated pest management (IPM) practices in European agriculture",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23101724",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23101724",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23101724",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9a0e98cb73c320af5cef",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Dataset for evaluating the threat of plastic pollution to global agriculture",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.31796380.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.31796380.v1",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.31796380.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-ca80f4b555c318507cf0",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Dataset for evaluating the threat of plastic pollution to agriculture",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.31796380.v2",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.31796380.v2",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.31796380.v2",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-dfd0d7f0dd321f066ce0",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Data and methods description for: Smartphone and handheld-camera image-based 3D reconstruction in agriculture: a scoping review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24390310",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24390310",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24390310",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cbc5dfc5e34ddcfb4840",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "CDA - California Department of Food and Agriculture",
+    "summary": "Research dataset · California Department of Food and Agriculture (CDA) (2026).",
+    "url": "https://doi.org/10.15468/phc373",
+    "source": "https://api.datacite.org/dois/10.15468/phc373",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/phc373",
+      "year": 2026,
+      "publisher": "California Department of Food and Agriculture (CDA)"
+    }
+  },
+  {
+    "id": "datacite-9c3c75442fa7a1b168d8",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Dry season agriculture in the seasonally flooded lowlands of Tabasco, Mexico: native mején maize in the marceño agroecosystem",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.33057339",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.33057339",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.33057339",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-d96b999b9c9550f7f7bc",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Sustainability Assessment of Coffee Agriculture-Tourism-Ecology Nexus via Novel Integrated Emergy-Exergy Indicators: Determining Wastewater Treatment Efficiency Thresholds and Quantifying the Marketized Eco-compensation standards",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.32799705.v2",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32799705.v2",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.32799705.v2",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-e57571052159306ce403",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Determinants, Interdependence, and Adoption Intensity of Climate-Smart Agriculture Practices among Smallholder Farmers in Northwest Ethiopia",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24712220",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24712220",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24712220",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f5ee4f16b66730e3cd9e",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Replication Data for: State-Dependent Climate Resilience of Subsidized Smart Agriculture: Triple-Difference Evidence from Japanese Protected Horticulture",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/kb4xzxy3m4.2",
+    "source": "https://api.datacite.org/dois/10.17632/kb4xzxy3m4.2",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/kb4xzxy3m4.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-86eade89624122c21408",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Data and code for: Digital agriculture and farm labour: a systems-based systematic review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24657318",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24657318",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24657318",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e260388b286a3673ade4",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Jeu de données de suivi à long terme des communautés adventices dans des rotations avec prairie temporaire en agriculture biologique",
+    "summary": "Research dataset · Recherche Data Gouv (2026).",
+    "url": "https://doi.org/10.57745/tonocy",
+    "source": "https://api.datacite.org/dois/10.57745/tonocy",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57745/tonocy",
+      "year": 2026,
+      "publisher": "Recherche Data Gouv"
+    }
+  },
+  {
+    "id": "datacite-4c1e28ba4fe903b2899d",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "HYGRI - UAV Hyperspectral and Thermal Data for Agriculture Monitoring - ICAERUS",
+    "summary": "Research dataset · Zenodo (2025).",
+    "url": "https://doi.org/10.5281/zenodo.17831608",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.17831608",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.17831608",
+      "year": 2025,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bf4d8356546a7cb82a25",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Dataset:Global Research Landscape of Drought Indices, Risk Assessment, and Forecasting in Agriculture (2000–2026): A Scientometric Analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24647758",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24647758",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24647758",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ce3efb90d0cf5e108a02",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "About Norwegian Agriculture",
+    "summary": "Research dataset · Kaggle (2026).",
+    "url": "https://doi.org/10.34740/kaggle/dsv/22968653",
+    "source": "https://api.datacite.org/dois/10.34740/kaggle/dsv/22968653",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34740/kaggle/dsv/22968653",
+      "year": 2026,
+      "publisher": "Kaggle"
+    }
+  },
+  {
+    "id": "datacite-7bce9180106d062b9254",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Agriculture Reference Map, Meghalaya",
+    "summary": "Research dataset · Climateverse India (2026).",
+    "url": "https://doi.org/10.71646/ylsnic",
+    "source": "https://api.datacite.org/dois/10.71646/ylsnic",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.71646/ylsnic",
+      "year": 2026,
+      "publisher": "Climateverse India"
+    }
+  },
+  {
+    "id": "datacite-6815380f81a8cd31767e",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Agriculture Land by Three-Level Class, Meghalaya",
+    "summary": "Research dataset · Climateverse India (2026).",
+    "url": "https://doi.org/10.71646/ysb7de",
+    "source": "https://api.datacite.org/dois/10.71646/ysb7de",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.71646/ysb7de",
+      "year": 2026,
+      "publisher": "Climateverse India"
+    }
+  },
+  {
+    "id": "datacite-960e3e133dfd1899192c",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Agriculture Map, Meghalaya, 2016",
+    "summary": "Research dataset · Climateverse India (2026).",
+    "url": "https://doi.org/10.71646/rcgszm",
+    "source": "https://api.datacite.org/dois/10.71646/rcgszm",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.71646/rcgszm",
+      "year": 2026,
+      "publisher": "Climateverse India"
+    }
+  },
+  {
+    "id": "datacite-a6dce008eb6aa20d1122",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Agriculture Page, Meghalaya State GeoHub",
+    "summary": "Research dataset · Climateverse India (2026).",
+    "url": "https://doi.org/10.71646/qwtdyo",
+    "source": "https://api.datacite.org/dois/10.71646/qwtdyo",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.71646/qwtdyo",
+      "year": 2026,
+      "publisher": "Climateverse India"
+    }
+  },
+  {
+    "id": "datacite-6d193018bf117d1866ec",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Global potential of agrivoltaics: Agriculture-first and radiation-limited analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20523712",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20523712",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20523712",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ba1badab80045bbd394f",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Energy development potential, agriculture and human activity jointly filter avian phylogenetic and functional diversity across global megacity clusters",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24574106",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24574106",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24574106",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1e969137be65e823ae0b",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Supporting documents for Household surveys: sustainable agriculture perceptions related to gender and age in the Red River Delta, Vietnam - Metadata Only",
+    "summary": "Research dataset · Newcastle University (2026).",
+    "url": "https://doi.org/10.25405/data.ncl.31294201.v1",
+    "source": "https://api.datacite.org/dois/10.25405/data.ncl.31294201.v1",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.25405/data.ncl.31294201.v1",
+      "year": 2026,
+      "publisher": "Newcastle University"
+    }
+  },
+  {
+    "id": "datacite-fe632ffc6161ffa10768",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "ISIMIP2b Simulation Data from the Agriculture Sector",
+    "summary": "Research dataset · ISIMIP Repository (2024).",
+    "url": "https://doi.org/10.48364/isimip.682003.1",
+    "source": "https://api.datacite.org/dois/10.48364/isimip.682003.1",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48364/isimip.682003.1",
+      "year": 2024,
+      "publisher": "ISIMIP Repository"
+    }
+  },
+  {
+    "id": "datacite-f75bd938655a076e4117",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "ISIMIP2b Simulation Data from the Agriculture Sector",
+    "summary": "Research dataset · ISIMIP Repository (2023).",
+    "url": "https://doi.org/10.48364/isimip.682003",
+    "source": "https://api.datacite.org/dois/10.48364/isimip.682003",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48364/isimip.682003",
+      "year": 2023,
+      "publisher": "ISIMIP Repository"
+    }
+  },
+  {
+    "id": "datacite-1ab074a59d79422245b3",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "IndoAgri-DB: Agriculture Dataset for India",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24525059",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24525059",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24525059",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f7f37dc85dd9951869cb",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Code and data: Tariff class, not tariff level: valuing agricultural classification for solar-powered controlled-environment agriculture in Saudi Arabia",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24515692",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24515692",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24515692",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b4e9eec0bb9b90d31bbe",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Swedish agriculture under reorganization - Conditions and strategies of farming households 1992",
+    "summary": "Research dataset · Lund University (1998).",
+    "url": "https://doi.org/10.5878/000320",
+    "source": "https://api.datacite.org/dois/10.5878/000320",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5878/000320",
+      "year": 1998,
+      "publisher": "Lund University"
+    }
+  },
+  {
+    "id": "datacite-216b76d95e03093fe53b",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Innovation diffusion and adoption of innovations in agriculture and agri-food firms - A systematic mapping and conceptualization of the research",
+    "summary": "Research dataset · Swedish University of Agricultural Sciences (2019).",
+    "url": "https://doi.org/10.5878/sc4t-yq71",
+    "source": "https://api.datacite.org/dois/10.5878/sc4t-yq71",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5878/sc4t-yq71",
+      "year": 2019,
+      "publisher": "Swedish University of Agricultural Sciences"
+    }
+  },
+  {
+    "id": "datacite-9b84b17ea34c457e9f97",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "The database Sweden 1570-1810: population, agriculture, land ownership - Agricultural statistics on parish level, 1810",
+    "summary": "Research dataset · University of Gothenburg (2014).",
+    "url": "https://doi.org/10.5878/vqep-2v63",
+    "source": "https://api.datacite.org/dois/10.5878/vqep-2v63",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5878/vqep-2v63",
+      "year": 2014,
+      "publisher": "University of Gothenburg"
+    }
+  },
+  {
+    "id": "datacite-d9eecdee7a78f7f5e614",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "The database Sweden 1570-1810: population, agriculture, land ownership - Agricultural statistics on parish level, 1690",
+    "summary": "Research dataset · University of Gothenburg (2012).",
+    "url": "https://doi.org/10.5878/8pcv-h309",
+    "source": "https://api.datacite.org/dois/10.5878/8pcv-h309",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5878/8pcv-h309",
+      "year": 2012,
+      "publisher": "University of Gothenburg"
+    }
+  },
+  {
+    "id": "datacite-152b5a0c372313c2796d",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "The database Sweden 1570-1810: population, agriculture, land ownership - Agricultural statistics on parish level, 1630",
+    "summary": "Research dataset · University of Gothenburg (2013).",
+    "url": "https://doi.org/10.5878/d49p-q541",
+    "source": "https://api.datacite.org/dois/10.5878/d49p-q541",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5878/d49p-q541",
+      "year": 2013,
+      "publisher": "University of Gothenburg"
+    }
+  },
+  {
+    "id": "datacite-6d4b2d770a3d29472e42",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "The database Sweden 1570-1810: population, agriculture, land ownership - Agricultural statistics on parish level, 1750",
+    "summary": "Research dataset · University of Gothenburg (2012).",
+    "url": "https://doi.org/10.5878/j7aw-y091",
+    "source": "https://api.datacite.org/dois/10.5878/j7aw-y091",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5878/j7aw-y091",
+      "year": 2012,
+      "publisher": "University of Gothenburg"
+    }
+  },
+  {
+    "id": "datacite-89c483221cdd7e4a7ae0",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "The database Sweden 1570-1810: population, agriculture, land ownership - Agricultural statistics on parish level, around 1570, 1630, 1690, 1750, and 1810.",
+    "summary": "Research dataset · University of Gothenburg (2026).",
+    "url": "https://doi.org/10.5878/000495",
+    "source": "https://api.datacite.org/dois/10.5878/000495",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5878/000495",
+      "year": 2026,
+      "publisher": "University of Gothenburg"
+    }
+  },
+  {
+    "id": "datacite-714d4c19d25abac2cb27",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "The database Sweden 1570-1810: population, agriculture, land ownership - Agricultural statistics on parish level, 1570",
+    "summary": "Research dataset · University of Gothenburg (2013).",
+    "url": "https://doi.org/10.5878/001684",
+    "source": "https://api.datacite.org/dois/10.5878/001684",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5878/001684",
+      "year": 2013,
+      "publisher": "University of Gothenburg"
+    }
+  },
+  {
+    "id": "datacite-96bbce1c810a2df4c242",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Asset-Level Economic Exposure Dataset for Spain's Power, Mining, Manufacturing and Agriculture Sectors",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24302671",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24302671",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24302671",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6717db18aab9f0b271fe",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "The database Sweden 1570-1810: population, agriculture, land ownership - Agricultural statistics on parish level, around 1570, 1630, 1690, 1750, and 1810.",
+    "summary": "Research dataset · University of Gothenburg (2025).",
+    "url": "https://doi.org/10.5878/thkj-dt30",
+    "source": "https://api.datacite.org/dois/10.5878/thkj-dt30",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5878/thkj-dt30",
+      "year": 2025,
+      "publisher": "University of Gothenburg"
+    }
+  },
+  {
+    "id": "datacite-4eb599dcdd9a5b640627",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Beyond Tractor Ownership: Modeling Stochastic Farm Power Thresholds, Custom-Hiring Transitions, and Tillage Timeliness in Tanzanian Smallholder Agriculture",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24498224",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24498224",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24498224",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d6aee27572bdb8ae52a5",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Soil carbon dynamics in temperate urban and peri-urban agriculture",
+    "summary": "Research dataset · Dryad (2026).",
+    "url": "https://doi.org/10.5061/dryad.dncjsxmg2",
+    "source": "https://api.datacite.org/dois/10.5061/dryad.dncjsxmg2",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5061/dryad.dncjsxmg2",
+      "year": 2026,
+      "publisher": "Dryad"
+    }
+  },
+  {
+    "id": "datacite-5e518b44ad56c5c9bd8d",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Biopolymer-Based Controlled-Release Systems for Plant-Derived Antimicrobial Bioactive Compounds in Agriculture: A Worldwide Bibliometric Analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24453600",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24453600",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24453600",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-dcae7e53ab1eef95106e",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Data and code for Reimagining Digital Agriculture in Working Landscapes",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23966859",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23966859",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23966859",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-73b269e04de70f72bd37",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Data and calculation model for: Electrifying Agriculture: A Techno-Economic Assessment of Battery Swapping Systems for Large Combine Harvesters",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24394824",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24394824",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24394824",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5e227c254b05d8fd4ef8",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Dataset and information for Mineral stabilization slows losses of peatland carbon following long-term drainage for agriculture",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.32768922.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32768922.v1",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.32768922.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-e68c3c5e41bc3e22d5dc",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Supplementary material for \"Water degradation in small-scale agriculture: Multi-actor governance and the politics of feedback in Cundinamarca, Colombia\"",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35068519",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35068519",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35068519",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-296dad2756376ca698af",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Crops of the World Programme for the Census of Agriculture 2030",
+    "summary": "Research dataset · Food and Agriculture Organization of the United Nations (2026).",
+    "url": "https://doi.org/10.48580/dgzxh",
+    "source": "https://api.datacite.org/dois/10.48580/dgzxh",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48580/dgzxh",
+      "year": 2026,
+      "publisher": "Food and Agriculture Organization of the United Nations"
+    }
+  },
+  {
+    "id": "datacite-8c1d8257fccba2080445",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Dataset : Regenerative Development in Smallholder Agriculture",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24362962",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24362962",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24362962",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0e1456a8e76635747bf9",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Economic decision-making in sustainable agriculture: model code, input parameters and results for a break-even and cost allocation analysis of micronutrient management",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24313583",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24313583",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24313583",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ccaaffdcf25937ce021b",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Low-carbon transition pathways in thai sugarcane agriculture: a scenario-based evaluation of cost-effective mitigation options",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.32717589.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32717589.v1",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.32717589.v1",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-fcb7b90896e0b53d7c72",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "A reconfigurable edge IoT framework for machine learning-based precision agriculture",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/tp7jzsyjc7.2",
+    "source": "https://api.datacite.org/dois/10.17632/tp7jzsyjc7.2",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/tp7jzsyjc7.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-a5fe85470791d55bba2c",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Consumer Preferences for Reclaimed Water in Agriculture - Included Studies ad Vote Counting Matrix",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24310718",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24310718",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24310718",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9d0cad34b0fcf06fe3fd",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Design specifications for English for agriculture learning materials for Thai agricultural undergraduates: a stakeholder needs analysis informed by ESP, CLIL, task-based language teaching, and scaffolding",
+    "summary": "Research dataset · Thammasat University (2025).",
+    "url": "https://doi.org/10.14457/tu.the.2025.1395",
+    "source": "https://api.datacite.org/dois/10.14457/tu.the.2025.1395",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.14457/tu.the.2025.1395",
+      "year": 2025,
+      "publisher": "Thammasat University"
+    }
+  },
+  {
+    "id": "datacite-06b0e2437c8cb521c9cc",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Methodological coding table of 27 studies combining the Women's Empowerment in Agriculture Index (WEAI) with qualitative methods",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24290268",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24290268",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24290268",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b5748e45c0fbac119683",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Digital agriculture and crop nutritional quality: pilot search records for a systematic map (Europe PMC, 2000–2025)",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/fp4fv65zjc.2",
+    "source": "https://api.datacite.org/dois/10.17632/fp4fv65zjc.2",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/fp4fv65zjc.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-0bb1ec0d2e584ec0c511",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Navigation Line Detection in agriculture",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.15194033",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.15194033",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.15194033",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-02abe6c22ec95efcfc50",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "AgroGPT Agriculture Knowledge Dataset",
+    "summary": "Research dataset · Kaggle (2026).",
+    "url": "https://doi.org/10.34740/kaggle/dsv/15182575",
+    "source": "https://api.datacite.org/dois/10.34740/kaggle/dsv/15182575",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34740/kaggle/dsv/15182575",
+      "year": 2026,
+      "publisher": "Kaggle"
+    }
+  },
+  {
+    "id": "datacite-88b2e72e8bce1f0a76e5",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Training and validation samples, segmentations, classified maps and Random Forest models for small-scale agriculture mapping in the Alto Juruá",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24203622",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24203622",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24203622",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d527eec85f9f47d45866",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Nuisance seaweed holds promise for agriculture if salts are mitigated through rain or leaching",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24170345",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24170345",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24170345",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-1e0c0cd6b5acc12abd4b",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "KU-Bangla-Agri: A Bangla NLP Dataset of Public Comments about Agriculture.",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/dbkkhz53xp.1",
+    "source": "https://api.datacite.org/dois/10.17632/dbkkhz53xp.1",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/dbkkhz53xp.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-a20fce92ef4562d8d4c7",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Ghana Compact: Agriculture: Post-Harvest, 2007-2012",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr321714.v1",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr321714.v1",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr321714.v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-e959b9b73fd35785ecda",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Data supplement: Search strings, screening log, and coding tables for a review and mapping of AI governance in agriculture (2023-2026)",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/c6526nxm2t.1",
+    "source": "https://api.datacite.org/dois/10.17632/c6526nxm2t.1",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/c6526nxm2t.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-0d02def642863c0d7f02",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Public trust and the social license to operate of precision livestock farming and digital agriculture technologies: a scoping review",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34992496",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34992496",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34992496",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-4da622fcc18e1d5d4399",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Data supplement: Search strings, screening log, and coding tables for a narrative review and bibliometric mapping of AI governance in agriculture (2023-2026)",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/bkvyv74nc9.1",
+    "source": "https://api.datacite.org/dois/10.17632/bkvyv74nc9.1",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/bkvyv74nc9.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-30d295e1599b110be853",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Development and Performance Evaluation of Automated Irrigation Systems in Agriculture",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24144699",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24144699",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24144699",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-18ccb796e67833f23e7b",
+    "type": "dataset",
+    "domain": "agriculture",
+    "name": "Raw Data for: Solar-powered Circular Desalination Agriculture Enabled by Amyloid Fibrils-Based Bioevaporators",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.30962279.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.30962279.v1",
+    "tags": [
+      "agriculture",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.30962279.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  }
+]

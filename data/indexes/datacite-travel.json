@@ -1,0 +1,2774 @@
+[
+  {
+    "id": "datacite-3af8bfca120474461571",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Identification and evaluation of tourism corridor: A case study of Qinghai-Tibet Plateau",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.cast.00007",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.cast.00007",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.cast.00007",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-94a53ded98b826f23503",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "A Chinese Tourism Service Defect Quintuple Dataset for Large Language Models",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.39884",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.39884",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.39884",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8e63fee73a7474b887aa",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Economic, Social, and Ecological Performance Scores of National Ski Tourism Resorts in China (2010–2022)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.0178y",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.0178y",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.0178y",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-44673af86fbadfc24e25",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "1:1.5 million Tourism Resource Dataset in Inner Mongolia's East Four League Region (2014)",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.00834",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.00834",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.00834",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-1848749f60d6d8e6bef0",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "THE SMART TOURISM CONCEPT: IMPROVING TOURISM SERVICES THROUGH DIGITAL TECHNOLOGIES.",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25596698",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25596698",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25596698",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a7b7318cae9a6c0ac98b",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Can virtual tourism trigger real travel desire? The role of AI-assisted immersion in tourist responses",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.37035",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.37035",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.37035",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-27f3065adba4f97be8a2",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Jilin Province 1:1500000 Tourism Resource Dataset (2014)",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.iga.00795",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.iga.00795",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.iga.00795",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-c349e81947deb4851dbe",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Perceived restorativeness across audio-visual scenes in high-density tourism spaces of Macao: An exploratory field survey",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35488387",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35488387",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35488387",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-4bcd7598f95d50b5b86e",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Spatial Patterns and Evolution of Urban Tourism and Leisure based on POI Data：A Case Study of Wuhan, China",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.16037",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.16037",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.16037",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-e5d72b3098202709f831",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Online ecological health tourism tourists revisit intention data set",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.14570",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.14570",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.14570",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-96b767d0a48ca05bd948",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Consumer Intention in Sports Tourism",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.33551",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.33551",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.33551",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-32a55104539901181192",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "A dataset of knowledge injection for Gansu tourism large models",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.j00001.01065",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00001.01065",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00001.01065",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-7464ef1146488a6c0a4d",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "POI dataset for the culture, sports, and tourism industry in Qiandongnan Prefecture, Guizhou Province",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.34467",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.34467",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.34467",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-56d26af1f16e1d24a95c",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Online cultural and tourism community review text data",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.44866",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.44866",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.44866",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-b4a8274863f7c609770e",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Inner Mongolian Cultural Tourism Knowledge Graph Dataset",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.18465",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.18465",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.18465",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-dff72cc4d29b9f896f9a",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Distribution of tourism resources in Kyrgyzstan",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.12571",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.12571",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.12571",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-cfd87c9c113e8b67ad0d",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Cumulative Advantage and Spatial Friction in Urban-Tourism Knowledge Production: Longitudinal Evidence from China-Affiliated Institutional Collaboration, 2011–2025",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.0108v",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.0108v",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.0108v",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-18aa0a46f7aaf1810dc3",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "senior motivation of summer tourism",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.09342",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.09342",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.09342",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-deaf9364b60555863194",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Replication materials for Evidence-Calibrated Deep Graph Learning for Tourism Recommendation",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25558770",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25558770",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25558770",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c652d378efb0ebafdd24",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Government Officials or Celebrities? The Influence of Information Source Type on Tourism Decision-making Intentions",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.43820",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.43820",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.43820",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-561afe4b5e0e4b05ea9d",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Beyond Planar Constraints: The Dual Threshold Effect of the Low-Altitude Economy on Rural Tourism Value Chains—Evidence from China",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.28952",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.28952",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.28952",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-ef1d258b22cbb3b7013d",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Research on the influence mechanism of virtual tourism experience on tourists ' willingness to travel on the spot",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.36338",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.36338",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.36338",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-f0b793946ecc9c65e062",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Perceived Value, Tourist Satisfaction and Destination Loyalty in Domestic Tourism amid Socio-Economic Challenges",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25538398",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25538398",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25538398",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c37fc498de7c46f45cd8",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Simulated datasets, code and SPSS syntax for a two-stage PLS-SEM–ANN tutorial (hypothetical culinary tourism context)",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/fppnydm7p9.1",
+    "source": "https://api.datacite.org/dois/10.17632/fppnydm7p9.1",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/fppnydm7p9.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-844c8892f88b6283fde4",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Data and code for: Environmental Sensitivity, Willingness to Pay, and Conservation Value at Risk: Evidence from Whale-Watching Tourism in Samaná Bay, Dominican Republic",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/8x2785bdsz.2",
+    "source": "https://api.datacite.org/dois/10.17632/8x2785bdsz.2",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/8x2785bdsz.2",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-f1ff603fbcc36d133044",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Measuring tourism, displacing judgement: design and the jurisdiction gap in World Heritage governance",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25518818",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25518818",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25518818",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e5e81cb1184e8e7cd156",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Warm-month gains and extreme-day losses in European tourism",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25234927",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25234927",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25234927",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-db4490c5b55129656c24",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Insecurity and tourism demand in Ecuador, 2019–2026: monthly arrivals by origin market, homicides, travel advisories, tourism-sector tax revenue and travel spending",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25511384",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25511384",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25511384",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ce30549fcdf4a7e569c9",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Guide Dogs on Holiday: Guide dog owner experiences in the travel and tourism sector",
+    "summary": "Research dataset · The University of Nottingham (2020).",
+    "url": "https://doi.org/10.17639/nott.7038",
+    "source": "https://api.datacite.org/dois/10.17639/nott.7038",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17639/nott.7038",
+      "year": 2020,
+      "publisher": "The University of Nottingham"
+    }
+  },
+  {
+    "id": "datacite-d01c426a6ee48fa2a405",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Data and Computational Reproducibility Package for \"Beyond Fishing: Managing Recreational Fishing as Multifunctional Tourism Enterprises\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24588595",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24588595",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24588595",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e2d6c7121433134c1d6c",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "The impact of the authenticity of traditional culture in the short video of ethnic minority culture on overseas tourists' tourism decision: Based on the random situation experiment",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25478152",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25478152",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25478152",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-af294d235272d1f28608",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Smart Tourism Technologies and Sustainable Behavioral Intentions: The Sequential Roles of Visitor Experience and Satisfaction",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24836591",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24836591",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24836591",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a74f9b41c5af5b878f35",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "An Explainable Machine Learning Framework for Evaluating Tourism Growth and Regulatory Preferences in Montenegro: Research Code and Aggregate Results",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25411088",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25411088",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25411088",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-bcc808089f50eeaafaed",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Hydro-Tourism Vulnerability Index (HTVI): data and code",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25410443",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25410443",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25410443",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4d60710568e38d72a0b1",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "FRACTIONAL DYNAMICS AND MEMORY EFFECTS IN THE SUSTAINABLE TOURISM SYSTEM OF THE KASHKADARYA REGION",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25405400",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25405400",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25405400",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ad39eace3dfc584fcb8b",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "DIGITAL MARKETING AND ROUTE DESIGN IN GASTRONOMIC TOURISM: A FRAMEWORK FOR SUSTAINABLE REGIONAL DEVELOPMENT",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25402769",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25402769",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25402769",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-524a10b56eed8d4d8158",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Site Selection for Ski Resort Development in Summer Tourism Regions Using Geographic Information Systems and the Analytic Hierarchy Process",
+    "summary": "Research dataset · Zenodo (2025).",
+    "url": "https://doi.org/10.5281/zenodo.16743595",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.16743595",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.16743595",
+      "year": 2025,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-991e6b9f7bcdda565b94",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Data and code for \"Towards a Digital Twin for Tourism-Driven Island Mobility\": peak-season traffic demand reconstruction, calibration and intervention evaluation on Milos, Greece",
+    "summary": "Research dataset · Loughborough University (2026).",
+    "url": "https://doi.org/10.17028/rd.lboro.31126825.v3",
+    "source": "https://api.datacite.org/dois/10.17028/rd.lboro.31126825.v3",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17028/rd.lboro.31126825.v3",
+      "year": 2026,
+      "publisher": "Loughborough University"
+    }
+  },
+  {
+    "id": "datacite-438da7fdfb92a7dcdd7a",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Dataset and Calculations for Neuro-Fuzzy Smart Tourism Decision-Making: Socioeconomic Preferences and Destination Selection in the Visegrad Group Countries",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25372845",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25372845",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25372845",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-33923ce0779e632ea2bb",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Designing Customer Experience in Wine Tourism: An Enterprise Perspective",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24013389",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24013389",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24013389",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-854e3a8e49e4b8442876",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Replication materials for \"One market, one shock: Detecting changes in tourism demand with official statistics\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25366632",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25366632",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25366632",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9dc6d7511273df5f6b38",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Expert Assessment and SWOT-Based Research Data on the Post-War Recovery of Ukraine's Hospitality and Tourism Industry",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25352086",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25352086",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25352086",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3a5dde722eb14c3dce00",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "THE ROLE OF ARTIFICIAL INTELLIGENCE AND DIGITAL PLATFORMS IN TOURISM MARKETING: APPLICATIONS, EFFECTIVENESS, AND EMERGING CHALLENGES",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25343478",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25343478",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25343478",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a5d14eb24d9872d42d23",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Replication data and code for: Mandatory but Unequal: Class, Chain Affiliation and Stage Progression in Türkiye's National Sustainable Tourism Certification",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25336124",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25336124",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25336124",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4b3930ae6da475e3cc67",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Replication Files:Can homestay tourism keep rooftop solar value in rural host communities? A scenario study of community energy sharing in China",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24907798",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24907798",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24907798",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f6766df441963b287ed9",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Replication file: FROM MEMORABLE TOURISM EXPERIENCES TO STUDENT WELL-BEING: PLACE ATTACHMENT AMONG INTERNATIONAL STUDENTS VISITING TOURISM SITES IN CHINA",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24471399",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24471399",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24471399",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c4c1b5689987c49b553f",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Cultural misreadings across locales: evaluating AI biases in Chinese tourism reviews",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35356900",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35356900",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35356900",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-be3ec0412c5d98683615",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Data and code for \"Resilience capacity of provincial cultural tourism integration in China: a resistance–recovery–adaptation framework, 2014–2024\"",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35355658.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35355658.v1",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35355658.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-485c5f610075e5325674",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "DEVELOPING AN I-TOURISM PLATFORM FOR THE HISTORICAL, CULTURAL, AND ECOTOURISM HERITAGE OF THE QASHQADARYO OASIS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25316928",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25316928",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25316928",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-986f6774a7cc6f899bae",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "From Production Factor to Collateral Asset: How Rural Land Management Rights Mortgage Financing Drives Agriculture–Tourism Integration in China",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/g4thwn62z8",
+    "source": "https://api.datacite.org/dois/10.17632/g4thwn62z8",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/g4thwn62z8",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-30d6fb66808c63932192",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Bibliometric tables and figures: status of the application of immersive technologies (VR, AR, MR) in tourism research (Journal of Tourism and Heritage Research, 2025)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25289811",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25289811",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25289811",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ae9c29930c29cc7f4886",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "timber-to-tourism-replication",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23772768",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23772768",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23772768",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8b43581fea6aa3cd7190",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "HANDICRAFTS IN TOURISM IN TASHKENT REGION: POTENTIAL, CHALLENGES, AND DEVELOPMENT STRATEGIES",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25286791",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25286791",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25286791",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-28f33855200568fc1823",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "CULTIVATING INTERCULTURAL COMMUNICATIVE COMPETENCE AMONG UNDERGRADUATE TOURISM MAJORS THROUGH EXPERIENTIAL LANGUAGE PEDAGOGY",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25276695",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25276695",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25276695",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5751b5060b3d9327e613",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Commensurable place: how heritage documentation measures tourism and loses design",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25239830",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25239830",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25239830",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c1a30fd26a905b77b0f0",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Residents of Trujillo (Peru) and tourism sustainability at the Huaca de la Luna: anonymised dataset (n = 226)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25236356",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25236356",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25236356",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2d2d2a78ded82a424667",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Supplementary tables: Neuroacoustics in marketing and tourism – comparative bibliometric analysis",
+    "summary": "Research dataset · Zenodo (2025).",
+    "url": "https://doi.org/10.5281/zenodo.25235231",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25235231",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25235231",
+      "year": 2025,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ead705ff351d6419abdd",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Travel Influencers in Motorhome and Caravan Tourism: Survey Data, 2025–2026",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/jrk8wwt23n.1",
+    "source": "https://api.datacite.org/dois/10.17632/jrk8wwt23n.1",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/jrk8wwt23n.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-91a167b86cc96e0cb05d",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Rural homestay tourism: A pathway to enhancing tourist satisfaction and promoting local economic prosperity",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/2fc3j8skxt",
+    "source": "https://api.datacite.org/dois/10.17632/2fc3j8skxt",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/2fc3j8skxt",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-c969e2fd01c439f94315",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Tourism and Growth in the Local Labor Market",
+    "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
+    "url": "https://doi.org/10.3886/icpsr326829.v1",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr326829.v1",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/icpsr326829.v1",
+      "year": 2026,
+      "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
+    }
+  },
+  {
+    "id": "datacite-bf8949d4d7bcae7810dd",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Data and code for: Where could beach litter from Greek tourism strand? Drift simulations and loggerhead turtle nesting beaches",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24582405",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24582405",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24582405",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0374cce1d9f4489b916d",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Climate-Smart Tourism Marketing in a Warming World: Adaptation, Value Co-Creation, Brand Value, and Consumer Choice in Hunan: A Scenario Experiment",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35234596.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35234596.v1",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35234596.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-db8dfee5ce027c720611",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Supporting Dataset for Measuring the Economic Contribution of International Tourism in Papua New Guinea, 2016–2025",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25108639",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25108639",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25108639",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-55942c9947aa1e9499f5",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "ECONOMETRIC MODELLING OF THE ECONOMIC DETERMINANTS OF CHANGES IN DOMESTIC TOURISM DEMAND IN UZBEKISTAN",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25106784",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25106784",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25106784",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-89586730d32442ca38ee",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Supporting Data for: Tourism and Resilience in Shrinking Rural Japan: Digital Engagement, Destination Perceptions, and Long-Stay Intention",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24476643",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24476643",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24476643",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-20ede3e35b98ae7d9b19",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "TOURISM TERMINOLOGY AS A MEANS OF REPRESENTING BUKHARA'S CULTURAL IDENTITY: THE INTERRELATIONSHIP BETWEEN LANGUAGE, CULTURE AND TOURISM",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25098167",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25098167",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25098167",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-258ba04e43170fd6374e",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Data extraction matrices (TCCM and ADO) and quality appraisal (MMAT) for the systematic review: Artificial intelligence dimensions and customer experience in tourism and hospitality",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25094914",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25094914",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25094914",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f08c9fa0ebabd377ef58",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Replication package for: Toward Sustainable Tourism Development in Africa: Configurational Pathways to Tourist Arrivals and Receipts",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25052957",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25052957",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25052957",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f76d0c35073e8fc2196d",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Survey data on travel contract term transparency, perceived equity, trust and sustainable tourism intention among travellers in mainland China",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25077815",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25077815",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25077815",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-67ee710dcf11d4830a64",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Spatial Variation in Online Attention to Nighttime Tourism Areas in the Middle Yangtze Urban Agglomeration, China",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35281009",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35281009",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35281009",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-167e3989d278d979bdfb",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Dataset for Empowerment, Conservation, and Digital Adoption: A Spatial Analysis of Agrarian Tourism Development in Colo",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25063682",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25063682",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25063682",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e89dfad91d6f080f1dae",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "THE ROLE OF INTERNATIONAL CULTURAL FESTIVALS IN DEVELOPING TOURISM DIPLOMACY AND SHAPING THE INTERNATIONAL IMAGE OF THE STATE",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25059470",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25059470",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25059470",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c4ff10a731e389c3832a",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Spatial Patterns and Regional Disparities in Domestic Tourism Recovery in India",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25033951",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25033951",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25033951",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-0e4703ae6172f7b85bc8",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Google Maps reviews, policy texts and coding materials for a study of the policy–experience gap in post-merger Ho Chi Minh City tourism",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35264707.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35264707.v1",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35264707.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-ef26a71555c9977669fb",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "DIAGNOSTIC CRITERIA AND INDICATORS FOR ASSESSING PROFESSIONAL COMMUNICATIVE COMPETENCIES OF TOURISM STUDENTS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25006599",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25006599",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25006599",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a4023d79bff8f623357c",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Data and Code for: Sustainability-Related Tourism Attitudes in the Burabay Biosphere Reserve, Kazakhstan: A Generalized Q-Analysis",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24997684",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24997684",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24997684",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a930f4a12ff8fee69d4e",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "TRANSLATION OF CULTURAL AND HISTORICAL REALITIES IN BUKHARA TOURISM: CHALLENGES AND EFFECTIVE STRATEGIES",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24995661",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24995661",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24995661",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-22876bd15ee68c69ecd5",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "PRAGMATIC FUNCTIONS OF GASTRONOMIC TOURISM DISCOURSE AND THEIR INTERPRETATION BETWEEN ENGLISH AND UZBEK",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24983116",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24983116",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24983116",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f4c0912efc8c084a12d8",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Replication package for \"Replaced Nationally, Lost Locally? Foreign Tourism Demand in Japan's Regions after Two Chinese Travel Shocks\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24978800",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24978800",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24978800",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-98a54513ad6c383a9cb1",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "RootsTravel Open Dataset — Direct Tourism Operators",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24979058",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24979058",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24979058",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-6a8c3512eb9fd7f273d1",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Data on the Sustainable Development of Rural Sports Tourism",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35247709",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35247709",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35247709",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-57c4e171172aea08f842",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Mekong Tourism Research and ITT Reconstruction",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24934013",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24934013",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24934013",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-847d836c334effeb4d06",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "THE ROLE OF CLOUD COMPUTING IN IMPROVING THE OPERATIONAL PERFORMANCE OF TOURISM ENTERPRISES",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24928990",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24928990",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24928990",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-ce018d4a50ddf99d6f6e",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "SMART TOURISM ECOSYSTEMS AND OPERATIONAL EFFICIENCY IN EMERGING DESTINATIONS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24928168",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24928168",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24928168",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-4c6a724df5cfc5d6ea67",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "AIGC Content Quality and Virtual Reality Shape Tourist Decision-Making in Virtual Tourism Scenarios",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24919908",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24919908",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24919908",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-87419d1a1fe26016c6f5",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "THE PROFESSIONAL PORTRAIT OF A TOURISM INDUSTRY SPECIALIST: A LINGUISTIC APPROACH",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24919208",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24919208",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24919208",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-034d3760e5cdd2a2ce91",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "JACOBIANO v1.0: Synthetic Dataset for Nonlinear Modeling of Anxiety, Cognitive Load and Academic Performance in Tourism Education",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24901121",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24901121",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24901121",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b077df2a2dfce25069a3",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "A harmonized tourism dataset and knowledge graph for visitor behavior and destination loyalty research",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24899152",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24899152",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24899152",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-94acdd345b80db5de769",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "DEVELOPING DUAL EDUCATION AND A COMPETENCY-BASED APPROACH IN TRAINING TOURISM AND HOSPITALITY PERSONNEL BASED ON LABOR MARKET DEMANDS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24877897",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24877897",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24877897",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7398a51b81c6610f99d7",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Information quality and participation feasibility in gorilla tourism: A mixed-methods study of not-an-option constraints",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/v5ygxy2b76.1",
+    "source": "https://api.datacite.org/dois/10.17632/v5ygxy2b76.1",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/v5ygxy2b76.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-6ddfa55518f0a2975263",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "FBIP: Amphibian biodiversity and eco-tourism",
+    "summary": "Research dataset · South African National Biodiversity Institute (2019).",
+    "url": "https://doi.org/10.15468/5y440d",
+    "source": "https://api.datacite.org/dois/10.15468/5y440d",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.15468/5y440d",
+      "year": 2019,
+      "publisher": "South African National Biodiversity Institute"
+    }
+  },
+  {
+    "id": "datacite-83d0c2c2c3a0a538f381",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Dataset for: Family-of-Origin Dynamics, Materialism, and Green Tourism Consumption Intention: A Dual-Pathway Model with Parental Education Heterogeneity",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.20710826",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.20710826",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.20710826",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9a03e9f33af8109486a5",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "A Hierarchically Classified Dataset on Events Held at Public Museums Affiliated with the Ministry of Culture and Tourism in Türkiye (2018-2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.22097521",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22097521",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.22097521",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-3391941ba6d269b6d3a1",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Reproducibility package, aggregated monthly dataset, and zero-backend web dashboard for \"Evaluating social media sentiment against temporal persistence in short-horizon tourism interest forecasting: An empirical monitoring framework for Thailand\"",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24769117",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24769117",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24769117",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2f571b6a96db63e2f79c",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Multi-Source Geospatial Data and XGBoost–SHAP Reveal Spatial Patterns and Nonlinear Associations of Nighttime Cultural Tourism Vitality in Chinese Provincial Capitals",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24770616",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24770616",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24770616",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b6f4e99898a3e30d9f5b",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Dataset for Mining ASEAN Tourism Performance Data",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24766679",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24766679",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24766679",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c62586175af9451e062f",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Data and code for: Tourism-driven sampling bias in historical and citizen-science butterfly records of Türkiye",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24762013",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24762013",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24762013",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-b5a6414376fd28968a46",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "How ethical is tourism employment? Women, informality and decent work in Ghana’s accommodation and food-service industries",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/bnr9t37z5f.1",
+    "source": "https://api.datacite.org/dois/10.17632/bnr9t37z5f.1",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/bnr9t37z5f.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-16b49367ad06f3b82395",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Replication data and code for Spatial recovery of Chinese tourism demand in Slovenia after COVID-19",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24644587",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24644587",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24644587",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-5961f77e6c531061476d",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "A Scientometric Analysis of Digital Innovation and Accessibility in Cultural Heritage Tourism",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24713127",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24713127",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24713127",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9b73fb09cd4c523ca3e2",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Tracing the dynamics of global tourism service trade: network structure, determinants and vulnerability insights",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35168758.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35168758.v1",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35168758.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-0b3683822b5b011586e5",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Tourism demand and predictors",
+    "summary": "Research dataset · Zenodo (2024).",
+    "url": "https://doi.org/10.5281/zenodo.10529036",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.10529036",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.10529036",
+      "year": 2024,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-dff8525a64909d2c945f",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Document and knowledge graph retrieval for sustainable tourism monitoring in the Lesvos Island UNESCO Global Geopark",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.23620648",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23620648",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.23620648",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c55c9a0be9bd30fb429d",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "GASTRONOMIC HERITAGE AS A \"SOFT POWER\" TOOL OF PUBLIC DIPLOMACY: PROSPECTS FOR INTERCULTURAL DIALOGUE AND THE DEVELOPMENT OF GASTRONOMIC TOURISM",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24685425",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24685425",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24685425",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-f0b23ec9b410e86c9680",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Data set: “AI-enabled luxury tourism: A dynamic state–transition framework for consumer value and sustainability performance”.",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35155627.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35155627.v1",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35155627.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-c45337d3efd56f209532",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Eco-Smart Tourism at Lake Toba, Indonesia: A Secondary-Data Assessment of Demand Pressure, Ecological State and Data Readiness for E-Differentiation, Green Economy and Digital Twin Implementation",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24671739",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24671739",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24671739",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2053b2106e575cfdc5d6",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Data for The Multi-level Cross-sectoral Collaborative Governance Networks in China’s Rural Tourism Policymaking",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34710150.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34710150.v1",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34710150.v1",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-f63d9e70af2fdc2450d5",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Data and Code for The Multi-level Cross-sectoral Collaborative Governance Networks in China’s Rural Tourism Policymaking",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34710150.v2",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34710150.v2",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34710150.v2",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-79bffadbeb178435e4ec",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "A Z-number optimization framework for sustainable tourism trip design: scripts, recorded results, and Baku routing observations",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24671925",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24671925",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24671925",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-993535a4db3a94399747",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Dataset: Critical Incidents and Divergent Digital Transformation Trajectories in Tourism Organizations",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24662939",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24662939",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24662939",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a41b667ed6c1a0ee98b7",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Digital Place Representation, Urban Tourism Narratives and the Social Production of Place in London: Comparative Research Data, Relational Attribution and Reproducible Analysis",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35151850",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35151850",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35151850",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-98ecc743b83e70724100",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Destination visibility and exposure concentration in multilingual tourism recommendations from large language models across the European Union: Research data and analysis code",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24421067",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24421067",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24421067",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2b59a56b7d560c7b54c2",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "YouTube Comment Data on Medical Tourism",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/yp92y6nrsg.1",
+    "source": "https://api.datacite.org/dois/10.17632/yp92y6nrsg.1",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/yp92y6nrsg.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-e4ce422a1240fc3224f1",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Dataset on Memorable Wildlife Tourism Experience, Escapism, Tourist Well-being, and Pro-environmental Behavior at Baluran National Park, Indonesia",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24624138",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24624138",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24624138",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-24718c3c4152059e5d7b",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Navigating AI-Powered Digital Narratives in Mega-Event Tourism: E-Communication Strategies for Destination Image and Brand Resilience in Mandalika–Lombok, Indonesia",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24623318",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24623318",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24623318",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7ab3cdd158b75f3449e7",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Regenerative tourism through tourist eyes",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/rg5f6s4kws.1",
+    "source": "https://api.datacite.org/dois/10.17632/rg5f6s4kws.1",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/rg5f6s4kws.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-3c6d6ca7dafda1da7394",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "A Behavioral Model of Heritage Tourism, MSME Performance, and Local Economic Sustainability Data",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/pf8ggw8xg2.1",
+    "source": "https://api.datacite.org/dois/10.17632/pf8ggw8xg2.1",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/pf8ggw8xg2.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-b73e73dba4de75b65c71",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Emotion first: a mental-bond model of wine tourism destination perception in Spain and Chile",
+    "summary": "Research dataset · B2SHARE (2026).",
+    "url": "https://doi.org/10.23728/b2share.b2eg9-6dn08",
+    "source": "https://api.datacite.org/dois/10.23728/b2share.b2eg9-6dn08",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.23728/b2share.b2eg9-6dn08",
+      "year": 2026,
+      "publisher": "B2SHARE"
+    }
+  },
+  {
+    "id": "datacite-c5cc429a1d5d42cedb66",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "DIDACTIC POTENTIAL OF TOURISM PEDAGOGY IN DEVELOPING FUTURE TEACHERS' EMOTIONAL SELF-REGULATION SKILLS",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24587715",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24587715",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24587715",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-cea04c999688e7176df8",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Data for: Can provisioning-based wildlife tourism serve conservation and development? Ecological and social outcomes of China's bird ponds in Yunnan",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.34421418.v4",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34421418.v4",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.34421418.v4",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-d179ce4c9d3ec5d81088",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Factors Affecting the Intention of Indonesian Tourists to Use Artificial Intelligence in Tourism",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24572301",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24572301",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24572301",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-2ad8fae17d0f77cc5205",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Digital Cultural Heritage and Smart Tourism Readiness across 24 Ukrainian Oblasts (2025–2026)",
+    "summary": "Research dataset · Mendeley Data (2026).",
+    "url": "https://doi.org/10.17632/ys4xt2wzn7.1",
+    "source": "https://api.datacite.org/dois/10.17632/ys4xt2wzn7.1",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.17632/ys4xt2wzn7.1",
+      "year": 2026,
+      "publisher": "Mendeley Data"
+    }
+  },
+  {
+    "id": "datacite-bac2d224b82506f5d496",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Item-level System Usability Scale responses (n = 75) and analysis code for the City Guides mobile tourism application, Malang Raya, Indonesia",
+    "summary": "Research dataset · figshare (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35129506",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35129506",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35129506",
+      "year": 2026,
+      "publisher": "figshare"
+    }
+  },
+  {
+    "id": "datacite-8e52765b4066b051a6f9",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Dataset for: Language accessibility and translation quality in coastal tourism destinations: a full-census audit of tourism signage in Sanya, Hainan, China",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24547101",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24547101",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24547101",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-c418b87bfa918a94c05e",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Tourism accommodations & reviews in Bavarian-Czech border region",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24531273",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24531273",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24531273",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-a5178b7c6531544a7376",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Solomon Islands Threshold - Accessing Land for Tourism Investment Facilitation (ALTIF) : Design Report",
+    "summary": "Research dataset · Millennium Challenge Corporation (2026).",
+    "url": "https://doi.org/10.3886/sg1c-9892",
+    "source": "https://api.datacite.org/dois/10.3886/sg1c-9892",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.3886/sg1c-9892",
+      "year": 2026,
+      "publisher": "Millennium Challenge Corporation"
+    }
+  },
+  {
+    "id": "datacite-ba9a3586a8b58f725689",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Replication package: DO VISIBILITY SHOCKS AFFECT LOCAL TOURISM? EVIDENCE FROM FOOTBALL PROMOTION IN SPAIN. Hernández et al_2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24302922",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24302922",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24302922",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7dc9b40054b41ee765bd",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Regenerative Tourism Pathways in Early-Stage Destination Development",
+    "summary": "Research dataset · Taylor & Francis (2026).",
+    "url": "https://doi.org/10.6084/m9.figshare.35107952.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35107952.v1",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.6084/m9.figshare.35107952.v1",
+      "year": 2026,
+      "publisher": "Taylor & Francis"
+    }
+  },
+  {
+    "id": "datacite-c5b228ee4d25c74911bf",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "AI Anxiety and Career Motivation Among Tourism Students: Survey Dataset",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24490888",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24490888",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24490888",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-d0fd9ce7bad11140cc90",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "THE INTERPRETATION OF TOURISM TERMS EXPRESSED IN UZBEK LANGUAGE",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24491946",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24491946",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24491946",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-7ff4be03cda1f64b5dca",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "ASEAN tourism Dataset",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24487260",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24487260",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24487260",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-8e97a2a81b2fa67324ea",
+    "type": "dataset",
+    "domain": "travel",
+    "name": "Technological Gaps and Opportunities in the Convergence of the Internet of Things, Distributed Ledger Technologies, and Smart Tourism: A Systematic Literature Review",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.24223933",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24223933",
+    "tags": [
+      "travel",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.24223933",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  }
+]
