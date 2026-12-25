@@ -117,3 +117,12 @@ selected live upstream wiki page. Visitors can explicitly load all listed
 pages and filter the results. Notes remain on the FMHY wiki. The explorer
 depends on GitHub raw access and is separate from the published catalog.
 The local `refresh:fmhy` command remains available for local integrations.
+
+### Official website discovery
+
+Wikidata imports use the official website property (P856) on items directly
+classified under each configured class. Each query is capped at 500 rows, so
+coverage is a sample and may change as Wikidata changes. New sports and legal
+classes use virtual records to keep the static build small. The source item
+and snapshot date are shown on each record. A Wikidata website claim does not
+establish that the linked site is currently reachable.
