@@ -1,0 +1,16 @@
+{
+  "id": "discovered-4386e613c59f1665",
+  "type": "reference",
+  "domain": "travel",
+  "name": "AdventureLog",
+  "summary": "Self-hostable travel tracker and trip planner.",
+  "url": "https://github.com/seanmorley15/adventurelog",
+  "source": "https://github.com/seanmorley15/adventurelog",
+  "tags": [
+    "github",
+    "discovered",
+    "travel"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

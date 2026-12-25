@@ -1,0 +1,16 @@
+{
+  "id": "discovered-1faaf3ab17673968",
+  "type": "project",
+  "domain": "security",
+  "name": "Decepticon",
+  "summary": "Autonomous Hacking Agent for Red Team",
+  "url": "https://github.com/bittersecurity/decepticon",
+  "source": "https://github.com/bittersecurity/decepticon",
+  "tags": [
+    "github",
+    "discovered",
+    "security"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

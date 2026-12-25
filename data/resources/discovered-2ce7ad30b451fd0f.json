@@ -1,0 +1,16 @@
+{
+  "id": "discovered-2ce7ad30b451fd0f",
+  "type": "project",
+  "domain": "general",
+  "name": "ardia",
+  "summary": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+  "url": "https://github.com/ardia-browser/ardia",
+  "source": "https://github.com/ardia-browser/ardia",
+  "tags": [
+    "github",
+    "discovered",
+    "general"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

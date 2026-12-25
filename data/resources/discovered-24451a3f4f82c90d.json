@@ -1,0 +1,16 @@
+{
+  "id": "discovered-24451a3f4f82c90d",
+  "type": "agent",
+  "domain": "ai",
+  "name": "CompanyOS",
+  "summary": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.",
+  "url": "https://github.com/kortix-ai/companyos",
+  "source": "https://github.com/kortix-ai/companyos",
+  "tags": [
+    "github",
+    "discovered",
+    "ai"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

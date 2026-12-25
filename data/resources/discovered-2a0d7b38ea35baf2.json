@@ -1,0 +1,16 @@
+{
+  "id": "discovered-2a0d7b38ea35baf2",
+  "type": "project",
+  "domain": "food",
+  "name": "norish",
+  "summary": "Norish - A realtime, self-hosted recipe app for families & friends",
+  "url": "https://github.com/norish-recipes/norish",
+  "source": "https://github.com/norish-recipes/norish",
+  "tags": [
+    "github",
+    "discovered",
+    "food"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

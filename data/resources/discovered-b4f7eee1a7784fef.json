@@ -1,0 +1,16 @@
+{
+  "id": "discovered-b4f7eee1a7784fef",
+  "type": "software",
+  "domain": "infrastructure",
+  "name": "phonebox",
+  "summary": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired",
+  "url": "https://github.com/ersinkoc/phonebox",
+  "source": "https://github.com/ersinkoc/phonebox",
+  "tags": [
+    "github",
+    "discovered",
+    "infrastructure"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

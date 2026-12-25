@@ -1,0 +1,16 @@
+{
+  "id": "discovered-21d8ffc10cc9f56e",
+  "type": "software",
+  "domain": "mobile",
+  "name": "mobile-air",
+  "summary": "Create mobile applications with PHP",
+  "url": "https://github.com/nativephp/mobile-air",
+  "source": "https://github.com/nativephp/mobile-air",
+  "tags": [
+    "github",
+    "discovered",
+    "mobile"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

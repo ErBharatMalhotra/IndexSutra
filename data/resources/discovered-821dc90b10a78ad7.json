@@ -1,0 +1,16 @@
+{
+  "id": "discovered-821dc90b10a78ad7",
+  "type": "software",
+  "domain": "finance",
+  "name": "gloomberb",
+  "summary": "Open-source market research, in your terminal.",
+  "url": "https://github.com/gloom-sh/gloomberb",
+  "source": "https://github.com/gloom-sh/gloomberb",
+  "tags": [
+    "github",
+    "discovered",
+    "finance"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}
