@@ -14,10 +14,12 @@ function layout(title, description, body, prefix, canonical = '') {
 // Compact pages retain their own URLs and source links for large catalogs.
 function compactLayout(title, description, body, prefix, canonical = '') {
   return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
-    '<title>'+html(title)+' | IndexSutra</title><meta name="description" content="'+html(description)+'">' +
-    (canonical ? '<link rel="canonical" href="'+html(canonical)+'">' : '') +
+    '<title>'+html(title)+' | IndexSutra</title>' +
+    // The sitemap uses absolute URLs. A relative self-canonical avoids repeating
+    // the deployment hostname across hundreds of thousands of pages.
+    (canonical ? '<link rel="canonical" href="'+html(canonical.split('/').at(-1))+'">' : '') +
     '<link rel="stylesheet" href="'+prefix+'style.css"></head><body><nav class="shell">' +
-    '<a href="'+prefix+'">IndexSutra</a> · <a href="'+prefix+'topics/index.html">Topics</a> · <a href="'+prefix+'#explore">Explore</a>' +
+    '<a href="'+prefix+'">IndexSutra</a>' +
     '</nav><main class="shell">'+body+'</main></body></html>';
 }
 export function resourcePage(entry, related, base = '') {
