@@ -9,6 +9,7 @@ test('Canada import only accepts public datasets with the specified licence', ()
     type:'dataset',state:'active',private:false,subject:['health_and_safety'],organization:{title:'Health Canada'}};
   const row=canadaDataset(input);
   assert.equal(row.domain,'health');
+  assert.equal(canadaDataset({...input,title:'Health behaviour in school-aged children'}).domain,'health');
   assert.equal(sourceKind(row),'canada');
   assert.equal(canadaDataset({...input,license_id:'other'}),null);
   assert.equal(canadaDataset({...input,private:true}),null);

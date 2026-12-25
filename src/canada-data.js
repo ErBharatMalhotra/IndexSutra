@@ -30,6 +30,7 @@ export function canadaDataset(row) {
   const topic=Array.isArray(row.topic_category) ? row.topic_category : [];
   const subjects=Array.isArray(row.subject) ? row.subject : [];
   const domain=topics.find(([key]) => topic.includes(key))?.[1] ||
+    (subjects.includes('health_and_safety') ? 'health' : null) ||
     titleRules.find(([pattern]) => pattern.test(title))?.[1] ||
     subjects.map(s => subjectMap[s]).find(Boolean) || 'general';
   const publisher=String(row.organization?.title || 'Government of Canada').split(' | ')[0].trim().slice(0,200);
