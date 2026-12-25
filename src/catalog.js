@@ -3,6 +3,7 @@ import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
 import { githubRepository, evidenceRank } from './quality.js';
 import { bookLanguages } from './gutenberg.js';
+import { sourceKind } from './provenance.js';
 
 export const root = fileURLToPath(new URL('../', import.meta.url));
 export const TYPES = ['tool', 'agent', 'mcp', 'skill', 'api', 'model', 'dataset', 'framework', 'plugin', 'prompt', 'workflow', 'project', 'list', 'website', 'course', 'book', 'paper', 'reference', 'community', 'software', 'service'];
@@ -153,6 +154,7 @@ export function searchCatalog(entries, params = {}) {
     return (!params.type || e.type === params.type) &&
       (!params.domain || domainOf(e) === params.domain) &&
       (!params.language || bookLanguages(e.gutenbergSource?.language).includes(params.language)) &&
+      (!params.source || sourceKind(e) === params.source) &&
       (!params.tag || e.tags.includes(String(params.tag).toLowerCase())) &&
       (!params.pricing || e.pricing === params.pricing) &&
       (!params.quality || (params.quality === 'reachable-link' && e.linkHealth?.status >= 200 && e.linkHealth.status < 300) ||

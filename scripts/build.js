@@ -4,6 +4,7 @@ import { root, TYPES, LABELS, DOMAINS, domainOf, loadCatalog, badgeSvg } from '.
 import { resourcePage, topicPage, topicsIndex, sitemap, html } from '../src/static-pages.js';
 import { coverage } from '../src/coverage.js';
 import { bookLanguages } from '../src/gutenberg.js';
+import { sourceKind, SOURCES } from '../src/provenance.js';
 const entries = await loadCatalog();
 const { readFile } = await import('node:fs/promises');
 const contributors = JSON.parse(await readFile(join(root,'data','contributors.json'),'utf8'));
@@ -23,6 +24,7 @@ const searchEntries = entries.map((e,order) => ({
   order,
   id:e.id,name:e.name,summary:e.summary,url:e.url,type:e.type,domain:domainOf(e),tags:e.tags,
   languages:e.gutenbergSource ? bookLanguages(e.gutenbergSource.language) : undefined,
+  sourceKind:sourceKind(e),
   pricing:e.pricing,reviewedAt:e.reviewedAt,contributor:e.contributor,
   pricingEvidence:e.pricingEvidence ? {scope:e.pricingEvidence.scope} : undefined,
   repositoryHealth:e.repositoryHealth ? {status:e.repositoryHealth.status,archived:e.repositoryHealth.archived} : undefined,
@@ -52,7 +54,10 @@ await write('data/browse.json', json(browse));
 const languageCounts = new Map();
 for (const e of entries) for (const language of bookLanguages(e.gutenbergSource?.language))
   languageCounts.set(language,(languageCounts.get(language) || 0)+1);
-await write('data/taxonomy.json', json({ languages:[...languageCounts].sort((a,b) => b[1]-a[1]).map(([language,count]) => ({language,count})),
+const sourceCounts = new Map();
+for (const e of entries) { const key = sourceKind(e); sourceCounts.set(key,(sourceCounts.get(key) || 0)+1); }
+await write('data/taxonomy.json', json({ sources:[...sourceCounts].sort((a,b) => b[1]-a[1]).map(([source,count]) => ({source,label:SOURCES[source],count})),
+  languages:[...languageCounts].sort((a,b) => b[1]-a[1]).map(([language,count]) => ({language,count})),
   types: TYPES.map(type => ({ type, label: LABELS[type] })),
   domains: Object.entries(DOMAINS).map(([domain, label]) => ({ domain, label, count: entries.filter(e => domainOf(e) === domain).length })) }));
 await write('api/v1/resources.json', JSON.stringify({ version: 1, count: entries.length, resources: entries }));
