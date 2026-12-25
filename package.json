@@ -36,6 +36,7 @@
     "import:gutenberg": "node scripts/import-gutenberg.js",
     "import:worldbank": "node scripts/import-worldbank.js",
     "import:census": "node scripts/import-census.js",
+    "import:openlibrary": "node scripts/import-openlibrary.js",
     "confirm:missing": "node scripts/confirm-missing-links.js"
   },
   "devDependencies": {

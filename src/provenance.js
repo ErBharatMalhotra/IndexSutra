@@ -1,8 +1,9 @@
 export const SOURCES = {
   gutenberg:'Project Gutenberg', crossref:'Crossref', datacite:'DataCite',
-  worldbank:'World Bank', census:'U.S. Census Bureau', wikidata:'Wikidata', curated:'Curated lists', community:'Other submissions'
+  worldbank:'World Bank', census:'U.S. Census Bureau', openlibrary:'Open Library', wikidata:'Wikidata', curated:'Curated lists', community:'Other submissions'
 };
 export function sourceKind(entry) {
+  if (entry.openLibrarySource) return 'openlibrary';
   if (entry.gutenbergSource) return 'gutenberg';
   if (entry.crossrefSource) return 'crossref';
   if (entry.dataciteSource) return 'datacite';

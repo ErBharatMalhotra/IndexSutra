@@ -12,6 +12,8 @@ The coverage report also includes `byType` and `bySource` counts for the whole c
 
 ## Sources
 
+- `data/indexes/openlibrary.json` indexes Open Library work identifiers, titles, first publication years and credited author names from configured subject endpoints. The [catalog data is dedicated to the public domain](https://openlibrary.org/help/faq/using). The [subject API](https://openlibrary.org/dev/docs/api/subjects) is experimental. Requests are paced and limited to 50 works per subject, so this is a sample. No book text, covers or descriptions are copied. A work listing does not establish access rights to any edition. Run `npm run import:openlibrary -- --refresh` for the weekly refresh.
+
 - `data/indexes/awesome.json` and `awelist.json` are CC0 list references. `public-apis.json` is MIT-licensed API metadata.
 - `data/indexes/curated-resources.json` contains links from the sources in `data/source-candidates.json`. Each record identifies a pinned source revision and license. The manifest records source counts and notices in `third-party/curated/`. Unsupported formats and links are not silently converted into verified resources.
 - `data/indexes/selfhosted.json` adapts [Awesome Selfhosted Data](https://github.com/awesome-selfhosted/awesome-selfhosted-data) under CC BY-SA 3.0. Its authors and license are in `third-party/selfhosted-AUTHORS.txt` and `third-party/selfhosted-LICENSE.txt`. The adapted dataset is distributed under CC BY-SA 3.0. Changes include HTTPS selection, normalization, classification and deduplication.

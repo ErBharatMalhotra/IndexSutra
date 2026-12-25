@@ -1,0 +1,317 @@
+{
+  "checkedAt": "2026-12-25T05:28:00.233Z",
+  "limitPerSubject": 50,
+  "indexed": 2619,
+  "checks": [
+    {
+      "subject": "artificial_intelligence",
+      "status": 200,
+      "count": 50
+    },
+    {
+      "subject": "machine_learning",
+      "status": 200,
+      "count": 50
+    },
+    {
+      "subject": "computer_programming",
+      "status": 200,
+      "count": 50
+    },
+    {
+      "subject": "software_engineering",
+      "status": 200,
+      "count": 42
+    },
+    {
+      "subject": "computer_security",
+      "status": 200,
+      "count": 46
+    },
+    {
+      "subject": "privacy",
+      "status": 200,
+      "count": 50
+    },
+    {
+      "subject": "education",
+      "status": 200,
+      "count": 50
+    },
+    {
+      "subject": "teaching",
+      "status": 200,
+      "count": 48
+    },
+    {
+      "subject": "graphic_design",
+      "status": 200,
+      "count": 50
+    },
+    {
+      "subject": "industrial_design",
+      "status": 200,
+      "count": 50
+    },
+    {
+      "subject": "cinematography",
+      "status": 200,
+      "count": 50
+    },
+    {
+      "subject": "music",
+      "status": 200,
+      "count": 49
+    },
+    {
+      "subject": "video_games",
+      "status": 200,
+      "count": 49
+    },
+    {
+      "subject": "game_design",
+      "status": 200,
+      "count": 11
+    },
+    {
+      "subject": "literature",
+      "status": 200,
+      "count": 47
+    },
+    {
+      "subject": "books_and_reading",
+      "status": 200,
+      "count": 49
+    },
+    {
+      "subject": "time_management",
+      "status": 200,
+      "count": 50
+    },
+    {
+      "subject": "personal_productivity",
+      "status": 200,
+      "count": 1
+    },
+    {
+      "subject": "databases",
+      "status": 200,
+      "count": 43
+    },
+    {
+      "subject": "data_science",
+      "status": 200,
+      "count": 14
+    },
+    {
+      "subject": "science",
+      "status": 200,
+      "count": 45
+    },
+    {
+      "subject": "physics",
+      "status": 200,
+      "count": 44
+    },
+    {
+      "subject": "business",
+      "status": 200,
+      "count": 43
+    },
+    {
+      "subject": "entrepreneurship",
+      "status": 200,
+      "count": 48
+    },
+    {
+      "subject": "cloud_computing",
+      "status": 200,
+      "count": 47
+    },
+    {
+      "subject": "computer_networks",
+      "status": 200,
+      "count": 32
+    },
+    {
+      "subject": "mobile_devices",
+      "status": 200,
+      "count": 15
+    },
+    {
+      "subject": "smartphones",
+      "status": 200,
+      "count": 49
+    },
+    {
+      "subject": "lifestyle",
+      "status": 200,
+      "count": 49
+    },
+    {
+      "subject": "home_economics",
+      "status": 200,
+      "count": 47
+    },
+    {
+      "subject": "encyclopedias",
+      "status": 200,
+      "count": 47
+    },
+    {
+      "subject": "reference",
+      "status": 200,
+      "count": 41
+    },
+    {
+      "subject": "medicine",
+      "status": 200,
+      "count": 44
+    },
+    {
+      "subject": "public_health",
+      "status": 200,
+      "count": 45
+    },
+    {
+      "subject": "finance",
+      "status": 200,
+      "count": 41
+    },
+    {
+      "subject": "economics",
+      "status": 200,
+      "count": 34
+    },
+    {
+      "subject": "law",
+      "status": 200,
+      "count": 40
+    },
+    {
+      "subject": "jurisprudence",
+      "status": 200,
+      "count": 43
+    },
+    {
+      "subject": "climate_change",
+      "status": 200,
+      "count": 50
+    },
+    {
+      "subject": "environmental_sciences",
+      "status": 200,
+      "count": 49
+    },
+    {
+      "subject": "travel",
+      "status": 200,
+      "count": 42
+    },
+    {
+      "subject": "tourism",
+      "status": 200,
+      "count": 50
+    },
+    {
+      "subject": "cookery",
+      "status": 200,
+      "count": 40
+    },
+    {
+      "subject": "food",
+      "status": 200,
+      "count": 36
+    },
+    {
+      "subject": "sports",
+      "status": 200,
+      "count": 44
+    },
+    {
+      "subject": "athletics",
+      "status": 200,
+      "count": 49
+    },
+    {
+      "subject": "art",
+      "status": 200,
+      "count": 36
+    },
+    {
+      "subject": "cultural_heritage",
+      "status": 200,
+      "count": 50
+    },
+    {
+      "subject": "history",
+      "status": 200,
+      "count": 18
+    },
+    {
+      "subject": "world_history",
+      "status": 200,
+      "count": 43
+    },
+    {
+      "subject": "agriculture",
+      "status": 200,
+      "count": 32
+    },
+    {
+      "subject": "agronomy",
+      "status": 200,
+      "count": 49
+    },
+    {
+      "subject": "political_science",
+      "status": 200,
+      "count": 29
+    },
+    {
+      "subject": "public_administration",
+      "status": 200,
+      "count": 46
+    },
+    {
+      "subject": "linguistics",
+      "status": 200,
+      "count": 47
+    },
+    {
+      "subject": "language_learning",
+      "status": 200,
+      "count": 43
+    },
+    {
+      "subject": "engineering",
+      "status": 200,
+      "count": 39
+    },
+    {
+      "subject": "mechanical_engineering",
+      "status": 200,
+      "count": 41
+    },
+    {
+      "subject": "renewable_energy",
+      "status": 200,
+      "count": 50
+    },
+    {
+      "subject": "energy",
+      "status": 200,
+      "count": 49
+    },
+    {
+      "subject": "transportation",
+      "status": 200,
+      "count": 35
+    },
+    {
+      "subject": "urban_transportation",
+      "status": 200,
+      "count": 49
+    }
+  ]
+}
