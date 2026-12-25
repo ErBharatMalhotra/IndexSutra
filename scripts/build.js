@@ -87,7 +87,7 @@ for (const members of Object.values(groups)) members.forEach((e,i) =>
   related.set(e.id,Array.from({length:Math.min(5,members.length-1)},(_,n) => members[(i+n+1)%members.length])));
 // Shared themes alone do not establish a relationship between individual records.
 for (const entry of entries) if (entry.euDataSource || entry.federalRegisterSource ||
-    entry.worldBankSource || entry.censusSource || entry.crossrefSource || entry.dataciteSource || entry.metSource)
+    entry.worldBankSource || entry.censusSource || entry.crossrefSource || entry.dataciteSource || entry.metSource || entry.foodDataSource)
   related.set(entry.id,[]);
 // Gutenberg records link to other works by the same credited author and language.
 // Unattributed works have no inferred related titles.

@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-12-25T06:04:51.943Z",
+  "indexed": 8291,
+  "checks": [
+    {
+      "file": "FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+      "dataset": "sr_legacy_food",
+      "count": 7793,
+      "sha256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+    },
+    {
+      "file": "FoodData_Central_foundation_food_csv_2026-10-29.zip",
+      "dataset": "foundation_food",
+      "count": 498,
+      "sha256": "c3158a5d1b758f56ef20ec76d93603d2bf872e739d51f5f3079e3ef46181351a"
+    }
+  ]
+}

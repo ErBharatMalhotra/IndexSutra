@@ -305,6 +305,7 @@ async function openResource(id) {
     (e.euDataSource ? '<p class="detail-meta">European data portal · Theme ' + escapeHtml(e.euDataSource.theme) + '. Check the publisher for dataset rights.</p>' : '') +
     (e.federalRegisterSource ? '<p class="detail-meta">U.S. Federal Register · ' + escapeHtml(e.federalRegisterSource.documentType) + ' · Published ' + escapeHtml(e.federalRegisterSource.publicationDate) + '. Consult the official edition for legal research.</p>' : '') +
     (e.metSource ? '<p class="detail-meta">Metropolitan Museum of Art · ' + escapeHtml(e.metSource.department) + ' · ' + escapeHtml(e.metSource.date) + '. Public-domain flag from the collection metadata.</p>' : '') +
+    (e.foodDataSource ? '<p class="detail-meta">USDA FoodData Central · ' + escapeHtml(e.foodDataSource.dataset) + ' · ' + escapeHtml(e.foodDataSource.category) + '. Consult the source for nutrient values.</p>' : '') +
     (e.worldBankSource ? '<p class="detail-meta">World Development Indicators · ' + escapeHtml(e.worldBankSource.code) + ' · ' + escapeHtml(e.worldBankSource.organization) + '.</p>' : '') +
     (e.censusSource ? '<p class="detail-meta">U.S. Census Bureau catalog · CC0 metadata.</p>' : '') +
     (e.curatedSource ? '<p class="detail-meta">Curated source: ' + escapeHtml(e.curatedSource.repo) + ' · ' + escapeHtml(e.curatedSource.section) +

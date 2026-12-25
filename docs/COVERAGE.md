@@ -12,6 +12,8 @@ The coverage report also includes `byType` and `bySource` counts for the whole c
 
 ## Sources
 
+- `data/indexes/fooddata.json` indexes food names, identifiers and categories from USDA [FoodData Central](https://fdc.nal.usda.gov/download-datasets/) SR Legacy and the latest Foundation Foods release. [USDA publishes the data under CC0](https://fdc.nal.usda.gov/). Individual nutrient values are not copied. The importer records archive checksums and checks weekly for updated Foundation releases. Run `npm run import:fooddata -- --refresh`.
+
 - `data/indexes/met-collection.json` samples up to 500 public-domain objects per department from the [Metropolitan Museum Open Access CSV](https://github.com/metmuseum/openaccess), released under CC0. Only title, object ID, department, date and artist metadata are indexed. No images are copied. The importer checks the Git LFS SHA-256 and skips unchanged snapshots. Run `npm run import:met -- --refresh`.
 
 - `data/indexes/federal-register.json` indexes titles and publication metadata for U.S. rules and proposed rules from the [Federal Register API](https://www.federalregister.gov/developers/documentation/api/v1). The web rendition is unofficial. Official GovInfo PDFs are linked when provided. The weekly refresh samples up to 150 recent documents per configured agency. Run `npm run import:federalregister -- --refresh`.
