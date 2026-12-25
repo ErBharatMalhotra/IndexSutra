@@ -34,6 +34,7 @@
     "import:research": "node scripts/import-research.js",
     "import:datacite": "node scripts/import-datacite.js",
     "import:gutenberg": "node scripts/import-gutenberg.js",
+    "import:worldbank": "node scripts/import-worldbank.js",
     "confirm:missing": "node scripts/confirm-missing-links.js"
   },
   "devDependencies": {

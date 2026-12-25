@@ -1,5 +1,9 @@
 # Coverage and evidence
 
+World Development Indicators metadata is indexed from the [World Bank API](https://api.worldbank.org/v2/indicator?source=2&format=json). Each record retains the indicator code and source organization. The [World Bank terms](https://data.worldbank.org/summary-terms-of-use) generally permit reuse under CC BY 4.0 with additional terms and exceptions for third-party data. Check individual indicator metadata before reusing data values. This index contains catalog metadata only.
+
+Run `npm run import:worldbank -- --refresh` for the weekly indicator refresh.
+
 IndexSutra indexes resources across all configured topics together. The taxonomy lives in `src/catalog.js`. Topic totals are available through `npm run stats` and the built `api/v1/coverage.json`. A resource is one canonical URL, not a unique organization or an independently certified product.
 
 ## Sources

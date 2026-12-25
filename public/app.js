@@ -296,6 +296,7 @@ async function openResource(id) {
     (e.crossrefSource ? '<p class="detail-meta">Journal: ' + escapeHtml(e.crossrefSource.journal) + ' · ' + escapeHtml(e.crossrefSource.year) + ' · DOI ' + escapeHtml(e.crossrefSource.doi) + '. Access and research validity are unverified.</p>' : '') +
     (e.dataciteSource ? '<p class="detail-meta">DataCite · ' + escapeHtml(e.dataciteSource.doi) + '. Dataset access and licensing depend on the provider.</p>' : '') +
     (e.gutenbergSource ? '<p class="detail-meta">Project Gutenberg catalog · Language ' + escapeHtml(e.gutenbergSource.language) + '. Access and rights vary by jurisdiction.</p>' : '') +
+    (e.worldBankSource ? '<p class="detail-meta">World Development Indicators · ' + escapeHtml(e.worldBankSource.code) + ' · ' + escapeHtml(e.worldBankSource.organization) + '.</p>' : '') +
     (e.curatedSource ? '<p class="detail-meta">Curated source: ' + escapeHtml(e.curatedSource.repo) + ' · ' + escapeHtml(e.curatedSource.section) +
       (e.curatedSource.license ? ' · ' + escapeHtml(e.curatedSource.license) : '') +
       (e.selfhostedSource ? ' · <a href="./third-party/selfhosted-AUTHORS.txt">Authors</a> · <a href="./third-party/selfhosted-LICENSE.txt">License</a> · Metadata adapted and deduplicated.' :

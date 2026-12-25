@@ -18,6 +18,7 @@ export function resourcePage(entry, related, base = '') {
     '<p>Pricing / access: '+html(entry.pricing || 'unknown')+'</p>' +
     (entry.dataciteSource ? '<p>DataCite metadata · '+html(entry.dataciteSource.doi)+' · '+html(entry.dataciteSource.year)+'. Dataset access and licensing depend on the provider.</p>' : '') +
     (entry.gutenbergSource ? '<p>Project Gutenberg catalog · Language '+html(entry.gutenbergSource.language)+'. Access and rights vary by jurisdiction.</p>' : '') +
+    (entry.worldBankSource ? '<p>World Development Indicators · '+html(entry.worldBankSource.code)+' · '+html(entry.worldBankSource.organization)+'.</p>' : '') +
     (entry.repositoryHealth ? '<p>GitHub repository checked '+html(entry.repositoryHealth.checkedAt)+
       (entry.repositoryHealth.archived ? ' · Archived' : ' · Public, not archived')+'.</p>' : '') +
     (entry.linkHealth ? '<p>Link HEAD check '+html(entry.linkHealth.status)+' · '+html(entry.linkHealth.checkedAt)+'.</p>' : '') +

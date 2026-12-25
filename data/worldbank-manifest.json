@@ -1,0 +1,6 @@
+{
+  "feed": "https://api.worldbank.org/v2/indicator?source=2&format=json&per_page=20000",
+  "checkedAt": "2026-12-25",
+  "rows": 1498,
+  "indexed": 1337
+}

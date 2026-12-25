@@ -64,6 +64,10 @@ test('large source adapters retain distinct provenance without article text', as
   const books = entries.filter(e => e.gutenbergSource);
   assert.ok(books.length > 10000);
   assert.ok(books.every(e => e.type === 'book' && e.url === 'https://www.gutenberg.org/ebooks/' + e.gutenbergSource.id));
+  const indicators = entries.filter(e => e.worldBankSource);
+  assert.ok(indicators.length > 1000);
+  assert.ok(indicators.every(e => e.type === 'dataset' && e.url === 'https://data.worldbank.org/indicator/' + e.worldBankSource.code &&
+    e.source.startsWith('https://api.worldbank.org/v2/indicator/')));
 });
 test('static pages escape content and sitemap uses absolute URLs', () => {
   const entry = {id:'example',name:'<script>',summary:'A & B',type:'tool',domain:'ai',url:'https://example.org/',source:'https://example.org/'};
