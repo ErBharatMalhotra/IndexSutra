@@ -52,7 +52,8 @@
     "import:rfc": "node scripts/import-rfc.js",
     "find:curated": "node scripts/find-curated.js",
     "import:ror": "node scripts/import-ror.js",
-    "import:clinical-trials": "node scripts/import-clinical-trials.js"
+    "import:clinical-trials": "node scripts/import-clinical-trials.js",
+    "import:canada": "node scripts/import-canada-data.js"
   },
   "devDependencies": {
     "fflate": "^0.8.4",

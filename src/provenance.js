@@ -1,10 +1,12 @@
 export const SOURCES = {
+  canada:'Canada Open Government Portal',
   clinicaltrials:'ClinicalTrials.gov',
   ror:'Research Organization Registry',
   rfc:'RFC Editor Index', usgs:'USGS Earthquake Catalog', gbif:'GBIF Backbone Taxonomy', ghcn:'NOAA GHCN-Daily', exoplanets:'NASA Exoplanet Archive', gutenberg:'Project Gutenberg', crossref:'Crossref', datacite:'DataCite',
   worldbank:'World Bank', worldbankprojects:'World Bank Projects', census:'U.S. Census Bureau', openlibrary:'Open Library', eudata:'European data portal', federalregister:'Federal Register', met:'Metropolitan Museum of Art', fooddata:'USDA FoodData Central', glottolog:'Glottolog', geonames:'GeoNames', wikidata:'Wikidata', curated:'Curated lists', community:'Other submissions'
 };
 export function sourceKind(entry) {
+  if (entry.canadaSource) return 'canada';
   if (entry.clinicalTrialSource) return 'clinicaltrials';
   if (entry.rorSource) return 'ror';
   if (entry.rfcSource) return 'rfc';

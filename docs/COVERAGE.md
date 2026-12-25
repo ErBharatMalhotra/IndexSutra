@@ -85,3 +85,13 @@ recruitment status does not establish treatment effectiveness or safety. Study d
 may be subject to third-party rights; consult the
 [terms](https://clinicaltrials.gov/about-site/terms-conditions) for reuse.
 Run `npm run import:clinical-trials -- --refresh` for the monthly refresh.
+
+## Canada Open Government datasets
+
+The [Canada Open Government API](https://open.canada.ca/en/access-our-application-programming-interface-api)
+supplies active public dataset metadata. Only records explicitly marked
+`ca-ogl-lgo` are included. The publisher and source link accompany the
+[Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada/).
+Metadata is adapted and classified by IndexSutra using portal topics, title rules
+and subjects. Dataset contents are not copied. Check individual records for third-party rights.
+Run `npm run import:canada -- --refresh` for the weekly refresh.

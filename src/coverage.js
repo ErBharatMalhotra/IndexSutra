@@ -8,6 +8,7 @@ export function coverage(entries) {
   for (const entry of entries) {
     for (const counts of [total,domains[domainOf(entry)]]) {
       counts.resources++;
+      if (entry.canadaSource) counts.canadaDatasets=(counts.canadaDatasets || 0)+1;
       if (entry.clinicalTrialSource) counts.clinicalTrials=(counts.clinicalTrials || 0)+1;
       counts.byType[entry.type] = (counts.byType[entry.type] || 0) + 1;
       const source = sourceKind(entry);

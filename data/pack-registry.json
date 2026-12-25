@@ -1,5 +1,180 @@
 [
   {
+    "id": "canada-agriculture",
+    "file": "canada-agriculture.json.gz",
+    "domain": "agriculture",
+    "source": "canada",
+    "prefix": "canada-agriculture-dataset-"
+  },
+  {
+    "id": "canada-arts",
+    "file": "canada-arts.json.gz",
+    "domain": "arts",
+    "source": "canada",
+    "prefix": "canada-arts-dataset-"
+  },
+  {
+    "id": "canada-biology",
+    "file": "canada-biology.json.gz",
+    "domain": "biology",
+    "source": "canada",
+    "prefix": "canada-biology-dataset-"
+  },
+  {
+    "id": "canada-business",
+    "file": "canada-business.json.gz",
+    "domain": "business",
+    "source": "canada",
+    "prefix": "canada-business-dataset-"
+  },
+  {
+    "id": "canada-data",
+    "file": "canada-data.json.gz",
+    "domain": "data",
+    "source": "canada",
+    "prefix": "canada-data-dataset-"
+  },
+  {
+    "id": "canada-education",
+    "file": "canada-education.json.gz",
+    "domain": "education",
+    "source": "canada",
+    "prefix": "canada-education-dataset-"
+  },
+  {
+    "id": "canada-energy",
+    "file": "canada-energy.json.gz",
+    "domain": "energy",
+    "source": "canada",
+    "prefix": "canada-energy-dataset-"
+  },
+  {
+    "id": "canada-engineering",
+    "file": "canada-engineering.json.gz",
+    "domain": "engineering",
+    "source": "canada",
+    "prefix": "canada-engineering-dataset-"
+  },
+  {
+    "id": "canada-environment",
+    "file": "canada-environment.json.gz",
+    "domain": "environment",
+    "source": "canada",
+    "prefix": "canada-environment-dataset-"
+  },
+  {
+    "id": "canada-finance",
+    "file": "canada-finance.json.gz",
+    "domain": "finance",
+    "source": "canada",
+    "prefix": "canada-finance-dataset-"
+  },
+  {
+    "id": "canada-food",
+    "file": "canada-food.json.gz",
+    "domain": "food",
+    "source": "canada",
+    "prefix": "canada-food-dataset-"
+  },
+  {
+    "id": "canada-general",
+    "file": "canada-general.json.gz",
+    "domain": "general",
+    "source": "canada",
+    "prefix": "canada-general-dataset-"
+  },
+  {
+    "id": "canada-geography",
+    "file": "canada-geography.json.gz",
+    "domain": "geography",
+    "source": "canada",
+    "prefix": "canada-geography-dataset-"
+  },
+  {
+    "id": "canada-geology",
+    "file": "canada-geology.json.gz",
+    "domain": "geology",
+    "source": "canada",
+    "prefix": "canada-geology-dataset-"
+  },
+  {
+    "id": "canada-government",
+    "file": "canada-government.json.gz",
+    "domain": "government",
+    "source": "canada",
+    "prefix": "canada-government-dataset-"
+  },
+  {
+    "id": "canada-health",
+    "file": "canada-health.json.gz",
+    "domain": "health",
+    "source": "canada",
+    "prefix": "canada-health-dataset-"
+  },
+  {
+    "id": "canada-history",
+    "file": "canada-history.json.gz",
+    "domain": "history",
+    "source": "canada",
+    "prefix": "canada-history-dataset-"
+  },
+  {
+    "id": "canada-infrastructure",
+    "file": "canada-infrastructure.json.gz",
+    "domain": "infrastructure",
+    "source": "canada",
+    "prefix": "canada-infrastructure-dataset-"
+  },
+  {
+    "id": "canada-languages",
+    "file": "canada-languages.json.gz",
+    "domain": "languages",
+    "source": "canada",
+    "prefix": "canada-languages-dataset-"
+  },
+  {
+    "id": "canada-law",
+    "file": "canada-law.json.gz",
+    "domain": "law",
+    "source": "canada",
+    "prefix": "canada-law-dataset-"
+  },
+  {
+    "id": "canada-lifestyle",
+    "file": "canada-lifestyle.json.gz",
+    "domain": "lifestyle",
+    "source": "canada",
+    "prefix": "canada-lifestyle-dataset-"
+  },
+  {
+    "id": "canada-science",
+    "file": "canada-science.json.gz",
+    "domain": "science",
+    "source": "canada",
+    "prefix": "canada-science-dataset-"
+  },
+  {
+    "id": "canada-sports",
+    "file": "canada-sports.json.gz",
+    "domain": "sports",
+    "source": "canada",
+    "prefix": "canada-sports-dataset-"
+  },
+  {
+    "id": "canada-transport",
+    "file": "canada-transport.json.gz",
+    "domain": "transport",
+    "source": "canada",
+    "prefix": "canada-transport-dataset-"
+  },
+  {
+    "id": "canada-travel",
+    "file": "canada-travel.json.gz",
+    "domain": "travel",
+    "source": "canada",
+    "prefix": "canada-travel-dataset-"
+  },
+  {
     "id": "ctgov-000",
     "file": "ctgov-000.json.gz",
     "domain": "health",
