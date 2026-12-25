@@ -1,0 +1,16 @@
+{
+  "id": "discovered-2e0dfb855cbd5822",
+  "type": "reference",
+  "domain": "reading",
+  "name": "Novel",
+  "summary": "📚 Novle setting | 小说书源及软件整理 爱阅书香 / 香色闺阁 / 阅读（含字体、净化规则、TTS配置）",
+  "url": "https://github.com/tickmao/novel",
+  "source": "https://github.com/tickmao/novel",
+  "tags": [
+    "github",
+    "discovered",
+    "reading"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

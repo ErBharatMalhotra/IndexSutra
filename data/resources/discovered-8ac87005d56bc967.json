@@ -1,0 +1,16 @@
+{
+  "id": "discovered-8ac87005d56bc967",
+  "type": "tool",
+  "domain": "design",
+  "name": "plasmic",
+  "summary": "Visual builder for React. Build apps, websites, and content. Integrate with your codebase.",
+  "url": "https://github.com/plasmicapp/plasmic",
+  "source": "https://github.com/plasmicapp/plasmic",
+  "tags": [
+    "github",
+    "discovered",
+    "design"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

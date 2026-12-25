@@ -1,0 +1,16 @@
+{
+  "id": "discovered-fa12a5ea5a4a618c",
+  "type": "agent",
+  "domain": "ai",
+  "name": "Kettu",
+  "summary": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
+  "url": "https://github.com/kettuai/kettu",
+  "source": "https://github.com/kettuai/kettu",
+  "tags": [
+    "github",
+    "discovered",
+    "ai"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

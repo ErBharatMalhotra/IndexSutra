@@ -67,9 +67,9 @@
   },
   "business": {
     "query": "business",
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-25",
     "rows": 300,
-    "indexed": 136
+    "indexed": 139
   },
   "infrastructure": {
     "query": "infrastructure",

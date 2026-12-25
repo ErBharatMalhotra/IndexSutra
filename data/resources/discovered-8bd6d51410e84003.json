@@ -1,0 +1,16 @@
+{
+  "id": "discovered-8bd6d51410e84003",
+  "type": "course",
+  "domain": "education",
+  "name": "PageLM",
+  "summary": "PageLM is a community driven version of NotebookLM & a education platform that transforms study materials into interactive resources like quizzes, flashcards, notes, and podcasts.",
+  "url": "https://github.com/caviraoss/pagelm",
+  "source": "https://github.com/caviraoss/pagelm",
+  "tags": [
+    "github",
+    "discovered",
+    "education"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

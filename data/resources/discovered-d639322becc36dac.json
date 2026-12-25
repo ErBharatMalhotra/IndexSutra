@@ -1,0 +1,16 @@
+{
+  "id": "discovered-d639322becc36dac",
+  "type": "project",
+  "domain": "engineering",
+  "name": "kicad-source-mirror",
+  "summary": "This is an active mirror of the KiCad development branch, which is hosted at GitLab (updated every time something is pushed). Pull requests on GitHub are not accepted or watched.",
+  "url": "https://github.com/kicad/kicad-source-mirror",
+  "source": "https://github.com/kicad/kicad-source-mirror",
+  "tags": [
+    "github",
+    "discovered",
+    "engineering"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}
