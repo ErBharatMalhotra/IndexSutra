@@ -303,6 +303,7 @@ async function openResource(id) {
     (e.gutenbergSource ? '<p class="detail-meta">Project Gutenberg catalog · Language ' + escapeHtml(e.gutenbergSource.language) + '. Access and rights vary by jurisdiction.</p>' : '') +
     (e.openLibrarySource ? '<p class="detail-meta">Open Library work · Subject ' + escapeHtml(e.openLibrarySource.subject) + '. Availability and rights vary by edition.</p>' : '') +
     (e.euDataSource ? '<p class="detail-meta">European data portal · Theme ' + escapeHtml(e.euDataSource.theme) + '. Check the publisher for dataset rights.</p>' : '') +
+    (e.federalRegisterSource ? '<p class="detail-meta">U.S. Federal Register · ' + escapeHtml(e.federalRegisterSource.documentType) + ' · Published ' + escapeHtml(e.federalRegisterSource.publicationDate) + '. Consult the official edition for legal research.</p>' : '') +
     (e.worldBankSource ? '<p class="detail-meta">World Development Indicators · ' + escapeHtml(e.worldBankSource.code) + ' · ' + escapeHtml(e.worldBankSource.organization) + '.</p>' : '') +
     (e.censusSource ? '<p class="detail-meta">U.S. Census Bureau catalog · CC0 metadata.</p>' : '') +
     (e.curatedSource ? '<p class="detail-meta">Curated source: ' + escapeHtml(e.curatedSource.repo) + ' · ' + escapeHtml(e.curatedSource.section) +
@@ -315,6 +316,7 @@ async function openResource(id) {
     '<p class="detail-meta">Pricing: ' + escapeHtml(e.pricing || 'unknown') + ' · ' + (e.reviewedAt ? 'Reviewed ' + escapeHtml(e.reviewedAt) : 'Review date not recorded') + '</p>' +
     '<a class="detail-link" target="_blank" rel="noopener noreferrer" href="' + safeUrl(e.url) + '">Visit resource ↗</a>' +
     '<a class="detail-link" target="_blank" rel="noopener noreferrer" href="' + safeUrl(e.source) + '">Source ↗</a>' +
+    (e.federalRegisterSource?.officialPdf ? '<a class="detail-link" target="_blank" rel="noopener noreferrer" href="' + safeUrl(e.federalRegisterSource.officialPdf) + '">Official PDF ↗</a>' : '') +
     (e.via ? '<a class="detail-link" target="_blank" rel="noopener noreferrer" href="' + safeUrl(e.via) + '">Index source ↗</a>' : '') +
     '<div class="panel"><h3>Listed project badge</h3><img class="badge-preview" src="' + escapeHtml(badge) + '" alt="Listed on IndexSutra"><p class="muted">A listing badge indicates inclusion, not certification.</p><button class="text-button" id="copy-badge">Copy Markdown</button><textarea id="badge-code" class="code" readonly hidden></textarea><p id="copy-status" role="status"></p></div>';
   if (!dialog.open) dialog.showModal();

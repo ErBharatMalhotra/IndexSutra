@@ -1,0 +1,82 @@
+{
+  "checkedAt": "2026-12-25T05:42:46.827Z",
+  "limitPerAgency": 150,
+  "indexed": 1881,
+  "checks": [
+    {
+      "agency": "agriculture-department",
+      "rows": 150,
+      "added": 150
+    },
+    {
+      "agency": "education-department",
+      "rows": 150,
+      "added": 149
+    },
+    {
+      "agency": "energy-department",
+      "rows": 150,
+      "added": 148
+    },
+    {
+      "agency": "environmental-protection-agency",
+      "rows": 150,
+      "added": 150
+    },
+    {
+      "agency": "food-and-drug-administration",
+      "rows": 150,
+      "added": 150
+    },
+    {
+      "agency": "treasury-department",
+      "rows": 150,
+      "added": 145
+    },
+    {
+      "agency": "transportation-department",
+      "rows": 150,
+      "added": 149
+    },
+    {
+      "agency": "justice-department",
+      "rows": 150,
+      "added": 147
+    },
+    {
+      "agency": "national-aeronautics-and-space-administration",
+      "rows": 150,
+      "added": 147
+    },
+    {
+      "agency": "national-science-foundation",
+      "rows": 68,
+      "added": 23
+    },
+    {
+      "agency": "national-institute-of-standards-and-technology",
+      "rows": 55,
+      "added": 22
+    },
+    {
+      "agency": "labor-department",
+      "rows": 150,
+      "added": 145
+    },
+    {
+      "agency": "federal-trade-commission",
+      "rows": 150,
+      "added": 149
+    },
+    {
+      "agency": "national-archives-and-records-administration",
+      "rows": 150,
+      "added": 58
+    },
+    {
+      "agency": "small-business-administration",
+      "rows": 150,
+      "added": 149
+    }
+  ]
+}
