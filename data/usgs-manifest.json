@@ -1,0 +1,109 @@
+{
+  "checkedAt": "2026-12-25T08:11:35.814Z",
+  "startYear": 2000,
+  "endYear": 2024,
+  "minimumMagnitude": 4.5,
+  "source": "https://earthquake.usgs.gov/fdsnws/event/1/",
+  "packs": [
+    {
+      "file": "usgs-2000.json.gz",
+      "sha256": "0b5821ce733f15191d8465bd3500b34ed5604d190c947e4511714b2f894f48cd"
+    },
+    {
+      "file": "usgs-2001.json.gz",
+      "sha256": "8fc906b4d7e6500b2f30835859a4df427c79dfab0e5d94cd6c8160fc21b617e9"
+    },
+    {
+      "file": "usgs-2002.json.gz",
+      "sha256": "c988d5783ca4eb921784f79b08146368e708f4303190b30854499d48b3b2f307"
+    },
+    {
+      "file": "usgs-2003.json.gz",
+      "sha256": "5ea29b2cf5f0e2217db8ea251b9fd4cfb75ff8abc27321bf7d781b017148e0eb"
+    },
+    {
+      "file": "usgs-2004.json.gz",
+      "sha256": "f29ed5787b3a427d05e35a7757abc15121c2c710704553fce3721d422945c6e3"
+    },
+    {
+      "file": "usgs-2005.json.gz",
+      "sha256": "2feca08a247430bd4b81c8f74eb9f7e58ac9bd9de65d48f97e6f36401c709755"
+    },
+    {
+      "file": "usgs-2006.json.gz",
+      "sha256": "4a485fc6674c778276617e6d10166b79e39be9f928f68eccf0e85bc53aa56dd2"
+    },
+    {
+      "file": "usgs-2007.json.gz",
+      "sha256": "4f3f6c5d7b8df8994dc8bcecbd9f4cea843e0e5b7718dec8122e9191950664ed"
+    },
+    {
+      "file": "usgs-2008.json.gz",
+      "sha256": "bc48e6dce5cbdfda5ab7e4bb3f5dc71e4ddbbbeb3f172809e395bbb07b7ea492"
+    },
+    {
+      "file": "usgs-2009.json.gz",
+      "sha256": "8597490e0b18d9a0921ff0ef2c22b46cddd8fdc2232c211c55bc7fd2bf193301"
+    },
+    {
+      "file": "usgs-2010.json.gz",
+      "sha256": "8c0aee54081a241a45cd97bc8b7014af883d1276b1e25f3a42b9fdff162609cd"
+    },
+    {
+      "file": "usgs-2011.json.gz",
+      "sha256": "44d8721df85893e2e0db5349f6b87431b5845b1e81b658de6c5c739a492e53d8"
+    },
+    {
+      "file": "usgs-2012.json.gz",
+      "sha256": "470694f84fd6cef607f91ad5b597d34851ce3184340133729a02b4232dcb182a"
+    },
+    {
+      "file": "usgs-2013.json.gz",
+      "sha256": "b704cfe997ee9d81d90282d237a300a97a03ce1e4379946b155db1c23d55ac58"
+    },
+    {
+      "file": "usgs-2014.json.gz",
+      "sha256": "4f8fcb046e98fcab552b7a95539cd7798b7c5e43add4bc13b4dff81ab88b362a"
+    },
+    {
+      "file": "usgs-2015.json.gz",
+      "sha256": "736f515f4ad7563b25e7b220e859fb41814f6236002542374c63a21b8419cfe2"
+    },
+    {
+      "file": "usgs-2016.json.gz",
+      "sha256": "dc990e961302af90c308f68bf0f76fccca431e326a49d9fe89414a62e7190668"
+    },
+    {
+      "file": "usgs-2017.json.gz",
+      "sha256": "ff99b444fcc0065b5c95486f2def6b97131d77ed265fb30e6ce9f5753e67204c"
+    },
+    {
+      "file": "usgs-2018.json.gz",
+      "sha256": "d119b74eadca06ef44391e0f8ad212cd1470748715e3c35d8f6af7881d1a5384"
+    },
+    {
+      "file": "usgs-2019.json.gz",
+      "sha256": "f9df99ecceb346957e2189ffa35977b9c9cd2c348ba65f39a5c23fdb9a2430cb"
+    },
+    {
+      "file": "usgs-2020.json.gz",
+      "sha256": "6aaf73dbdea5124b38bcf5c3811075cd108e685a49a7a1ccfe8146aeb40ed674"
+    },
+    {
+      "file": "usgs-2021.json.gz",
+      "sha256": "1f8327d6d048aaba8df8d1260690d7728f19aa354aa076305bd9f57987a4ec0e"
+    },
+    {
+      "file": "usgs-2022.json.gz",
+      "sha256": "f5e5c7c3e4319bf22af4e6345ff2d0514e85c7e293f719b77d42597afb29c7c4"
+    },
+    {
+      "file": "usgs-2023.json.gz",
+      "sha256": "a4e5e8f7379456d2aaf6fb85d0ca01e9684a55311b323cd0f6c990725922f80d"
+    },
+    {
+      "file": "usgs-2024.json.gz",
+      "sha256": "e77ca3e275e02b05336abcca83deec6e2050a936711f8a3a0e76a06c1aeb7764"
+    }
+  ]
+}

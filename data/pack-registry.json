@@ -1,0 +1,177 @@
+[
+  {
+    "id": "usgs-2000",
+    "file": "usgs-2000.json.gz",
+    "domain": "geology",
+    "source": "usgs",
+    "prefix": "usgs-earthquake-2000-"
+  },
+  {
+    "id": "usgs-2001",
+    "file": "usgs-2001.json.gz",
+    "domain": "geology",
+    "source": "usgs",
+    "prefix": "usgs-earthquake-2001-"
+  },
+  {
+    "id": "usgs-2002",
+    "file": "usgs-2002.json.gz",
+    "domain": "geology",
+    "source": "usgs",
+    "prefix": "usgs-earthquake-2002-"
+  },
+  {
+    "id": "usgs-2003",
+    "file": "usgs-2003.json.gz",
+    "domain": "geology",
+    "source": "usgs",
+    "prefix": "usgs-earthquake-2003-"
+  },
+  {
+    "id": "usgs-2004",
+    "file": "usgs-2004.json.gz",
+    "domain": "geology",
+    "source": "usgs",
+    "prefix": "usgs-earthquake-2004-"
+  },
+  {
+    "id": "usgs-2005",
+    "file": "usgs-2005.json.gz",
+    "domain": "geology",
+    "source": "usgs",
+    "prefix": "usgs-earthquake-2005-"
+  },
+  {
+    "id": "usgs-2006",
+    "file": "usgs-2006.json.gz",
+    "domain": "geology",
+    "source": "usgs",
+    "prefix": "usgs-earthquake-2006-"
+  },
+  {
+    "id": "usgs-2007",
+    "file": "usgs-2007.json.gz",
+    "domain": "geology",
+    "source": "usgs",
+    "prefix": "usgs-earthquake-2007-"
+  },
+  {
+    "id": "usgs-2008",
+    "file": "usgs-2008.json.gz",
+    "domain": "geology",
+    "source": "usgs",
+    "prefix": "usgs-earthquake-2008-"
+  },
+  {
+    "id": "usgs-2009",
+    "file": "usgs-2009.json.gz",
+    "domain": "geology",
+    "source": "usgs",
+    "prefix": "usgs-earthquake-2009-"
+  },
+  {
+    "id": "usgs-2010",
+    "file": "usgs-2010.json.gz",
+    "domain": "geology",
+    "source": "usgs",
+    "prefix": "usgs-earthquake-2010-"
+  },
+  {
+    "id": "usgs-2011",
+    "file": "usgs-2011.json.gz",
+    "domain": "geology",
+    "source": "usgs",
+    "prefix": "usgs-earthquake-2011-"
+  },
+  {
+    "id": "usgs-2012",
+    "file": "usgs-2012.json.gz",
+    "domain": "geology",
+    "source": "usgs",
+    "prefix": "usgs-earthquake-2012-"
+  },
+  {
+    "id": "usgs-2013",
+    "file": "usgs-2013.json.gz",
+    "domain": "geology",
+    "source": "usgs",
+    "prefix": "usgs-earthquake-2013-"
+  },
+  {
+    "id": "usgs-2014",
+    "file": "usgs-2014.json.gz",
+    "domain": "geology",
+    "source": "usgs",
+    "prefix": "usgs-earthquake-2014-"
+  },
+  {
+    "id": "usgs-2015",
+    "file": "usgs-2015.json.gz",
+    "domain": "geology",
+    "source": "usgs",
+    "prefix": "usgs-earthquake-2015-"
+  },
+  {
+    "id": "usgs-2016",
+    "file": "usgs-2016.json.gz",
+    "domain": "geology",
+    "source": "usgs",
+    "prefix": "usgs-earthquake-2016-"
+  },
+  {
+    "id": "usgs-2017",
+    "file": "usgs-2017.json.gz",
+    "domain": "geology",
+    "source": "usgs",
+    "prefix": "usgs-earthquake-2017-"
+  },
+  {
+    "id": "usgs-2018",
+    "file": "usgs-2018.json.gz",
+    "domain": "geology",
+    "source": "usgs",
+    "prefix": "usgs-earthquake-2018-"
+  },
+  {
+    "id": "usgs-2019",
+    "file": "usgs-2019.json.gz",
+    "domain": "geology",
+    "source": "usgs",
+    "prefix": "usgs-earthquake-2019-"
+  },
+  {
+    "id": "usgs-2020",
+    "file": "usgs-2020.json.gz",
+    "domain": "geology",
+    "source": "usgs",
+    "prefix": "usgs-earthquake-2020-"
+  },
+  {
+    "id": "usgs-2021",
+    "file": "usgs-2021.json.gz",
+    "domain": "geology",
+    "source": "usgs",
+    "prefix": "usgs-earthquake-2021-"
+  },
+  {
+    "id": "usgs-2022",
+    "file": "usgs-2022.json.gz",
+    "domain": "geology",
+    "source": "usgs",
+    "prefix": "usgs-earthquake-2022-"
+  },
+  {
+    "id": "usgs-2023",
+    "file": "usgs-2023.json.gz",
+    "domain": "geology",
+    "source": "usgs",
+    "prefix": "usgs-earthquake-2023-"
+  },
+  {
+    "id": "usgs-2024",
+    "file": "usgs-2024.json.gz",
+    "domain": "geology",
+    "source": "usgs",
+    "prefix": "usgs-earthquake-2024-"
+  }
+]

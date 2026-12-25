@@ -74,7 +74,7 @@ Code is MIT-licensed. Original contributions are covered by [DATA-LICENSE.md](DA
 
 ## Static catalog v2
 
-The complete static catalog is described by `api/v2/manifest.json`. Read its
+The static catalog before repository-hosted packs is described by `api/v2/manifest.json`. Read its
 `base.path` relative to the manifest, then download and gunzip each
 `delta.shards[].path` relative to the same directory. Concatenate the base
 resources and delta arrays. IDs are unique across both. Existing v1 resource
@@ -90,3 +90,18 @@ GBIF Backbone Taxonomy. It does not cover the full backbone. Each record links
 to its GBIF taxon page and attributes the [GBIF Secretariat dataset](https://doi.org/10.15468/39omei)
 under CC BY 4.0. The manifest records selected clades and upstream counts.
 Run `npm run import:gbif` to refresh the sample.
+
+
+## Repository-hosted packs and static API v3
+
+Read `api/v3/manifest.json` for the complete catalog. Its `base` points to the
+v2 manifest. Add each pack's `count` records from its gzip-compressed JSON
+array at `url`. Pack URLs are absolute or relative to the site root. Published
+URLs are pinned to the Git commit used to build the site. Local builds copy
+packs to `packs/`. The local HTTP search and resource endpoints include packs.
+
+The USGS pack indexes earthquake events of magnitude 4.5 or greater from
+2000 through 2024. Event estimates can change. The source importer compares
+each year's query count with the USGS count endpoint before saving. Catalog
+packs are public GitHub repository files, so their availability depends on
+GitHub raw file access. The site loads them on demand for the Geology topic.

@@ -10,9 +10,14 @@ import { resourceBucket, isVirtualResource } from '../public/resource-buckets.js
 import { createBuildStats, recordCopiedFiles } from '../src/build-stats.js';
 const entries = await loadCatalog();
 const legacyEntries = entries.filter(e => !isVirtualResource(e));
-const virtualEntries = entries.filter(isVirtualResource);
+const virtualEntries = entries.filter(e => isVirtualResource(e) && !e.pack);
 const { readFile } = await import('node:fs/promises');
 const contributors = JSON.parse(await readFile(join(root,'data','contributors.json'),'utf8'));
+const packRegistry = JSON.parse(await readFile(join(root,'data','pack-registry.json'),'utf8'));
+const remotePacks = process.env.INDEXSUTRA_PACK_REMOTE === '1';
+const repo = process.env.GITHUB_REPOSITORY, sha = process.env.GITHUB_SHA;
+if (remotePacks && (!/^[\w.-]+\/[\w.-]+$/.test(repo || '') || !/^[a-f0-9]{40}$/.test(sha || '')))
+  throw Error('Remote packs require a GitHub repository and full commit SHA');
 for (const c of contributors) if (!/^[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,37}[a-zA-Z0-9])?$/.test(c.handle)) throw Error('Invalid contributor handle');
 const dist = join(root, 'dist');
 await rm(dist, { recursive: true, force: true });
@@ -28,6 +33,23 @@ async function write(path, content) {
   buildStats.record(path,Buffer.byteLength(content));
 }
 const json = value => JSON.stringify(value, null, 2) + '\n';
+const packs = [];
+let packOrder = entries.length;
+for (const spec of packRegistry) {
+  if (!/^[a-z0-9-]+$/.test(spec.id) || !/^[a-z0-9-]+\.json\.gz$/.test(spec.file) ||
+      !Object.hasOwn(DOMAINS,spec.domain) || !Object.hasOwn(SOURCES,spec.source)) throw Error('Invalid pack registry');
+  const members = entries.filter(e => e.pack === spec.id);
+  if (!members.length || members.some(e => !e.virtual || domainOf(e) !== spec.domain ||
+      sourceKind(e) !== spec.source || !e.id.startsWith(spec.prefix))) throw Error('Invalid pack members: ' + spec.id);
+  const url = remotePacks
+    ? 'https://raw.githubusercontent.com/' + repo + '/' + sha + '/data/indexes/' + spec.file
+    : './packs/' + spec.file;
+  packs.push({...spec,url,count:members.length,orderBase:packOrder});
+  packOrder += members.length;
+  if (!remotePacks) await write('packs/' + spec.file,await readFile(join(root,'data/indexes',spec.file)));
+}
+if (entries.some(e => e.pack && !packs.some(p => p.id === e.pack))) throw Error('Unregistered catalog pack');
+await write('data/packs.json',json(packs));
 const searchEntries = entries.map((e,order) => ({
   order,virtual:e.virtual || undefined,
   id:e.id,name:e.name,summary:e.summary,url:e.url,type:e.type,domain:domainOf(e),tags:e.tags,aliases:e.aliases,
@@ -40,9 +62,10 @@ const searchEntries = entries.map((e,order) => ({
   curatedSource:e.curatedSource ? {section:e.curatedSource.section} : undefined
 }));
 // Publish topic shards rather than a second full copy of the search catalog.
-await write('data/search-preview.json',JSON.stringify(searchEntries.slice(0,48)));
+const staticSearch = searchEntries.filter(e => !entries[e.order].pack);
+await write('data/search-preview.json',JSON.stringify(staticSearch.slice(0,48)));
 for (const domain of Object.keys(DOMAINS))
-  await write('data/search/' + domain + '.json.gz',gzipSync(JSON.stringify(searchEntries.filter(e => e.domain === domain))));
+  await write('data/search/' + domain + '.json.gz',gzipSync(JSON.stringify(staticSearch.filter(e => e.domain === domain))));
 await write('badges/listed.svg',badgeSvg());
 // Keep historical per-resource badge URLs while reducing repeated SVG bytes.
 const compactListedBadge = '<svg xmlns="http://www.w3.org/2000/svg" width="171" height="26" role="img" aria-label="Listed on IndexSutra"><rect width="171" height="26" rx="6" fill="#25204a"/><text x="9" y="17" fill="white" font-family="Arial" font-size="11">Listed on IndexSutra</text></svg>';
@@ -92,9 +115,11 @@ for (const [bucket, resources] of [...buckets].sort(([a],[b]) => a.localeCompare
   await write('api/v2/' + path,gzipSync(JSON.stringify(resources)));
   shards.push({bucket,count:resources.length,path});
 }
-await write('api/v2/manifest.json',json({version:2,total:entries.length,
+await write('api/v2/manifest.json',json({version:2,total:legacyEntries.length+virtualEntries.length,
   base:{count:legacyEntries.length,path:'../v1/resources.json'},
   delta:{count:virtualEntries.length,hash:'fnv1a32-high-byte',shards}}));
+await write('api/v3/manifest.json',json({version:3,total:entries.length,
+  base:'../v2/manifest.json',packUrlsRelativeTo:'site-root',packs}));
 let base = process.env.INDEXSUTRA_SITE_URL || '';
 if (base) {
   const url = new URL(base);
@@ -102,7 +127,7 @@ if (base) {
   base = url.href.replace(/\/*$/, '/');
 }
 const groups = Object.fromEntries(Object.keys(DOMAINS).map(d => [d,[]]));
-for (const entry of entries) groups[domainOf(entry)].push(entry);
+for (const entry of entries) if (!entry.pack) groups[domainOf(entry)].push(entry);
 const related = new Map();
 for (const members of Object.values(groups)) members.forEach((e,i) =>
   related.set(e.id,Array.from({length:Math.min(5,members.length-1)},(_,n) => members[(i+n+1)%members.length])));
@@ -144,7 +169,7 @@ for (const [domain,members] of Object.entries(groups)) {
     await write(path,topicPage(domain,members.slice((page-1)*size,page*size),page,pages,base));
   }
 }
-await write('topics/index.html',topicsIndex(Object.fromEntries(Object.entries(groups).map(([k,v]) => [k,v.length])),base));
+await write('topics/index.html',topicsIndex(Object.fromEntries(Object.keys(groups).map(k => [k,entries.filter(e => domainOf(e) === k).length])),base));
 if (base) {
   if (paths.length <= 45000) await write('sitemap.xml',sitemap(paths,base));
   else {

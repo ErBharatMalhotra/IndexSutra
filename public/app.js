@@ -1,7 +1,24 @@
 import { searchExternal, providers } from './external-search.js';
 import { resourceBucket } from './resource-buckets.js';
+import { packSearchRow } from './pack-search.js';
 import { rankResults } from './search-ranking.js';
 const taxonomy = await (await fetch('./data/taxonomy.json')).json();
+const packs = await (await fetch('./data/packs.json')).json();
+const packCache = new Map();
+async function loadPack(pack) {
+  if (!packCache.has(pack.id)) {
+    if (packCache.size >= 4) packCache.delete(packCache.keys().next().value);
+    packCache.set(pack.id,(async () => {
+      const response=await fetch(pack.url);
+      if (!response.ok) throw Error('Catalog pack unavailable: ' + pack.id);
+      const stream=response.body.pipeThrough(new DecompressionStream('gzip'));
+      const rows=await new Response(stream).json();
+      if (!Array.isArray(rows) || rows.length !== pack.count) throw Error('Invalid catalog pack');
+      return rows;
+    })().catch(error => { packCache.delete(pack.id); throw error; }));
+  }
+  return packCache.get(pack.id);
+}
 const TYPES = taxonomy.types.map(t => t.type);
 const LABELS = Object.fromEntries(taxonomy.types.map(t => [t.type, t.label]));
 const DOMAINS = Object.fromEntries(taxonomy.domains.map(d => [d.domain, d.label]));
@@ -85,7 +102,14 @@ async function loadSearchDomain(domain) {
     if (!response.ok) throw Error('Could not load this topic.');
     if (typeof DecompressionStream === 'undefined') throw Error('This browser cannot decompress the catalog. Please update your browser.');
     const stream = response.body.pipeThrough(new DecompressionStream('gzip'));
-    addSearchRows(await new Response(stream).json()); loadedDomains.add(domain);
+    addSearchRows(await new Response(stream).json());
+    const matching=packs.filter(pack => pack.domain === domain);
+    for (let i=0;i<matching.length;i+=4) {
+      const batch=await Promise.all(matching.slice(i,i+4).map(async pack =>
+        (await loadPack(pack)).map((entry,index) => packSearchRow(entry,pack,index))));
+      for (const rows of batch) addSearchRows(rows);
+    }
+    loadedDomains.add(domain);
   })().finally(() => pendingDomains.delete(domain)));
   return pendingDomains.get(domain);
 }
@@ -278,6 +302,8 @@ function renderDevelopers() {
 }
 const detailCache = new Map(), shardCache = new Map();
 async function virtualResource(id) {
+  const pack=packs.find(p => id.startsWith(p.prefix));
+  if (pack) return (await loadPack(pack)).find(e => e.id === id);
   const bucket = resourceBucket(id);
   if (!shardCache.has(bucket)) shardCache.set(bucket,(async () => {
     const response = await fetch('./api/v2/shards/' + bucket + '.json.gz');
@@ -293,7 +319,7 @@ async function openResource(id) {
   let e = detailCache.get(id);
   if (!e) {
     try {
-      if (searchById.get(id)?.virtual) e = await virtualResource(id);
+      if (packs.some(p => id.startsWith(p.prefix)) || searchById.get(id)?.virtual) e = await virtualResource(id);
       else {
         const response = await fetch('./api/v1/resources/' + id + '.json');
         e = response.ok ? await response.json() : await virtualResource(id);
@@ -327,6 +353,7 @@ async function openResource(id) {
     (e.foodDataSource ? '<p class="detail-meta">USDA FoodData Central · ' + escapeHtml(e.foodDataSource.dataset) + ' · ' + escapeHtml(e.foodDataSource.category) + '. Consult the source for nutrient values.</p>' : '') +
     (e.glottologSource ? '<p class="detail-meta">Glottolog · ' + escapeHtml(e.glottologSource.code) + ' · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Hammarström, Forkel, Haspelmath &amp; Bank, Max Planck Institute for Evolutionary Anthropology. Metadata adapted.</p>' : '') +
     (e.worldBankProjectSource ? '<p class="detail-meta">World Bank project ' + escapeHtml(e.worldBankProjectSource.id) + ' · ' + escapeHtml(e.worldBankProjectSource.country) + ' · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Metadata adapted.</p>' : '') +
+    (e.usgsSource ? '<p class="detail-meta">USGS ComCat · ' + escapeHtml(e.usgsSource.time) + ' · Magnitude ' + escapeHtml(e.usgsSource.magnitude) + ' ' + escapeHtml(e.usgsSource.magnitudeType) + ' · Depth (km) ' + escapeHtml(e.usgsSource.depthKm ?? 'Not recorded') + ' · ' + escapeHtml(e.usgsSource.latitude) + ', ' + escapeHtml(e.usgsSource.longitude) + ' · Network ' + escapeHtml(e.usgsSource.network) + '. Event estimates may be revised.</p>' : '') +
     (e.gbifSource ? '<p class="detail-meta">GBIF Secretariat · Backbone Taxonomy · Accepted species · ' + escapeHtml(e.gbifSource.kingdom) + ' · ' + escapeHtml(e.gbifSource.family) + ' · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Metadata adapted. <a href="https://doi.org/10.15468/39omei">Dataset DOI</a></p>' : '') +
     (e.ghcnSource ? '<p class="detail-meta">NOAA GHCN-Daily · ' + escapeHtml(e.ghcnSource.latitude) + ', ' + escapeHtml(e.ghcnSource.longitude) + ' · Elevation (m) ' + escapeHtml(e.ghcnSource.elevationMeters ?? 'Not recorded') + ' · Inventory ' + escapeHtml(e.ghcnSource.firstYear) + '–' + escapeHtml(e.ghcnSource.lastYear) + ' · Elements: ' + escapeHtml(e.ghcnSource.elements.join(', ')) + '. Years span unflagged observations across elements; coverage may have gaps.</p>' : '') +
     (e.exoplanetSource ? '<p class="detail-meta">NASA Exoplanet Archive · Host ' + escapeHtml(e.exoplanetSource.host) + ' · Discovery method ' + escapeHtml(e.exoplanetSource.method || 'Not recorded') + ' · Year ' + escapeHtml(e.exoplanetSource.discoveryYear ?? 'Not recorded') + ' · Radius (Earth radii) ' + escapeHtml(e.exoplanetSource.radiusEarth ?? 'Not recorded') + ' · Orbital period (days) ' + escapeHtml(e.exoplanetSource.orbitalPeriodDays ?? 'Not recorded') + '. Composite parameters may come from different references. Consult the archive for uncertainties.</p>' : '') +

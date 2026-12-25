@@ -50,7 +50,17 @@ test('built site and read-only HTTP API serve the same catalog', async () => {
     }));
     const manifest = await (await get('/api/v2/manifest.json')).json();
     assert.equal(manifest.base.count,all.count);
-    assert.equal(shards.reduce((n,shard) => n+shard.length,0),manifest.total);
+    const v3 = await (await get('/api/v3/manifest.json')).json();
+    assert.equal(shards.reduce((n,shard) => n+shard.length,0),v3.total);
+    assert.equal(v3.total,manifest.total + v3.packs.reduce((n,p) => n+p.count,0));
+    if (v3.packs.length) {
+      const pack=v3.packs[0];
+      const response=await get('/packs/' + pack.file);
+      assert.equal(response.status,200);
+      const rows=JSON.parse(gunzipSync(Buffer.from(await response.arrayBuffer())).toString('utf8'));
+      assert.equal(rows.length,pack.count);
+      assert.equal(rows[0].pack,pack.id);
+    }
     assert.equal(manifest.total,manifest.base.count + manifest.delta.count);
     if (manifest.delta.count) {
       const part = manifest.delta.shards[0];

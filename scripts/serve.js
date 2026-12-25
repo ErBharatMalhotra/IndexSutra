@@ -15,6 +15,11 @@ for (const shard of manifest.delta.shards) {
   const bytes = await readFile(join(dist,'api/v2',shard.path));
   entries.push(...JSON.parse(gunzipSync(bytes).toString('utf8')));
 }
+const packs=JSON.parse(await readFile(join(dist,'data/packs.json'),'utf8'));
+for (const pack of packs) {
+  const bytes=await readFile(join(root,'data/indexes',pack.file));
+  entries.push(...JSON.parse(gunzipSync(bytes).toString('utf8')));
+}
 const mime = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml' };
 const sendJson = (res, status, body) => {
   res.writeHead(status, { 'Content-Type': mime['.json'], 'Access-Control-Allow-Origin': '*', 'X-Content-Type-Options': 'nosniff' });
@@ -24,6 +29,12 @@ const server = createServer(async (req, res) => {
   try {
     if (!['GET', 'HEAD'].includes(req.method)) return sendJson(res, 405, { error: 'Method not allowed' });
     const url = new URL(req.url, 'http://localhost');
+    const packFile=url.pathname.match(/^\/packs\/([a-z0-9-]+\.json\.gz)$/);
+    if (packFile && packs.some(p => p.file === packFile[1])) {
+      const bytes=await readFile(join(root,'data/indexes',packFile[1]));
+      res.writeHead(200,{'Content-Type':'application/gzip','Access-Control-Allow-Origin':'*'});
+      return res.end(req.method === 'HEAD' ? undefined : bytes);
+    }
     if (url.pathname === '/api/v1/explorers/fmhy.json') {
       try {
         const data = JSON.parse(await readFile(join(root, '.cache', 'fmhy-index.json'), 'utf8'));

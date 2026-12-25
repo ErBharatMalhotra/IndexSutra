@@ -12,7 +12,7 @@
     "build": "node scripts/build.js",
     "start": "node scripts/serve.js",
     "validate": "node scripts/validate.js",
-    "test": "node --test",
+    "test": "node --test --test-concurrency=2",
     "discover": "node scripts/discover.js",
     "import:awesome": "node scripts/import-awesome.js",
     "import:awelist": "node scripts/import-awelist.js",
@@ -47,7 +47,8 @@
     "confirm:missing": "node scripts/confirm-missing-links.js",
     "import:exoplanets": "node scripts/import-exoplanets.js",
     "import:ghcn": "node scripts/import-ghcn.js",
-    "import:gbif": "node scripts/import-gbif.js"
+    "import:gbif": "node scripts/import-gbif.js",
+    "import:usgs": "node scripts/import-usgs.js"
   },
   "devDependencies": {
     "yaml": "^2.9.1"
