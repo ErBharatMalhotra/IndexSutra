@@ -55,3 +55,16 @@ Run `npm run import:datacite -- --refresh` to refresh one rotating DataCite doma
 Run `npm run import:gutenberg -- --refresh` for a weekly catalog refresh. For a locally downloaded official CSV use `--file=PATH`.
 
 The scheduled workflow creates a draft PR. Check source terms, source changes, duplicate URLs and evidence before merging. Repository search candidates are balanced across domains and remain unreviewed until approved. Publication requires a merge. Counts can change when upstream records change or become unavailable.
+
+## Research Organization Registry
+
+The [ROR data dump](https://ror.readme.io/docs/data-dump) is CC0. IndexSutra imports
+active organizations with display names and assigns a primary domain from ROR types.
+Organizations already linked to an indexed Wikidata item are cross-referenced rather than
+counted twice. The release DOI, checksum, exclusions and domain totals are in
+`data/ror-manifest.json`. ROR website links are not independently checked. Other overlaps
+across sources can remain. Run `npm run import:ror -- --refresh` for the monthly refresh.
+
+The [quality dashboard](https://erbharatmalhotra.github.io/IndexSutra/quality/) and `api/v1/quality.json` distinguish
+recorded HEAD results, stale checks, repository evidence and product pricing reviews.
+A recorded source alone does not establish that a website is currently reachable.

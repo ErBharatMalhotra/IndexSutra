@@ -9,6 +9,7 @@ import { sourceKind, SOURCES } from '../src/provenance.js';
 import { resourceBucket, isVirtualResource } from '../public/resource-buckets.js';
 import { createBuildStats, recordCopiedFiles } from '../src/build-stats.js';
 import { createPackFilter } from '../public/pack-filter.js';
+import { qualityReport, qualityPage } from '../src/quality-report.js';
 const entries = await loadCatalog();
 const legacyEntries = entries.filter(e => !isVirtualResource(e));
 const virtualEntries = entries.filter(e => isVirtualResource(e) && !e.pack);
@@ -98,6 +99,9 @@ await write('data/taxonomy.json', json({ sources:[...sourceCounts].sort((a,b) =>
   domains: Object.entries(DOMAINS).map(([domain, label]) => ({ domain, label, count: entries.filter(e => domainOf(e) === domain).length })) }));
 await write('api/v1/resources.json', JSON.stringify({ version: 1, count: legacyEntries.length, resources: legacyEntries }));
 await write('api/v1/coverage.json',json(coverage(entries)));
+const quality=qualityReport(entries);
+await write('api/v1/quality.json',json(quality));
+await write('quality/index.html',qualityPage(quality));
 await write('api/v1/types.json', json(TYPES.map(type => ({ type, label: LABELS[type], count: legacyEntries.filter(e => e.type === type).length }))));
 for (const domain of Object.keys(DOMAINS)) {
   const resources = legacyEntries.filter(e => domainOf(e) === domain);

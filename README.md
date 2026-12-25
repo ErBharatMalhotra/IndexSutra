@@ -143,3 +143,7 @@ Packed catalog search uses a generated trigram filter per pack. A negative filte
 skips the download, while possible matches are checked against the actual resource text.
 Short queries fall back to the full catalog. Filters are built from the same searchable
 fields as the browser and may produce false positives.
+
+The public Quality page and `api/v1/quality.json` expose domain-level evidence coverage.
+The ROR importer indexes active research organizations from a CC0 release, excluding
+known Wikidata item matches. See [coverage](docs/COVERAGE.md) for limitations.
