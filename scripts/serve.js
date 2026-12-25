@@ -8,7 +8,7 @@ const dist = resolve(root, 'dist');
 try { await stat(join(dist, 'index.html')); } catch {
   console.error('Build first with npm run build.'); process.exit(1);
 }
-const entries = JSON.parse(await readFile(join(dist, 'data/catalog.json'), 'utf8'));
+const entries = JSON.parse(await readFile(join(dist, 'api/v1/resources.json'), 'utf8')).resources;
 const mime = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml' };
 const sendJson = (res, status, body) => {
   res.writeHead(status, { 'Content-Type': mime['.json'], 'Access-Control-Allow-Origin': '*', 'X-Content-Type-Options': 'nosniff' });

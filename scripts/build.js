@@ -24,7 +24,6 @@ async function write(path, content) {
   buildStats.record(path,Buffer.byteLength(content));
 }
 const json = value => JSON.stringify(value, null, 2) + '\n';
-await write('data/catalog.json', JSON.stringify(entries));
 const searchEntries = entries.map((e,order) => ({
   order,
   id:e.id,name:e.name,summary:e.summary,url:e.url,type:e.type,domain:domainOf(e),tags:e.tags,
@@ -36,8 +35,7 @@ const searchEntries = entries.map((e,order) => ({
   linkHealth:e.linkHealth ? {status:e.linkHealth.status} : undefined,
   curatedSource:e.curatedSource ? {section:e.curatedSource.section} : undefined
 }));
-// Keep the complete export available, while loading only the needed topic in the UI.
-await write('data/search.json',JSON.stringify(searchEntries));
+// Publish topic shards rather than a second full copy of the search catalog.
 await write('data/search-preview.json',JSON.stringify(searchEntries.slice(0,48)));
 for (const domain of Object.keys(DOMAINS))
   await write('data/search/' + domain + '.json',JSON.stringify(searchEntries.filter(e => e.domain === domain)));

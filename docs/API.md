@@ -2,6 +2,8 @@
 
 ## Static exports
 
+Static search data is partitioned by topic at `/data/search/<domain>.json`. The former internal `/data/search.json` and `/data/catalog.json` full copies are no longer generated. Use `/api/v1/resources.json` for the full catalog or the topic shards for search.
+
 After building, serve `dist/` from any static host.
 
 | Path | Response |

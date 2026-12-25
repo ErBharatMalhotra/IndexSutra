@@ -41,9 +41,10 @@ test('built site and read-only HTTP API serve the same catalog', async () => {
     assert.ok(topic.resources.length > 0 && topic.resources.every(r => r.domain === 'security' && r.type === 'api'));
     assert.equal((await get('/api/v1/domains')).status, 200);
     assert.equal((await get('/api/v1/domains/security.json')).status, 200);
-    const search = await (await get('/data/search.json')).json();
-    assert.equal(search.length, all.count);
-    assert.equal(search[0].source, undefined);
+    const domains = await (await get('/api/v1/domains')).json();
+    const shards = await Promise.all(domains.map(async d => (await get('/data/search/' + d.domain + '.json')).json()));
+    assert.equal(shards.reduce((n,shard) => n+shard.length,0),all.count);
+    assert.equal(shards.flat()[0].source, undefined);
     const preview = await (await get('/data/search-preview.json')).json();
     const reading = await (await get('/data/search/reading.json')).json();
     assert.ok(preview.length <= 48 && reading.length > 1000 && reading.every(r => r.domain === 'reading'));
