@@ -23,7 +23,8 @@ export const DOMAINS = {
   law:'Law & Legal', environment:'Environment & Climate', travel:'Travel & Tourism',
   food:'Food & Cooking', sports:'Sports', arts:'Arts & Culture', history:'History',
   agriculture:'Agriculture', government:'Government & Civic', languages:'Languages',
-  engineering:'Engineering', energy:'Energy', transport:'Transport', geography:'Geography & Places'
+  engineering:'Engineering', energy:'Energy', transport:'Transport', geography:'Geography & Places',
+  astronomy:'Astronomy & Space'
 };
 export const domainOf = resource => resource.domain || 'ai';
 export function canonicalUrl(value) {

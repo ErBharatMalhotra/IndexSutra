@@ -1,0 +1,8 @@
+{
+  "checkedAt": "2026-12-25T07:01:56.621Z",
+  "indexed": 6488,
+  "query": "select pl_name,hostname,discoverymethod,disc_year,pl_orbper,pl_rade,pl_bmasse,sy_dist from pscomppars",
+  "endpoint": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+  "sha256": "ca838fac423831466447697366af61320b60569901127d71db17e1c25c850bb5",
+  "documentation": "https://exoplanetarchive.ipac.caltech.edu/docs/API_PS_columns.html"
+}
