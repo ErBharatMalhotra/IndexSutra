@@ -1,0 +1,16 @@
+{
+  "id": "discovered-68d78c08f16d72ae",
+  "type": "dataset",
+  "domain": "environment",
+  "name": "tuya-local",
+  "summary": "Local support for Tuya devices in Home Assistant",
+  "url": "https://github.com/make-all/tuya-local",
+  "source": "https://github.com/make-all/tuya-local",
+  "tags": [
+    "github",
+    "discovered",
+    "environment"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

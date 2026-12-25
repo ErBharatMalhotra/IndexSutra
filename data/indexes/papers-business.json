@@ -462,48 +462,6 @@
     }
   },
   {
-    "id": "paper-1f05e09e338cdbb046d7",
-    "type": "paper",
-    "domain": "business",
-    "name": "Mining Business Risk Management",
-    "summary": "Journal article in E3S Web of Conferences (2020).",
-    "url": "https://doi.org/10.1051/e3sconf/202017404043",
-    "source": "https://api.crossref.org/works/10.1051%2Fe3sconf%2F202017404043",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1051/e3sconf/202017404043",
-      "journal": "E3S Web of Conferences",
-      "year": 2020
-    }
-  },
-  {
-    "id": "paper-adfab9158e98ed2d9b7a",
-    "type": "paper",
-    "domain": "business",
-    "name": "BUSINESS ECOSYSTEM SUSTAINABILITY MANAGEMENT",
-    "summary": "Journal article in Moscow Economic Journal (2022).",
-    "url": "https://doi.org/10.55186/2413046x_2022_7_4_212",
-    "source": "https://api.crossref.org/works/10.55186%2F2413046x_2022_7_4_212",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.55186/2413046x_2022_7_4_212",
-      "journal": "Moscow Economic Journal",
-      "year": 2022
-    }
-  },
-  {
     "id": "paper-3dde94efb7451aed6209",
     "type": "paper",
     "domain": "business",
@@ -543,6 +501,48 @@
       "doi": "10.46519/ij3dptdi.1309831",
       "journal": "International Journal of 3D Printing Technologies and Digital Industry",
       "year": 2023
+    }
+  },
+  {
+    "id": "paper-1f05e09e338cdbb046d7",
+    "type": "paper",
+    "domain": "business",
+    "name": "Mining Business Risk Management",
+    "summary": "Journal article in E3S Web of Conferences (2020).",
+    "url": "https://doi.org/10.1051/e3sconf/202017404043",
+    "source": "https://api.crossref.org/works/10.1051%2Fe3sconf%2F202017404043",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1051/e3sconf/202017404043",
+      "journal": "E3S Web of Conferences",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-adfab9158e98ed2d9b7a",
+    "type": "paper",
+    "domain": "business",
+    "name": "BUSINESS ECOSYSTEM SUSTAINABILITY MANAGEMENT",
+    "summary": "Journal article in Moscow Economic Journal (2022).",
+    "url": "https://doi.org/10.55186/2413046x_2022_7_4_212",
+    "source": "https://api.crossref.org/works/10.55186%2F2413046x_2022_7_4_212",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.55186/2413046x_2022_7_4_212",
+      "journal": "Moscow Economic Journal",
+      "year": 2022
     }
   },
   {
@@ -735,13 +735,13 @@
     }
   },
   {
-    "id": "paper-188601961005cc361266",
+    "id": "paper-40d7fdb8ec6763393f7a",
     "type": "paper",
     "domain": "business",
-    "name": "Family Business Conflict Management",
-    "summary": "Journal article in Journal of Arts, Literature, Humanities and Social Sciences (2020).",
-    "url": "https://doi.org/10.33193/jalhss.59.2020.298",
-    "source": "https://api.crossref.org/works/10.33193%2Fjalhss.59.2020.298",
+    "name": "Improving Hotel Business Management",
+    "summary": "Journal article in Bulletin of Science and Practice (2025).",
+    "url": "https://doi.org/10.33619/2414-2948/114/44",
+    "source": "https://api.crossref.org/works/10.33619%2F2414-2948%2F114%2F44",
     "tags": [
       "business",
       "research",
@@ -750,9 +750,9 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.33193/jalhss.59.2020.298",
-      "journal": "Journal of Arts, Literature, Humanities and Social Sciences",
-      "year": 2020
+      "doi": "10.33619/2414-2948/114/44",
+      "journal": "Bulletin of Science and Practice",
+      "year": 2025
     }
   },
   {
@@ -777,27 +777,6 @@
     }
   },
   {
-    "id": "paper-40d7fdb8ec6763393f7a",
-    "type": "paper",
-    "domain": "business",
-    "name": "Improving Hotel Business Management",
-    "summary": "Journal article in Bulletin of Science and Practice (2025).",
-    "url": "https://doi.org/10.33619/2414-2948/114/44",
-    "source": "https://api.crossref.org/works/10.33619%2F2414-2948%2F114%2F44",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.33619/2414-2948/114/44",
-      "journal": "Bulletin of Science and Practice",
-      "year": 2025
-    }
-  },
-  {
     "id": "paper-30d6713f52d0abee82fa",
     "type": "paper",
     "domain": "business",
@@ -819,13 +798,13 @@
     }
   },
   {
-    "id": "paper-b92235ef425278cfedb8",
+    "id": "paper-188601961005cc361266",
     "type": "paper",
     "domain": "business",
-    "name": "Water Management Business Architecture",
-    "summary": "Journal article in Экономика и предпринимательство (2020).",
-    "url": "https://doi.org/10.34925/eip.2020.122.9.205",
-    "source": "https://api.crossref.org/works/10.34925%2Feip.2020.122.9.205",
+    "name": "Family Business Conflict Management",
+    "summary": "Journal article in Journal of Arts, Literature, Humanities and Social Sciences (2020).",
+    "url": "https://doi.org/10.33193/jalhss.59.2020.298",
+    "source": "https://api.crossref.org/works/10.33193%2Fjalhss.59.2020.298",
     "tags": [
       "business",
       "research",
@@ -834,8 +813,8 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.34925/eip.2020.122.9.205",
-      "journal": "Экономика и предпринимательство",
+      "doi": "10.33193/jalhss.59.2020.298",
+      "journal": "Journal of Arts, Literature, Humanities and Social Sciences",
       "year": 2020
     }
   },
@@ -858,6 +837,27 @@
       "doi": "10.52690/jswse.v3i3.408",
       "journal": "Journal of Social Work and Science Education",
       "year": 2022
+    }
+  },
+  {
+    "id": "paper-b92235ef425278cfedb8",
+    "type": "paper",
+    "domain": "business",
+    "name": "Water Management Business Architecture",
+    "summary": "Journal article in Экономика и предпринимательство (2020).",
+    "url": "https://doi.org/10.34925/eip.2020.122.9.205",
+    "source": "https://api.crossref.org/works/10.34925%2Feip.2020.122.9.205",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.34925/eip.2020.122.9.205",
+      "journal": "Экономика и предпринимательство",
+      "year": 2020
     }
   },
   {
@@ -1449,27 +1449,6 @@
     }
   },
   {
-    "id": "paper-4625d707d2512a02a0b4",
-    "type": "paper",
-    "domain": "business",
-    "name": "RESTAURANT BUSINESS MANAGEMENT: INTERNATIONAL TRENDS",
-    "summary": "Journal article in Vìsnik Sumsʹkogo deržavnogo unìversitetu (2022).",
-    "url": "https://doi.org/10.21272/1817-9215.2022.2-19",
-    "source": "https://api.crossref.org/works/10.21272%2F1817-9215.2022.2-19",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.21272/1817-9215.2022.2-19",
-      "journal": "Vìsnik Sumsʹkogo deržavnogo unìversitetu",
-      "year": 2022
-    }
-  },
-  {
     "id": "paper-de162c355773c2cd86b7",
     "type": "paper",
     "domain": "business",
@@ -1554,6 +1533,27 @@
     }
   },
   {
+    "id": "paper-582f27689b8e80651e60",
+    "type": "paper",
+    "domain": "business",
+    "name": "MANAGEMENT OF SUSTAINABLE BUSINESS DEVELOPMENT",
+    "summary": "Journal article in ECONOMIC VECTOR (2023).",
+    "url": "https://doi.org/10.36807/2411-7269-2023-4-35-31-44",
+    "source": "https://api.crossref.org/works/10.36807%2F2411-7269-2023-4-35-31-44",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.36807/2411-7269-2023-4-35-31-44",
+      "journal": "ECONOMIC VECTOR",
+      "year": 2023
+    }
+  },
+  {
     "id": "paper-0e326d72fbdebf92e987",
     "type": "paper",
     "domain": "business",
@@ -1575,13 +1575,13 @@
     }
   },
   {
-    "id": "paper-582f27689b8e80651e60",
+    "id": "paper-4625d707d2512a02a0b4",
     "type": "paper",
     "domain": "business",
-    "name": "MANAGEMENT OF SUSTAINABLE BUSINESS DEVELOPMENT",
-    "summary": "Journal article in ECONOMIC VECTOR (2023).",
-    "url": "https://doi.org/10.36807/2411-7269-2023-4-35-31-44",
-    "source": "https://api.crossref.org/works/10.36807%2F2411-7269-2023-4-35-31-44",
+    "name": "RESTAURANT BUSINESS MANAGEMENT: INTERNATIONAL TRENDS",
+    "summary": "Journal article in Vìsnik Sumsʹkogo deržavnogo unìversitetu (2022).",
+    "url": "https://doi.org/10.21272/1817-9215.2022.2-19",
+    "source": "https://api.crossref.org/works/10.21272%2F1817-9215.2022.2-19",
     "tags": [
       "business",
       "research",
@@ -1590,9 +1590,9 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.36807/2411-7269-2023-4-35-31-44",
-      "journal": "ECONOMIC VECTOR",
-      "year": 2023
+      "doi": "10.21272/1817-9215.2022.2-19",
+      "journal": "Vìsnik Sumsʹkogo deržavnogo unìversitetu",
+      "year": 2022
     }
   },
   {
@@ -1680,13 +1680,13 @@
     }
   },
   {
-    "id": "paper-535af2abf6cadf65cd2c",
+    "id": "paper-d4ccf96c303cd2e733fe",
     "type": "paper",
     "domain": "business",
-    "name": "Skills for business and management",
-    "summary": "Journal article in Journal of Learning Development in Higher Education (2021).",
-    "url": "https://doi.org/10.47408/jldhe.vi20.635",
-    "source": "https://api.crossref.org/works/10.47408%2Fjldhe.vi20.635",
+    "name": "Predictive modeling in business management",
+    "summary": "Journal article in STATISTICS, ANALYSIS, MANAGEMENT (2026).",
+    "url": "https://doi.org/10.36871/s.a.m.2026.03.03.14",
+    "source": "https://api.crossref.org/works/10.36871%2Fs.a.m.2026.03.03.14",
     "tags": [
       "business",
       "research",
@@ -1695,114 +1695,9 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.47408/jldhe.vi20.635",
-      "journal": "Journal of Learning Development in Higher Education",
-      "year": 2021
-    }
-  },
-  {
-    "id": "paper-a8ae3564d2cdd80982c9",
-    "type": "paper",
-    "domain": "business",
-    "name": "MANAGEMENT OF ENTERPRISE BUSINESS PROCESSES",
-    "summary": "Journal article in Экономика и предпринимательство (2024).",
-    "url": "https://doi.org/10.34925/eip.2024.168.7.136",
-    "source": "https://api.crossref.org/works/10.34925%2Feip.2024.168.7.136",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.34925/eip.2024.168.7.136",
-      "journal": "Экономика и предпринимательство",
-      "year": 2024
-    }
-  },
-  {
-    "id": "paper-90fe863a755d95ea64f9",
-    "type": "paper",
-    "domain": "business",
-    "name": "BUSINESS LOGISTICS MANAGEMENT PROCESS MODELLING",
-    "summary": "Journal article in European Economic Letters (2023).",
-    "url": "https://doi.org/10.52783/eel.v13i3.577",
-    "source": "https://api.crossref.org/works/10.52783%2Feel.v13i3.577",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.52783/eel.v13i3.577",
-      "journal": "European Economic Letters",
-      "year": 2023
-    }
-  },
-  {
-    "id": "paper-43ad68f9e6600e655f88",
-    "type": "paper",
-    "domain": "business",
-    "name": "BRAND MANAGEMENT IN MODEL BUSINESS",
-    "summary": "Journal article in Международный студенческий научный вестник (International Student Scientific Herald) (2018).",
-    "url": "https://doi.org/10.17513/msnv.18927",
-    "source": "https://api.crossref.org/works/10.17513%2Fmsnv.18927",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.17513/msnv.18927",
-      "journal": "Международный студенческий научный вестник (International Student Scientific Herald)",
-      "year": 2018
-    }
-  },
-  {
-    "id": "paper-7908a252a3abdbe50048",
-    "type": "paper",
-    "domain": "business",
-    "name": "Grundlagenliteratur zu Digital Business Management",
-    "summary": "Journal article in Controlling (2018).",
-    "url": "https://doi.org/10.15358/0935-0381-2018-5-86",
-    "source": "https://api.crossref.org/works/10.15358%2F0935-0381-2018-5-86",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.15358/0935-0381-2018-5-86",
-      "journal": "Controlling",
-      "year": 2018
-    }
-  },
-  {
-    "id": "paper-31587c914c367b01b2bb",
-    "type": "paper",
-    "domain": "business",
-    "name": "Sustainable business and environment management",
-    "summary": "Journal article in Management of Environmental Quality: An International Journal (2019).",
-    "url": "https://doi.org/10.1108/meq-01-2019-213",
-    "source": "https://api.crossref.org/works/10.1108%2Fmeq-01-2019-213",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1108/meq-01-2019-213",
-      "journal": "Management of Environmental Quality: An International Journal",
-      "year": 2019
+      "doi": "10.36871/s.a.m.2026.03.03.14",
+      "journal": "STATISTICS, ANALYSIS, MANAGEMENT",
+      "year": 2026
     }
   },
   {
@@ -1911,13 +1806,13 @@
     }
   },
   {
-    "id": "paper-d4ccf96c303cd2e733fe",
+    "id": "paper-535af2abf6cadf65cd2c",
     "type": "paper",
     "domain": "business",
-    "name": "Predictive modeling in business management",
-    "summary": "Journal article in STATISTICS, ANALYSIS, MANAGEMENT (2026).",
-    "url": "https://doi.org/10.36871/s.a.m.2026.03.03.14",
-    "source": "https://api.crossref.org/works/10.36871%2Fs.a.m.2026.03.03.14",
+    "name": "Skills for business and management",
+    "summary": "Journal article in Journal of Learning Development in Higher Education (2021).",
+    "url": "https://doi.org/10.47408/jldhe.vi20.635",
+    "source": "https://api.crossref.org/works/10.47408%2Fjldhe.vi20.635",
     "tags": [
       "business",
       "research",
@@ -1926,9 +1821,30 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.36871/s.a.m.2026.03.03.14",
-      "journal": "STATISTICS, ANALYSIS, MANAGEMENT",
-      "year": 2026
+      "doi": "10.47408/jldhe.vi20.635",
+      "journal": "Journal of Learning Development in Higher Education",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-a8ae3564d2cdd80982c9",
+    "type": "paper",
+    "domain": "business",
+    "name": "MANAGEMENT OF ENTERPRISE BUSINESS PROCESSES",
+    "summary": "Journal article in Экономика и предпринимательство (2024).",
+    "url": "https://doi.org/10.34925/eip.2024.168.7.136",
+    "source": "https://api.crossref.org/works/10.34925%2Feip.2024.168.7.136",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.34925/eip.2024.168.7.136",
+      "journal": "Экономика и предпринимательство",
+      "year": 2024
     }
   },
   {
@@ -1949,6 +1865,111 @@
     "crossrefSource": {
       "doi": "10.1108/bpmj-10-2016-0190",
       "journal": "Business Process Management Journal",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-90fe863a755d95ea64f9",
+    "type": "paper",
+    "domain": "business",
+    "name": "BUSINESS LOGISTICS MANAGEMENT PROCESS MODELLING",
+    "summary": "Journal article in European Economic Letters (2023).",
+    "url": "https://doi.org/10.52783/eel.v13i3.577",
+    "source": "https://api.crossref.org/works/10.52783%2Feel.v13i3.577",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.52783/eel.v13i3.577",
+      "journal": "European Economic Letters",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-43ad68f9e6600e655f88",
+    "type": "paper",
+    "domain": "business",
+    "name": "BRAND MANAGEMENT IN MODEL BUSINESS",
+    "summary": "Journal article in Международный студенческий научный вестник (International Student Scientific Herald) (2018).",
+    "url": "https://doi.org/10.17513/msnv.18927",
+    "source": "https://api.crossref.org/works/10.17513%2Fmsnv.18927",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.17513/msnv.18927",
+      "journal": "Международный студенческий научный вестник (International Student Scientific Herald)",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-7908a252a3abdbe50048",
+    "type": "paper",
+    "domain": "business",
+    "name": "Grundlagenliteratur zu Digital Business Management",
+    "summary": "Journal article in Controlling (2018).",
+    "url": "https://doi.org/10.15358/0935-0381-2018-5-86",
+    "source": "https://api.crossref.org/works/10.15358%2F0935-0381-2018-5-86",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.15358/0935-0381-2018-5-86",
+      "journal": "Controlling",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-31587c914c367b01b2bb",
+    "type": "paper",
+    "domain": "business",
+    "name": "Sustainable business and environment management",
+    "summary": "Journal article in Management of Environmental Quality: An International Journal (2019).",
+    "url": "https://doi.org/10.1108/meq-01-2019-213",
+    "source": "https://api.crossref.org/works/10.1108%2Fmeq-01-2019-213",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1108/meq-01-2019-213",
+      "journal": "Management of Environmental Quality: An International Journal",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-874e57a28afaadaf9022",
+    "type": "paper",
+    "domain": "business",
+    "name": "Business of Medicine/Practice Management",
+    "summary": "Journal article in Otolaryngology–Head and Neck Surgery (2018).",
+    "url": "https://doi.org/10.1177/0194599818785627",
+    "source": "https://api.crossref.org/works/10.1177%2F0194599818785627",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1177/0194599818785627",
+      "journal": "Otolaryngology–Head and Neck Surgery",
       "year": 2018
     }
   },
@@ -1995,13 +2016,13 @@
     }
   },
   {
-    "id": "paper-874e57a28afaadaf9022",
+    "id": "paper-135221c20d2f56605b28",
     "type": "paper",
     "domain": "business",
-    "name": "Business of Medicine/Practice Management",
-    "summary": "Journal article in Otolaryngology–Head and Neck Surgery (2018).",
-    "url": "https://doi.org/10.1177/0194599818785627",
-    "source": "https://api.crossref.org/works/10.1177%2F0194599818785627",
+    "name": "Hotel business: customer loyalty management",
+    "summary": "Journal article in E3S Web of Conferences (2022).",
+    "url": "https://doi.org/10.1051/e3sconf/202236303034",
+    "source": "https://api.crossref.org/works/10.1051%2Fe3sconf%2F202236303034",
     "tags": [
       "business",
       "research",
@@ -2010,9 +2031,30 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.1177/0194599818785627",
-      "journal": "Otolaryngology–Head and Neck Surgery",
-      "year": 2018
+      "doi": "10.1051/e3sconf/202236303034",
+      "journal": "E3S Web of Conferences",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-2b07187c44382561e25b",
+    "type": "paper",
+    "domain": "business",
+    "name": "Business Development Management in Dentistry",
+    "summary": "Journal article in Economics and Management (2019).",
+    "url": "https://doi.org/10.35854/1998-1627-2019-10-102-109",
+    "source": "https://api.crossref.org/works/10.35854%2F1998-1627-2019-10-102-109",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.35854/1998-1627-2019-10-102-109",
+      "journal": "Economics and Management",
+      "year": 2019
     }
   },
   {
@@ -2117,48 +2159,6 @@
     "crossrefSource": {
       "doi": "10.37128/2411-4413-2019-5-12",
       "journal": "\"EСONOMY. FINANСES. MANAGEMENT: Topical issues of science and practical activity\"",
-      "year": 2019
-    }
-  },
-  {
-    "id": "paper-135221c20d2f56605b28",
-    "type": "paper",
-    "domain": "business",
-    "name": "Hotel business: customer loyalty management",
-    "summary": "Journal article in E3S Web of Conferences (2022).",
-    "url": "https://doi.org/10.1051/e3sconf/202236303034",
-    "source": "https://api.crossref.org/works/10.1051%2Fe3sconf%2F202236303034",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1051/e3sconf/202236303034",
-      "journal": "E3S Web of Conferences",
-      "year": 2022
-    }
-  },
-  {
-    "id": "paper-2b07187c44382561e25b",
-    "type": "paper",
-    "domain": "business",
-    "name": "Business Development Management in Dentistry",
-    "summary": "Journal article in Economics and Management (2019).",
-    "url": "https://doi.org/10.35854/1998-1627-2019-10-102-109",
-    "source": "https://api.crossref.org/works/10.35854%2F1998-1627-2019-10-102-109",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.35854/1998-1627-2019-10-102-109",
-      "journal": "Economics and Management",
       "year": 2019
     }
   },
@@ -2289,13 +2289,13 @@
     }
   },
   {
-    "id": "paper-d1e305b0da0d868cf055",
+    "id": "paper-b39a207cab2068eb39c1",
     "type": "paper",
     "domain": "business",
-    "name": "Business Communication for Stakeholder Management",
-    "summary": "Journal article in Business Communication Research and Practice (2022).",
-    "url": "https://doi.org/10.22682/bcrp.2022.5.2.47",
-    "source": "https://api.crossref.org/works/10.22682%2Fbcrp.2022.5.2.47",
+    "name": "THE COLOURS OF BUSINESS MANAGEMENT",
+    "summary": "Journal article in Problems of Management in the 21st Century (2018).",
+    "url": "https://doi.org/10.33225/10.33225/pmc/18.13.04",
+    "source": "https://api.crossref.org/works/10.33225%2F10.33225%2Fpmc%2F18.13.04",
     "tags": [
       "business",
       "research",
@@ -2304,19 +2304,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.22682/bcrp.2022.5.2.47",
-      "journal": "Business Communication Research and Practice",
-      "year": 2022
+      "doi": "10.33225/10.33225/pmc/18.13.04",
+      "journal": "Problems of Management in the 21st Century",
+      "year": 2018
     }
   },
   {
-    "id": "paper-53fa576fbcf506cc44d8",
+    "id": "paper-d03aee660e47df3a32ac",
     "type": "paper",
     "domain": "business",
-    "name": "CLOUD TECHNOLOGIES IN BUSINESS MANAGEMENT",
-    "summary": "Journal article in Financial and credit activity problems of theory and practice (2021).",
-    "url": "https://doi.org/10.18371/fcaptp.v4i39.241318",
-    "source": "https://api.crossref.org/works/10.18371%2Ffcaptp.v4i39.241318",
+    "name": "Business of Medicine/Practice Management",
+    "summary": "Journal article in Otolaryngology–Head and Neck Surgery (2018).",
+    "url": "https://doi.org/10.1177/0194599818788083",
+    "source": "https://api.crossref.org/works/10.1177%2F0194599818788083",
     "tags": [
       "business",
       "research",
@@ -2325,30 +2325,9 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.18371/fcaptp.v4i39.241318",
-      "journal": "Financial and credit activity problems of theory and practice",
-      "year": 2021
-    }
-  },
-  {
-    "id": "paper-61caa1efb62e5a2b948a",
-    "type": "paper",
-    "domain": "business",
-    "name": "Business Management in the Wartime",
-    "summary": "Journal article in Business Inform (2024).",
-    "url": "https://doi.org/10.32983/2222-4459-2024-6-332-339",
-    "source": "https://api.crossref.org/works/10.32983%2F2222-4459-2024-6-332-339",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.32983/2222-4459-2024-6-332-339",
-      "journal": "Business Inform",
-      "year": 2024
+      "doi": "10.1177/0194599818788083",
+      "journal": "Otolaryngology–Head and Neck Surgery",
+      "year": 2018
     }
   },
   {
@@ -2457,48 +2436,6 @@
     }
   },
   {
-    "id": "paper-b39a207cab2068eb39c1",
-    "type": "paper",
-    "domain": "business",
-    "name": "THE COLOURS OF BUSINESS MANAGEMENT",
-    "summary": "Journal article in Problems of Management in the 21st Century (2018).",
-    "url": "https://doi.org/10.33225/10.33225/pmc/18.13.04",
-    "source": "https://api.crossref.org/works/10.33225%2F10.33225%2Fpmc%2F18.13.04",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.33225/10.33225/pmc/18.13.04",
-      "journal": "Problems of Management in the 21st Century",
-      "year": 2018
-    }
-  },
-  {
-    "id": "paper-d03aee660e47df3a32ac",
-    "type": "paper",
-    "domain": "business",
-    "name": "Business of Medicine/Practice Management",
-    "summary": "Journal article in Otolaryngology–Head and Neck Surgery (2018).",
-    "url": "https://doi.org/10.1177/0194599818788083",
-    "source": "https://api.crossref.org/works/10.1177%2F0194599818788083",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1177/0194599818788083",
-      "journal": "Otolaryngology–Head and Neck Surgery",
-      "year": 2018
-    }
-  },
-  {
     "id": "paper-fbcd151cf826eae1267f",
     "type": "paper",
     "domain": "business",
@@ -2538,111 +2475,6 @@
       "doi": "10.26661/2414-0287-2018-4-40-06",
       "journal": "Visnik Zaporiz'kogo nacional'nogo universitetu. Ekonomicni nauki",
       "year": 2018
-    }
-  },
-  {
-    "id": "paper-e800413be0c0367e6611",
-    "type": "paper",
-    "domain": "business",
-    "name": "Risk management in hotel business",
-    "summary": "Journal article in Gostinichnoe delo (Hotel Business) (2022).",
-    "url": "https://doi.org/10.33920/igt-2-2208-06",
-    "source": "https://api.crossref.org/works/10.33920%2Figt-2-2208-06",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.33920/igt-2-2208-06",
-      "journal": "Gostinichnoe delo (Hotel Business)",
-      "year": 2022
-    }
-  },
-  {
-    "id": "paper-70d887055e03dba6fd08",
-    "type": "paper",
-    "domain": "business",
-    "name": "Management of digital business transformation",
-    "summary": "Journal article in FINANCIAL AND CREDIT SYSTEMS: PROSPECTS FOR DEVELOPMENT (2025).",
-    "url": "https://doi.org/10.26565/2786-4995-2025-1-12",
-    "source": "https://api.crossref.org/works/10.26565%2F2786-4995-2025-1-12",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.26565/2786-4995-2025-1-12",
-      "journal": "FINANCIAL AND CREDIT SYSTEMS: PROSPECTS FOR DEVELOPMENT",
-      "year": 2025
-    }
-  },
-  {
-    "id": "paper-ab3234fc3b0e995f4d2e",
-    "type": "paper",
-    "domain": "business",
-    "name": "Business of Medicine/Practice Management",
-    "summary": "Journal article in Otolaryngology–Head and Neck Surgery (2019).",
-    "url": "https://doi.org/10.1177/0194599819858141",
-    "source": "https://api.crossref.org/works/10.1177%2F0194599819858141",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1177/0194599819858141",
-      "journal": "Otolaryngology–Head and Neck Surgery",
-      "year": 2019
-    }
-  },
-  {
-    "id": "paper-84f3c8c5e11982ceafa1",
-    "type": "paper",
-    "domain": "business",
-    "name": "Ethical issues In Business Management",
-    "summary": "Journal article in ISBR MANAGEMENT JOURNAL (2022).",
-    "url": "https://doi.org/10.52184/isbrmj.v6i02.116",
-    "source": "https://api.crossref.org/works/10.52184%2Fisbrmj.v6i02.116",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.52184/isbrmj.v6i02.116",
-      "journal": "ISBR MANAGEMENT JOURNAL",
-      "year": 2022
-    }
-  },
-  {
-    "id": "paper-11586d70fea3507d293e",
-    "type": "paper",
-    "domain": "business",
-    "name": "Business anti-crisis management mechanism",
-    "summary": "Journal article in Vestnik of Samara State University of Economics (2026).",
-    "url": "https://doi.org/10.46554/1993-0453-2026-5-259-149-155",
-    "source": "https://api.crossref.org/works/10.46554%2F1993-0453-2026-5-259-149-155",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.46554/1993-0453-2026-5-259-149-155",
-      "journal": "Vestnik of Samara State University of Economics",
-      "year": 2026
     }
   },
   {
@@ -2709,6 +2541,69 @@
     }
   },
   {
+    "id": "paper-84f3c8c5e11982ceafa1",
+    "type": "paper",
+    "domain": "business",
+    "name": "Ethical issues In Business Management",
+    "summary": "Journal article in ISBR MANAGEMENT JOURNAL (2022).",
+    "url": "https://doi.org/10.52184/isbrmj.v6i02.116",
+    "source": "https://api.crossref.org/works/10.52184%2Fisbrmj.v6i02.116",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.52184/isbrmj.v6i02.116",
+      "journal": "ISBR MANAGEMENT JOURNAL",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-11586d70fea3507d293e",
+    "type": "paper",
+    "domain": "business",
+    "name": "Business anti-crisis management mechanism",
+    "summary": "Journal article in Vestnik of Samara State University of Economics (2026).",
+    "url": "https://doi.org/10.46554/1993-0453-2026-5-259-149-155",
+    "source": "https://api.crossref.org/works/10.46554%2F1993-0453-2026-5-259-149-155",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.46554/1993-0453-2026-5-259-149-155",
+      "journal": "Vestnik of Samara State University of Economics",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-ab3234fc3b0e995f4d2e",
+    "type": "paper",
+    "domain": "business",
+    "name": "Business of Medicine/Practice Management",
+    "summary": "Journal article in Otolaryngology–Head and Neck Surgery (2019).",
+    "url": "https://doi.org/10.1177/0194599819858141",
+    "source": "https://api.crossref.org/works/10.1177%2F0194599819858141",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1177/0194599819858141",
+      "journal": "Otolaryngology–Head and Neck Surgery",
+      "year": 2019
+    }
+  },
+  {
     "id": "paper-66b9aa6572bafa95886c",
     "type": "paper",
     "domain": "business",
@@ -2751,13 +2646,13 @@
     }
   },
   {
-    "id": "paper-51fb0ae92212c7cb8b16",
+    "id": "paper-d1e305b0da0d868cf055",
     "type": "paper",
     "domain": "business",
-    "name": "Monetization Management in Restaurant Business",
-    "summary": "Journal article in Food Processing: Techniques and Technology (2021).",
-    "url": "https://doi.org/10.21603/2074-9414-2021-1-146-158",
-    "source": "https://api.crossref.org/works/10.21603%2F2074-9414-2021-1-146-158",
+    "name": "Business Communication for Stakeholder Management",
+    "summary": "Journal article in Business Communication Research and Practice (2022).",
+    "url": "https://doi.org/10.22682/bcrp.2022.5.2.47",
+    "source": "https://api.crossref.org/works/10.22682%2Fbcrp.2022.5.2.47",
     "tags": [
       "business",
       "research",
@@ -2766,19 +2661,40 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.21603/2074-9414-2021-1-146-158",
-      "journal": "Food Processing: Techniques and Technology",
+      "doi": "10.22682/bcrp.2022.5.2.47",
+      "journal": "Business Communication Research and Practice",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-53fa576fbcf506cc44d8",
+    "type": "paper",
+    "domain": "business",
+    "name": "CLOUD TECHNOLOGIES IN BUSINESS MANAGEMENT",
+    "summary": "Journal article in Financial and credit activity problems of theory and practice (2021).",
+    "url": "https://doi.org/10.18371/fcaptp.v4i39.241318",
+    "source": "https://api.crossref.org/works/10.18371%2Ffcaptp.v4i39.241318",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.18371/fcaptp.v4i39.241318",
+      "journal": "Financial and credit activity problems of theory and practice",
       "year": 2021
     }
   },
   {
-    "id": "paper-a1c707e8a6f59bc39b04",
+    "id": "paper-61caa1efb62e5a2b948a",
     "type": "paper",
     "domain": "business",
-    "name": "Business of Medicine/Practice Management",
-    "summary": "Journal article in Otolaryngology–Head and Neck Surgery (2021).",
-    "url": "https://doi.org/10.1177/01945998211030908",
-    "source": "https://api.crossref.org/works/10.1177%2F01945998211030908",
+    "name": "Business Management in the Wartime",
+    "summary": "Journal article in Business Inform (2024).",
+    "url": "https://doi.org/10.32983/2222-4459-2024-6-332-339",
+    "source": "https://api.crossref.org/works/10.32983%2F2222-4459-2024-6-332-339",
     "tags": [
       "business",
       "research",
@@ -2787,30 +2703,9 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.1177/01945998211030908",
-      "journal": "Otolaryngology–Head and Neck Surgery",
-      "year": 2021
-    }
-  },
-  {
-    "id": "paper-d6fcfb4258768c2fc5cb",
-    "type": "paper",
-    "domain": "business",
-    "name": "Chemours sells business, shuffles management",
-    "summary": "Journal article in C&EN Global Enterprise (2023).",
-    "url": "https://doi.org/10.1021/cen-10119-buscon6",
-    "source": "https://api.crossref.org/works/10.1021%2Fcen-10119-buscon6",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1021/cen-10119-buscon6",
-      "journal": "C&EN Global Enterprise",
-      "year": 2023
+      "doi": "10.32983/2222-4459-2024-6-332-339",
+      "journal": "Business Inform",
+      "year": 2024
     }
   },
   {
@@ -2832,6 +2727,69 @@
       "doi": "10.36871/ek.up.p.r.2025.04.04.017",
       "journal": "EKONOMIKA I UPRAVLENIE: PROBLEMY, RESHENIYA",
       "year": 2025
+    }
+  },
+  {
+    "id": "paper-e800413be0c0367e6611",
+    "type": "paper",
+    "domain": "business",
+    "name": "Risk management in hotel business",
+    "summary": "Journal article in Gostinichnoe delo (Hotel Business) (2022).",
+    "url": "https://doi.org/10.33920/igt-2-2208-06",
+    "source": "https://api.crossref.org/works/10.33920%2Figt-2-2208-06",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.33920/igt-2-2208-06",
+      "journal": "Gostinichnoe delo (Hotel Business)",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-70d887055e03dba6fd08",
+    "type": "paper",
+    "domain": "business",
+    "name": "Management of digital business transformation",
+    "summary": "Journal article in FINANCIAL AND CREDIT SYSTEMS: PROSPECTS FOR DEVELOPMENT (2025).",
+    "url": "https://doi.org/10.26565/2786-4995-2025-1-12",
+    "source": "https://api.crossref.org/works/10.26565%2F2786-4995-2025-1-12",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.26565/2786-4995-2025-1-12",
+      "journal": "FINANCIAL AND CREDIT SYSTEMS: PROSPECTS FOR DEVELOPMENT",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-ff3f411f12f435c829bb",
+    "type": "paper",
+    "domain": "business",
+    "name": "Business Management IA research question",
+    "summary": "Journal article in Advances in Economics and Management Research (2026).",
+    "url": "https://doi.org/10.56028/aemr.18.1.1051-1056.2026",
+    "source": "https://api.crossref.org/works/10.56028%2Faemr.18.1.1051-1056.2026",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.56028/aemr.18.1.1051-1056.2026",
+      "journal": "Advances in Economics and Management Research",
+      "year": 2026
     }
   },
   {
@@ -2979,6 +2937,69 @@
       "doi": "10.1007/s12599-021-00685-0",
       "journal": "Business & Information Systems Engineering",
       "year": 2021
+    }
+  },
+  {
+    "id": "paper-51fb0ae92212c7cb8b16",
+    "type": "paper",
+    "domain": "business",
+    "name": "Monetization Management in Restaurant Business",
+    "summary": "Journal article in Food Processing: Techniques and Technology (2021).",
+    "url": "https://doi.org/10.21603/2074-9414-2021-1-146-158",
+    "source": "https://api.crossref.org/works/10.21603%2F2074-9414-2021-1-146-158",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.21603/2074-9414-2021-1-146-158",
+      "journal": "Food Processing: Techniques and Technology",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-a1c707e8a6f59bc39b04",
+    "type": "paper",
+    "domain": "business",
+    "name": "Business of Medicine/Practice Management",
+    "summary": "Journal article in Otolaryngology–Head and Neck Surgery (2021).",
+    "url": "https://doi.org/10.1177/01945998211030908",
+    "source": "https://api.crossref.org/works/10.1177%2F01945998211030908",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1177/01945998211030908",
+      "journal": "Otolaryngology–Head and Neck Surgery",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-d6fcfb4258768c2fc5cb",
+    "type": "paper",
+    "domain": "business",
+    "name": "Chemours sells business, shuffles management",
+    "summary": "Journal article in C&EN Global Enterprise (2023).",
+    "url": "https://doi.org/10.1021/cen-10119-buscon6",
+    "source": "https://api.crossref.org/works/10.1021%2Fcen-10119-buscon6",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1021/cen-10119-buscon6",
+      "journal": "C&EN Global Enterprise",
+      "year": 2023
     }
   },
   {
@@ -3255,27 +3276,6 @@
     }
   },
   {
-    "id": "paper-c13a6b4c565b1f63344f",
-    "type": "paper",
-    "domain": "business",
-    "name": "Business Partnership Management of Business Entities: Systemic and Process Approaches",
-    "summary": "Journal article in Bulletin of Kemerovo State University. Series: Political, Sociological and Economic sciences (2022).",
-    "url": "https://doi.org/10.21603/2500-3372-2022-7-2-212-224",
-    "source": "https://api.crossref.org/works/10.21603%2F2500-3372-2022-7-2-212-224",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.21603/2500-3372-2022-7-2-212-224",
-      "journal": "Bulletin of Kemerovo State University. Series: Political, Sociological and Economic sciences",
-      "year": 2022
-    }
-  },
-  {
     "id": "paper-7de484418a463d430d81",
     "type": "paper",
     "domain": "business",
@@ -3294,6 +3294,27 @@
       "doi": "10.4018/ijoci.2019070102",
       "journal": "International Journal of Organizational and Collective Intelligence",
       "year": 2019
+    }
+  },
+  {
+    "id": "paper-c13a6b4c565b1f63344f",
+    "type": "paper",
+    "domain": "business",
+    "name": "Business Partnership Management of Business Entities: Systemic and Process Approaches",
+    "summary": "Journal article in Bulletin of Kemerovo State University. Series: Political, Sociological and Economic sciences (2022).",
+    "url": "https://doi.org/10.21603/2500-3372-2022-7-2-212-224",
+    "source": "https://api.crossref.org/works/10.21603%2F2500-3372-2022-7-2-212-224",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.21603/2500-3372-2022-7-2-212-224",
+      "journal": "Bulletin of Kemerovo State University. Series: Political, Sociological and Economic sciences",
+      "year": 2022
     }
   },
   {
@@ -3570,13 +3591,13 @@
     }
   },
   {
-    "id": "paper-3d531028524609782a4a",
+    "id": "paper-68ca7dbc1c6f12a932af",
     "type": "paper",
     "domain": "business",
-    "name": "Business process management applicability to destination country-brand management",
-    "summary": "Journal article in Benchmarking: An International Journal (2023).",
-    "url": "https://doi.org/10.1108/bij-02-2022-0086",
-    "source": "https://api.crossref.org/works/10.1108%2Fbij-02-2022-0086",
+    "name": "CONTEMPORARY MANAGEMENT PROBLEMS: MARKETING AND MANAGEMENT OF SMALL BUSINESS",
+    "summary": "Journal article in Вестник Северо-Кавказского федерального университета (2020).",
+    "url": "https://doi.org/10.37493/2307-907x.2020.3.7",
+    "source": "https://api.crossref.org/works/10.37493%2F2307-907x.2020.3.7",
     "tags": [
       "business",
       "research",
@@ -3585,9 +3606,30 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.1108/bij-02-2022-0086",
-      "journal": "Benchmarking: An International Journal",
-      "year": 2023
+      "doi": "10.37493/2307-907x.2020.3.7",
+      "journal": "Вестник Северо-Кавказского федерального университета",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-452137667c540904afe1",
+    "type": "paper",
+    "domain": "business",
+    "name": "Exploration of Human Resource Management in Enterprise Business Management",
+    "summary": "Journal article in Proceedings of Business and Economic Studies (2024).",
+    "url": "https://doi.org/10.26689/pbes.v7i1.6079",
+    "source": "https://api.crossref.org/works/10.26689%2Fpbes.v7i1.6079",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.26689/pbes.v7i1.6079",
+      "journal": "Proceedings of Business and Economic Studies",
+      "year": 2024
     }
   },
   {
@@ -3654,13 +3696,13 @@
     }
   },
   {
-    "id": "paper-452137667c540904afe1",
+    "id": "paper-3d531028524609782a4a",
     "type": "paper",
     "domain": "business",
-    "name": "Exploration of Human Resource Management in Enterprise Business Management",
-    "summary": "Journal article in Proceedings of Business and Economic Studies (2024).",
-    "url": "https://doi.org/10.26689/pbes.v7i1.6079",
-    "source": "https://api.crossref.org/works/10.26689%2Fpbes.v7i1.6079",
+    "name": "Business process management applicability to destination country-brand management",
+    "summary": "Journal article in Benchmarking: An International Journal (2023).",
+    "url": "https://doi.org/10.1108/bij-02-2022-0086",
+    "source": "https://api.crossref.org/works/10.1108%2Fbij-02-2022-0086",
     "tags": [
       "business",
       "research",
@@ -3669,30 +3711,9 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.26689/pbes.v7i1.6079",
-      "journal": "Proceedings of Business and Economic Studies",
-      "year": 2024
-    }
-  },
-  {
-    "id": "paper-68ca7dbc1c6f12a932af",
-    "type": "paper",
-    "domain": "business",
-    "name": "CONTEMPORARY MANAGEMENT PROBLEMS: MARKETING AND MANAGEMENT OF SMALL BUSINESS",
-    "summary": "Journal article in Вестник Северо-Кавказского федерального университета (2020).",
-    "url": "https://doi.org/10.37493/2307-907x.2020.3.7",
-    "source": "https://api.crossref.org/works/10.37493%2F2307-907x.2020.3.7",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.37493/2307-907x.2020.3.7",
-      "journal": "Вестник Северо-Кавказского федерального университета",
-      "year": 2020
+      "doi": "10.1108/bij-02-2022-0086",
+      "journal": "Benchmarking: An International Journal",
+      "year": 2023
     }
   },
   {
@@ -4032,6 +4053,90 @@
     }
   },
   {
+    "id": "paper-dc24a6621e20ced3f69a",
+    "type": "paper",
+    "domain": "business",
+    "name": "BUSINESS PROCESS MANAGEMENT OF THE ENTERPRISE",
+    "summary": "Journal article in Экономика и предпринимательство (2023).",
+    "url": "https://doi.org/10.34925/eip.2023.155.6.139",
+    "source": "https://api.crossref.org/works/10.34925%2Feip.2023.155.6.139",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.34925/eip.2023.155.6.139",
+      "journal": "Экономика и предпринимательство",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-c7fb65639a7a6ae03272",
+    "type": "paper",
+    "domain": "business",
+    "name": "BUSINESS RISK MANAGEMENT UNDER EPIDEMIOLOGICAL CONSTRAINTS",
+    "summary": "Journal article in Journal of Applied Research (2021).",
+    "url": "https://doi.org/10.47576/2712-7516_2021_2_4_55",
+    "source": "https://api.crossref.org/works/10.47576%2F2712-7516_2021_2_4_55",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.47576/2712-7516_2021_2_4_55",
+      "journal": "Journal of Applied Research",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-856dbd01ee06035f97e9",
+    "type": "paper",
+    "domain": "business",
+    "name": "MANAGEMENT OF TOURISM ENTERPRISES: BUSINESS INNOVATIONS",
+    "summary": "Journal article in International Humanitarian University Herald. Economics and Management (2019).",
+    "url": "https://doi.org/10.32841/2413-2675/2019-40-13",
+    "source": "https://api.crossref.org/works/10.32841%2F2413-2675%2F2019-40-13",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.32841/2413-2675/2019-40-13",
+      "journal": "International Humanitarian University Herald. Economics and Management",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-6363142830d1c864c24f",
+    "type": "paper",
+    "domain": "business",
+    "name": "Strategic workload management in digital business",
+    "summary": "Journal article in Journal of Management and Digital Business (2025).",
+    "url": "https://doi.org/10.53088/jmdb.v5i1.1531",
+    "source": "https://api.crossref.org/works/10.53088%2Fjmdb.v5i1.1531",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.53088/jmdb.v5i1.1531",
+      "journal": "Journal of Management and Digital Business",
+      "year": 2025
+    }
+  },
+  {
     "id": "paper-0483d6091b137089d2a6",
     "type": "paper",
     "domain": "business",
@@ -4137,13 +4242,13 @@
     }
   },
   {
-    "id": "paper-dc24a6621e20ced3f69a",
+    "id": "paper-384c7ffba73222223673",
     "type": "paper",
     "domain": "business",
-    "name": "BUSINESS PROCESS MANAGEMENT OF THE ENTERPRISE",
-    "summary": "Journal article in Экономика и предпринимательство (2023).",
-    "url": "https://doi.org/10.34925/eip.2023.155.6.139",
-    "source": "https://api.crossref.org/works/10.34925%2Feip.2023.155.6.139",
+    "name": "Ethical Dilemmas in Modern Business Management",
+    "summary": "Journal article in Journal of Advanced Management Studies (2024).",
+    "url": "https://doi.org/10.36676/jams.v1.i1.02",
+    "source": "https://api.crossref.org/works/10.36676%2Fjams.v1.i1.02",
     "tags": [
       "business",
       "research",
@@ -4152,19 +4257,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.34925/eip.2023.155.6.139",
-      "journal": "Экономика и предпринимательство",
-      "year": 2023
+      "doi": "10.36676/jams.v1.i1.02",
+      "journal": "Journal of Advanced Management Studies",
+      "year": 2024
     }
   },
   {
-    "id": "paper-c7fb65639a7a6ae03272",
+    "id": "paper-9301b6bcf096b8ee39a4",
     "type": "paper",
     "domain": "business",
-    "name": "BUSINESS RISK MANAGEMENT UNDER EPIDEMIOLOGICAL CONSTRAINTS",
-    "summary": "Journal article in Journal of Applied Research (2021).",
-    "url": "https://doi.org/10.47576/2712-7516_2021_2_4_55",
-    "source": "https://api.crossref.org/works/10.47576%2F2712-7516_2021_2_4_55",
+    "name": "RISK MANAGEMENT OF SEAWEED CULTIVATION BUSINESS",
+    "summary": "Journal article in Agrisocionomics: Jurnal Sosial Ekonomi Pertanian (2021).",
+    "url": "https://doi.org/10.14710/agrisocionomics.v5i2.10155",
+    "source": "https://api.crossref.org/works/10.14710%2Fagrisocionomics.v5i2.10155",
     "tags": [
       "business",
       "research",
@@ -4173,19 +4278,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.47576/2712-7516_2021_2_4_55",
-      "journal": "Journal of Applied Research",
+      "doi": "10.14710/agrisocionomics.v5i2.10155",
+      "journal": "Agrisocionomics: Jurnal Sosial Ekonomi Pertanian",
       "year": 2021
     }
   },
   {
-    "id": "paper-856dbd01ee06035f97e9",
+    "id": "paper-0dfd76af74799be33842",
     "type": "paper",
     "domain": "business",
-    "name": "MANAGEMENT OF TOURISM ENTERPRISES: BUSINESS INNOVATIONS",
-    "summary": "Journal article in International Humanitarian University Herald. Economics and Management (2019).",
-    "url": "https://doi.org/10.32841/2413-2675/2019-40-13",
-    "source": "https://api.crossref.org/works/10.32841%2F2413-2675%2F2019-40-13",
+    "name": "RECENT TRENDS IN BUSINESS AND MANAGEMENT",
+    "summary": "Journal article in EPRA International Journal of Multidisciplinary Research (IJMR) (2021).",
+    "url": "https://doi.org/10.36713/epra7966",
+    "source": "https://api.crossref.org/works/10.36713%2Fepra7966",
     "tags": [
       "business",
       "research",
@@ -4194,19 +4299,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.32841/2413-2675/2019-40-13",
-      "journal": "International Humanitarian University Herald. Economics and Management",
-      "year": 2019
+      "doi": "10.36713/epra7966",
+      "journal": "EPRA International Journal of Multidisciplinary Research (IJMR)",
+      "year": 2021
     }
   },
   {
-    "id": "paper-6363142830d1c864c24f",
+    "id": "paper-22aee07a5323e7bb2ebf",
     "type": "paper",
     "domain": "business",
-    "name": "Strategic workload management in digital business",
-    "summary": "Journal article in Journal of Management and Digital Business (2025).",
-    "url": "https://doi.org/10.53088/jmdb.v5i1.1531",
-    "source": "https://api.crossref.org/works/10.53088%2Fjmdb.v5i1.1531",
+    "name": "Use of Mathematics in Business Management",
+    "summary": "Journal article in Shaheed Smriti Journal (2024).",
+    "url": "https://doi.org/10.3126/shaheedsmriti.v13i10.76808",
+    "source": "https://api.crossref.org/works/10.3126%2Fshaheedsmriti.v13i10.76808",
     "tags": [
       "business",
       "research",
@@ -4215,9 +4320,9 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.53088/jmdb.v5i1.1531",
-      "journal": "Journal of Management and Digital Business",
-      "year": 2025
+      "doi": "10.3126/shaheedsmriti.v13i10.76808",
+      "journal": "Shaheed Smriti Journal",
+      "year": 2024
     }
   },
   {
@@ -4344,90 +4449,6 @@
       "doi": "10.3390/math11010078",
       "journal": "Mathematics",
       "year": 2022
-    }
-  },
-  {
-    "id": "paper-384c7ffba73222223673",
-    "type": "paper",
-    "domain": "business",
-    "name": "Ethical Dilemmas in Modern Business Management",
-    "summary": "Journal article in Journal of Advanced Management Studies (2024).",
-    "url": "https://doi.org/10.36676/jams.v1.i1.02",
-    "source": "https://api.crossref.org/works/10.36676%2Fjams.v1.i1.02",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.36676/jams.v1.i1.02",
-      "journal": "Journal of Advanced Management Studies",
-      "year": 2024
-    }
-  },
-  {
-    "id": "paper-9301b6bcf096b8ee39a4",
-    "type": "paper",
-    "domain": "business",
-    "name": "RISK MANAGEMENT OF SEAWEED CULTIVATION BUSINESS",
-    "summary": "Journal article in Agrisocionomics: Jurnal Sosial Ekonomi Pertanian (2021).",
-    "url": "https://doi.org/10.14710/agrisocionomics.v5i2.10155",
-    "source": "https://api.crossref.org/works/10.14710%2Fagrisocionomics.v5i2.10155",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.14710/agrisocionomics.v5i2.10155",
-      "journal": "Agrisocionomics: Jurnal Sosial Ekonomi Pertanian",
-      "year": 2021
-    }
-  },
-  {
-    "id": "paper-0dfd76af74799be33842",
-    "type": "paper",
-    "domain": "business",
-    "name": "RECENT TRENDS IN BUSINESS AND MANAGEMENT",
-    "summary": "Journal article in EPRA International Journal of Multidisciplinary Research (IJMR) (2021).",
-    "url": "https://doi.org/10.36713/epra7966",
-    "source": "https://api.crossref.org/works/10.36713%2Fepra7966",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.36713/epra7966",
-      "journal": "EPRA International Journal of Multidisciplinary Research (IJMR)",
-      "year": 2021
-    }
-  },
-  {
-    "id": "paper-22aee07a5323e7bb2ebf",
-    "type": "paper",
-    "domain": "business",
-    "name": "Use of Mathematics in Business Management",
-    "summary": "Journal article in Shaheed Smriti Journal (2024).",
-    "url": "https://doi.org/10.3126/shaheedsmriti.v13i10.76808",
-    "source": "https://api.crossref.org/works/10.3126%2Fshaheedsmriti.v13i10.76808",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.3126/shaheedsmriti.v13i10.76808",
-      "journal": "Shaheed Smriti Journal",
-      "year": 2024
     }
   },
   {
@@ -4704,174 +4725,6 @@
     }
   },
   {
-    "id": "paper-99e723c22a09f0b1e15a",
-    "type": "paper",
-    "domain": "business",
-    "name": "Marketing Management in Agri-Business Organization",
-    "summary": "Journal article in International Journal For Multidisciplinary Research (2024).",
-    "url": "https://doi.org/10.36948/ijfmr.2024.v06i04.24280",
-    "source": "https://api.crossref.org/works/10.36948%2Fijfmr.2024.v06i04.24280",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.36948/ijfmr.2024.v06i04.24280",
-      "journal": "International Journal For Multidisciplinary Research",
-      "year": 2024
-    }
-  },
-  {
-    "id": "paper-e0bc2c142ba07a94f7fc",
-    "type": "paper",
-    "domain": "business",
-    "name": "RISK ANALYSIS AND MANAGEMENT IN BUSINESS",
-    "summary": "Journal article in SOCIAL AND MANAGEMENT SCIENCES RESEARCH JOURNAL (2024).",
-    "url": "https://doi.org/10.66238/smsrj.v2i2.18",
-    "source": "https://api.crossref.org/works/10.66238%2Fsmsrj.v2i2.18",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.66238/smsrj.v2i2.18",
-      "journal": "SOCIAL AND MANAGEMENT SCIENCES RESEARCH JOURNAL",
-      "year": 2024
-    }
-  },
-  {
-    "id": "paper-0327e7a02923e63e243e",
-    "type": "paper",
-    "domain": "business",
-    "name": "PROCESS MANAGEMENT: ADAPTING TO BUSINESS CHANGES",
-    "summary": "Journal article in Экономика и предпринимательство (2023).",
-    "url": "https://doi.org/10.34925/eip.2023.156.7.179",
-    "source": "https://api.crossref.org/works/10.34925%2Feip.2023.156.7.179",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.34925/eip.2023.156.7.179",
-      "journal": "Экономика и предпринимательство",
-      "year": 2023
-    }
-  },
-  {
-    "id": "paper-22823c276d59d13eb328",
-    "type": "paper",
-    "domain": "business",
-    "name": "Social business process management in practice",
-    "summary": "Journal article in International Journal of Engineering Business Management (2018).",
-    "url": "https://doi.org/10.1177/1847979017750927",
-    "source": "https://api.crossref.org/works/10.1177%2F1847979017750927",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1177/1847979017750927",
-      "journal": "International Journal of Engineering Business Management",
-      "year": 2018
-    }
-  },
-  {
-    "id": "paper-a412cc8093af10f9129c",
-    "type": "paper",
-    "domain": "business",
-    "name": "Risk Assessment and Management in Business",
-    "summary": "Journal article in SHOTA MESKHIA STATE TEACHING UNIVERSITY OF ZUGDIDI (2025).",
-    "url": "https://doi.org/10.52340/zssu.2024.16.13",
-    "source": "https://api.crossref.org/works/10.52340%2Fzssu.2024.16.13",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.52340/zssu.2024.16.13",
-      "journal": "SHOTA MESKHIA STATE TEACHING UNIVERSITY OF ZUGDIDI",
-      "year": 2025
-    }
-  },
-  {
-    "id": "paper-d978c296bc1bd335e317",
-    "type": "paper",
-    "domain": "business",
-    "name": "HUMAN RESOURCE MANAGEMENT AND BUSINESS INTELLIGENCE",
-    "summary": "Journal article in KNOWLEDGE - International Journal (2023).",
-    "url": "https://doi.org/10.35120/kij6001101b",
-    "source": "https://api.crossref.org/works/10.35120%2Fkij6001101b",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.35120/kij6001101b",
-      "journal": "KNOWLEDGE - International Journal",
-      "year": 2023
-    }
-  },
-  {
-    "id": "paper-48e9413ac9790b7c2a9a",
-    "type": "paper",
-    "domain": "business",
-    "name": "BUSINESS REVERSE LOGISTICS MANAGEMENT AND STRATEGIES",
-    "summary": "Journal article in Revista Gênero e Interdisciplinaridade (2024).",
-    "url": "https://doi.org/10.51249/gei.v5i03.2100",
-    "source": "https://api.crossref.org/works/10.51249%2Fgei.v5i03.2100",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.51249/gei.v5i03.2100",
-      "journal": "Revista Gênero e Interdisciplinaridade",
-      "year": 2024
-    }
-  },
-  {
-    "id": "paper-d241b78a965276bc26b5",
-    "type": "paper",
-    "domain": "business",
-    "name": "Workflow Automation in Business Process Management",
-    "summary": "Journal article in International Journal of Advanced Research in Science, Communication and Technology (2022).",
-    "url": "https://doi.org/10.48175/ijarsct-4539",
-    "source": "https://api.crossref.org/works/10.48175%2Fijarsct-4539",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.48175/ijarsct-4539",
-      "journal": "International Journal of Advanced Research in Science, Communication and Technology",
-      "year": 2022
-    }
-  },
-  {
     "id": "paper-d20459b29a8cd3df5391",
     "type": "paper",
     "domain": "business",
@@ -5100,6 +4953,111 @@
       "doi": "10.32839/2304-5809/2018-12-64-71",
       "journal": "Young Scientist",
       "year": 2018
+    }
+  },
+  {
+    "id": "paper-0327e7a02923e63e243e",
+    "type": "paper",
+    "domain": "business",
+    "name": "PROCESS MANAGEMENT: ADAPTING TO BUSINESS CHANGES",
+    "summary": "Journal article in Экономика и предпринимательство (2023).",
+    "url": "https://doi.org/10.34925/eip.2023.156.7.179",
+    "source": "https://api.crossref.org/works/10.34925%2Feip.2023.156.7.179",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.34925/eip.2023.156.7.179",
+      "journal": "Экономика и предпринимательство",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-22823c276d59d13eb328",
+    "type": "paper",
+    "domain": "business",
+    "name": "Social business process management in practice",
+    "summary": "Journal article in International Journal of Engineering Business Management (2018).",
+    "url": "https://doi.org/10.1177/1847979017750927",
+    "source": "https://api.crossref.org/works/10.1177%2F1847979017750927",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1177/1847979017750927",
+      "journal": "International Journal of Engineering Business Management",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-a412cc8093af10f9129c",
+    "type": "paper",
+    "domain": "business",
+    "name": "Risk Assessment and Management in Business",
+    "summary": "Journal article in SHOTA MESKHIA STATE TEACHING UNIVERSITY OF ZUGDIDI (2025).",
+    "url": "https://doi.org/10.52340/zssu.2024.16.13",
+    "source": "https://api.crossref.org/works/10.52340%2Fzssu.2024.16.13",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.52340/zssu.2024.16.13",
+      "journal": "SHOTA MESKHIA STATE TEACHING UNIVERSITY OF ZUGDIDI",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-99e723c22a09f0b1e15a",
+    "type": "paper",
+    "domain": "business",
+    "name": "Marketing Management in Agri-Business Organization",
+    "summary": "Journal article in International Journal For Multidisciplinary Research (2024).",
+    "url": "https://doi.org/10.36948/ijfmr.2024.v06i04.24280",
+    "source": "https://api.crossref.org/works/10.36948%2Fijfmr.2024.v06i04.24280",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.36948/ijfmr.2024.v06i04.24280",
+      "journal": "International Journal For Multidisciplinary Research",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-e0bc2c142ba07a94f7fc",
+    "type": "paper",
+    "domain": "business",
+    "name": "RISK ANALYSIS AND MANAGEMENT IN BUSINESS",
+    "summary": "Journal article in SOCIAL AND MANAGEMENT SCIENCES RESEARCH JOURNAL (2024).",
+    "url": "https://doi.org/10.66238/smsrj.v2i2.18",
+    "source": "https://api.crossref.org/works/10.66238%2Fsmsrj.v2i2.18",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.66238/smsrj.v2i2.18",
+      "journal": "SOCIAL AND MANAGEMENT SCIENCES RESEARCH JOURNAL",
+      "year": 2024
     }
   },
   {
@@ -5418,6 +5376,69 @@
     }
   },
   {
+    "id": "paper-d978c296bc1bd335e317",
+    "type": "paper",
+    "domain": "business",
+    "name": "HUMAN RESOURCE MANAGEMENT AND BUSINESS INTELLIGENCE",
+    "summary": "Journal article in KNOWLEDGE - International Journal (2023).",
+    "url": "https://doi.org/10.35120/kij6001101b",
+    "source": "https://api.crossref.org/works/10.35120%2Fkij6001101b",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.35120/kij6001101b",
+      "journal": "KNOWLEDGE - International Journal",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-48e9413ac9790b7c2a9a",
+    "type": "paper",
+    "domain": "business",
+    "name": "BUSINESS REVERSE LOGISTICS MANAGEMENT AND STRATEGIES",
+    "summary": "Journal article in Revista Gênero e Interdisciplinaridade (2024).",
+    "url": "https://doi.org/10.51249/gei.v5i03.2100",
+    "source": "https://api.crossref.org/works/10.51249%2Fgei.v5i03.2100",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.51249/gei.v5i03.2100",
+      "journal": "Revista Gênero e Interdisciplinaridade",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-d241b78a965276bc26b5",
+    "type": "paper",
+    "domain": "business",
+    "name": "Workflow Automation in Business Process Management",
+    "summary": "Journal article in International Journal of Advanced Research in Science, Communication and Technology (2022).",
+    "url": "https://doi.org/10.48175/ijarsct-4539",
+    "source": "https://api.crossref.org/works/10.48175%2Fijarsct-4539",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.48175/ijarsct-4539",
+      "journal": "International Journal of Advanced Research in Science, Communication and Technology",
+      "year": 2022
+    }
+  },
+  {
     "id": "paper-baca75b625b836795d8c",
     "type": "paper",
     "domain": "business",
@@ -5667,48 +5688,6 @@
       "doi": "10.30657/hdmk.2020.44",
       "journal": "QUALITY – YESTERDAY, TODAY, TOMORROW",
       "year": 2020
-    }
-  },
-  {
-    "id": "paper-993f18ecebaf0cdeda2e",
-    "type": "paper",
-    "domain": "business",
-    "name": "World Experience of Strategic Business Management",
-    "summary": "Journal article in Journal of ECONOMICS (2024).",
-    "url": "https://doi.org/10.36719/3104-4727/1/4-8",
-    "source": "https://api.crossref.org/works/10.36719%2F3104-4727%2F1%2F4-8",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.36719/3104-4727/1/4-8",
-      "journal": "Journal of ECONOMICS",
-      "year": 2024
-    }
-  },
-  {
-    "id": "paper-3e83f91f2f87647d3b7b",
-    "type": "paper",
-    "domain": "business",
-    "name": "IMPACT OF AI ON BUSINESS MANAGEMENT",
-    "summary": "Journal article in International Journal of Engineering Science and Humanities (2024).",
-    "url": "https://doi.org/10.62904/51j6ve95",
-    "source": "https://api.crossref.org/works/10.62904%2F51j6ve95",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.62904/51j6ve95",
-      "journal": "International Journal of Engineering Science and Humanities",
-      "year": 2024
     }
   },
   {
@@ -6132,69 +6111,6 @@
     }
   },
   {
-    "id": "paper-9d1e84d10da3b9c9a171",
-    "type": "paper",
-    "domain": "business",
-    "name": "Investment Management of Business Digital Innovations",
-    "summary": "Journal article in Marketing and Management of Innovations (2020).",
-    "url": "https://doi.org/10.21272/mmi.2020.1-07",
-    "source": "https://api.crossref.org/works/10.21272%2Fmmi.2020.1-07",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.21272/mmi.2020.1-07",
-      "journal": "Marketing and Management of Innovations",
-      "year": 2020
-    }
-  },
-  {
-    "id": "paper-c6418ed15e376071971b",
-    "type": "paper",
-    "domain": "business",
-    "name": "Business process management maturity and performance",
-    "summary": "Journal article in Business Process Management Journal (2019).",
-    "url": "https://doi.org/10.1108/bpmj-08-2018-0224",
-    "source": "https://api.crossref.org/works/10.1108%2Fbpmj-08-2018-0224",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1108/bpmj-08-2018-0224",
-      "journal": "Business Process Management Journal",
-      "year": 2019
-    }
-  },
-  {
-    "id": "paper-ae001d94f86af40aaafa",
-    "type": "paper",
-    "domain": "business",
-    "name": "Conflict management strategies in family business",
-    "summary": "Journal article in Ekonomski vjesnik (2021).",
-    "url": "https://doi.org/10.51680/ev.34.1.8",
-    "source": "https://api.crossref.org/works/10.51680%2Fev.34.1.8",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.51680/ev.34.1.8",
-      "journal": "Ekonomski vjesnik",
-      "year": 2021
-    }
-  },
-  {
     "id": "paper-5d5dfc7a5c5b5f18d703",
     "type": "paper",
     "domain": "business",
@@ -6258,13 +6174,13 @@
     }
   },
   {
-    "id": "paper-c18c584dbf8e5b943147",
+    "id": "paper-c6418ed15e376071971b",
     "type": "paper",
     "domain": "business",
-    "name": "Marketing Technology in Company Business Management",
-    "summary": "Journal article in Экономика и предпринимательство (2023).",
-    "url": "https://doi.org/10.34925/eip.2022.147.10.140",
-    "source": "https://api.crossref.org/works/10.34925%2Feip.2022.147.10.140",
+    "name": "Business process management maturity and performance",
+    "summary": "Journal article in Business Process Management Journal (2019).",
+    "url": "https://doi.org/10.1108/bpmj-08-2018-0224",
+    "source": "https://api.crossref.org/works/10.1108%2Fbpmj-08-2018-0224",
     "tags": [
       "business",
       "research",
@@ -6273,51 +6189,30 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.34925/eip.2022.147.10.140",
-      "journal": "Экономика и предпринимательство",
-      "year": 2023
-    }
-  },
-  {
-    "id": "paper-f96a67ac7d8608d049db",
-    "type": "paper",
-    "domain": "business",
-    "name": "DIGITAL INNOVATIONS IN BUSINESS PROCESS MANAGEMENT",
-    "summary": "Journal article in Revista Acadêmica Online (2025).",
-    "url": "https://doi.org/10.36238/2359-5787.2025.v11n58.1620",
-    "source": "https://api.crossref.org/works/10.36238%2F2359-5787.2025.v11n58.1620",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.36238/2359-5787.2025.v11n58.1620",
-      "journal": "Revista Acadêmica Online",
-      "year": 2025
-    }
-  },
-  {
-    "id": "paper-461b8c476d7e45f98bd9",
-    "type": "paper",
-    "domain": "business",
-    "name": "Educating management accountants as business partners",
-    "summary": "Journal article in Qualitative Research in Accounting & Management (2019).",
-    "url": "https://doi.org/10.1108/qram-10-2017-0099",
-    "source": "https://api.crossref.org/works/10.1108%2Fqram-10-2017-0099",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1108/qram-10-2017-0099",
-      "journal": "Qualitative Research in Accounting & Management",
+      "doi": "10.1108/bpmj-08-2018-0224",
+      "journal": "Business Process Management Journal",
       "year": 2019
+    }
+  },
+  {
+    "id": "paper-ae001d94f86af40aaafa",
+    "type": "paper",
+    "domain": "business",
+    "name": "Conflict management strategies in family business",
+    "summary": "Journal article in Ekonomski vjesnik (2021).",
+    "url": "https://doi.org/10.51680/ev.34.1.8",
+    "source": "https://api.crossref.org/works/10.51680%2Fev.34.1.8",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.51680/ev.34.1.8",
+      "journal": "Ekonomski vjesnik",
+      "year": 2021
     }
   },
   {
@@ -6405,13 +6300,13 @@
     }
   },
   {
-    "id": "paper-bda8710cbe0b78e8f370",
+    "id": "paper-c18c584dbf8e5b943147",
     "type": "paper",
     "domain": "business",
-    "name": "Predictive Models of Business Value Management",
-    "summary": "Journal article in THE PROBLEMS OF ECONOMY (2024).",
-    "url": "https://doi.org/10.32983/2222-0712-2024-3-290-299",
-    "source": "https://api.crossref.org/works/10.32983%2F2222-0712-2024-3-290-299",
+    "name": "Marketing Technology in Company Business Management",
+    "summary": "Journal article in Экономика и предпринимательство (2023).",
+    "url": "https://doi.org/10.34925/eip.2022.147.10.140",
+    "source": "https://api.crossref.org/works/10.34925%2Feip.2022.147.10.140",
     "tags": [
       "business",
       "research",
@@ -6420,19 +6315,82 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.32983/2222-0712-2024-3-290-299",
-      "journal": "THE PROBLEMS OF ECONOMY",
+      "doi": "10.34925/eip.2022.147.10.140",
+      "journal": "Экономика и предпринимательство",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-f96a67ac7d8608d049db",
+    "type": "paper",
+    "domain": "business",
+    "name": "DIGITAL INNOVATIONS IN BUSINESS PROCESS MANAGEMENT",
+    "summary": "Journal article in Revista Acadêmica Online (2025).",
+    "url": "https://doi.org/10.36238/2359-5787.2025.v11n58.1620",
+    "source": "https://api.crossref.org/works/10.36238%2F2359-5787.2025.v11n58.1620",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.36238/2359-5787.2025.v11n58.1620",
+      "journal": "Revista Acadêmica Online",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-461b8c476d7e45f98bd9",
+    "type": "paper",
+    "domain": "business",
+    "name": "Educating management accountants as business partners",
+    "summary": "Journal article in Qualitative Research in Accounting & Management (2019).",
+    "url": "https://doi.org/10.1108/qram-10-2017-0099",
+    "source": "https://api.crossref.org/works/10.1108%2Fqram-10-2017-0099",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1108/qram-10-2017-0099",
+      "journal": "Qualitative Research in Accounting & Management",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-993f18ecebaf0cdeda2e",
+    "type": "paper",
+    "domain": "business",
+    "name": "World Experience of Strategic Business Management",
+    "summary": "Journal article in Journal of ECONOMICS (2024).",
+    "url": "https://doi.org/10.36719/3104-4727/1/4-8",
+    "source": "https://api.crossref.org/works/10.36719%2F3104-4727%2F1%2F4-8",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.36719/3104-4727/1/4-8",
+      "journal": "Journal of ECONOMICS",
       "year": 2024
     }
   },
   {
-    "id": "paper-0ced2ed16f97122f0746",
+    "id": "paper-3e83f91f2f87647d3b7b",
     "type": "paper",
     "domain": "business",
-    "name": "Business risk management programs under review",
-    "summary": "Journal article in Canadian Journal of Agricultural Economics/Revue canadienne d'agroeconomie (2020).",
-    "url": "https://doi.org/10.1111/cjag.12218",
-    "source": "https://api.crossref.org/works/10.1111%2Fcjag.12218",
+    "name": "IMPACT OF AI ON BUSINESS MANAGEMENT",
+    "summary": "Journal article in International Journal of Engineering Science and Humanities (2024).",
+    "url": "https://doi.org/10.62904/51j6ve95",
+    "source": "https://api.crossref.org/works/10.62904%2F51j6ve95",
     "tags": [
       "business",
       "research",
@@ -6441,9 +6399,9 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.1111/cjag.12218",
-      "journal": "Canadian Journal of Agricultural Economics/Revue canadienne d'agroeconomie",
-      "year": 2020
+      "doi": "10.62904/51j6ve95",
+      "journal": "International Journal of Engineering Science and Humanities",
+      "year": 2024
     }
   },
   {
@@ -6653,6 +6611,27 @@
     "crossrefSource": {
       "doi": "10.4018/ijbir.2020010103",
       "journal": "International Journal of Business Intelligence Research",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-9d1e84d10da3b9c9a171",
+    "type": "paper",
+    "domain": "business",
+    "name": "Investment Management of Business Digital Innovations",
+    "summary": "Journal article in Marketing and Management of Innovations (2020).",
+    "url": "https://doi.org/10.21272/mmi.2020.1-07",
+    "source": "https://api.crossref.org/works/10.21272%2Fmmi.2020.1-07",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.21272/mmi.2020.1-07",
+      "journal": "Marketing and Management of Innovations",
       "year": 2020
     }
   },
@@ -7056,6 +7035,48 @@
     }
   },
   {
+    "id": "paper-bda8710cbe0b78e8f370",
+    "type": "paper",
+    "domain": "business",
+    "name": "Predictive Models of Business Value Management",
+    "summary": "Journal article in THE PROBLEMS OF ECONOMY (2024).",
+    "url": "https://doi.org/10.32983/2222-0712-2024-3-290-299",
+    "source": "https://api.crossref.org/works/10.32983%2F2222-0712-2024-3-290-299",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.32983/2222-0712-2024-3-290-299",
+      "journal": "THE PROBLEMS OF ECONOMY",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-0ced2ed16f97122f0746",
+    "type": "paper",
+    "domain": "business",
+    "name": "Business risk management programs under review",
+    "summary": "Journal article in Canadian Journal of Agricultural Economics/Revue canadienne d'agroeconomie (2020).",
+    "url": "https://doi.org/10.1111/cjag.12218",
+    "source": "https://api.crossref.org/works/10.1111%2Fcjag.12218",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1111/cjag.12218",
+      "journal": "Canadian Journal of Agricultural Economics/Revue canadienne d'agroeconomie",
+      "year": 2020
+    }
+  },
+  {
     "id": "paper-bc25c56bd4016ab424e9",
     "type": "paper",
     "domain": "business",
@@ -7287,48 +7308,6 @@
     }
   },
   {
-    "id": "paper-ab6dd5f10b240e8924b5",
-    "type": "paper",
-    "domain": "business",
-    "name": "BUSINESS PROCESS MANAGEMENT IN BUSINESS STRUCTURES BASED ON SERVICE-ORIENTED ARCHITECTURE",
-    "summary": "Journal article in EKONOMIKA I UPRAVLENIE: PROBLEMY, RESHENIYA (2023).",
-    "url": "https://doi.org/10.36871/ek.up.p.r.2023.09.02.003",
-    "source": "https://api.crossref.org/works/10.36871%2Fek.up.p.r.2023.09.02.003",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.36871/ek.up.p.r.2023.09.02.003",
-      "journal": "EKONOMIKA I UPRAVLENIE: PROBLEMY, RESHENIYA",
-      "year": 2023
-    }
-  },
-  {
-    "id": "paper-e661430624d39b69a49b",
-    "type": "paper",
-    "domain": "business",
-    "name": "Management of the market business sustainability in the modern business environment",
-    "summary": "Journal article in E3S Web of Conferences (2020).",
-    "url": "https://doi.org/10.1051/e3sconf/202020803061",
-    "source": "https://api.crossref.org/works/10.1051%2Fe3sconf%2F202020803061",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1051/e3sconf/202020803061",
-      "journal": "E3S Web of Conferences",
-      "year": 2020
-    }
-  },
-  {
     "id": "paper-df917878632d0195f7a7",
     "type": "paper",
     "domain": "business",
@@ -7347,69 +7326,6 @@
       "doi": "10.1108/jidt-08-2025-0054",
       "journal": "Journal of Innovative Digital Transformation",
       "year": 2026
-    }
-  },
-  {
-    "id": "paper-1272d218d47aec08baee",
-    "type": "paper",
-    "domain": "business",
-    "name": "Financial Management and Business Communication Training for Micro Business Unit Owners",
-    "summary": "Journal article in Plakat : Jurnal Pelayanan Kepada Masyarakat (2025).",
-    "url": "https://doi.org/10.30872/plakat.v7i1.19241",
-    "source": "https://api.crossref.org/works/10.30872%2Fplakat.v7i1.19241",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.30872/plakat.v7i1.19241",
-      "journal": "Plakat : Jurnal Pelayanan Kepada Masyarakat",
-      "year": 2025
-    }
-  },
-  {
-    "id": "paper-323702a7d29dadf9f3f0",
-    "type": "paper",
-    "domain": "business",
-    "name": "Business processes as an object of management of modern business structures",
-    "summary": "Journal article in Economic journal Odessa polytechnic university (2024).",
-    "url": "https://doi.org/10.15276/ej.01.2024.4",
-    "source": "https://api.crossref.org/works/10.15276%2Fej.01.2024.4",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.15276/ej.01.2024.4",
-      "journal": "Economic journal Odessa polytechnic university",
-      "year": 2024
-    }
-  },
-  {
-    "id": "paper-3e8d9aa368a40ab68b2e",
-    "type": "paper",
-    "domain": "business",
-    "name": "Peculiarities of business systems activity in global business space: management aspect",
-    "summary": "Journal article in Galic'kij ekonomičnij visnik (2021).",
-    "url": "https://doi.org/10.33108/galicianvisnyk_tntu2021.01.138",
-    "source": "https://api.crossref.org/works/10.33108%2Fgalicianvisnyk_tntu2021.01.138",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.33108/galicianvisnyk_tntu2021.01.138",
-      "journal": "Galic'kij ekonomičnij visnik",
-      "year": 2021
     }
   },
   {
@@ -7476,6 +7392,69 @@
     }
   },
   {
+    "id": "paper-3e8d9aa368a40ab68b2e",
+    "type": "paper",
+    "domain": "business",
+    "name": "Peculiarities of business systems activity in global business space: management aspect",
+    "summary": "Journal article in Galic'kij ekonomičnij visnik (2021).",
+    "url": "https://doi.org/10.33108/galicianvisnyk_tntu2021.01.138",
+    "source": "https://api.crossref.org/works/10.33108%2Fgalicianvisnyk_tntu2021.01.138",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.33108/galicianvisnyk_tntu2021.01.138",
+      "journal": "Galic'kij ekonomičnij visnik",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-1272d218d47aec08baee",
+    "type": "paper",
+    "domain": "business",
+    "name": "Financial Management and Business Communication Training for Micro Business Unit Owners",
+    "summary": "Journal article in Plakat : Jurnal Pelayanan Kepada Masyarakat (2025).",
+    "url": "https://doi.org/10.30872/plakat.v7i1.19241",
+    "source": "https://api.crossref.org/works/10.30872%2Fplakat.v7i1.19241",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.30872/plakat.v7i1.19241",
+      "journal": "Plakat : Jurnal Pelayanan Kepada Masyarakat",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-323702a7d29dadf9f3f0",
+    "type": "paper",
+    "domain": "business",
+    "name": "Business processes as an object of management of modern business structures",
+    "summary": "Journal article in Economic journal Odessa polytechnic university (2024).",
+    "url": "https://doi.org/10.15276/ej.01.2024.4",
+    "source": "https://api.crossref.org/works/10.15276%2Fej.01.2024.4",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.15276/ej.01.2024.4",
+      "journal": "Economic journal Odessa polytechnic university",
+      "year": 2024
+    }
+  },
+  {
     "id": "paper-c72d7b71e8aaf741f553",
     "type": "paper",
     "domain": "business",
@@ -7497,13 +7476,13 @@
     }
   },
   {
-    "id": "paper-37fee0e692593d9abc57",
+    "id": "paper-ab6dd5f10b240e8924b5",
     "type": "paper",
     "domain": "business",
-    "name": "Professionalism and Family Business Management the Synergy Leading towards Business Excellence",
-    "summary": "Journal article in International Journal of Recent Technology and Engineering (IJRTE) (2019).",
-    "url": "https://doi.org/10.35940/ijrte.b1098.078219",
-    "source": "https://api.crossref.org/works/10.35940%2Fijrte.b1098.078219",
+    "name": "BUSINESS PROCESS MANAGEMENT IN BUSINESS STRUCTURES BASED ON SERVICE-ORIENTED ARCHITECTURE",
+    "summary": "Journal article in EKONOMIKA I UPRAVLENIE: PROBLEMY, RESHENIYA (2023).",
+    "url": "https://doi.org/10.36871/ek.up.p.r.2023.09.02.003",
+    "source": "https://api.crossref.org/works/10.36871%2Fek.up.p.r.2023.09.02.003",
     "tags": [
       "business",
       "research",
@@ -7512,19 +7491,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.35940/ijrte.b1098.078219",
-      "journal": "International Journal of Recent Technology and Engineering (IJRTE)",
-      "year": 2019
+      "doi": "10.36871/ek.up.p.r.2023.09.02.003",
+      "journal": "EKONOMIKA I UPRAVLENIE: PROBLEMY, RESHENIYA",
+      "year": 2023
     }
   },
   {
-    "id": "paper-a35c9197a2d0ef5a8e9a",
+    "id": "paper-e661430624d39b69a49b",
     "type": "paper",
     "domain": "business",
-    "name": "Editorial: Best Ph.D. Thesis in Business-to-Business Marketing Management Award",
-    "summary": "Journal article in Industrial Marketing Management (2022).",
-    "url": "https://doi.org/10.1016/j.indmarman.2022.07.012",
-    "source": "https://api.crossref.org/works/10.1016%2Fj.indmarman.2022.07.012",
+    "name": "Management of the market business sustainability in the modern business environment",
+    "summary": "Journal article in E3S Web of Conferences (2020).",
+    "url": "https://doi.org/10.1051/e3sconf/202020803061",
+    "source": "https://api.crossref.org/works/10.1051%2Fe3sconf%2F202020803061",
     "tags": [
       "business",
       "research",
@@ -7533,51 +7512,9 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.1016/j.indmarman.2022.07.012",
-      "journal": "Industrial Marketing Management",
-      "year": 2022
-    }
-  },
-  {
-    "id": "paper-bc6cae776cc9e0f0ae04",
-    "type": "paper",
-    "domain": "business",
-    "name": "Business to Business Relationship Management in Flexible Packaging Industry of Bangladesh",
-    "summary": "Journal article in FOCUS : Journal of International Business (2019).",
-    "url": "https://doi.org/10.17492/focus.v6i2.188849",
-    "source": "https://api.crossref.org/works/10.17492%2Ffocus.v6i2.188849",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.17492/focus.v6i2.188849",
-      "journal": "FOCUS : Journal of International Business",
-      "year": 2019
-    }
-  },
-  {
-    "id": "paper-0bf3c3e75d480b8f2c1a",
-    "type": "paper",
-    "domain": "business",
-    "name": "Sustainability in business: The impact of sustainable management on business success",
-    "summary": "Journal article in World Journal of Advanced Research and Reviews (2025).",
-    "url": "https://doi.org/10.30574/wjarr.2025.26.3.2377",
-    "source": "https://api.crossref.org/works/10.30574%2Fwjarr.2025.26.3.2377",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.30574/wjarr.2025.26.3.2377",
-      "journal": "World Journal of Advanced Research and Reviews",
-      "year": 2025
+      "doi": "10.1051/e3sconf/202020803061",
+      "journal": "E3S Web of Conferences",
+      "year": 2020
     }
   },
   {
@@ -7662,6 +7599,90 @@
       "doi": "10.1504/ijbcrm.2023.134495",
       "journal": "International Journal of Business Continuity and Risk Management",
       "year": 2023
+    }
+  },
+  {
+    "id": "paper-37fee0e692593d9abc57",
+    "type": "paper",
+    "domain": "business",
+    "name": "Professionalism and Family Business Management the Synergy Leading towards Business Excellence",
+    "summary": "Journal article in International Journal of Recent Technology and Engineering (IJRTE) (2019).",
+    "url": "https://doi.org/10.35940/ijrte.b1098.078219",
+    "source": "https://api.crossref.org/works/10.35940%2Fijrte.b1098.078219",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.35940/ijrte.b1098.078219",
+      "journal": "International Journal of Recent Technology and Engineering (IJRTE)",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-a35c9197a2d0ef5a8e9a",
+    "type": "paper",
+    "domain": "business",
+    "name": "Editorial: Best Ph.D. Thesis in Business-to-Business Marketing Management Award",
+    "summary": "Journal article in Industrial Marketing Management (2022).",
+    "url": "https://doi.org/10.1016/j.indmarman.2022.07.012",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.indmarman.2022.07.012",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1016/j.indmarman.2022.07.012",
+      "journal": "Industrial Marketing Management",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-bc6cae776cc9e0f0ae04",
+    "type": "paper",
+    "domain": "business",
+    "name": "Business to Business Relationship Management in Flexible Packaging Industry of Bangladesh",
+    "summary": "Journal article in FOCUS : Journal of International Business (2019).",
+    "url": "https://doi.org/10.17492/focus.v6i2.188849",
+    "source": "https://api.crossref.org/works/10.17492%2Ffocus.v6i2.188849",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.17492/focus.v6i2.188849",
+      "journal": "FOCUS : Journal of International Business",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-0bf3c3e75d480b8f2c1a",
+    "type": "paper",
+    "domain": "business",
+    "name": "Sustainability in business: The impact of sustainable management on business success",
+    "summary": "Journal article in World Journal of Advanced Research and Reviews (2025).",
+    "url": "https://doi.org/10.30574/wjarr.2025.26.3.2377",
+    "source": "https://api.crossref.org/works/10.30574%2Fwjarr.2025.26.3.2377",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.30574/wjarr.2025.26.3.2377",
+      "journal": "World Journal of Advanced Research and Reviews",
+      "year": 2025
     }
   },
   {
@@ -7812,27 +7833,6 @@
     }
   },
   {
-    "id": "paper-3a71d4015d5eb8ecd8dd",
-    "type": "paper",
-    "domain": "business",
-    "name": "Knowledge Management – The Foundation for a Successful Business Process Management",
-    "summary": "Journal article in Procedia - Social and Behavioral Sciences (2018).",
-    "url": "https://doi.org/10.1016/j.sbspro.2018.03.022",
-    "source": "https://api.crossref.org/works/10.1016%2Fj.sbspro.2018.03.022",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1016/j.sbspro.2018.03.022",
-      "journal": "Procedia - Social and Behavioral Sciences",
-      "year": 2018
-    }
-  },
-  {
     "id": "paper-e30f695ecb4274548eeb",
     "type": "paper",
     "domain": "business",
@@ -7851,27 +7851,6 @@
       "doi": "10.63580/iti.fi.45758",
       "journal": "Forum Implantologicum",
       "year": 2025
-    }
-  },
-  {
-    "id": "paper-4e0dbb6f26c43357ee7e",
-    "type": "paper",
-    "domain": "business",
-    "name": "Business Cost Management as a Key Aspect of Financial Management",
-    "summary": "Journal article in Education and Science without Limits Fundamental and Applied Researches (2023).",
-    "url": "https://doi.org/10.36683/2500-249x/2023-18/144-148",
-    "source": "https://api.crossref.org/works/10.36683%2F2500-249x%2F2023-18%2F144-148",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.36683/2500-249x/2023-18/144-148",
-      "journal": "Education and Science without Limits Fundamental and Applied Researches",
-      "year": 2023
     }
   },
   {
@@ -7896,6 +7875,27 @@
     }
   },
   {
+    "id": "paper-3a71d4015d5eb8ecd8dd",
+    "type": "paper",
+    "domain": "business",
+    "name": "Knowledge Management – The Foundation for a Successful Business Process Management",
+    "summary": "Journal article in Procedia - Social and Behavioral Sciences (2018).",
+    "url": "https://doi.org/10.1016/j.sbspro.2018.03.022",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.sbspro.2018.03.022",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1016/j.sbspro.2018.03.022",
+      "journal": "Procedia - Social and Behavioral Sciences",
+      "year": 2018
+    }
+  },
+  {
     "id": "paper-4277590250188fe5ae17",
     "type": "paper",
     "domain": "business",
@@ -7913,6 +7913,27 @@
     "crossrefSource": {
       "doi": "10.32832/abdidos.v7i4.1976",
       "journal": "Abdi Dosen : Jurnal Pengabdian Pada Masyarakat",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-4e0dbb6f26c43357ee7e",
+    "type": "paper",
+    "domain": "business",
+    "name": "Business Cost Management as a Key Aspect of Financial Management",
+    "summary": "Journal article in Education and Science without Limits Fundamental and Applied Researches (2023).",
+    "url": "https://doi.org/10.36683/2500-249x/2023-18/144-148",
+    "source": "https://api.crossref.org/works/10.36683%2F2500-249x%2F2023-18%2F144-148",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.36683/2500-249x/2023-18/144-148",
+      "journal": "Education and Science without Limits Fundamental and Applied Researches",
       "year": 2023
     }
   },
@@ -7938,27 +7959,6 @@
     }
   },
   {
-    "id": "paper-474d4b52a044c81fdbe2",
-    "type": "paper",
-    "domain": "business",
-    "name": "Operational Strategy and Business Management Alignment: Managing Performance Across Global Business Units",
-    "summary": "Journal article in Iconic Research and Engineering Journals (2025).",
-    "url": "https://doi.org/10.64388/irev9i4-1713662",
-    "source": "https://api.crossref.org/works/10.64388%2Firev9i4-1713662",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.64388/irev9i4-1713662",
-      "journal": "Iconic Research and Engineering Journals",
-      "year": 2025
-    }
-  },
-  {
     "id": "paper-1b98f3a6313210bf0b9e",
     "type": "paper",
     "domain": "business",
@@ -7977,6 +7977,27 @@
       "doi": "10.37124/20799136_2022_2_50_76",
       "journal": "Экономика устойчивого развития",
       "year": 2022
+    }
+  },
+  {
+    "id": "paper-474d4b52a044c81fdbe2",
+    "type": "paper",
+    "domain": "business",
+    "name": "Operational Strategy and Business Management Alignment: Managing Performance Across Global Business Units",
+    "summary": "Journal article in Iconic Research and Engineering Journals (2025).",
+    "url": "https://doi.org/10.64388/irev9i4-1713662",
+    "source": "https://api.crossref.org/works/10.64388%2Firev9i4-1713662",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.64388/irev9i4-1713662",
+      "journal": "Iconic Research and Engineering Journals",
+      "year": 2025
     }
   },
   {
@@ -8040,27 +8061,6 @@
       "doi": "10.69739/jelm.v2i1.407",
       "journal": "Journal of Education, Learning, and Management",
       "year": 2025
-    }
-  },
-  {
-    "id": "paper-59a8037b9ca4dc66ebd1",
-    "type": "paper",
-    "domain": "business",
-    "name": "Тransformation of human resource management business processes in the contemporary business environment",
-    "summary": "Journal article in Economic Systems (2026).",
-    "url": "https://doi.org/10.29030/2309-2076-2026-19-2-20-26",
-    "source": "https://api.crossref.org/works/10.29030%2F2309-2076-2026-19-2-20-26",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.29030/2309-2076-2026-19-2-20-26",
-      "journal": "Economic Systems",
-      "year": 2026
     }
   },
   {
@@ -8148,27 +8148,6 @@
     }
   },
   {
-    "id": "paper-1b462dd5eddf0ceb4d2a",
-    "type": "paper",
-    "domain": "business",
-    "name": "CONCEPTUAL MODEL OF STRATEGIC BUSINESS-TO-BUSINESS MARKETING MANAGEMENT FOR INDUSTRIAL ENTERPRISES",
-    "summary": "Journal article in Economic Scope (2026).",
-    "url": "https://doi.org/10.30838/ep.212.73-78",
-    "source": "https://api.crossref.org/works/10.30838%2Fep.212.73-78",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.30838/ep.212.73-78",
-      "journal": "Economic Scope",
-      "year": 2026
-    }
-  },
-  {
     "id": "paper-2fb38c97b186ee315e7b",
     "type": "paper",
     "domain": "business",
@@ -8229,6 +8208,48 @@
       "doi": "10.36871/ek.up.p.r.2024.06.01.031",
       "journal": "EKONOMIKA I UPRAVLENIE: PROBLEMY, RESHENIYA",
       "year": 2024
+    }
+  },
+  {
+    "id": "paper-59a8037b9ca4dc66ebd1",
+    "type": "paper",
+    "domain": "business",
+    "name": "Тransformation of human resource management business processes in the contemporary business environment",
+    "summary": "Journal article in Economic Systems (2026).",
+    "url": "https://doi.org/10.29030/2309-2076-2026-19-2-20-26",
+    "source": "https://api.crossref.org/works/10.29030%2F2309-2076-2026-19-2-20-26",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.29030/2309-2076-2026-19-2-20-26",
+      "journal": "Economic Systems",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-1b462dd5eddf0ceb4d2a",
+    "type": "paper",
+    "domain": "business",
+    "name": "CONCEPTUAL MODEL OF STRATEGIC BUSINESS-TO-BUSINESS MARKETING MANAGEMENT FOR INDUSTRIAL ENTERPRISES",
+    "summary": "Journal article in Economic Scope (2026).",
+    "url": "https://doi.org/10.30838/ep.212.73-78",
+    "source": "https://api.crossref.org/works/10.30838%2Fep.212.73-78",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.30838/ep.212.73-78",
+      "journal": "Economic Scope",
+      "year": 2026
     }
   },
   {
@@ -8568,27 +8589,6 @@
     }
   },
   {
-    "id": "paper-e94ab984d5d5713c54e6",
-    "type": "paper",
-    "domain": "business",
-    "name": "Business ecosystem management: a capabilities-based view",
-    "summary": "Journal article in Cadernos EBAPE.BR (2023).",
-    "url": "https://doi.org/10.1590/1679-395120220306x",
-    "source": "https://api.crossref.org/works/10.1590%2F1679-395120220306x",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1590/1679-395120220306x",
-      "journal": "Cadernos EBAPE.BR",
-      "year": 2023
-    }
-  },
-  {
     "id": "paper-76dc595a1efd25372869",
     "type": "paper",
     "domain": "business",
@@ -8628,6 +8628,27 @@
       "doi": "10.31866/2709-846x.2.2021.246735",
       "journal": "Socio-Cultural Management Journal",
       "year": 2021
+    }
+  },
+  {
+    "id": "paper-e94ab984d5d5713c54e6",
+    "type": "paper",
+    "domain": "business",
+    "name": "Business ecosystem management: a capabilities-based view",
+    "summary": "Journal article in Cadernos EBAPE.BR (2023).",
+    "url": "https://doi.org/10.1590/1679-395120220306x",
+    "source": "https://api.crossref.org/works/10.1590%2F1679-395120220306x",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1590/1679-395120220306x",
+      "journal": "Cadernos EBAPE.BR",
+      "year": 2023
     }
   },
   {
@@ -8754,6 +8775,132 @@
       "doi": "10.32843/bses.63-21",
       "journal": "Black Sea Economic Studies",
       "year": 2021
+    }
+  },
+  {
+    "id": "paper-390e40ffbf2de5100596",
+    "type": "paper",
+    "domain": "business",
+    "name": "FUNCTIONS AND FEATURES MANAGEMENT VIRTUAL BUSINESS STRUCTURES",
+    "summary": "Journal article in Region:systems,economics,management (2018).",
+    "url": "https://doi.org/10.22394/1997-4469-2018-40-1-119-126",
+    "source": "https://api.crossref.org/works/10.22394%2F1997-4469-2018-40-1-119-126",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.22394/1997-4469-2018-40-1-119-126",
+      "journal": "Region:systems,economics,management",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-52a59e3db2ad095930a5",
+    "type": "paper",
+    "domain": "business",
+    "name": "Transformational entrepreneurship (Routledge Frontiers of Business Management)",
+    "summary": "Journal article in Journal of Small Business & Entrepreneurship (2019).",
+    "url": "https://doi.org/10.1080/08276331.2019.1576008",
+    "source": "https://api.crossref.org/works/10.1080%2F08276331.2019.1576008",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/08276331.2019.1576008",
+      "journal": "Journal of Small Business & Entrepreneurship",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-7ad0ee1ca79009750c56",
+    "type": "paper",
+    "domain": "business",
+    "name": "INNOVATIVE MANAGEMENT SYSTEM OF THE BUSINESS STRUCTURE",
+    "summary": "Journal article in EKONOMIKA I UPRAVLENIE: PROBLEMY, RESHENIYA (2026).",
+    "url": "https://doi.org/10.36871/ek.up.p.r.2026.05.03.019",
+    "source": "https://api.crossref.org/works/10.36871%2Fek.up.p.r.2026.05.03.019",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.36871/ek.up.p.r.2026.05.03.019",
+      "journal": "EKONOMIKA I UPRAVLENIE: PROBLEMY, RESHENIYA",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-6e31fe1118784c0ae963",
+    "type": "paper",
+    "domain": "business",
+    "name": "MODERN FEATURES OF BUSINESS PROCESS MANAGEMENT SYSTEMS",
+    "summary": "Journal article in Bulletin of the National Technical University \"Kharkiv Polytechnic Institute\" (economic sciences) (2025).",
+    "url": "https://doi.org/10.20998/2519-4461.2025.6.126",
+    "source": "https://api.crossref.org/works/10.20998%2F2519-4461.2025.6.126",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.20998/2519-4461.2025.6.126",
+      "journal": "Bulletin of the National Technical University \"Kharkiv Polytechnic Institute\" (economic sciences)",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-7d124c25db77bf0bc2ba",
+    "type": "paper",
+    "domain": "business",
+    "name": "GLOBAL ECONOMIC SHOCKS AND BUSINESS RISK MANAGEMENT",
+    "summary": "Journal article in Green, Blue and Digital Economy Journal (2025).",
+    "url": "https://doi.org/10.30525/2661-5169/2025-1-6",
+    "source": "https://api.crossref.org/works/10.30525%2F2661-5169%2F2025-1-6",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.30525/2661-5169/2025-1-6",
+      "journal": "Green, Blue and Digital Economy Journal",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-5667254913283446d75d",
+    "type": "paper",
+    "domain": "business",
+    "name": "FINANCIAL RISK MANAGEMENT OF INTERNATIONAL BUSINESS ENTERPRISES",
+    "summary": "Journal article in International scientific journal \"Internauka\" (2024).",
+    "url": "https://doi.org/10.25313/2520-2057-2024-1-9539",
+    "source": "https://api.crossref.org/works/10.25313%2F2520-2057-2024-1-9539",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.25313/2520-2057-2024-1-9539",
+      "journal": "International scientific journal \"Internauka\"",
+      "year": 2024
     }
   },
   {
@@ -9261,132 +9408,6 @@
     }
   },
   {
-    "id": "paper-390e40ffbf2de5100596",
-    "type": "paper",
-    "domain": "business",
-    "name": "FUNCTIONS AND FEATURES MANAGEMENT VIRTUAL BUSINESS STRUCTURES",
-    "summary": "Journal article in Region:systems,economics,management (2018).",
-    "url": "https://doi.org/10.22394/1997-4469-2018-40-1-119-126",
-    "source": "https://api.crossref.org/works/10.22394%2F1997-4469-2018-40-1-119-126",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.22394/1997-4469-2018-40-1-119-126",
-      "journal": "Region:systems,economics,management",
-      "year": 2018
-    }
-  },
-  {
-    "id": "paper-52a59e3db2ad095930a5",
-    "type": "paper",
-    "domain": "business",
-    "name": "Transformational entrepreneurship (Routledge Frontiers of Business Management)",
-    "summary": "Journal article in Journal of Small Business & Entrepreneurship (2019).",
-    "url": "https://doi.org/10.1080/08276331.2019.1576008",
-    "source": "https://api.crossref.org/works/10.1080%2F08276331.2019.1576008",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1080/08276331.2019.1576008",
-      "journal": "Journal of Small Business & Entrepreneurship",
-      "year": 2019
-    }
-  },
-  {
-    "id": "paper-7ad0ee1ca79009750c56",
-    "type": "paper",
-    "domain": "business",
-    "name": "INNOVATIVE MANAGEMENT SYSTEM OF THE BUSINESS STRUCTURE",
-    "summary": "Journal article in EKONOMIKA I UPRAVLENIE: PROBLEMY, RESHENIYA (2026).",
-    "url": "https://doi.org/10.36871/ek.up.p.r.2026.05.03.019",
-    "source": "https://api.crossref.org/works/10.36871%2Fek.up.p.r.2026.05.03.019",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.36871/ek.up.p.r.2026.05.03.019",
-      "journal": "EKONOMIKA I UPRAVLENIE: PROBLEMY, RESHENIYA",
-      "year": 2026
-    }
-  },
-  {
-    "id": "paper-6e31fe1118784c0ae963",
-    "type": "paper",
-    "domain": "business",
-    "name": "MODERN FEATURES OF BUSINESS PROCESS MANAGEMENT SYSTEMS",
-    "summary": "Journal article in Bulletin of the National Technical University \"Kharkiv Polytechnic Institute\" (economic sciences) (2025).",
-    "url": "https://doi.org/10.20998/2519-4461.2025.6.126",
-    "source": "https://api.crossref.org/works/10.20998%2F2519-4461.2025.6.126",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.20998/2519-4461.2025.6.126",
-      "journal": "Bulletin of the National Technical University \"Kharkiv Polytechnic Institute\" (economic sciences)",
-      "year": 2025
-    }
-  },
-  {
-    "id": "paper-7d124c25db77bf0bc2ba",
-    "type": "paper",
-    "domain": "business",
-    "name": "GLOBAL ECONOMIC SHOCKS AND BUSINESS RISK MANAGEMENT",
-    "summary": "Journal article in Green, Blue and Digital Economy Journal (2025).",
-    "url": "https://doi.org/10.30525/2661-5169/2025-1-6",
-    "source": "https://api.crossref.org/works/10.30525%2F2661-5169%2F2025-1-6",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.30525/2661-5169/2025-1-6",
-      "journal": "Green, Blue and Digital Economy Journal",
-      "year": 2025
-    }
-  },
-  {
-    "id": "paper-5667254913283446d75d",
-    "type": "paper",
-    "domain": "business",
-    "name": "FINANCIAL RISK MANAGEMENT OF INTERNATIONAL BUSINESS ENTERPRISES",
-    "summary": "Journal article in International scientific journal \"Internauka\" (2024).",
-    "url": "https://doi.org/10.25313/2520-2057-2024-1-9539",
-    "source": "https://api.crossref.org/works/10.25313%2F2520-2057-2024-1-9539",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.25313/2520-2057-2024-1-9539",
-      "journal": "International scientific journal \"Internauka\"",
-      "year": 2024
-    }
-  },
-  {
     "id": "paper-d16b8c089a3cbbdb1a50",
     "type": "paper",
     "domain": "business",
@@ -9576,6 +9597,90 @@
     }
   },
   {
+    "id": "paper-7e56f7266c4db40f233e",
+    "type": "paper",
+    "domain": "business",
+    "name": "Application of Lean Methodology in Business Management",
+    "summary": "Journal article in Revista de Gestão Social e Ambiental (2025).",
+    "url": "https://doi.org/10.24857/rgsa.v19n1-099",
+    "source": "https://api.crossref.org/works/10.24857%2Frgsa.v19n1-099",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.24857/rgsa.v19n1-099",
+      "journal": "Revista de Gestão Social e Ambiental",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-114f55f0b7000b4e9d8a",
+    "type": "paper",
+    "domain": "business",
+    "name": "Process Discovery in Business Process Management Optimization",
+    "summary": "Journal article in Information (2019).",
+    "url": "https://doi.org/10.3390/info10090270",
+    "source": "https://api.crossref.org/works/10.3390%2Finfo10090270",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.3390/info10090270",
+      "journal": "Information",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-ee870697d368594dca9c",
+    "type": "paper",
+    "domain": "business",
+    "name": "Impact of diversification on strategic business management",
+    "summary": "Journal article in Scientific Bulletin of Mukachevo State University Series “Economics” (2024).",
+    "url": "https://doi.org/10.52566/msu-econ3.2024.34",
+    "source": "https://api.crossref.org/works/10.52566%2Fmsu-econ3.2024.34",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.52566/msu-econ3.2024.34",
+      "journal": "Scientific Bulletin of Mukachevo State University Series “Economics”",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-c1ea6d04f5c2283e9303",
+    "type": "paper",
+    "domain": "business",
+    "name": "FORMING STRATEGY OF BANKING BUSINESS DEVELOPMENT MANAGEMENT",
+    "summary": "Journal article in International scientific journal \"Internauka\". Series: \"Economic Sciences\" (2019).",
+    "url": "https://doi.org/10.25313/2520-2294-2019-4-4866",
+    "source": "https://api.crossref.org/works/10.25313%2F2520-2294-2019-4-4866",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.25313/2520-2294-2019-4-4866",
+      "journal": "International scientific journal \"Internauka\". Series: \"Economic Sciences\"",
+      "year": 2019
+    }
+  },
+  {
     "id": "paper-9a66c1eec6abce371ef8",
     "type": "paper",
     "domain": "business",
@@ -9698,237 +9803,6 @@
     "crossrefSource": {
       "doi": "10.4018/ijitsa.2019010104",
       "journal": "International Journal of Information Technologies and Systems Approach",
-      "year": 2019
-    }
-  },
-  {
-    "id": "paper-f7106746a01f881a680c",
-    "type": "paper",
-    "domain": "business",
-    "name": "Fundamentals of Systematic Management of Business Security",
-    "summary": "Journal article in Economics (2023).",
-    "url": "https://doi.org/10.36962/ecs105/8-10/2023-157",
-    "source": "https://api.crossref.org/works/10.36962%2Fecs105%2F8-10%2F2023-157",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.36962/ecs105/8-10/2023-157",
-      "journal": "Economics",
-      "year": 2023
-    }
-  },
-  {
-    "id": "paper-ca84bbdb267d85279e8c",
-    "type": "paper",
-    "domain": "business",
-    "name": "The technological revolution’s impact on business management",
-    "summary": "Journal article in CRJ (2024).",
-    "url": "https://doi.org/10.59380/crj.vi5.5107",
-    "source": "https://api.crossref.org/works/10.59380%2Fcrj.vi5.5107",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.59380/crj.vi5.5107",
-      "journal": "CRJ",
-      "year": 2024
-    }
-  },
-  {
-    "id": "paper-2a4e62ee222217809f87",
-    "type": "paper",
-    "domain": "business",
-    "name": "Construction management in the modern business environment",
-    "summary": "Journal article in Экономика и предпринимательство (2023).",
-    "url": "https://doi.org/10.34925/eip.2022.145.8.144",
-    "source": "https://api.crossref.org/works/10.34925%2Feip.2022.145.8.144",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.34925/eip.2022.145.8.144",
-      "journal": "Экономика и предпринимательство",
-      "year": 2023
-    }
-  },
-  {
-    "id": "paper-f7a42465fafcdf5aef3e",
-    "type": "paper",
-    "domain": "business",
-    "name": "Business Practice Note No. 13: Time management",
-    "summary": "Journal article in The Structural Engineer (2018).",
-    "url": "https://doi.org/10.56330/jcjm5247",
-    "source": "https://api.crossref.org/works/10.56330%2Fjcjm5247",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.56330/jcjm5247",
-      "journal": "The Structural Engineer",
-      "year": 2018
-    }
-  },
-  {
-    "id": "paper-99012838c3120e5d4250",
-    "type": "paper",
-    "domain": "business",
-    "name": "Transnational Entrepreneurship in Business and Management Research",
-    "summary": "Journal article in Academy of Management Proceedings (2023).",
-    "url": "https://doi.org/10.5465/amproc.2023.17650abstract",
-    "source": "https://api.crossref.org/works/10.5465%2Famproc.2023.17650abstract",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.5465/amproc.2023.17650abstract",
-      "journal": "Academy of Management Proceedings",
-      "year": 2023
-    }
-  },
-  {
-    "id": "paper-02152983de1b59657dbe",
-    "type": "paper",
-    "domain": "business",
-    "name": "Artificial Intelligence And Development Of Business Management",
-    "summary": "Journal article in International Journal of Scientific and Research Publications (2025).",
-    "url": "https://doi.org/10.29322/ijsrp.15.04.2025.p16033",
-    "source": "https://api.crossref.org/works/10.29322%2Fijsrp.15.04.2025.p16033",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.29322/ijsrp.15.04.2025.p16033",
-      "journal": "International Journal of Scientific and Research Publications",
-      "year": 2025
-    }
-  },
-  {
-    "id": "paper-16d2c2024b28c55ab655",
-    "type": "paper",
-    "domain": "business",
-    "name": "Ai-Powered Business Management: The Next Generation",
-    "summary": "Journal article in International Journal on Science and Technology (2025).",
-    "url": "https://doi.org/10.71097/ijsat.v16.i1.2132",
-    "source": "https://api.crossref.org/works/10.71097%2Fijsat.v16.i1.2132",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.71097/ijsat.v16.i1.2132",
-      "journal": "International Journal on Science and Technology",
-      "year": 2025
-    }
-  },
-  {
-    "id": "paper-fd97d71c09e715fe7153",
-    "type": "paper",
-    "domain": "business",
-    "name": "Business Intelligence for Risk Management: A Review",
-    "summary": "Journal article in American Journal of Business and Operations Research (2022).",
-    "url": "https://doi.org/10.54216/ajbor.060202",
-    "source": "https://api.crossref.org/works/10.54216%2Fajbor.060202",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.54216/ajbor.060202",
-      "journal": "American Journal of Business and Operations Research",
-      "year": 2022
-    }
-  },
-  {
-    "id": "paper-08c567307535a6da83ee",
-    "type": "paper",
-    "domain": "business",
-    "name": "DIGITAL BUSINESS STRUCTURE: MANAGEMENT SYSTEM AND PERSONNEL",
-    "summary": "Journal article in EKONOMIKA I UPRAVLENIE: PROBLEMY, RESHENIYA (2026).",
-    "url": "https://doi.org/10.36871/ek.up.p.r.2026.04.01.021",
-    "source": "https://api.crossref.org/works/10.36871%2Fek.up.p.r.2026.04.01.021",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.36871/ek.up.p.r.2026.04.01.021",
-      "journal": "EKONOMIKA I UPRAVLENIE: PROBLEMY, RESHENIYA",
-      "year": 2026
-    }
-  },
-  {
-    "id": "paper-e7ecaff60c4042792e9f",
-    "type": "paper",
-    "domain": "business",
-    "name": "Risk Management in Business Ecosystems During Crises",
-    "summary": "Journal article in Vestnik Volgogradskogo gosudarstvennogo universiteta. Ekonomika (2022).",
-    "url": "https://doi.org/10.15688/ek.jvolsu.2022.2.12",
-    "source": "https://api.crossref.org/works/10.15688%2Fek.jvolsu.2022.2.12",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.15688/ek.jvolsu.2022.2.12",
-      "journal": "Vestnik Volgogradskogo gosudarstvennogo universiteta. Ekonomika",
-      "year": 2022
-    }
-  },
-  {
-    "id": "paper-24f795e3f0107e3990e3",
-    "type": "paper",
-    "domain": "business",
-    "name": "FUNDAMENTALS OF BUSINESS RISK MANAGEMENT OF ENTERPRISES",
-    "summary": "Journal article in Ekonomika ta derzhava (2019).",
-    "url": "https://doi.org/10.32702/2306-6806.2019.11.96",
-    "source": "https://api.crossref.org/works/10.32702%2F2306-6806.2019.11.96",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.32702/2306-6806.2019.11.96",
-      "journal": "Ekonomika ta derzhava",
       "year": 2019
     }
   },
@@ -10206,13 +10080,13 @@
     }
   },
   {
-    "id": "paper-7e56f7266c4db40f233e",
+    "id": "paper-f7106746a01f881a680c",
     "type": "paper",
     "domain": "business",
-    "name": "Application of Lean Methodology in Business Management",
-    "summary": "Journal article in Revista de Gestão Social e Ambiental (2025).",
-    "url": "https://doi.org/10.24857/rgsa.v19n1-099",
-    "source": "https://api.crossref.org/works/10.24857%2Frgsa.v19n1-099",
+    "name": "Fundamentals of Systematic Management of Business Security",
+    "summary": "Journal article in Economics (2023).",
+    "url": "https://doi.org/10.36962/ecs105/8-10/2023-157",
+    "source": "https://api.crossref.org/works/10.36962%2Fecs105%2F8-10%2F2023-157",
     "tags": [
       "business",
       "research",
@@ -10221,19 +10095,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.24857/rgsa.v19n1-099",
-      "journal": "Revista de Gestão Social e Ambiental",
-      "year": 2025
+      "doi": "10.36962/ecs105/8-10/2023-157",
+      "journal": "Economics",
+      "year": 2023
     }
   },
   {
-    "id": "paper-114f55f0b7000b4e9d8a",
+    "id": "paper-ca84bbdb267d85279e8c",
     "type": "paper",
     "domain": "business",
-    "name": "Process Discovery in Business Process Management Optimization",
-    "summary": "Journal article in Information (2019).",
-    "url": "https://doi.org/10.3390/info10090270",
-    "source": "https://api.crossref.org/works/10.3390%2Finfo10090270",
+    "name": "The technological revolution’s impact on business management",
+    "summary": "Journal article in CRJ (2024).",
+    "url": "https://doi.org/10.59380/crj.vi5.5107",
+    "source": "https://api.crossref.org/works/10.59380%2Fcrj.vi5.5107",
     "tags": [
       "business",
       "research",
@@ -10242,40 +10116,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.3390/info10090270",
-      "journal": "Information",
-      "year": 2019
-    }
-  },
-  {
-    "id": "paper-ee870697d368594dca9c",
-    "type": "paper",
-    "domain": "business",
-    "name": "Impact of diversification on strategic business management",
-    "summary": "Journal article in Scientific Bulletin of Mukachevo State University Series “Economics” (2024).",
-    "url": "https://doi.org/10.52566/msu-econ3.2024.34",
-    "source": "https://api.crossref.org/works/10.52566%2Fmsu-econ3.2024.34",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.52566/msu-econ3.2024.34",
-      "journal": "Scientific Bulletin of Mukachevo State University Series “Economics”",
+      "doi": "10.59380/crj.vi5.5107",
+      "journal": "CRJ",
       "year": 2024
     }
   },
   {
-    "id": "paper-c1ea6d04f5c2283e9303",
+    "id": "paper-2a4e62ee222217809f87",
     "type": "paper",
     "domain": "business",
-    "name": "FORMING STRATEGY OF BANKING BUSINESS DEVELOPMENT MANAGEMENT",
-    "summary": "Journal article in International scientific journal \"Internauka\". Series: \"Economic Sciences\" (2019).",
-    "url": "https://doi.org/10.25313/2520-2294-2019-4-4866",
-    "source": "https://api.crossref.org/works/10.25313%2F2520-2294-2019-4-4866",
+    "name": "Construction management in the modern business environment",
+    "summary": "Journal article in Экономика и предпринимательство (2023).",
+    "url": "https://doi.org/10.34925/eip.2022.145.8.144",
+    "source": "https://api.crossref.org/works/10.34925%2Feip.2022.145.8.144",
     "tags": [
       "business",
       "research",
@@ -10284,19 +10137,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.25313/2520-2294-2019-4-4866",
-      "journal": "International scientific journal \"Internauka\". Series: \"Economic Sciences\"",
-      "year": 2019
+      "doi": "10.34925/eip.2022.145.8.144",
+      "journal": "Экономика и предпринимательство",
+      "year": 2023
     }
   },
   {
-    "id": "paper-bf2b116b9618f4a18723",
+    "id": "paper-f7a42465fafcdf5aef3e",
     "type": "paper",
     "domain": "business",
-    "name": "FUNCTIONS OF MANAGEMENT IN THE HOTEL BUSINESS",
-    "summary": "Journal article in Scientific papers OF DMYTRO MOTORNYI TAVRIA STATE AGROTECHNOLOGICAL UNIVERSITY (ECONOMIC SCIENCES) (2021).",
-    "url": "https://doi.org/10.31388/2519-884x-2021-44-5-10",
-    "source": "https://api.crossref.org/works/10.31388%2F2519-884x-2021-44-5-10",
+    "name": "Business Practice Note No. 13: Time management",
+    "summary": "Journal article in The Structural Engineer (2018).",
+    "url": "https://doi.org/10.56330/jcjm5247",
+    "source": "https://api.crossref.org/works/10.56330%2Fjcjm5247",
     "tags": [
       "business",
       "research",
@@ -10305,40 +10158,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.31388/2519-884x-2021-44-5-10",
-      "journal": "Scientific papers OF DMYTRO MOTORNYI TAVRIA STATE AGROTECHNOLOGICAL UNIVERSITY (ECONOMIC SCIENCES)",
-      "year": 2021
-    }
-  },
-  {
-    "id": "paper-d57e32bb82226943cb0b",
-    "type": "paper",
-    "domain": "business",
-    "name": "Insight Bigdata Management Modeling for Business Virtualization",
-    "summary": "Journal article in Advances in Robotics & Mechanical Engineering (2018).",
-    "url": "https://doi.org/10.32474/arme.2018.01.000115",
-    "source": "https://api.crossref.org/works/10.32474%2Farme.2018.01.000115",
-    "tags": [
-      "business",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.32474/arme.2018.01.000115",
-      "journal": "Advances in Robotics & Mechanical Engineering",
+      "doi": "10.56330/jcjm5247",
+      "journal": "The Structural Engineer",
       "year": 2018
     }
   },
   {
-    "id": "paper-9a6a385fe361864ddf30",
+    "id": "paper-99012838c3120e5d4250",
     "type": "paper",
     "domain": "business",
-    "name": "MANAGEMENT OF TAX RISKS OF BUSINESS ENTITIES",
-    "summary": "Journal article in WORLD OF FINANCE (2024).",
-    "url": "https://doi.org/10.35774/sf2024.03.121",
-    "source": "https://api.crossref.org/works/10.35774%2Fsf2024.03.121",
+    "name": "Transnational Entrepreneurship in Business and Management Research",
+    "summary": "Journal article in Academy of Management Proceedings (2023).",
+    "url": "https://doi.org/10.5465/amproc.2023.17650abstract",
+    "source": "https://api.crossref.org/works/10.5465%2Famproc.2023.17650abstract",
     "tags": [
       "business",
       "research",
@@ -10347,19 +10179,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.35774/sf2024.03.121",
-      "journal": "WORLD OF FINANCE",
-      "year": 2024
+      "doi": "10.5465/amproc.2023.17650abstract",
+      "journal": "Academy of Management Proceedings",
+      "year": 2023
     }
   },
   {
-    "id": "paper-bc03e85b017bdfcbf876",
+    "id": "paper-02152983de1b59657dbe",
     "type": "paper",
     "domain": "business",
-    "name": "Emerging trends in business and management consulting",
-    "summary": "Journal article in Eastern European Journal for Regional Studies (2022).",
-    "url": "https://doi.org/10.53486/2537-6179.8-2.03",
-    "source": "https://api.crossref.org/works/10.53486%2F2537-6179.8-2.03",
+    "name": "Artificial Intelligence And Development Of Business Management",
+    "summary": "Journal article in International Journal of Scientific and Research Publications (2025).",
+    "url": "https://doi.org/10.29322/ijsrp.15.04.2025.p16033",
+    "source": "https://api.crossref.org/works/10.29322%2Fijsrp.15.04.2025.p16033",
     "tags": [
       "business",
       "research",
@@ -10368,19 +10200,61 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.53486/2537-6179.8-2.03",
-      "journal": "Eastern European Journal for Regional Studies",
+      "doi": "10.29322/ijsrp.15.04.2025.p16033",
+      "journal": "International Journal of Scientific and Research Publications",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-16d2c2024b28c55ab655",
+    "type": "paper",
+    "domain": "business",
+    "name": "Ai-Powered Business Management: The Next Generation",
+    "summary": "Journal article in International Journal on Science and Technology (2025).",
+    "url": "https://doi.org/10.71097/ijsat.v16.i1.2132",
+    "source": "https://api.crossref.org/works/10.71097%2Fijsat.v16.i1.2132",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.71097/ijsat.v16.i1.2132",
+      "journal": "International Journal on Science and Technology",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-fd97d71c09e715fe7153",
+    "type": "paper",
+    "domain": "business",
+    "name": "Business Intelligence for Risk Management: A Review",
+    "summary": "Journal article in American Journal of Business and Operations Research (2022).",
+    "url": "https://doi.org/10.54216/ajbor.060202",
+    "source": "https://api.crossref.org/works/10.54216%2Fajbor.060202",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.54216/ajbor.060202",
+      "journal": "American Journal of Business and Operations Research",
       "year": 2022
     }
   },
   {
-    "id": "paper-2e1ff616cc324fa708aa",
+    "id": "paper-08c567307535a6da83ee",
     "type": "paper",
     "domain": "business",
-    "name": "MODELING OF BUSINESS PROCESSES IN COMPANY MANAGEMENT",
-    "summary": "Journal article in Revista Gestão & Tecnologia (2022).",
-    "url": "https://doi.org/10.20397/2177-6652/2022.v22i0.2383",
-    "source": "https://api.crossref.org/works/10.20397%2F2177-6652%2F2022.v22i0.2383",
+    "name": "DIGITAL BUSINESS STRUCTURE: MANAGEMENT SYSTEM AND PERSONNEL",
+    "summary": "Journal article in EKONOMIKA I UPRAVLENIE: PROBLEMY, RESHENIYA (2026).",
+    "url": "https://doi.org/10.36871/ek.up.p.r.2026.04.01.021",
+    "source": "https://api.crossref.org/works/10.36871%2Fek.up.p.r.2026.04.01.021",
     "tags": [
       "business",
       "research",
@@ -10389,19 +10263,40 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.20397/2177-6652/2022.v22i0.2383",
-      "journal": "Revista Gestão & Tecnologia",
+      "doi": "10.36871/ek.up.p.r.2026.04.01.021",
+      "journal": "EKONOMIKA I UPRAVLENIE: PROBLEMY, RESHENIYA",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-e7ecaff60c4042792e9f",
+    "type": "paper",
+    "domain": "business",
+    "name": "Risk Management in Business Ecosystems During Crises",
+    "summary": "Journal article in Vestnik Volgogradskogo gosudarstvennogo universiteta. Ekonomika (2022).",
+    "url": "https://doi.org/10.15688/ek.jvolsu.2022.2.12",
+    "source": "https://api.crossref.org/works/10.15688%2Fek.jvolsu.2022.2.12",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.15688/ek.jvolsu.2022.2.12",
+      "journal": "Vestnik Volgogradskogo gosudarstvennogo universiteta. Ekonomika",
       "year": 2022
     }
   },
   {
-    "id": "paper-f24efbd1c0a438872154",
+    "id": "paper-24f795e3f0107e3990e3",
     "type": "paper",
     "domain": "business",
-    "name": "Managers' Response Towards Business Environment - Behavioral Management",
-    "summary": "Journal article in Acta Universitatis Agriculturae et Silviculturae Mendelianae Brunensis (2019).",
-    "url": "https://doi.org/10.11118/actaun201967051297",
-    "source": "https://api.crossref.org/works/10.11118%2Factaun201967051297",
+    "name": "FUNDAMENTALS OF BUSINESS RISK MANAGEMENT OF ENTERPRISES",
+    "summary": "Journal article in Ekonomika ta derzhava (2019).",
+    "url": "https://doi.org/10.32702/2306-6806.2019.11.96",
+    "source": "https://api.crossref.org/works/10.32702%2F2306-6806.2019.11.96",
     "tags": [
       "business",
       "research",
@@ -10410,8 +10305,8 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.11118/actaun201967051297",
-      "journal": "Acta Universitatis Agriculturae et Silviculturae Mendelianae Brunensis",
+      "doi": "10.32702/2306-6806.2019.11.96",
+      "journal": "Ekonomika ta derzhava",
       "year": 2019
     }
   },
@@ -10455,6 +10350,111 @@
       "doi": "10.37547/tajmei/volume05issue09-04",
       "journal": "The American Journal of Management and Economics Innovations",
       "year": 2023
+    }
+  },
+  {
+    "id": "paper-71dcf6a5670e95ea61dd",
+    "type": "paper",
+    "domain": "business",
+    "name": "Economy, management and business law: Introductory note",
+    "summary": "Journal article in revistamultidisciplinar.com (2024).",
+    "url": "https://doi.org/10.23882/rmd.242015",
+    "source": "https://api.crossref.org/works/10.23882%2Frmd.242015",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.23882/rmd.242015",
+      "journal": "revistamultidisciplinar.com",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-4a3321d2ed171dfa5064",
+    "type": "paper",
+    "domain": "business",
+    "name": "DEVELOPMENT OF BUSINESS INTELLIGENCE IN TRANSPORT MANAGEMENT",
+    "summary": "Journal article in World of Transport and Transportation (2020).",
+    "url": "https://doi.org/10.30932/1992-3252-2019-17-5-164-184",
+    "source": "https://api.crossref.org/works/10.30932%2F1992-3252-2019-17-5-164-184",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.30932/1992-3252-2019-17-5-164-184",
+      "journal": "World of Transport and Transportation",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-659b859aff55e7bc2c49",
+    "type": "paper",
+    "domain": "business",
+    "name": "Risk management as the basis of business",
+    "summary": "Journal article in Экономика и предпринимательство (2021).",
+    "url": "https://doi.org/10.34925/eip.2021.133.8.210",
+    "source": "https://api.crossref.org/works/10.34925%2Feip.2021.133.8.210",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.34925/eip.2021.133.8.210",
+      "journal": "Экономика и предпринимательство",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-7d206fee290928d14f47",
+    "type": "paper",
+    "domain": "business",
+    "name": "Big data analytics in modern business management",
+    "summary": "Journal article in STATISTICS, ANALYSIS, MANAGEMENT (2026).",
+    "url": "https://doi.org/10.36871/s.a.m.2026.03.03.02",
+    "source": "https://api.crossref.org/works/10.36871%2Fs.a.m.2026.03.03.02",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.36871/s.a.m.2026.03.03.02",
+      "journal": "STATISTICS, ANALYSIS, MANAGEMENT",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-51e535fe9815a61019f7",
+    "type": "paper",
+    "domain": "business",
+    "name": "Green Supply Chain Management and business innovation",
+    "summary": "Journal article in Journal of Cleaner Production (2022).",
+    "url": "https://doi.org/10.1016/j.jclepro.2022.132877",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.jclepro.2022.132877",
+    "tags": [
+      "business",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1016/j.jclepro.2022.132877",
+      "journal": "Journal of Cleaner Production",
+      "year": 2022
     }
   }
 ]

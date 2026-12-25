@@ -1,0 +1,16 @@
+{
+  "id": "discovered-c36f45ef42cd9f4b",
+  "type": "dataset",
+  "domain": "sports",
+  "name": "Sportarr",
+  "summary": "Sportarr - Sports PVR for usenet and torrents. Like Sonarr & Radarr but for sports events.",
+  "url": "https://github.com/sportarr/sportarr",
+  "source": "https://github.com/sportarr/sportarr",
+  "tags": [
+    "github",
+    "discovered",
+    "sports"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}
