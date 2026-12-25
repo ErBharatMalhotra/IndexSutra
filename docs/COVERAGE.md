@@ -12,6 +12,8 @@ The coverage report also includes `byType` and `bySource` counts for the whole c
 
 ## Sources
 
+- `data/indexes/geonames.json` adapts populated places from the [GeoNames cities15000 dump](https://download.geonames.org/export/dump/). Credit: [GeoNames](https://www.geonames.org/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). IndexSutra selects names, up to eight aliases, country, coordinates and population metadata. The source does not guarantee accuracy. Run `npm run import:geonames -- --refresh`.
+
 - `data/indexes/worldbank-projects.json` indexes [World Bank Projects & Operations](https://datacatalog.worldbank.org/search/dataset/0037800/world-bank-projects-operations), licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Titles, project IDs, countries, dates and sectors are adapted from the public Projects API. Multi-sector records retain recognized sectors in tags, with the first used as the primary domain. Run `npm run import:worldbank-projects -- --refresh` for weekly updates.
 
 - `data/indexes/glottolog.json` adapts language-level records from [Glottolog](https://glottolog.org/), by Harald Hammarström, Robert Forkel, Martin Haspelmath and Sebastian Bank, Max Planck Institute for Evolutionary Anthropology. The [CLDF metadata](https://github.com/glottolog/glottolog-cldf) is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). IndexSutra selects language-level entries, formats summaries and adds catalog links. Families and dialects are excluded. The manifest pins the source revision. Run `npm run import:glottolog -- --refresh`.

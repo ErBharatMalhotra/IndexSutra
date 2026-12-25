@@ -121,7 +121,7 @@ function card(e) {
 function matches(e) {
   let text = searchText.get(e);
   if (!text) {
-    text = [e.name,e.summary,e.type,domainOf(e),e.curatedSource?.section,...e.tags].join(' ').toLowerCase();
+    text = [e.name,e.summary,e.type,domainOf(e),e.curatedSource?.section,...e.tags,...(e.aliases || [])].join(' ').toLowerCase();
     searchText.set(e,text);
   }
   return (!activeSource || e.sourceKind === activeSource) && (!activeLanguage || e.languages?.includes(activeLanguage)) && (!activeType || e.type === activeType) && (!activeDomain || domainOf(e) === activeDomain) && (!activeTag || e.tags.includes(activeTag)) && (!activePricing || (e.pricing || 'unknown') === activePricing) &&
@@ -310,6 +310,7 @@ async function openResource(id) {
     (e.foodDataSource ? '<p class="detail-meta">USDA FoodData Central · ' + escapeHtml(e.foodDataSource.dataset) + ' · ' + escapeHtml(e.foodDataSource.category) + '. Consult the source for nutrient values.</p>' : '') +
     (e.glottologSource ? '<p class="detail-meta">Glottolog · ' + escapeHtml(e.glottologSource.code) + ' · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Hammarström, Forkel, Haspelmath &amp; Bank, Max Planck Institute for Evolutionary Anthropology. Metadata adapted.</p>' : '') +
     (e.worldBankProjectSource ? '<p class="detail-meta">World Bank project ' + escapeHtml(e.worldBankProjectSource.id) + ' · ' + escapeHtml(e.worldBankProjectSource.country) + ' · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Metadata adapted.</p>' : '') +
+    (e.geoNamesSource ? '<p class="detail-meta"><a href="https://www.geonames.org/">GeoNames</a> · ' + escapeHtml(e.geoNamesSource.country) + ' · ' + escapeHtml(e.geoNamesSource.latitude) + ', ' + escapeHtml(e.geoNamesSource.longitude) + ' · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Metadata adapted.</p>' : '') +
     (e.worldBankSource ? '<p class="detail-meta">World Development Indicators · ' + escapeHtml(e.worldBankSource.code) + ' · ' + escapeHtml(e.worldBankSource.organization) + '.</p>' : '') +
     (e.censusSource ? '<p class="detail-meta">U.S. Census Bureau catalog · CC0 metadata.</p>' : '') +
     (e.curatedSource ? '<p class="detail-meta">Curated source: ' + escapeHtml(e.curatedSource.repo) + ' · ' + escapeHtml(e.curatedSource.section) +

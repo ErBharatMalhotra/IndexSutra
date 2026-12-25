@@ -23,7 +23,7 @@ export const DOMAINS = {
   law:'Law & Legal', environment:'Environment & Climate', travel:'Travel & Tourism',
   food:'Food & Cooking', sports:'Sports', arts:'Arts & Culture', history:'History',
   agriculture:'Agriculture', government:'Government & Civic', languages:'Languages',
-  engineering:'Engineering', energy:'Energy', transport:'Transport'
+  engineering:'Engineering', energy:'Energy', transport:'Transport', geography:'Geography & Places'
 };
 export const domainOf = resource => resource.domain || 'ai';
 export function canonicalUrl(value) {
@@ -151,7 +151,7 @@ export async function loadCatalog({excludeIndexes = [], includeUnavailable = fal
 export function searchCatalog(entries, params = {}) {
   const words = String(params.q || '').toLowerCase().trim().split(/\s+/).filter(Boolean);
   const filtered = entries.filter(e => {
-    const haystack = [e.name, e.summary, e.type, domainOf(e), e.curatedSource?.section, ...(e.tags || [])].join(' ').toLowerCase();
+    const haystack = [e.name, e.summary, e.type, domainOf(e), e.curatedSource?.section, ...(e.tags || []), ...(e.aliases || [])].join(' ').toLowerCase();
     return (!params.type || e.type === params.type) &&
       (!params.domain || domainOf(e) === params.domain) &&
       (!params.language || bookLanguages(e.gutenbergSource?.language).includes(params.language)) &&

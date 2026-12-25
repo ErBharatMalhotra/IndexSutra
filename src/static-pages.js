@@ -22,6 +22,15 @@ function compactLayout(title, description, body, prefix, canonical = '') {
 }
 export function resourcePage(entry, related, base = '') {
   const domain = domainOf(entry), path = 'resources/'+entry.id+'.html', prefix = '../';
+  if (entry.geoNamesSource) {
+    const geo=entry.geoNamesSource;
+    const body='<section class="panel"><p><a href="../topics/geography-1.html">Geography &amp; Places</a></p>' +
+      '<h1>'+html(entry.name)+'</h1><p>'+html(entry.summary)+'</p>' +
+      '<p>Coordinates: '+html(geo.latitude)+', '+html(geo.longitude)+'</p>' +
+      '<p><a href="'+html(entry.url)+'">GeoNames record ↗</a> · ' +
+      '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Metadata adapted.</p></section>';
+    return compactLayout(entry.name,entry.summary,body,prefix,base ? base+path : '');
+  }
   const body = '<section class="panel"><p><a href="../topics/'+domain+'-1.html">'+html(DOMAINS[domain])+'</a></p>' +
     '<div class="overline">'+html(LABELS[entry.type])+'</div><h1>'+html(entry.name)+'</h1><p>'+html(entry.summary)+'</p>' +
     '<p>Pricing / access: '+html(entry.pricing || 'unknown')+'</p>' +
@@ -35,6 +44,7 @@ export function resourcePage(entry, related, base = '') {
     (entry.foodDataSource ? '<p>USDA FoodData Central · '+html(entry.foodDataSource.dataset)+' · '+html(entry.foodDataSource.category)+'.</p>' : '') +
     (entry.glottologSource ? '<p>Glottolog · '+html(entry.glottologSource.code)+' · CC BY 4.0 · Hammarström, Forkel, Haspelmath &amp; Bank, Max Planck Institute for Evolutionary Anthropology. Metadata adapted. <a href="https://creativecommons.org/licenses/by/4.0/">License</a></p>' : '') +
     (entry.worldBankProjectSource ? '<p>World Bank project '+html(entry.worldBankProjectSource.id)+' · '+html(entry.worldBankProjectSource.country)+' · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Metadata adapted.</p>' : '') +
+    (entry.geoNamesSource ? '<p><a href="https://www.geonames.org/">GeoNames</a> · '+html(entry.geoNamesSource.country)+' · '+html(entry.geoNamesSource.latitude)+', '+html(entry.geoNamesSource.longitude)+' · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Metadata adapted.</p>' : '') +
     (entry.federalRegisterSource ? '<p>U.S. Federal Register · '+html(entry.federalRegisterSource.documentType)+' · '+html(entry.federalRegisterSource.publicationDate)+'. Consult the official edition for legal research.</p>' : '') +
     (entry.repositoryHealth ? '<p>GitHub repository checked '+html(entry.repositoryHealth.checkedAt)+
       (entry.repositoryHealth.archived ? ' · Archived' : ' · Public, not archived')+'.</p>' : '') +
