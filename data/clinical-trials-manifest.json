@@ -1,0 +1,9 @@
+{
+  "checkedAt": "2026-12-25T10:29:34.770Z",
+  "reported": 617293,
+  "indexed": 617293,
+  "pages": 618,
+  "source": "https://clinicaltrials.gov/api/v2/studies",
+  "scope": "Registration metadata only. Study status and results are not evidence of treatment efficacy.",
+  "terms": "https://clinicaltrials.gov/about-site/terms-conditions"
+}

@@ -60,6 +60,7 @@ const icon = type => {
 let entries = [], contributors = [], config = {}, pageSize = 12, activeType = '', activeDomain = '', activeTag = '', activePricing = '', activeQuality = '', query = '', lastPage = '#explore', rendered = false;
 const searchById = new Map(), loadedDomains = new Set(), pendingDomains = new Map();
 const staticDomains = new Set(), pendingStatic = new Map(), loadedPackRows = new Set(), pendingPackRows = new Map();
+const staticCounts = new Map();
 const readyQueries = new Set();
 let entriesDirty = false, filterPromise;
 let allSearchLoaded = false, allSearchPromise;
@@ -114,7 +115,9 @@ async function loadStaticDomain(domain) {
     if (!response.ok) throw Error('Could not load this topic.');
     if (typeof DecompressionStream === 'undefined') throw Error('This browser cannot decompress the catalog. Please update your browser.');
     const stream = response.body.pipeThrough(new DecompressionStream('gzip'));
-    addSearchRows(await new Response(stream).json());
+    const rows=await new Response(stream).json();
+    addSearchRows(rows);
+    staticCounts.set(domain,rows.length);
     staticDomains.add(domain);
   })().finally(() => pendingStatic.delete(domain)));
   return pendingStatic.get(domain);
@@ -139,6 +142,21 @@ async function loadSearchDomain(domain) {
     loadedDomains.add(domain);
   })().finally(() => pendingDomains.delete(domain)));
   return pendingDomains.get(domain);
+}
+function availableInDomain(domain) {
+  let count=staticCounts.get(domain) || 0;
+  for (const pack of packs.filter(p => p.domain === domain)) {
+    if (!loadedPackRows.has(pack.id)) break;
+    count+=pack.count;
+  }
+  return count;
+}
+async function loadBrowseDomain(domain, size) {
+  await loadStaticDomain(domain);
+  for (const pack of packs.filter(p => p.domain === domain)) {
+    if (availableInDomain(domain) >= size) break;
+    await loadPackRows(pack);
+  }
 }
 function queryKey(q, domain, source) { return JSON.stringify([q,domain,source]); }
 function loadPackFilters() {
@@ -207,20 +225,24 @@ function matches(e) {
 function renderResults() {
   const filtered = !!(activeType || activeDomain || activeTag || activePricing || activeQuality || activeLanguage || activeSource || query.trim());
   const selective = !!activeSource || query.trim().split(/\s+/).some(word => word.length >= 3);
-  const ready = allSearchLoaded || (activeDomain && loadedDomains.has(activeDomain))
+  const browseOnly = !!activeDomain && !(activeType || activeTag || activePricing || activeQuality || activeLanguage || activeSource || query.trim());
+  const domainTotal = browseOnly ? taxonomy.domains.find(d => d.domain === activeDomain)?.count || 0 : 0;
+  const ready = browseOnly ? staticDomains.has(activeDomain) && availableInDomain(activeDomain) >= Math.min(pageSize,domainTotal)
+    : allSearchLoaded || (activeDomain && loadedDomains.has(activeDomain))
     || (selective && readyQueries.has(queryKey(query,activeDomain,activeSource)));
   if ((filtered && !ready) || (!filtered && pageSize > 48 && !allSearchLoaded)) {
     $('#result-count').textContent = 'Loading…';
     $('#card-list').innerHTML = '<p class="empty">Loading matching resources…</p>';
     $('#more').hidden = true;
-    const request = selective ? loadQuerySearch(query,activeDomain,activeSource)
+    const request = browseOnly ? loadBrowseDomain(activeDomain,pageSize)
+      : selective ? loadQuerySearch(query,activeDomain,activeSource)
       : activeDomain ? loadSearchDomain(activeDomain) : loadAllSearch();
     request.then(() => { if (route().path === 'explore' || !location.hash) renderResults(); })
       .catch(error => { if ($('#card-list')) $('#card-list').textContent = error.message + ' Try again.'; });
     return;
   }
   const results = rankResults(currentEntries().filter(matches),query);
-  const count = !filtered && !allSearchLoaded ? taxonomy.domains.reduce((n,d) => n+d.count,0) : results.length;
+  const count = browseOnly ? domainTotal : !filtered && !allSearchLoaded ? taxonomy.domains.reduce((n,d) => n+d.count,0) : results.length;
   $('#result-count').textContent = count + ' resources';
   $('#card-list').innerHTML = results.length ? results.slice(0,pageSize).map(card).join('') : '<div class="empty">No resources match these filters. Pricing is shown only when recorded. ' +
     (activePricing ? '<button class="text-button" data-clear-pricing>Clear pricing filter</button>' : 'Try a different search or category.') + '</div>';
@@ -424,6 +446,7 @@ async function openResource(id) {
     '<p>' + escapeHtml(e.summary) + '</p><div class="tags">' + e.tags.map(t => '<button class="tag" data-tag="' + escapeHtml(t) + '">' + escapeHtml(t) + '</button>').join('') + '</div>' +
     (e.access ? '<p class="detail-meta">Upstream reports authentication: ' + escapeHtml(e.access.auth) + ' · CORS: ' + escapeHtml(e.access.cors) + '. Confirm with the provider.</p>' : '') +
     (e.repositoryHealth ? '<p class="detail-meta">GitHub repository public · ' + (e.repositoryHealth.archived ? 'Archived' : 'Not archived') + ' · ' + escapeHtml(e.repositoryHealth.stars) + ' stars · checked ' + escapeHtml(e.repositoryHealth.checkedAt) + '. Individual links and code quality are not verified.</p>' : '') +
+    (e.clinicalTrialSource ? '<p class="detail-meta">ClinicalTrials.gov · ' + escapeHtml(e.clinicalTrialSource.id) + ' · ' + escapeHtml(e.clinicalTrialSource.studyType) + ' · ' + escapeHtml(e.clinicalTrialSource.status) + ' · Start: ' + escapeHtml(e.clinicalTrialSource.start || 'Not recorded') + '. Registration does not establish treatment effectiveness.</p>' : '') +
     (e.rorSource ? '<p class="detail-meta">Research Organization Registry · ' + escapeHtml(e.rorSource.id) + ' · ' + escapeHtml(e.rorSource.types.join(', ')) + ' · ' + escapeHtml(e.rorSource.countries.join(', ')) + ' · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>. Website availability is unverified.</p>' : '') +
     (e.relatedRor ? '<p class="detail-meta">Related ROR records: ' + e.relatedRor.map(url => '<a href="' + safeUrl(url) + '">ROR ↗</a>').join(' · ') + '</p>' : '') +
     (e.wikidataSource ? '<p class="detail-meta">Wikidata ' + escapeHtml(e.wikidataSource.item) + ' · Website listed as official by Wikidata · snapshot ' + escapeHtml(e.wikidataSource.checkedAt) + '. Website availability has not been independently verified. <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></p>' : '') +

@@ -74,3 +74,14 @@ Packed registry records and shared bibliographic resolvers are excluded from the
 website HEAD checks. Their source metadata is checked during import. A 404 or 410
 is excluded from the public catalog only after a separate GET confirms it.
 Redirects and network errors remain separate outcomes.
+
+## Clinical study registrations
+
+The [ClinicalTrials.gov API](https://clinicaltrials.gov/data-api/about-api) supplies
+registration identifiers, titles, conditions, study types, status and start dates.
+IndexSutra indexes these metadata fields and links to each original record.
+The snapshot manifest records the API total and imported count. Registration or
+recruitment status does not establish treatment effectiveness or safety. Study data
+may be subject to third-party rights; consult the
+[terms](https://clinicaltrials.gov/about-site/terms-conditions) for reuse.
+Run `npm run import:clinical-trials -- --refresh` for the monthly refresh.

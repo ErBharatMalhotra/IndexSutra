@@ -1,5 +1,572 @@
 [
   {
+    "id": "ctgov-000",
+    "file": "ctgov-000.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-000-nct-"
+  },
+  {
+    "id": "ctgov-001",
+    "file": "ctgov-001.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-001-nct-"
+  },
+  {
+    "id": "ctgov-002",
+    "file": "ctgov-002.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-002-nct-"
+  },
+  {
+    "id": "ctgov-003",
+    "file": "ctgov-003.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-003-nct-"
+  },
+  {
+    "id": "ctgov-004",
+    "file": "ctgov-004.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-004-nct-"
+  },
+  {
+    "id": "ctgov-005",
+    "file": "ctgov-005.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-005-nct-"
+  },
+  {
+    "id": "ctgov-006",
+    "file": "ctgov-006.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-006-nct-"
+  },
+  {
+    "id": "ctgov-007",
+    "file": "ctgov-007.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-007-nct-"
+  },
+  {
+    "id": "ctgov-008",
+    "file": "ctgov-008.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-008-nct-"
+  },
+  {
+    "id": "ctgov-009",
+    "file": "ctgov-009.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-009-nct-"
+  },
+  {
+    "id": "ctgov-010",
+    "file": "ctgov-010.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-010-nct-"
+  },
+  {
+    "id": "ctgov-011",
+    "file": "ctgov-011.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-011-nct-"
+  },
+  {
+    "id": "ctgov-012",
+    "file": "ctgov-012.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-012-nct-"
+  },
+  {
+    "id": "ctgov-013",
+    "file": "ctgov-013.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-013-nct-"
+  },
+  {
+    "id": "ctgov-014",
+    "file": "ctgov-014.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-014-nct-"
+  },
+  {
+    "id": "ctgov-015",
+    "file": "ctgov-015.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-015-nct-"
+  },
+  {
+    "id": "ctgov-016",
+    "file": "ctgov-016.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-016-nct-"
+  },
+  {
+    "id": "ctgov-017",
+    "file": "ctgov-017.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-017-nct-"
+  },
+  {
+    "id": "ctgov-018",
+    "file": "ctgov-018.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-018-nct-"
+  },
+  {
+    "id": "ctgov-019",
+    "file": "ctgov-019.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-019-nct-"
+  },
+  {
+    "id": "ctgov-020",
+    "file": "ctgov-020.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-020-nct-"
+  },
+  {
+    "id": "ctgov-021",
+    "file": "ctgov-021.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-021-nct-"
+  },
+  {
+    "id": "ctgov-022",
+    "file": "ctgov-022.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-022-nct-"
+  },
+  {
+    "id": "ctgov-023",
+    "file": "ctgov-023.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-023-nct-"
+  },
+  {
+    "id": "ctgov-024",
+    "file": "ctgov-024.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-024-nct-"
+  },
+  {
+    "id": "ctgov-025",
+    "file": "ctgov-025.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-025-nct-"
+  },
+  {
+    "id": "ctgov-026",
+    "file": "ctgov-026.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-026-nct-"
+  },
+  {
+    "id": "ctgov-027",
+    "file": "ctgov-027.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-027-nct-"
+  },
+  {
+    "id": "ctgov-028",
+    "file": "ctgov-028.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-028-nct-"
+  },
+  {
+    "id": "ctgov-029",
+    "file": "ctgov-029.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-029-nct-"
+  },
+  {
+    "id": "ctgov-030",
+    "file": "ctgov-030.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-030-nct-"
+  },
+  {
+    "id": "ctgov-031",
+    "file": "ctgov-031.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-031-nct-"
+  },
+  {
+    "id": "ctgov-032",
+    "file": "ctgov-032.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-032-nct-"
+  },
+  {
+    "id": "ctgov-033",
+    "file": "ctgov-033.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-033-nct-"
+  },
+  {
+    "id": "ctgov-034",
+    "file": "ctgov-034.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-034-nct-"
+  },
+  {
+    "id": "ctgov-035",
+    "file": "ctgov-035.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-035-nct-"
+  },
+  {
+    "id": "ctgov-036",
+    "file": "ctgov-036.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-036-nct-"
+  },
+  {
+    "id": "ctgov-037",
+    "file": "ctgov-037.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-037-nct-"
+  },
+  {
+    "id": "ctgov-038",
+    "file": "ctgov-038.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-038-nct-"
+  },
+  {
+    "id": "ctgov-039",
+    "file": "ctgov-039.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-039-nct-"
+  },
+  {
+    "id": "ctgov-040",
+    "file": "ctgov-040.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-040-nct-"
+  },
+  {
+    "id": "ctgov-041",
+    "file": "ctgov-041.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-041-nct-"
+  },
+  {
+    "id": "ctgov-042",
+    "file": "ctgov-042.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-042-nct-"
+  },
+  {
+    "id": "ctgov-043",
+    "file": "ctgov-043.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-043-nct-"
+  },
+  {
+    "id": "ctgov-044",
+    "file": "ctgov-044.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-044-nct-"
+  },
+  {
+    "id": "ctgov-045",
+    "file": "ctgov-045.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-045-nct-"
+  },
+  {
+    "id": "ctgov-046",
+    "file": "ctgov-046.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-046-nct-"
+  },
+  {
+    "id": "ctgov-047",
+    "file": "ctgov-047.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-047-nct-"
+  },
+  {
+    "id": "ctgov-048",
+    "file": "ctgov-048.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-048-nct-"
+  },
+  {
+    "id": "ctgov-049",
+    "file": "ctgov-049.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-049-nct-"
+  },
+  {
+    "id": "ctgov-050",
+    "file": "ctgov-050.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-050-nct-"
+  },
+  {
+    "id": "ctgov-051",
+    "file": "ctgov-051.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-051-nct-"
+  },
+  {
+    "id": "ctgov-052",
+    "file": "ctgov-052.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-052-nct-"
+  },
+  {
+    "id": "ctgov-053",
+    "file": "ctgov-053.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-053-nct-"
+  },
+  {
+    "id": "ctgov-054",
+    "file": "ctgov-054.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-054-nct-"
+  },
+  {
+    "id": "ctgov-055",
+    "file": "ctgov-055.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-055-nct-"
+  },
+  {
+    "id": "ctgov-056",
+    "file": "ctgov-056.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-056-nct-"
+  },
+  {
+    "id": "ctgov-057",
+    "file": "ctgov-057.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-057-nct-"
+  },
+  {
+    "id": "ctgov-058",
+    "file": "ctgov-058.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-058-nct-"
+  },
+  {
+    "id": "ctgov-059",
+    "file": "ctgov-059.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-059-nct-"
+  },
+  {
+    "id": "ctgov-060",
+    "file": "ctgov-060.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-060-nct-"
+  },
+  {
+    "id": "ctgov-061",
+    "file": "ctgov-061.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-061-nct-"
+  },
+  {
+    "id": "ctgov-062",
+    "file": "ctgov-062.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-062-nct-"
+  },
+  {
+    "id": "ctgov-063",
+    "file": "ctgov-063.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-063-nct-"
+  },
+  {
+    "id": "ctgov-064",
+    "file": "ctgov-064.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-064-nct-"
+  },
+  {
+    "id": "ctgov-065",
+    "file": "ctgov-065.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-065-nct-"
+  },
+  {
+    "id": "ctgov-066",
+    "file": "ctgov-066.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-066-nct-"
+  },
+  {
+    "id": "ctgov-067",
+    "file": "ctgov-067.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-067-nct-"
+  },
+  {
+    "id": "ctgov-068",
+    "file": "ctgov-068.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-068-nct-"
+  },
+  {
+    "id": "ctgov-069",
+    "file": "ctgov-069.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-069-nct-"
+  },
+  {
+    "id": "ctgov-070",
+    "file": "ctgov-070.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-070-nct-"
+  },
+  {
+    "id": "ctgov-071",
+    "file": "ctgov-071.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-071-nct-"
+  },
+  {
+    "id": "ctgov-072",
+    "file": "ctgov-072.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-072-nct-"
+  },
+  {
+    "id": "ctgov-073",
+    "file": "ctgov-073.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-073-nct-"
+  },
+  {
+    "id": "ctgov-074",
+    "file": "ctgov-074.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-074-nct-"
+  },
+  {
+    "id": "ctgov-075",
+    "file": "ctgov-075.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-075-nct-"
+  },
+  {
+    "id": "ctgov-076",
+    "file": "ctgov-076.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-076-nct-"
+  },
+  {
+    "id": "ctgov-077",
+    "file": "ctgov-077.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-077-nct-"
+  },
+  {
+    "id": "ctgov-078",
+    "file": "ctgov-078.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-078-nct-"
+  },
+  {
+    "id": "ctgov-079",
+    "file": "ctgov-079.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-079-nct-"
+  },
+  {
+    "id": "ctgov-080",
+    "file": "ctgov-080.json.gz",
+    "domain": "health",
+    "source": "clinicaltrials",
+    "prefix": "ctgov-080-nct-"
+  },
+  {
     "id": "rfc-data",
     "file": "ietf-rfc-data.json.gz",
     "domain": "data",

@@ -55,7 +55,11 @@ for (const spec of packRegistry) {
 if (entries.some(e => e.pack && !packs.some(p => p.id === e.pack))) throw Error('Unregistered catalog pack');
 await write('data/packs.json',json(packs));
 await write('data/pack-filters.json.gz',gzipSync(JSON.stringify(packFilters)));
-const searchEntries = entries.map((e,order) => ({
+// Packed records already carry their search fields in the pack itself.
+const staticSearch = [];
+for (const [order,e] of entries.entries()) {
+  if (e.pack) continue;
+  staticSearch.push({
   order,virtual:e.virtual || undefined,
   id:e.id,name:e.name,summary:e.summary,url:e.url,type:e.type,domain:domainOf(e),tags:e.tags,aliases:e.aliases,
   languages:e.gutenbergSource ? bookLanguages(e.gutenbergSource.language) : undefined,
@@ -65,9 +69,9 @@ const searchEntries = entries.map((e,order) => ({
   repositoryHealth:e.repositoryHealth ? {status:e.repositoryHealth.status,archived:e.repositoryHealth.archived} : undefined,
   linkHealth:e.linkHealth ? {status:e.linkHealth.status} : undefined,
   curatedSource:e.curatedSource ? {section:e.curatedSource.section} : undefined
-}));
+  });
+}
 // Publish topic shards rather than a second full copy of the search catalog.
-const staticSearch = searchEntries.filter(e => !entries[e.order].pack);
 await write('data/search-preview.json',JSON.stringify(staticSearch.slice(0,48)));
 for (const domain of Object.keys(DOMAINS))
   await write('data/search/' + domain + '.json.gz',gzipSync(JSON.stringify(staticSearch.filter(e => e.domain === domain))));
