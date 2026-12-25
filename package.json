@@ -45,7 +45,8 @@
     "import:worldbank-projects": "node scripts/import-worldbank-projects.js",
     "import:geonames": "node scripts/import-geonames.js",
     "confirm:missing": "node scripts/confirm-missing-links.js",
-    "import:exoplanets": "node scripts/import-exoplanets.js"
+    "import:exoplanets": "node scripts/import-exoplanets.js",
+    "import:ghcn": "node scripts/import-ghcn.js"
   },
   "devDependencies": {
     "yaml": "^2.9.1"

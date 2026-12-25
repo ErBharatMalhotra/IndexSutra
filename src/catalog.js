@@ -76,10 +76,11 @@ export async function loadCatalog({excludeIndexes = [], includeUnavailable = fal
   }
   const indexDir = join(root, 'data', 'indexes');
   let indexes = [];
-  try { indexes = (await readdir(indexDir)).filter(f => f.endsWith('.json') && !excludeIndexes.includes(f)).sort(); }
+  try { indexes = (await readdir(indexDir)).filter(f => (f.endsWith('.json') || f.endsWith('.json.gz')) && !excludeIndexes.includes(f)).sort(); }
   catch (error) { if (error.code !== 'ENOENT') throw error; }
   for (const file of indexes) {
-    const index = JSON.parse(await readFile(join(indexDir, file), 'utf8'));
+    const bytes = await readFile(join(indexDir, file));
+    const index = JSON.parse((file.endsWith('.gz') ? gunzipSync(bytes) : bytes).toString('utf8'));
     if (!Array.isArray(index)) throw Error(file + ': imported index must be an array');
     for (const entry of index) {
       const errors = validateResource(entry);
@@ -171,3 +172,4 @@ export function badgeSvg(label = 'Listed on IndexSutra') {
   const width = Math.max(142, safe.length * 7 + 38);
   return '<svg xmlns="http://www.w3.org/2000/svg" width="' + width + '" height="26" role="img" aria-label="' + safe + '"><rect width="' + width + '" height="26" rx="6" fill="#25204a"/><path d="M13 5 21 10 21 17 13 22 5 17 5 10Z" fill="#9c8cff"/><path d="m9 12 4 2 4-2m-4 2v5" fill="none" stroke="#25204a" stroke-width="1.4"/><text x="28" y="17.5" fill="#fff" font-family="Verdana,Arial,sans-serif" font-size="11">' + safe + '</text></svg>';
 }
+import { gunzipSync } from 'node:zlib';

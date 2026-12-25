@@ -1,0 +1,9 @@
+{
+  "checkedAt": "2026-12-25T07:10:06.102Z",
+  "indexed": 129840,
+  "stations": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt",
+  "inventory": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-inventory.txt",
+  "stationsSha256": "c0269123866a93632092b211a78aa8263a48ebcf8636e361b80351d1b6822056",
+  "inventorySha256": "6d5df5bb5c4f204591afa00e528df531f914fc48dff797c5540259c62801143c",
+  "documentation": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt"
+}
