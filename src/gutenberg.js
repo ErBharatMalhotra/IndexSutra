@@ -46,3 +46,7 @@ export function bookDomain(bookshelves) {
   for (const [domain, pattern] of shelves) if (labels.some(s => pattern.test(s))) return domain;
   return 'reading';
 }
+export function bookLanguages(value) {
+  return [...new Set(String(value || '').toLowerCase().split(/[;,]/).map(s => s.trim())
+    .filter(s => /^[a-z]{2,3}$/.test(s)))];
+}

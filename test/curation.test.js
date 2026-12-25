@@ -7,7 +7,7 @@ import { parseCurated } from '../src/curation.js';
 import { githubRepository } from '../src/quality.js';
 import { checkableUrl, publicIPv4 } from '../src/public-links.js';
 import { resourcePage, topicPage, sitemap } from '../src/static-pages.js';
-import { catalogRows, bookDomain } from '../src/gutenberg.js';
+import { catalogRows, bookDomain, bookLanguages } from '../src/gutenberg.js';
 const revision = 'a'.repeat(40);
 test('Gutenberg CSV handles quoted lines and classifies editorial shelves', () => {
   assert.deepEqual([...catalogRows('Title,Authors\r\n"A, B","One ""Two""\nThree"\r\n')],
@@ -15,6 +15,7 @@ test('Gutenberg CSV handles quoted lines and classifies editorial shelves', () =
   assert.equal(bookDomain('Category: Law & Criminology'), 'law');
   assert.equal(bookDomain('Category: Historical Novels; Category: History - Modern (1750+)'), 'reading');
   assert.equal(bookDomain('Category: Science - Earth/Agricultural/Farming'), 'agriculture');
+  assert.deepEqual(bookLanguages('en; fr; en'), ['en','fr']);
 });
 test('curated formats retain pinned provenance and reject unsafe or unrelated links', () => {
   const source = {repo:'example/list',domain:'data',type:'dataset'};

@@ -3,6 +3,9 @@ const taxonomy = await (await fetch('./data/taxonomy.json')).json();
 const TYPES = taxonomy.types.map(t => t.type);
 const LABELS = Object.fromEntries(taxonomy.types.map(t => [t.type, t.label]));
 const DOMAINS = Object.fromEntries(taxonomy.domains.map(d => [d.domain, d.label]));
+const languages = new Map((taxonomy.languages || []).map(l => [l.language,l.count]));
+const languageNames = new Intl.DisplayNames(['en'], {type:'language',fallback:'code'});
+let activeLanguage = '';
 const domainOf = e => e.domain || 'ai';
 const COLORS = {
   tool:['#ece8ff','#5841cc'],agent:['#e2edff','#285cb4'],mcp:['#dff5ef','#11785f'],
@@ -116,13 +119,13 @@ function matches(e) {
     text = [e.name,e.summary,e.type,domainOf(e),e.curatedSource?.section,...e.tags].join(' ').toLowerCase();
     searchText.set(e,text);
   }
-  return (!activeType || e.type === activeType) && (!activeDomain || domainOf(e) === activeDomain) && (!activeTag || e.tags.includes(activeTag)) && (!activePricing || (e.pricing || 'unknown') === activePricing) &&
+  return (!activeLanguage || e.languages?.includes(activeLanguage)) && (!activeType || e.type === activeType) && (!activeDomain || domainOf(e) === activeDomain) && (!activeTag || e.tags.includes(activeTag)) && (!activePricing || (e.pricing || 'unknown') === activePricing) &&
     (!activeQuality || (activeQuality === 'reachable-link' ? e.linkHealth?.status >= 200 && e.linkHealth.status < 300 :
       e.repositoryHealth?.status === 'public' && (activeQuality !== 'active-repo' || !e.repositoryHealth.archived))) &&
     query.toLowerCase().trim().split(/\s+/).filter(Boolean).every(w => text.includes(w));
 }
 function renderResults() {
-  const filtered = !!(activeType || activeDomain || activeTag || activePricing || activeQuality || query.trim());
+  const filtered = !!(activeType || activeDomain || activeTag || activePricing || activeQuality || activeLanguage || query.trim());
   const ready = activeDomain ? loadedDomains.has(activeDomain) : allSearchLoaded;
   if ((filtered && !ready) || (!filtered && pageSize > 48 && !allSearchLoaded)) {
     $('#result-count').textContent = 'Loading…';
@@ -154,6 +157,8 @@ function explore() {
     '<div class="filters" aria-label="Resource categories">' + ['',...TYPES].map(t => '<button class="chip" data-type="' + t + '" aria-pressed="false">' + (t ? LABELS[t] : 'All resources') + '</button>').join('') + '</div>' +
     '<div class="filter-row"><label for="pricing-filter">Pricing / access</label><select id="pricing-filter"><option value="">Any pricing</option>' +
     ['free','freemium','paid','unknown'].map(p => '<option value="' + p + '"' + (p === activePricing ? ' selected' : '') + '>' + p[0].toUpperCase() + p.slice(1) + '</option>').join('') + '</select></div>' +
+    '<div class="filter-row"><label for="language-filter">Book language</label><select id="language-filter"><option value="">Any language</option>' +
+    [...languages].map(([code,count]) => '<option value="' + code + '"' + (code === activeLanguage ? ' selected' : '') + '>' + escapeHtml(languageNames.of(code)) + ' (' + count + ')</option>').join('') + '</select></div>' +
     '<div class="filter-row"><label for="quality-filter">Source checks</label><select id="quality-filter"><option value="">All sources</option>' +
     [['public-repo','Public GitHub repository'],['active-repo','Public, not archived'],['reachable-link','Link returned 2xx']].map(([v,label]) => '<option value="' + v + '"' + (v === activeQuality ? ' selected' : '') + '>' + label + '</option>').join('') + '</select></div>' +
     '<div class="cards" id="card-list"></div><button class="more" id="more">Load more</button>' +
@@ -341,6 +346,7 @@ function renderRoute() {
     activeType = TYPES.includes(params.get('type')) ? params.get('type') : '';
     query = params.get('q') || '';
     activePricing = ['free','freemium','paid','unknown'].includes(params.get('pricing')) ? params.get('pricing') : '';
+    activeLanguage = languages.has(params.get('language')) ? params.get('language') : '';
     activeQuality = ['public-repo','active-repo','reachable-link'].includes(params.get('quality')) ? params.get('quality') : '';
     explore();
   }
@@ -351,6 +357,7 @@ function syncExploreUrl() {
   if (activeDomain) params.set('domain', activeDomain);
   if (activeTag) params.set('tag', activeTag);
   if (activePricing) params.set('pricing', activePricing);
+  if (activeLanguage) params.set('language', activeLanguage);
   if (activeQuality) params.set('quality', activeQuality);
   if (query.trim()) params.set('q', query.trim());
   const hash = '#explore' + (params.size ? '?' + params.toString() : '');
@@ -364,6 +371,9 @@ function downloadJson(data, filename) {
   a.href = href; a.download = filename; a.click(); setTimeout(() => URL.revokeObjectURL(href), 1000);
 }
 document.addEventListener('change', event => {
+  if (event.target.id === 'language-filter') {
+    activeLanguage = event.target.value; pageSize = 12; syncExploreUrl(); renderResults();
+  }
   if (event.target.id === 'domain-filter') {
     activeDomain = event.target.value; pageSize = 12; syncExploreUrl(); renderResults();
   }

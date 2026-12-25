@@ -29,6 +29,7 @@ const server = createServer(async (req, res) => {
     if (url.pathname === '/api/v1/resources') {
       const params = Object.fromEntries(url.searchParams);
       if (params.domain && !Object.hasOwn(DOMAINS, params.domain)) return sendJson(res, 400, { error: 'Unknown domain' });
+      if (params.language && !/^[a-z]{2,3}$/.test(params.language)) return sendJson(res, 400, { error: 'Invalid language code' });
       if (params.type && !TYPES.includes(params.type)) return sendJson(res, 400, { error: 'Unknown type' });
       if (params.quality && !['public-repo','active-repo','reachable-link'].includes(params.quality)) return sendJson(res, 400, { error: 'Unknown quality filter' });
       const limit = Math.min(100, Math.max(1, Number.parseInt(params.limit || '30', 10) || 30));

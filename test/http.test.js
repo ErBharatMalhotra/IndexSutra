@@ -31,6 +31,9 @@ test('built site and read-only HTTP API serve the same catalog', async () => {
     assert.ok(all.resources.some(r => r.id === filtered.resources[0].id));
     assert.equal((await get('/api/v1/resources?type=missing')).status, 400);
     assert.equal((await get('/api/v1/resources?domain=missing')).status, 400);
+    const french = await (await get('/api/v1/resources?language=fr&limit=3')).json();
+    assert.ok(french.total > 100 && french.resources.every(r => r.gutenbergSource?.language.includes('fr')));
+    assert.equal((await get('/api/v1/resources?language=invalid')).status, 400);
     const topic = await (await get('/api/v1/resources?domain=security&type=api&limit=5')).json();
     assert.ok(topic.resources.length > 0 && topic.resources.every(r => r.domain === 'security' && r.type === 'api'));
     assert.equal((await get('/api/v1/domains')).status, 200);
