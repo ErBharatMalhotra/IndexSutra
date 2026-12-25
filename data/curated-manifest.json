@@ -42,11 +42,11 @@
   {
     "repo": "avelino/awesome-go",
     "domain": "development",
-    "revision": "58b2e3d754dbbc23b58ee29f879df215be11bdcb",
+    "revision": "43f444e6a213ac17939f951b60c028715ca13a42",
     "license": "MIT",
     "notice": "third-party/curated/avelino--awesome-go-LICENSE.txt",
-    "found": 3237,
-    "added": 3220,
+    "found": 3238,
+    "added": 3221,
     "status": "indexed"
   },
   {
@@ -62,11 +62,11 @@
   {
     "repo": "awesomedata/awesome-public-datasets",
     "domain": "data",
-    "revision": "34782aa961da42cd7fae5b94b81a52516113f9ea",
+    "revision": "184f0acb98183567de6aacb094a04a917fb1c608",
     "license": "MIT",
     "notice": "third-party/curated/awesomedata--awesome-public-datasets-LICENSE.txt",
-    "found": 1004,
-    "added": 984,
+    "found": 1003,
+    "added": 983,
     "status": "indexed"
   },
   {
@@ -282,11 +282,11 @@
   {
     "repo": "academic/awesome-datascience",
     "domain": "data",
-    "revision": "c658b78ebe3425a7d19ebf7315aa126183253702",
+    "revision": "58017159ce7cae69a84b5d84b85387ab0269df4e",
     "license": "MIT",
     "notice": "third-party/curated/academic--awesome-datascience-LICENSE.txt",
-    "found": 689,
-    "added": 646,
+    "found": 688,
+    "added": 645,
     "status": "indexed"
   },
   {
@@ -342,21 +342,21 @@
   {
     "repo": "tonyzedginidze/awesome-opensource-ai",
     "domain": "ai",
-    "revision": "ebd951764f1c06d91310e93ca0b9203b8e6444dd",
+    "revision": "f0a8f8f9d22ded5918cacd32350e348fffaa9cd8",
     "license": "CC0-1.0",
     "notice": "third-party/curated/tonyzedginidze--awesome-opensource-ai-LICENSE.txt",
-    "found": 1245,
-    "added": 1112,
+    "found": 1250,
+    "added": 1117,
     "status": "indexed"
   },
   {
     "repo": "manekinekko/awesome-devcontainers",
     "domain": "infrastructure",
-    "revision": "278e921951dfe7d5e9e9b03faaacffada279096b",
+    "revision": "d447c88cfa87d1b00910603b6be7c0cce827a8ec",
     "license": "CC0-1.0",
     "notice": "third-party/curated/manekinekko--awesome-devcontainers-LICENSE.txt",
-    "found": 71,
-    "added": 70,
+    "found": 72,
+    "added": 71,
     "status": "indexed"
   },
   {
@@ -392,7 +392,7 @@
   {
     "repo": "mthcht/awesome-lists",
     "domain": "general",
-    "revision": "f22b67cace7d1b29d2b3267825f40270b7174a39",
+    "revision": "58369dc52773ecdbef7cb878128b86ffdeb29e9f",
     "license": "MIT",
     "notice": "third-party/curated/mthcht--awesome-lists-LICENSE.txt",
     "found": 660,
@@ -452,11 +452,11 @@
   {
     "repo": "open-energy-transition/Awesome-Electrical-Grid-Mapping",
     "domain": "energy",
-    "revision": "84bedbe3bfc372eb5ea63d0772969ff74d9ca193",
+    "revision": "47cd2dbc349685f9707b850e1589aec0c55009e6",
     "license": "CC0-1.0",
     "notice": "third-party/curated/open-energy-transition--Awesome-Electrical-Grid-Mapping-LICENSE.txt",
-    "found": 860,
-    "added": 859,
+    "found": 1034,
+    "added": 1033,
     "status": "indexed"
   },
   {

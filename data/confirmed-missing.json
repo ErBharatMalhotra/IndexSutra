@@ -94,11 +94,6 @@
     "status": 404,
     "checkedAt": "2026-12-24"
   },
-  "curated-a037318f557ea8f6acd2": {
-    "url": "https://ntrl.ntis.gov/NTRL",
-    "status": 404,
-    "checkedAt": "2026-12-24"
-  },
   "api-excuser-fe167eb43d": {
     "url": "https://excuser.herokuapp.com/",
     "status": 404,
@@ -1758,5 +1753,15 @@
     "url": "https://www.tanzaniaparks.go.tz/national_parks/saadani-national-park",
     "status": 404,
     "checkedAt": "2026-12-24"
+  },
+  "wikidata-q125583812": {
+    "url": "https://www.pmffdigitaltheatre.com/",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q105939914": {
+    "url": "https://weinsteinjcc.org/cultural-arts/sara-d-november-gallery",
+    "status": 404,
+    "checkedAt": "2026-12-25"
   }
 }

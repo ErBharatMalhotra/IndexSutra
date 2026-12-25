@@ -1,5 +1,278 @@
 [
   {
+    "id": "datacite-fd7a27aa94db0ce6ca85",
+    "type": "dataset",
+    "domain": "business",
+    "name": "Sentiment analysis usage in business management: a taxonomy proposal",
+    "summary": "Research dataset · Science Data Bank (2023).",
+    "url": "https://doi.org/10.57760/sciencedb.07875",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.07875",
+    "tags": [
+      "business",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.07875",
+      "year": 2023,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-256b7ae3f2fa8b494a33",
+    "type": "dataset",
+    "domain": "business",
+    "name": "Texas Small Business Email Security, 2026",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25618584",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25618584",
+    "tags": [
+      "business",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25618584",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-e2ab5b19f9ca3adc9c93",
+    "type": "dataset",
+    "domain": "business",
+    "name": "Dataset on the innovation efficiency of SMEs in China's business environment from 2015 to 2019",
+    "summary": "Research dataset · Science Data Bank (2024).",
+    "url": "https://doi.org/10.57760/sciencedb.j00206.00025",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00206.00025",
+    "tags": [
+      "business",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00206.00025",
+      "year": 2024,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-764787cc0825ba5049b8",
+    "type": "dataset",
+    "domain": "business",
+    "name": "Web addresses, websites and email of new US companies: a sample from six state business registers (December 2026)",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25614179",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25614179",
+    "tags": [
+      "business",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25614179",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-09e46818a9e6f45bf3b2",
+    "type": "dataset",
+    "domain": "business",
+    "name": "Measures of finance access, new business creation, Kaufmann institutions indicators",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.013ul",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.013ul",
+    "tags": [
+      "business",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.013ul",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-53ab381f39460522875e",
+    "type": "dataset",
+    "domain": "business",
+    "name": "International Claims Commission for Ukraine: Evidence and Valuation of Losses from the Destruction of Housing and Damage to Business Assets",
+    "summary": "Research dataset · Zenodo (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25610932",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25610932",
+    "tags": [
+      "business",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25610932",
+      "year": 2026,
+      "publisher": "Zenodo"
+    }
+  },
+  {
+    "id": "datacite-9a54637daa55e02fe9b5",
+    "type": "dataset",
+    "domain": "business",
+    "name": "Appendix: Can the Construction of Pilot Cities for Business Environment Innovation Promote Enterprise Innovation?",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00206.00123",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00206.00123",
+    "tags": [
+      "business",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00206.00123",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-3e2a7f5efe2e42ef5905",
+    "type": "dataset",
+    "domain": "business",
+    "name": "Tax business environment reform and corporate financial fraud in China: A fraud triangle perspective",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.28976",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.28976",
+    "tags": [
+      "business",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.28976",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-df3a96a844fb89925b7a",
+    "type": "dataset",
+    "domain": "business",
+    "name": "Impact of Non-agricultural Experience on New Farmers' Participation in E-commerce in China: A Mediation Analysis Based on Business Conditions",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.13233",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.13233",
+    "tags": [
+      "business",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.13233",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-2a844f120386d9aaa2a5",
+    "type": "dataset",
+    "domain": "business",
+    "name": "Artificial Intelligence Application, Optimization of Human Capital Structure, and Sustainable Business Model Innovation of Enterprises Dataset (2003–2024)",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.j00289.000g6",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.j00289.000g6",
+    "tags": [
+      "business",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.j00289.000g6",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-4bdeb6275da070dbcdac",
+    "type": "dataset",
+    "domain": "business",
+    "name": "2017–2022 Digital Government and Business Environment Dataset",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.30051",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.30051",
+    "tags": [
+      "business",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.30051",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-501f30dc2c6ff580e39a",
+    "type": "dataset",
+    "domain": "business",
+    "name": "Research on Business Economics, Digital Transformation, Digital Inclusive Finance and Green Innovation Data",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.0101r",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.0101r",
+    "tags": [
+      "business",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.0101r",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-d42785c41da1e0cf97f3",
+    "type": "dataset",
+    "domain": "business",
+    "name": "Metro-Level U.S. SBA 7(a) and 504 Small Business Lending Activity Across Major U.S. City Markets (FY2022-FY2026)",
+    "summary": "Research dataset · US Lender Metrics (2026).",
+    "url": "https://doi.org/10.5281/zenodo.25605298",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25605298",
+    "tags": [
+      "business",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.5281/zenodo.25605298",
+      "year": 2026,
+      "publisher": "US Lender Metrics"
+    }
+  },
+  {
     "id": "datacite-0e74093e4f279381e0c4",
     "type": "dataset",
     "domain": "business",
@@ -42,13 +315,13 @@
     }
   },
   {
-    "id": "datacite-aa0411197d7369bab761",
+    "id": "datacite-843aaa638e85d02bd676",
     "type": "dataset",
     "domain": "business",
     "name": "Data for: How much of Australia's AI governance guidance can a micro business act on?",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.25597654",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.25597654",
+    "url": "https://doi.org/10.5281/zenodo.25597655",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25597655",
     "tags": [
       "business",
       "dataset",
@@ -57,7 +330,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.25597654",
+      "doi": "10.5281/zenodo.25597655",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -273,13 +546,13 @@
     }
   },
   {
-    "id": "datacite-ccbccd885d6ed348eed3",
+    "id": "datacite-81adeda9535af463751b",
     "type": "dataset",
     "domain": "business",
     "name": "State-Level U.S. SBA 7(a) and 504 Small Business Lending Activity and Top National Lenders (FY2022-FY2026)",
     "summary": "Research dataset · figshare (2026).",
-    "url": "https://doi.org/10.6084/m9.figshare.35484454.v1",
-    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35484454.v1",
+    "url": "https://doi.org/10.6084/m9.figshare.35484454",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35484454",
     "tags": [
       "business",
       "dataset",
@@ -288,7 +561,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.6084/m9.figshare.35484454.v1",
+      "doi": "10.6084/m9.figshare.35484454",
       "year": 2026,
       "publisher": "figshare"
     }
@@ -357,13 +630,13 @@
     }
   },
   {
-    "id": "datacite-0da8c27b0a146b0c918b",
+    "id": "datacite-439c48856ae1bfeb3d44",
     "type": "dataset",
     "domain": "business",
     "name": "Data and SPSS syntax for \"Internally aligned, externally misaligned: A four-phase analysis of oral communication across the undergraduate business curriculum\"",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.23088122",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.23088122",
+    "url": "https://doi.org/10.5281/zenodo.25577927",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25577927",
     "tags": [
       "business",
       "dataset",
@@ -372,7 +645,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.23088122",
+      "doi": "10.5281/zenodo.25577927",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -483,13 +756,13 @@
     }
   },
   {
-    "id": "datacite-ab16c29963707802865c",
+    "id": "datacite-32da0afcdf1fdb44bddf",
     "type": "dataset",
     "domain": "business",
     "name": "Business-hours overlap between customer-support delivery locations and US, UK and European client cities (2027 reference dates)",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.25548234",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.25548234",
+    "url": "https://doi.org/10.5281/zenodo.25548233",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25548233",
     "tags": [
       "business",
       "dataset",
@@ -498,7 +771,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.25548234",
+      "doi": "10.5281/zenodo.25548233",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -714,13 +987,13 @@
     }
   },
   {
-    "id": "datacite-f9416bae7614e328ef8b",
+    "id": "datacite-d28bcbb56d7830b56ea6",
     "type": "dataset",
     "domain": "business",
     "name": "Environmental practices of medium and large construction firms in Ecuador: analysis code, derived data and result tables from the INEC 2024 business survey microdata",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.25503595",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.25503595",
+    "url": "https://doi.org/10.5281/zenodo.25503594",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25503594",
     "tags": [
       "business",
       "dataset",
@@ -729,7 +1002,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.25503595",
+      "doi": "10.5281/zenodo.25503594",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -840,13 +1113,13 @@
     }
   },
   {
-    "id": "datacite-f8923251301d5d03f20d",
+    "id": "datacite-80d869aea905e11c77ba",
     "type": "dataset",
     "domain": "business",
     "name": "SBA 7(a) Business Acquisition Lending Aggregates (FY2025-FY2026 Active Window & FY2018-FY2021 Seasoned Cohort)",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.25481615",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.25481615",
+    "url": "https://doi.org/10.5281/zenodo.25167886",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25167886",
     "tags": [
       "business",
       "dataset",
@@ -855,7 +1128,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.25481615",
+      "doi": "10.5281/zenodo.25167886",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -903,13 +1176,13 @@
     }
   },
   {
-    "id": "datacite-f18b4750f3fa7064b0b6",
+    "id": "datacite-4259c182130708f73aaf",
     "type": "dataset",
     "domain": "business",
     "name": "Replication package for \"Is regional small business change associated with poverty convergence? Evidence from Uzbekistan, 2021–2024\" (version 3.0)",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.25443276",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.25443276",
+    "url": "https://doi.org/10.5281/zenodo.25422250",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25422250",
     "tags": [
       "business",
       "dataset",
@@ -918,7 +1191,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.25443276",
+      "doi": "10.5281/zenodo.25422250",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -1113,13 +1386,13 @@
     }
   },
   {
-    "id": "datacite-62c080f1eb1f9e0dfc2b",
+    "id": "datacite-372216e153214486c11a",
     "type": "dataset",
     "domain": "business",
     "name": "Global AI in Business Process Automation Market 2026 – 2035",
     "summary": "Research dataset · Custom Market Insights (2026).",
-    "url": "https://doi.org/10.5281/zenodo.25376064",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.25376064",
+    "url": "https://doi.org/10.5281/zenodo.25376063",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25376063",
     "tags": [
       "business",
       "dataset",
@@ -1128,7 +1401,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.25376064",
+      "doi": "10.5281/zenodo.25376063",
       "year": 2026,
       "publisher": "Custom Market Insights"
     }
@@ -1176,13 +1449,13 @@
     }
   },
   {
-    "id": "datacite-c7df2bc930d07a69d693",
+    "id": "datacite-efcd0b347478c70f4a3f",
     "type": "dataset",
     "domain": "business",
     "name": "Netherlands EV Business Lease & Bijtelling 2026 vs 2027 Benchmark (18% vs 20% Cutoff, December 2026) — EVLease.net",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.25330671",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.25330671",
+    "url": "https://doi.org/10.5281/zenodo.25330670",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25330670",
     "tags": [
       "business",
       "dataset",
@@ -1191,7 +1464,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.25330671",
+      "doi": "10.5281/zenodo.25330670",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -1218,13 +1491,13 @@
     }
   },
   {
-    "id": "datacite-498cf2f38d3165a4efdd",
+    "id": "datacite-7a0bc1059005d495527e",
     "type": "dataset",
     "domain": "business",
     "name": "Business Model Transformation under Low Earth Orbit Satellite Disruption on Dynamic Capabilities and Social Innovation for Sustainable Connectivity in Indonesia",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.25312215",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.25312215",
+    "url": "https://doi.org/10.5281/zenodo.25312216",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25312216",
     "tags": [
       "business",
       "dataset",
@@ -1233,7 +1506,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.25312215",
+      "doi": "10.5281/zenodo.25312216",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -1344,13 +1617,13 @@
     }
   },
   {
-    "id": "datacite-533b424b459ca3ca2ec6",
+    "id": "datacite-790cfff411d187399fe6",
     "type": "dataset",
     "domain": "business",
     "name": "Data for Predictive Business Process Monitoring",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.25292885",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.25292885",
+    "url": "https://doi.org/10.5281/zenodo.25232681",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25232681",
     "tags": [
       "business",
       "dataset",
@@ -1359,7 +1632,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.25292885",
+      "doi": "10.5281/zenodo.25232681",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -1512,13 +1785,13 @@
     }
   },
   {
-    "id": "datacite-ae49cf7ca778385598b5",
+    "id": "datacite-a57b5cc64160ce6b16f0",
     "type": "dataset",
     "domain": "business",
     "name": "2027 Independent Business Email Security Study: aggregate results",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.24702642",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.24702642",
+    "url": "https://doi.org/10.5281/zenodo.24702643",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24702643",
     "tags": [
       "business",
       "dataset",
@@ -1527,7 +1800,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.24702642",
+      "doi": "10.5281/zenodo.24702643",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -1680,13 +1953,13 @@
     }
   },
   {
-    "id": "datacite-da973ab3bec39281ae85",
+    "id": "datacite-7a5f03a4a85e2ab27db9",
     "type": "dataset",
     "domain": "business",
     "name": "Consolidated Panel Dataset of Linguistic Complexity, ClimateBERT Semantic Specificity, and Business Ethics Disclosures for Muscat Stock Exchange (MSX) Listed Companies (2025)",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.24249186",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.24249186",
+    "url": "https://doi.org/10.5281/zenodo.24249187",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24249187",
     "tags": [
       "business",
       "dataset",
@@ -1695,7 +1968,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.24249186",
+      "doi": "10.5281/zenodo.24249187",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -1743,13 +2016,13 @@
     }
   },
   {
-    "id": "datacite-d3b9c6582ed93d9c3d00",
+    "id": "datacite-be80b5e938e44c35a4de",
     "type": "dataset",
     "domain": "business",
     "name": "Independent Hotels Digital Presence 2026: Website, Google Business Profile, Review and AI Assistant Indicators for 497 Hotels in Five Mediterranean Destinations (Aggregated Dataset)",
     "summary": "Research dataset · figshare (2026).",
-    "url": "https://doi.org/10.6084/m9.figshare.35319445",
-    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35319445",
+    "url": "https://doi.org/10.6084/m9.figshare.35319445.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35319445.v1",
     "tags": [
       "business",
       "dataset",
@@ -1758,19 +2031,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.6084/m9.figshare.35319445",
+      "doi": "10.6084/m9.figshare.35319445.v1",
       "year": 2026,
       "publisher": "figshare"
     }
   },
   {
-    "id": "datacite-a621e67237e5a534edeb",
+    "id": "datacite-d7ac07137699b6ad4ca1",
     "type": "dataset",
     "domain": "business",
     "name": "Spring 2025 Business Calculus ATMI Survey Data w Three Administrations",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.25194899",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.25194899",
+    "url": "https://doi.org/10.5281/zenodo.25194898",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25194898",
     "tags": [
       "business",
       "dataset",
@@ -1779,7 +2052,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.25194899",
+      "doi": "10.5281/zenodo.25194898",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -1869,13 +2142,13 @@
     }
   },
   {
-    "id": "datacite-3aee6ce4091100051bd5",
+    "id": "datacite-279a41e97cd7de866e2c",
     "type": "dataset",
     "domain": "business",
     "name": "Small Business Benefits Study, Wave 2 (SBBS 2), 1992-1993: [Selected Metropolitan Counties in the United States]",
     "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
-    "url": "https://doi.org/10.3886/icpsr06667",
-    "source": "https://api.datacite.org/dois/10.3886/icpsr06667",
+    "url": "https://doi.org/10.3886/icpsr06667.v2",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr06667.v2",
     "tags": [
       "business",
       "dataset",
@@ -1884,7 +2157,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.3886/icpsr06667",
+      "doi": "10.3886/icpsr06667.v2",
       "year": 2026,
       "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
     }
@@ -2142,13 +2415,13 @@
     }
   },
   {
-    "id": "datacite-a342c460707f3ecae8dc",
+    "id": "datacite-943b475d5f26636c0f21",
     "type": "dataset",
     "domain": "business",
     "name": "UK Business Account Fees Index (2026)",
     "summary": "Research dataset · figshare (2026).",
-    "url": "https://doi.org/10.6084/m9.figshare.35305957.v1",
-    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35305957.v1",
+    "url": "https://doi.org/10.6084/m9.figshare.35305957",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35305957",
     "tags": [
       "business",
       "dataset",
@@ -2157,7 +2430,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.6084/m9.figshare.35305957.v1",
+      "doi": "10.6084/m9.figshare.35305957",
       "year": 2026,
       "publisher": "figshare"
     }
@@ -2184,13 +2457,13 @@
     }
   },
   {
-    "id": "datacite-46838893e772ffe619b1",
+    "id": "datacite-3fa5345e0e8763d2fa0b",
     "type": "dataset",
     "domain": "business",
     "name": "KEY MEASURES AND RELATIONSHIP OF A BUSINESS OPERATION",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.25122119",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.25122119",
+    "url": "https://doi.org/10.5281/zenodo.25122118",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25122118",
     "tags": [
       "business",
       "dataset",
@@ -2199,19 +2472,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.25122119",
+      "doi": "10.5281/zenodo.25122118",
       "year": 2026,
       "publisher": "Zenodo"
     }
   },
   {
-    "id": "datacite-9beefe0e1a6e7dd725bb",
+    "id": "datacite-798eed9d214a76a07866",
     "type": "dataset",
     "domain": "business",
     "name": "Global B2B Market Benchmarks, SaaS Adoption, and Local Business Website Gap Index (December 2026, 12,079 Reports)",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.25112204",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.25112204",
+    "url": "https://doi.org/10.5281/zenodo.25112205",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25112205",
     "tags": [
       "business",
       "dataset",
@@ -2220,19 +2493,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.25112204",
+      "doi": "10.5281/zenodo.25112205",
       "year": 2026,
       "publisher": "Zenodo"
     }
   },
   {
-    "id": "datacite-a9ea6eb6f11823695e5d",
+    "id": "datacite-4f945d1bcb832c80986b",
     "type": "dataset",
     "domain": "business",
     "name": "DIGITAL PAYMENT SYSTEMS AND FINANCIAL INCLUSION: THE ROLE OF NON-CASH SETTLEMENTS IN THE DEVELOPMENT OF SMALL BUSINESS",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.25094346",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.25094346",
+    "url": "https://doi.org/10.5281/zenodo.25094345",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25094345",
     "tags": [
       "business",
       "dataset",
@@ -2241,19 +2514,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.25094346",
+      "doi": "10.5281/zenodo.25094345",
       "year": 2026,
       "publisher": "Zenodo"
     }
   },
   {
-    "id": "datacite-fa9af64d483c6276aed0",
+    "id": "datacite-d92db818dac1581b0076",
     "type": "dataset",
     "domain": "business",
     "name": "Thailand BAHTNET transfer value by business type, monthly",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.25092867",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.25092867",
+    "url": "https://doi.org/10.5281/zenodo.25092866",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25092866",
     "tags": [
       "business",
       "dataset",
@@ -2262,7 +2535,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.25092867",
+      "doi": "10.5281/zenodo.25092866",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -2352,13 +2625,13 @@
     }
   },
   {
-    "id": "datacite-04fb6c24014c0f13f4ea",
+    "id": "datacite-3b14674168c01fa5e8a6",
     "type": "dataset",
     "domain": "business",
     "name": "Supplementary Material and Replication Package for \"From 6G Capabilities to Software-Business Value: A Multivocal Review of Characteristics, Opportunities and Challenges\"",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.22132233",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.22132233",
+    "url": "https://doi.org/10.5281/zenodo.22132234",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22132234",
     "tags": [
       "business",
       "dataset",
@@ -2367,7 +2640,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.22132233",
+      "doi": "10.5281/zenodo.22132234",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -2394,13 +2667,13 @@
     }
   },
   {
-    "id": "datacite-14b5f6a6a1bb48bfd667",
+    "id": "datacite-f2442edd45548699e2a9",
     "type": "dataset",
     "domain": "business",
     "name": "AI-Driven Digital Transformation in Business and Finance across the Arab MENA Region: Replication Package for a Hybrid Bibliometric–TCCM Review (2000–2026)",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.25054023",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.25054023",
+    "url": "https://doi.org/10.5281/zenodo.25054022",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25054022",
     "tags": [
       "business",
       "dataset",
@@ -2409,7 +2682,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.25054023",
+      "doi": "10.5281/zenodo.25054022",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -2436,13 +2709,13 @@
     }
   },
   {
-    "id": "datacite-a9b67797f3891cbf9e0d",
+    "id": "datacite-fade139c9dec9d57fb07",
     "type": "dataset",
     "domain": "business",
     "name": "THTheme Ecommerce & Business Operations Vendor Benchmarks (December 2026 — 31 Categories, 245 Providers, 7 Switching Matrices)",
     "summary": "Research dataset · THTheme.net (2026).",
-    "url": "https://doi.org/10.5281/zenodo.25030675",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.25030675",
+    "url": "https://doi.org/10.5281/zenodo.25030676",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25030676",
     "tags": [
       "business",
       "dataset",
@@ -2451,7 +2724,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.25030675",
+      "doi": "10.5281/zenodo.25030676",
       "year": 2026,
       "publisher": "THTheme.net"
     }
@@ -2478,13 +2751,13 @@
     }
   },
   {
-    "id": "datacite-df53fcc67bcd61461d01",
+    "id": "datacite-f687fcf89e570dadfe83",
     "type": "dataset",
     "domain": "business",
     "name": "Data for: Cross-Engine Reproducibility of Business Process Simulations Generated through I2M from BPMN and BPSim",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.24697948",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.24697948",
+    "url": "https://doi.org/10.5281/zenodo.24697947",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24697947",
     "tags": [
       "business",
       "dataset",
@@ -2493,7 +2766,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.24697948",
+      "doi": "10.5281/zenodo.24697947",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -2562,13 +2835,13 @@
     }
   },
   {
-    "id": "datacite-6ab6d43bd8d9d85d8774",
+    "id": "datacite-e6cb1428e47bf6b306df",
     "type": "dataset",
     "domain": "business",
     "name": "Surname Concentration Across Romanian Communes: A Replication in Business and Election Registers",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.25002700",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.25002700",
+    "url": "https://doi.org/10.5281/zenodo.25002701",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.25002701",
     "tags": [
       "business",
       "dataset",
@@ -2577,7 +2850,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.25002700",
+      "doi": "10.5281/zenodo.25002701",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -2625,13 +2898,13 @@
     }
   },
   {
-    "id": "datacite-7af88657e8d06987e53e",
+    "id": "datacite-51776865e95a6602c1c3",
     "type": "dataset",
     "domain": "business",
     "name": "Undergraduate Student Perceptions and Experiences of Adversarial AI Agents in Business Case Learning: Quantitative Survey and Qualitative Interview Data",
     "summary": "Research dataset · figshare (2026).",
-    "url": "https://doi.org/10.6084/m9.figshare.35259703",
-    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35259703",
+    "url": "https://doi.org/10.6084/m9.figshare.35259703.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.35259703.v1",
     "tags": [
       "business",
       "dataset",
@@ -2640,219 +2913,9 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.6084/m9.figshare.35259703",
+      "doi": "10.6084/m9.figshare.35259703.v1",
       "year": 2026,
       "publisher": "figshare"
-    }
-  },
-  {
-    "id": "datacite-e88242f58b1daef3d182",
-    "type": "dataset",
-    "domain": "business",
-    "name": "UK Business Energy Prices by Region (Purely Energy)",
-    "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.24986704",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.24986704",
-    "tags": [
-      "business",
-      "dataset",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "dataciteSource": {
-      "doi": "10.5281/zenodo.24986704",
-      "year": 2026,
-      "publisher": "Zenodo"
-    }
-  },
-  {
-    "id": "datacite-d22fb23c706b235b14d8",
-    "type": "dataset",
-    "domain": "business",
-    "name": "SBA 7(a) business acquisition loans and default outcomes (48,902 loans, FY2018 to FY2026)",
-    "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.24979326",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.24979326",
-    "tags": [
-      "business",
-      "dataset",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "dataciteSource": {
-      "doi": "10.5281/zenodo.24979326",
-      "year": 2026,
-      "publisher": "Zenodo"
-    }
-  },
-  {
-    "id": "datacite-417f234a8050938d2544",
-    "type": "dataset",
-    "domain": "business",
-    "name": "Business Insights and Conditions Survey: Waves 1-158, 2020-2026: Secure Access",
-    "summary": "Research dataset · UK Data Service (2026).",
-    "url": "https://doi.org/10.5255/ukda-sn-8653-34",
-    "source": "https://api.datacite.org/dois/10.5255/ukda-sn-8653-34",
-    "tags": [
-      "business",
-      "dataset",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "dataciteSource": {
-      "doi": "10.5255/ukda-sn-8653-34",
-      "year": 2026,
-      "publisher": "UK Data Service"
-    }
-  },
-  {
-    "id": "datacite-96ae9d7761070058a80a",
-    "type": "dataset",
-    "domain": "business",
-    "name": "การจัดการความเสี่ยงและการตัดสินใจทางธุรกิจ Business Risk and Risk Management",
-    "summary": "Research dataset · Unpublished (2026).",
-    "url": "https://doi.org/10.13140/rg.2.2.20901.87522/1",
-    "source": "https://api.datacite.org/dois/10.13140/rg.2.2.20901.87522/1",
-    "tags": [
-      "business",
-      "dataset",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "dataciteSource": {
-      "doi": "10.13140/rg.2.2.20901.87522/1",
-      "year": 2026,
-      "publisher": "Unpublished"
-    }
-  },
-  {
-    "id": "datacite-45877733c0500381089e",
-    "type": "dataset",
-    "domain": "business",
-    "name": "Sell-side M&A intermediaries: 3,947 business brokers, M&A advisors, and investment banks, December 2026",
-    "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.24825958",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.24825958",
-    "tags": [
-      "business",
-      "dataset",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "dataciteSource": {
-      "doi": "10.5281/zenodo.24825958",
-      "year": 2026,
-      "publisher": "Zenodo"
-    }
-  },
-  {
-    "id": "datacite-aae2677130b270198079",
-    "type": "dataset",
-    "domain": "business",
-    "name": "US small business buyer demand vs public listing supply by state, December 2026",
-    "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.24825951",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.24825951",
-    "tags": [
-      "business",
-      "dataset",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "dataciteSource": {
-      "doi": "10.5281/zenodo.24825951",
-      "year": 2026,
-      "publisher": "Zenodo"
-    }
-  },
-  {
-    "id": "datacite-6edc223811c095a076a7",
-    "type": "dataset",
-    "domain": "business",
-    "name": "SBA 7(a) business acquisition loans and default outcomes (42,450 loans, FY2018 to FY2025)",
-    "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.24825945",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.24825945",
-    "tags": [
-      "business",
-      "dataset",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "dataciteSource": {
-      "doi": "10.5281/zenodo.24825945",
-      "year": 2026,
-      "publisher": "Zenodo"
-    }
-  },
-  {
-    "id": "datacite-d04a7f113e7840ced09d",
-    "type": "dataset",
-    "domain": "business",
-    "name": "Post-close operational shocks and distress in 434 small-business acquisitions (December 2026)",
-    "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.24966089",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.24966089",
-    "tags": [
-      "business",
-      "dataset",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "dataciteSource": {
-      "doi": "10.5281/zenodo.24966089",
-      "year": 2026,
-      "publisher": "Zenodo"
-    }
-  },
-  {
-    "id": "datacite-b2caae87860761d5dfcb",
-    "type": "dataset",
-    "domain": "business",
-    "name": "Competitiveness of Food Retailers in Ukraine: A Comparative Analysis of Strategic Advantages and Business Model Resilience",
-    "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.24949859",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.24949859",
-    "tags": [
-      "business",
-      "dataset",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "dataciteSource": {
-      "doi": "10.5281/zenodo.24949859",
-      "year": 2026,
-      "publisher": "Zenodo"
-    }
-  },
-  {
-    "id": "datacite-e807a9cc764a5e1538c4",
-    "type": "dataset",
-    "domain": "business",
-    "name": "How Green Is Your Business? Explainable AI for Predicting Triple-Bottom-Line Performance",
-    "summary": "Research dataset · Mendeley Data (2026).",
-    "url": "https://doi.org/10.17632/nyv6nnvzjf.1",
-    "source": "https://api.datacite.org/dois/10.17632/nyv6nnvzjf.1",
-    "tags": [
-      "business",
-      "dataset",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "dataciteSource": {
-      "doi": "10.17632/nyv6nnvzjf.1",
-      "year": 2026,
-      "publisher": "Mendeley Data"
     }
   }
 ]

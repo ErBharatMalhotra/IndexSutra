@@ -1,0 +1,16 @@
+{
+  "id": "discovered-1ba6d19f7e65bd5a",
+  "type": "reference",
+  "domain": "health",
+  "name": "openemr",
+  "summary": "The most popular open source electronic health records and medical practice management solution.",
+  "url": "https://github.com/openemr/openemr",
+  "source": "https://github.com/openemr/openemr",
+  "tags": [
+    "github",
+    "discovered",
+    "health"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

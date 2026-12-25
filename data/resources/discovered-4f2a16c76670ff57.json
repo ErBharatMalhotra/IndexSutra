@@ -1,0 +1,16 @@
+{
+  "id": "discovered-4f2a16c76670ff57",
+  "type": "reference",
+  "domain": "law",
+  "name": "Lex-Machina",
+  "summary": "Analityka polskiego prawa, przygotowanie pism procesowych, weryfikacja przepisów prawa polskiego i orzecznictwa z oficjalnych źródeł z zakazem cytowania z pamięci, przygotowanie umów i ich weryfikacja wraz z analizą ryzyk.",
+  "url": "https://github.com/michaleiatrak-star/lex-machina",
+  "source": "https://github.com/michaleiatrak-star/lex-machina",
+  "tags": [
+    "github",
+    "discovered",
+    "law"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

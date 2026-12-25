@@ -1,0 +1,16 @@
+{
+  "id": "discovered-6e92ead817ef391d",
+  "type": "api",
+  "domain": "development",
+  "name": "public-apis",
+  "summary": "A collaborative list of public APIs for developers",
+  "url": "https://github.com/marcelscruz/public-apis",
+  "source": "https://github.com/marcelscruz/public-apis",
+  "tags": [
+    "github",
+    "discovered",
+    "development"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

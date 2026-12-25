@@ -1,0 +1,16 @@
+{
+  "id": "discovered-da03a413997783b7",
+  "type": "software",
+  "domain": "infrastructure",
+  "name": "ArchiveBox",
+  "summary": "🗃 Open source self-hosted web archiving. Takes URLs/browser history/bookmarks/Pocket/Pinboard/etc., saves HTML, JS, PDFs, media, and more...",
+  "url": "https://github.com/archivebox/archivebox",
+  "source": "https://github.com/archivebox/archivebox",
+  "tags": [
+    "github",
+    "discovered",
+    "infrastructure"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

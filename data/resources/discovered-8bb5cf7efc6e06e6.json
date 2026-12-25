@@ -1,0 +1,16 @@
+{
+  "id": "discovered-8bb5cf7efc6e06e6",
+  "type": "dataset",
+  "domain": "agriculture",
+  "name": "awesome-agriculture",
+  "summary": "Open source technology for agriculture, farming, and gardening",
+  "url": "https://github.com/growingdatafoundation/awesome-agriculture",
+  "source": "https://github.com/growingdatafoundation/awesome-agriculture",
+  "tags": [
+    "github",
+    "discovered",
+    "agriculture"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

@@ -1,0 +1,16 @@
+{
+  "id": "discovered-82754f8142ad612e",
+  "type": "software",
+  "domain": "finance",
+  "name": "firefly-iii",
+  "summary": "Firefly III: a personal finances manager",
+  "url": "https://github.com/firefly-iii/firefly-iii",
+  "source": "https://github.com/firefly-iii/firefly-iii",
+  "tags": [
+    "github",
+    "discovered",
+    "finance"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}

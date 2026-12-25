@@ -1,0 +1,16 @@
+{
+  "id": "discovered-2cbff111beb96f19",
+  "type": "software",
+  "domain": "business",
+  "name": "projectsend",
+  "summary": "Share files with your clients, from your own server. Free, open source (GPLv2), self-hosted — or use ProjectSend Cloud, the official hosted version run by the same team.",
+  "url": "https://github.com/projectsend/projectsend",
+  "source": "https://github.com/projectsend/projectsend",
+  "tags": [
+    "github",
+    "discovered",
+    "business"
+  ],
+  "pricing": "unknown",
+  "reviewedAt": null
+}
