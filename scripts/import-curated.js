@@ -46,8 +46,9 @@ async function worker() {
   }
 }
 await Promise.all(Array.from({length:4},worker));
-const existing = new Set((await loadCatalog({includeUnavailable:true,excludeIndexes:['curated-resources.json','selfhosted.json','wikidata.json',
-  ...Object.keys(DOMAINS).map(d => 'papers-'+d+'.json')]})).map(e => canonicalUrl(e.url)));
+// Keep existing resources from every other source in the deduplication set.
+const existing = new Set((await loadCatalog({includeUnavailable:true,excludeIndexes:['curated-resources.json']}))
+  .map(e => canonicalUrl(e.url)));
 const records = [], manifest = [];
 const notices = join(root,'third-party/curated');
 await mkdir(notices,{recursive:true});
@@ -63,6 +64,17 @@ for (const item of fetched) {
   manifest.push({repo:item.source.repo,domain:item.source.domain,revision:item.commit,
     license:item.license,notice:'third-party/curated/' + notice,found:item.records.length,added:accepted,
     status:item.records.length ? 'indexed' : 'unsupported-format'});
+}
+// Preserve previously published links with their pinned provenance when a
+// source removes them. Other sources still take precedence on duplicates.
+let prior = [];
+try { prior=JSON.parse(await readFile(join(root,'data/indexes/curated-resources.json'),'utf8')); }
+catch (error) { if (error.code !== 'ENOENT') throw error; }
+for (const entry of prior) {
+  const key=canonicalUrl(entry.url);
+  if (existing.has(key)) continue;
+  existing.add(key);
+  records.push({...entry,curatedSource:{...entry.curatedSource,retained:true}});
 }
 if (records.length < 100) throw Error('Unexpectedly small curated import');
 records.sort((a,b) => a.id.localeCompare(b.id));

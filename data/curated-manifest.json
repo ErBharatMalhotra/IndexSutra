@@ -42,11 +42,11 @@
   {
     "repo": "avelino/awesome-go",
     "domain": "development",
-    "revision": "58b2e3d754dbbc23b58ee29f879df215be11bdcb",
+    "revision": "43f444e6a213ac17939f951b60c028715ca13a42",
     "license": "MIT",
     "notice": "third-party/curated/avelino--awesome-go-LICENSE.txt",
-    "found": 3237,
-    "added": 3220,
+    "found": 3238,
+    "added": 3221,
     "status": "indexed"
   },
   {
@@ -62,11 +62,11 @@
   {
     "repo": "awesomedata/awesome-public-datasets",
     "domain": "data",
-    "revision": "34782aa961da42cd7fae5b94b81a52516113f9ea",
+    "revision": "184f0acb98183567de6aacb094a04a917fb1c608",
     "license": "MIT",
     "notice": "third-party/curated/awesomedata--awesome-public-datasets-LICENSE.txt",
-    "found": 1004,
-    "added": 984,
+    "found": 1003,
+    "added": 983,
     "status": "indexed"
   },
   {
@@ -282,11 +282,11 @@
   {
     "repo": "academic/awesome-datascience",
     "domain": "data",
-    "revision": "c658b78ebe3425a7d19ebf7315aa126183253702",
+    "revision": "58017159ce7cae69a84b5d84b85387ab0269df4e",
     "license": "MIT",
     "notice": "third-party/curated/academic--awesome-datascience-LICENSE.txt",
-    "found": 689,
-    "added": 646,
+    "found": 688,
+    "added": 645,
     "status": "indexed"
   },
   {
@@ -342,21 +342,21 @@
   {
     "repo": "tonyzedginidze/awesome-opensource-ai",
     "domain": "ai",
-    "revision": "ebd951764f1c06d91310e93ca0b9203b8e6444dd",
+    "revision": "57624a74ac3278e5b7315fb50ea398884f087b32",
     "license": "CC0-1.0",
     "notice": "third-party/curated/tonyzedginidze--awesome-opensource-ai-LICENSE.txt",
-    "found": 1245,
-    "added": 1112,
+    "found": 1255,
+    "added": 1122,
     "status": "indexed"
   },
   {
     "repo": "manekinekko/awesome-devcontainers",
     "domain": "infrastructure",
-    "revision": "278e921951dfe7d5e9e9b03faaacffada279096b",
+    "revision": "d447c88cfa87d1b00910603b6be7c0cce827a8ec",
     "license": "CC0-1.0",
     "notice": "third-party/curated/manekinekko--awesome-devcontainers-LICENSE.txt",
-    "found": 71,
-    "added": 70,
+    "found": 72,
+    "added": 71,
     "status": "indexed"
   },
   {
@@ -392,7 +392,7 @@
   {
     "repo": "mthcht/awesome-lists",
     "domain": "general",
-    "revision": "f22b67cace7d1b29d2b3267825f40270b7174a39",
+    "revision": "740971bc530e1cff41ef708f4030a2310b375307",
     "license": "MIT",
     "notice": "third-party/curated/mthcht--awesome-lists-LICENSE.txt",
     "found": 660,
@@ -452,11 +452,11 @@
   {
     "repo": "open-energy-transition/Awesome-Electrical-Grid-Mapping",
     "domain": "energy",
-    "revision": "84bedbe3bfc372eb5ea63d0772969ff74d9ca193",
+    "revision": "47cd2dbc349685f9707b850e1589aec0c55009e6",
     "license": "CC0-1.0",
     "notice": "third-party/curated/open-energy-transition--Awesome-Electrical-Grid-Mapping-LICENSE.txt",
-    "found": 860,
-    "added": 859,
+    "found": 1034,
+    "added": 1033,
     "status": "indexed"
   },
   {
@@ -477,6 +477,236 @@
     "notice": "third-party/curated/gitter-badger--awesome-government-LICENSE.txt",
     "found": 25,
     "added": 23,
+    "status": "indexed"
+  },
+  {
+    "repo": "sbilly/awesome-security",
+    "domain": "security",
+    "revision": "51b613c02b8801d23c0d2b8d9dc7b40d15c1b16e",
+    "license": "MIT",
+    "notice": "third-party/curated/sbilly--awesome-security-LICENSE.txt",
+    "found": 279,
+    "added": 246,
+    "status": "indexed"
+  },
+  {
+    "repo": "gmh5225/awesome-game-security",
+    "domain": "security",
+    "revision": "953a087e34ddc31fdc70b1fdca1a7acce4063ff6",
+    "license": "MIT",
+    "notice": "third-party/curated/gmh5225--awesome-game-security-LICENSE.txt",
+    "found": 85,
+    "added": 85,
+    "status": "indexed"
+  },
+  {
+    "repo": "saeidshirazi/awesome-android-security",
+    "domain": "security",
+    "revision": "9f38872d6c800c83445b5f5efa9afbd857927c47",
+    "license": "MIT",
+    "notice": "third-party/curated/saeidshirazi--awesome-android-security-LICENSE.txt",
+    "found": 223,
+    "added": 219,
+    "status": "indexed"
+  },
+  {
+    "repo": "maastrichtlawtech/awesome-legal-nlp",
+    "domain": "law",
+    "revision": "397ef5e0fbbe52be13867c43072332376ea4c28f",
+    "license": "MIT",
+    "notice": "third-party/curated/maastrichtlawtech--awesome-legal-nlp-LICENSE.txt",
+    "found": 59,
+    "added": 59,
+    "status": "indexed"
+  },
+  {
+    "repo": "dariubs/awesome-productivity-newsletters",
+    "domain": "productivity",
+    "revision": "ff7ea41503c1da65b73de8ccef109d622a6ae189",
+    "license": "MIT",
+    "notice": "third-party/curated/dariubs--awesome-productivity-newsletters-LICENSE.txt",
+    "found": 12,
+    "added": 11,
+    "status": "indexed"
+  },
+  {
+    "repo": "ExMapo/awesome-productivity-mcp-servers",
+    "domain": "productivity",
+    "revision": "7d3aebbfbf96a6ea0460460bfd2709817c726e10",
+    "license": "MIT",
+    "notice": "third-party/curated/ExMapo--awesome-productivity-mcp-servers-LICENSE.txt",
+    "found": 139,
+    "added": 94,
+    "status": "indexed"
+  },
+  {
+    "repo": "Road2Redemption/Awesome_Large_Models_In_Sports1",
+    "domain": "sports",
+    "revision": "4ba0cd35b2704968c269bf3bd6644919e329b82b",
+    "license": "MIT",
+    "notice": "third-party/curated/Road2Redemption--Awesome_Large_Models_In_Sports1-LICENSE.txt",
+    "found": 2,
+    "added": 2,
+    "status": "indexed"
+  },
+  {
+    "repo": "VoltAgent/awesome-design-md",
+    "domain": "design",
+    "revision": "990a5dcc995de6690a4af28ad65c2cad0b2eb475",
+    "license": "MIT",
+    "notice": "third-party/curated/VoltAgent--awesome-design-md-LICENSE.txt",
+    "found": 132,
+    "added": 132,
+    "status": "indexed"
+  },
+  {
+    "repo": "greatfrontend/awesome-front-end-system-design",
+    "domain": "design",
+    "revision": "d69b18b1de80ebfbcc82406bf82dd24ed87bb298",
+    "license": "MIT",
+    "notice": "third-party/curated/greatfrontend--awesome-front-end-system-design-LICENSE.txt",
+    "found": 269,
+    "added": 261,
+    "status": "indexed"
+  },
+  {
+    "repo": "yrgo/awesome-educational-games",
+    "domain": "education",
+    "revision": "f1fbeec1c89d37ecc2492f19c0f639cbb8ff5404",
+    "license": "MIT",
+    "notice": "third-party/curated/yrgo--awesome-educational-games-LICENSE.txt",
+    "found": 41,
+    "added": 39,
+    "status": "indexed"
+  },
+  {
+    "repo": "open-energy-transition/Awesome-Electricity-Demand",
+    "domain": "energy",
+    "revision": "eeaa806417ea724a4be46687dd92b08852fe8252",
+    "license": "MIT",
+    "notice": "third-party/curated/open-energy-transition--Awesome-Electricity-Demand-LICENSE.txt",
+    "found": 2,
+    "added": 2,
+    "status": "indexed"
+  },
+  {
+    "repo": "cuge1995/awesome-energy-forecasting",
+    "domain": "energy",
+    "revision": "7e33c34b1a8b1161fda302455659d1dd8f69538e",
+    "license": "MIT",
+    "notice": "third-party/curated/cuge1995--awesome-energy-forecasting-LICENSE.txt",
+    "found": 12,
+    "added": 12,
+    "status": "indexed"
+  },
+  {
+    "repo": "Jianing-Qiu/Awesome-Healthcare-Foundation-Models",
+    "domain": "health",
+    "revision": "b6fd234fbcb2c293f81fb9c84649779183e299d9",
+    "license": "MIT",
+    "notice": "third-party/curated/Jianing-Qiu--Awesome-Healthcare-Foundation-Models-LICENSE.txt",
+    "found": 5,
+    "added": 5,
+    "status": "indexed"
+  },
+  {
+    "repo": "NightsWatchGames/awesome-rust-gamedev",
+    "domain": "gaming",
+    "revision": "5893e88d2a7b33a4661b8d1901feec8bee676c2d",
+    "license": "MIT",
+    "notice": "third-party/curated/NightsWatchGames--awesome-rust-gamedev-LICENSE.txt",
+    "found": 55,
+    "added": 51,
+    "status": "indexed"
+  },
+  {
+    "repo": "ashishps1/awesome-engineering-articles",
+    "domain": "engineering",
+    "revision": "9ef9509126254406440c0e5ee09f609d0876418a",
+    "license": "MIT",
+    "notice": "third-party/curated/ashishps1--awesome-engineering-articles-LICENSE.txt",
+    "found": 334,
+    "added": 330,
+    "status": "indexed"
+  },
+  {
+    "repo": "seifrajhi/awesome-platform-engineering-tools",
+    "domain": "engineering",
+    "revision": "28625fe1e7b4dafb0f909d4becce04c28b03fd5c",
+    "license": "MIT",
+    "notice": "third-party/curated/seifrajhi--awesome-platform-engineering-tools-LICENSE.txt",
+    "found": 395,
+    "added": 364,
+    "status": "indexed"
+  },
+  {
+    "repo": "AI4Finance-Foundation/Awesome_AI4Finance",
+    "domain": "finance",
+    "revision": "f45825ff1f00b2deb2397ca139d91cd6c472ac83",
+    "license": "MIT",
+    "notice": "third-party/curated/AI4Finance-Foundation--Awesome_AI4Finance-LICENSE.txt",
+    "found": 21,
+    "added": 18,
+    "status": "indexed"
+  },
+  {
+    "repo": "rahul-ai-studio/awesome-finance-apis",
+    "domain": "finance",
+    "revision": "b18d3addb05066848c793757707c2dc4e067ec01",
+    "license": "MIT",
+    "notice": "third-party/curated/rahul-ai-studio--awesome-finance-apis-LICENSE.txt",
+    "found": 47,
+    "added": 38,
+    "status": "indexed"
+  },
+  {
+    "repo": "jqhoogland/awesome-language-learning",
+    "domain": "languages",
+    "revision": "d89eb524bf07709e166583920688b74bcd23dc2e",
+    "license": "MIT",
+    "notice": "third-party/curated/jqhoogland--awesome-language-learning-LICENSE.txt",
+    "found": 35,
+    "added": 35,
+    "status": "indexed"
+  },
+  {
+    "repo": "wasabeef/awesome-android-ui",
+    "domain": "mobile",
+    "revision": "312f9be3c50b3ea33ff3ba7eb9aa1c21b52de8b2",
+    "license": "MIT",
+    "notice": "third-party/curated/wasabeef--awesome-android-ui-LICENSE.txt",
+    "found": 292,
+    "added": 288,
+    "status": "indexed"
+  },
+  {
+    "repo": "thomasjpfan/awesome-python-data-science",
+    "domain": "data",
+    "revision": "415ca3e340c4f79a37e3bf7e0c387ba28bbe7397",
+    "license": "MIT",
+    "notice": "third-party/curated/thomasjpfan--awesome-python-data-science-LICENSE.txt",
+    "found": 301,
+    "added": 268,
+    "status": "indexed"
+  },
+  {
+    "repo": "jvdroit/awesome-business-intelligence",
+    "domain": "business",
+    "revision": "ea30245077f5694ffe5d6614059dc8972cfe823d",
+    "license": "MIT",
+    "notice": "third-party/curated/jvdroit--awesome-business-intelligence-LICENSE.txt",
+    "found": 73,
+    "added": 9,
+    "status": "indexed"
+  },
+  {
+    "repo": "sasharun/awesome-china-travel",
+    "domain": "travel",
+    "revision": "723dde3032cd2b4c8830112a7556891d003c79f8",
+    "license": "MIT",
+    "notice": "third-party/curated/sasharun--awesome-china-travel-LICENSE.txt",
+    "found": 122,
+    "added": 122,
     "status": "indexed"
   }
 ]

@@ -11,6 +11,18 @@ export function parseCurated(markdown, source, revision) {
   let course = '', courseDescription = '';
   const usedCourses = new Set();
   for (let line of lines) {
+    if (source.format === 'resource-table' && line.includes('|')) {
+      const cells=line.split('|').map(c => c.trim()).filter(Boolean);
+      if (cells.length<2 || cells.every(c => /^[:\- ]+$/.test(c))) continue;
+      const links=[...line.matchAll(/\[([^\[\]\n]+)\]\((https:\/\/[^\s)]+)\)/g)]
+        .filter(m => !/\.(svg|png|gif|pdf)$/i.test(m[2]) && !/license|badge/i.test(m[1]));
+      if (!links.length) continue;
+      const chosen=links.find(m => /github\.com|huggingface\.co/.test(m[2])) || links[0];
+      const first=cells.find(c => !/^\d+$/.test(c)) || '';
+      const title=first.replace(/\[([^\]]+)\]\([^)]+\)/g,'$1').replace(/<[^>]+>|[*`]/g,'').trim();
+      if (!title || title.length>100 || /^(name|title|resource|dataset|paper)$/i.test(title)) continue;
+      line='- [' + title + '](' + chosen[2] + ')';
+    }
     if (source.format === 'course-blocks') {
       const title = line.match(/^##\s+(.+)/);
       if (title) { course = title[1].trim(); courseDescription = ''; continue; }
@@ -74,7 +86,7 @@ export function parseCurated(markdown, source, revision) {
     }
     records.push({
       id:'curated-' + createHash('sha256').update(key).digest('hex').slice(0,20),
-      type, domain:source.domain, name, summary, url:key,
+      type, domain:source.domain, ...(source.virtual ? {virtual:true} : {}), name, summary, url:key,
       source:'https://github.com/' + source.repo + '/blob/' + revision + '/' + (source.readmePath || 'README.md'),
       tags:[source.domain, 'community-curated'], pricing:'unknown', reviewedAt:null,
       curatedSource:{repo:source.repo, revision, section, license:source.license}

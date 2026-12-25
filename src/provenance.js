@@ -1,8 +1,9 @@
 export const SOURCES = {
-  usgs:'USGS Earthquake Catalog', gbif:'GBIF Backbone Taxonomy', ghcn:'NOAA GHCN-Daily', exoplanets:'NASA Exoplanet Archive', gutenberg:'Project Gutenberg', crossref:'Crossref', datacite:'DataCite',
+  rfc:'RFC Editor Index', usgs:'USGS Earthquake Catalog', gbif:'GBIF Backbone Taxonomy', ghcn:'NOAA GHCN-Daily', exoplanets:'NASA Exoplanet Archive', gutenberg:'Project Gutenberg', crossref:'Crossref', datacite:'DataCite',
   worldbank:'World Bank', worldbankprojects:'World Bank Projects', census:'U.S. Census Bureau', openlibrary:'Open Library', eudata:'European data portal', federalregister:'Federal Register', met:'Metropolitan Museum of Art', fooddata:'USDA FoodData Central', glottolog:'Glottolog', geonames:'GeoNames', wikidata:'Wikidata', curated:'Curated lists', community:'Other submissions'
 };
 export function sourceKind(entry) {
+  if (entry.rfcSource) return 'rfc';
   if (entry.usgsSource) return 'usgs';
   if (entry.gbifSource) return 'gbif';
   if (entry.ghcnSource) return 'ghcn';

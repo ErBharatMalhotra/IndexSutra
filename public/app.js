@@ -1,5 +1,6 @@
 import { searchExternal, providers } from './external-search.js';
 import { resourceBucket } from './resource-buckets.js';
+import { fmhyPages, fmhyUrl, parseFmhyLive } from './fmhy-live.js';
 import { packSearchRow } from './pack-search.js';
 import { rankResults } from './search-ranking.js';
 const taxonomy = await (await fetch('./data/taxonomy.json')).json();
@@ -204,7 +205,7 @@ let browseData;
 async function renderBrowse() {
   $('#hero').hidden = true;
   $('#view').innerHTML = '<section class="panel"><div class="overline">TOPIC DIRECTORY</div><h2 class="page-title">Browse topics</h2><p>Explore sections and subtopics across the catalog.</p></section><div id="browse-sections"></div>' +
-    '<section class="panel"><h3>External source explorer</h3><p>Browse the local FMHY wiki link index when enabled.</p><a class="detail-link" href="#source/fmhy">Explore FMHY ↗</a></section>';
+    '<section class="panel"><h3>External source explorer</h3><p>Browse live links from the FMHY wiki.</p><a class="detail-link" href="#source/fmhy">Explore FMHY ↗</a></section>';
   try {
     browseData ||= await (await fetch('./data/browse.json')).json();
     if (!$('#browse-sections')) return;
@@ -214,30 +215,60 @@ async function renderBrowse() {
       d.sections.map(s => '<a class="detail-link" href="#explore?domain=' + d.domain + '&amp;tag=' + encodeURIComponent(s.tag) + '">' + escapeHtml(titleCase(s.tag)) + ' · ' + s.count + '</a>').join('') + '</div></details>').join('');
   } catch { if ($('#browse-sections')) $('#browse-sections').textContent = 'Could not load topic sections.'; }
 }
-async function renderSourceExplorer() {
-  $('#hero').hidden = true;
-  $('#view').innerHTML = '<section class="panel"><h2 class="page-title">FMHY source explorer</h2><p>Loading local source index…</p></section>';
-  try {
-    const response = await fetch('./api/v1/explorers/fmhy.json');
-    if (!response.ok) throw Error();
-    const data = await response.json();
-    if (route().path !== 'source/fmhy') return;
-    $('#view').innerHTML = '<section class="panel"><a href="#browse">← Browse topics</a><h2 class="page-title">FMHY source explorer</h2>' +
-      '<p>Local link index from the FMHY wiki. Notes remain at the original source.</p><p class="muted">Revision ' + escapeHtml(data.revision.slice(0,12)) + ' · ' + escapeHtml(data.refreshedAt.slice(0,10)) + '</p>' +
-      '<label>Filter sections or links <input id="source-search" type="search" placeholder="Search FMHY links"></label></section><div id="source-groups"></div>';
-    const render = () => {
-      const q = $('#source-search').value.toLowerCase().trim();
-      const groups = data.groups.map(g => ({...g, resources:g.resources.filter(r => !q || g.title.toLowerCase().includes(q) || r.name.toLowerCase().includes(q))})).filter(g => g.resources.length);
-      $('#source-groups').innerHTML = groups.map((g,i) => '<details class="panel source-group" data-group="' + i + '"><summary>' + escapeHtml(g.title) + ' · ' + g.resources.length + '</summary>' +
-        '<a class="detail-link" target="_blank" rel="noopener noreferrer" href="' + safeUrl(g.source) + '">Source section ↗</a><div class="browse-tags">' +
-        g.resources.map(r => '<a class="detail-link" target="_blank" rel="noopener noreferrer" href="' + safeUrl(r.url) + '">' + escapeHtml(r.name) + ' ↗</a>').join('') + '</div></details>').join('') || '<p class="empty">No matching links.</p>';
-    };
-    $('#source-search').addEventListener('input', render); render();
-  } catch {
-    if (route().path === 'source/fmhy') $('#view').innerHTML = '<section class="panel"><a href="#browse">← Browse topics</a><h2 class="page-title">FMHY source explorer</h2>' +
-      '<p>The local explorer needs a source refresh. Run <code>npm run refresh:fmhy</code> in the repository, then restart the local server.</p>' +
-      '<a class="detail-link" href="https://fmhy.net/" target="_blank" rel="noopener noreferrer">Visit FMHY ↗</a></section>';
-  }
+const fmhyCache = new Map();
+async function loadFmhyPage(page) {
+  if (!fmhyCache.has(page)) fmhyCache.set(page,(async () => {
+    const response=await fetch(fmhyUrl(page),{signal:AbortSignal.timeout(30000)});
+    if (!response.ok) throw Error('FMHY source unavailable');
+    return parseFmhyLive(await response.text(),page).map(g => ({...g,page}));
+  })().catch(error => { fmhyCache.delete(page); throw error; }));
+  return fmhyCache.get(page);
+}
+function renderSourceExplorer() {
+  $('#hero').hidden=true;
+  $('#view').innerHTML='<section class="panel"><a href="#browse">← Browse topics</a><h2 class="page-title">FMHY source explorer</h2>' +
+    '<p>Browse link labels from the live FMHY wiki. Links and notes remain at the original source.</p>' +
+    '<label>Source page <select id="fmhy-page">' + fmhyPages.map(([id,label]) => '<option value="' + id + '">' + escapeHtml(label) + '</option>').join('') + '</select></label>' +
+    '<label>Search loaded links <input id="source-search" type="search" placeholder="Search FMHY links"></label>' +
+    '<button class="text-button" id="fmhy-all">Load all source pages</button><p class="muted" id="fmhy-status" role="status"></p></section><div id="source-groups"></div>';
+  let groups=[], limit=250, request=0;
+  const render=() => {
+    const q=$('#source-search').value.toLowerCase().trim();
+    let remaining=limit, total=0;
+    const filtered=groups.map(g => ({...g,resources:g.resources.filter(r => !q || g.title.toLowerCase().includes(q) || r.name.toLowerCase().includes(q))})).filter(g => g.resources.length);
+    total=filtered.reduce((n,g) => n+g.resources.length,0);
+    const markup=[];
+    for (const g of filtered) {
+      if (remaining<=0) break;
+      const rows=g.resources.slice(0,remaining); remaining-=rows.length;
+      markup.push('<details class="panel source-group"><summary>' + escapeHtml(g.title) + ' · ' + g.resources.length + '</summary>' +
+        '<a class="detail-link" target="_blank" rel="noopener noreferrer" href="https://github.com/fmhy/FMHY/wiki/' + g.page + '">FMHY source ↗</a><div class="browse-tags">' +
+        rows.map(r => '<a class="detail-link" target="_blank" rel="noopener noreferrer" href="' + safeUrl(r.url) + '">' + escapeHtml(r.name) + ' ↗</a>').join('') + '</div></details>');
+    }
+    $('#source-groups').innerHTML=markup.join('') || '<p class="empty">No matching links.</p>';
+    if (total>limit) {
+      const more=document.createElement('button'); more.className='text-button'; more.textContent='Show more (' + (total-limit) + ' remaining)';
+      more.onclick=() => { limit+=250; render(); }; $('#source-groups').append(more);
+    }
+  };
+  const load=async all => {
+    const token=++request, page=$('#fmhy-page').value;
+    $('#fmhy-status').textContent='Loading live source…';
+    const pages=all ? fmhyPages.map(([id]) => id) : [page];
+    const results=[]; let failures=0;
+    for (let i=0;i<pages.length;i+=3) {
+      const batch=await Promise.all(pages.slice(i,i+3).map(id => loadFmhyPage(id).catch(() => { failures++; return []; })));
+      results.push(...batch.flat());
+    }
+    if (token!==request || route().path!=='source/fmhy') return;
+    groups=results; limit=250;
+    $('#fmhy-status').textContent=groups.reduce((n,g) => n+g.resources.length,0) + ' links loaded from ' + pages.length + ' pages' + (failures ? ' · ' + failures + ' pages unavailable; retry to load them.' : ' · Live upstream');
+    render();
+  };
+  $('#fmhy-page').onchange=() => load(false);
+  $('#fmhy-all').onclick=() => load(true);
+  $('#source-search').oninput=() => { limit=250; render(); };
+  load(false);
 }
 function renderCollections() {
   $('#hero').hidden = true;
@@ -353,6 +384,7 @@ async function openResource(id) {
     (e.foodDataSource ? '<p class="detail-meta">USDA FoodData Central · ' + escapeHtml(e.foodDataSource.dataset) + ' · ' + escapeHtml(e.foodDataSource.category) + '. Consult the source for nutrient values.</p>' : '') +
     (e.glottologSource ? '<p class="detail-meta">Glottolog · ' + escapeHtml(e.glottologSource.code) + ' · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Hammarström, Forkel, Haspelmath &amp; Bank, Max Planck Institute for Evolutionary Anthropology. Metadata adapted.</p>' : '') +
     (e.worldBankProjectSource ? '<p class="detail-meta">World Bank project ' + escapeHtml(e.worldBankProjectSource.id) + ' · ' + escapeHtml(e.worldBankProjectSource.country) + ' · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Metadata adapted.</p>' : '') +
+    (e.rfcSource ? '<p class="detail-meta">RFC Editor · Current status: ' + escapeHtml(e.rfcSource.status || 'Unknown') + ' · ' + escapeHtml(e.rfcSource.year || 'Year not listed') + (e.rfcSource.obsoletedBy?.length ? ' · Obsoleted by ' + escapeHtml(e.rfcSource.obsoletedBy.join(', ')) : '') + '. Check the RFC Editor for updates and errata.</p>' : '') +
     (e.usgsSource ? '<p class="detail-meta">USGS ComCat · ' + escapeHtml(e.usgsSource.time) + ' · Magnitude ' + escapeHtml(e.usgsSource.magnitude) + ' ' + escapeHtml(e.usgsSource.magnitudeType) + ' · Depth (km) ' + escapeHtml(e.usgsSource.depthKm ?? 'Not recorded') + ' · ' + escapeHtml(e.usgsSource.latitude) + ', ' + escapeHtml(e.usgsSource.longitude) + ' · Network ' + escapeHtml(e.usgsSource.network) + '. Event estimates may be revised.</p>' : '') +
     (e.gbifSource ? '<p class="detail-meta">GBIF Secretariat · Backbone Taxonomy · Accepted species · ' + escapeHtml(e.gbifSource.kingdom) + ' · ' + escapeHtml(e.gbifSource.family) + ' · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Metadata adapted. <a href="https://doi.org/10.15468/39omei">Dataset DOI</a></p>' : '') +
     (e.ghcnSource ? '<p class="detail-meta">NOAA GHCN-Daily · ' + escapeHtml(e.ghcnSource.latitude) + ', ' + escapeHtml(e.ghcnSource.longitude) + ' · Elevation (m) ' + escapeHtml(e.ghcnSource.elevationMeters ?? 'Not recorded') + ' · Inventory ' + escapeHtml(e.ghcnSource.firstYear) + '–' + escapeHtml(e.ghcnSource.lastYear) + ' · Elements: ' + escapeHtml(e.ghcnSource.elements.join(', ')) + '. Years span unflagged observations across elements; coverage may have gaps.</p>' : '') +

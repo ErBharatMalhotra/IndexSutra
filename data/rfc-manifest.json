@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-12-25T08:28:13.398Z",
+  "indexed": 9886,
+  "source": "https://www.rfc-editor.org/rfc-index.xml",
+  "sha256": "588dc370e4a6eed5cefd55b764db771e249d5f82ab000504ee8dcccf84ad70cb",
+  "domains": {
+    "infrastructure": 7864,
+    "development": 156,
+    "engineering": 351,
+    "security": 1176,
+    "data": 150,
+    "mobile": 189
+  }
+}

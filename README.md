@@ -105,3 +105,15 @@ The USGS pack indexes earthquake events of magnitude 4.5 or greater from
 each year's query count with the USGS count endpoint before saving. Catalog
 packs are public GitHub repository files, so their availability depends on
 GitHub raw file access. The site loads them on demand for the Geology topic.
+
+### RFC and FMHY discovery
+
+The RFC Editor importer indexes bibliographic metadata, including current
+status and obsolescence, in repository-hosted packs. It does not copy RFC
+document text. Run `npm run import:rfc` to refresh it.
+
+The FMHY explorer at `#source/fmhy` fetches link labels directly from the
+selected live upstream wiki page. Visitors can explicitly load all listed
+pages and filter the results. Notes remain on the FMHY wiki. The explorer
+depends on GitHub raw access and is separate from the published catalog.
+The local `refresh:fmhy` command remains available for local integrations.

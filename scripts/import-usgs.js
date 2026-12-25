@@ -4,6 +4,7 @@ import { gzipSync } from 'node:zlib';
 import { createHash } from 'node:crypto';
 import { root } from '../src/catalog.js';
 import { earthquakeRecord } from '../src/usgs.js';
+import { replaceSourcePacks } from '../src/pack-registry.js';
 const manifestPath=join(root,'data/usgs-manifest.json');
 let previous={};
 try { previous=JSON.parse(await readFile(manifestPath,'utf8')); }
@@ -49,7 +50,7 @@ for (let year=2000;year<=2024;year++) {
   await new Promise(r => setTimeout(r,300));
 }
 for (const item of output) await writeFile(join(root,'data/indexes',item.file),item.bytes);
-await writeFile(join(root,'data/pack-registry.json'),JSON.stringify(packs,null,2)+'\n');
+await replaceSourcePacks('usgs',packs);
 await writeFile(manifestPath,JSON.stringify({checkedAt:new Date().toISOString(),startYear:2000,endYear:2024,
   minimumMagnitude:4.5,source:'https://earthquake.usgs.gov/fdsnws/event/1/',
   packs:output.map(p => ({file:p.file,sha256:createHash('sha256').update(p.bytes).digest('hex')}))},null,2)+'\n');

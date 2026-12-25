@@ -50,6 +50,7 @@ jobs:
           npm run import:ghcn -- --refresh
           npm run import:gbif -- --refresh
           npm run import:usgs -- --refresh
+          npm run import:rfc -- --refresh
           npm run audit:curated -- --refresh
           npm run audit:links -- --limit=1000 --concurrency=32
           npm run confirm:missing
@@ -64,7 +65,7 @@ jobs:
           COMMIT_NAME: ${{ vars.CATALOG_COMMIT_NAME }}
           COMMIT_EMAIL: ${{ vars.CATALOG_COMMIT_EMAIL }}
         run: |
-          git add data/indexes data/resources data/curated-manifest.json data/selfhosted-manifest.json data/wikidata-snapshots.json data/research-manifest.json data/datacite-manifest.json data/gutenberg-manifest.json data/worldbank-manifest.json data/census-manifest.json data/openlibrary-manifest.json data/eu-data-manifest.json data/federal-register-manifest.json data/met-manifest.json data/fooddata-manifest.json data/glottolog-manifest.json data/worldbank-projects-manifest.json data/geonames-manifest.json data/exoplanets-manifest.json data/ghcn-manifest.json data/gbif-manifest.json data/usgs-manifest.json data/pack-registry.json data/github-quality.json data/public-link-checks.json data/confirmed-missing.json third-party
+          git add data/indexes data/resources data/curated-manifest.json data/selfhosted-manifest.json data/wikidata-snapshots.json data/research-manifest.json data/datacite-manifest.json data/gutenberg-manifest.json data/worldbank-manifest.json data/census-manifest.json data/openlibrary-manifest.json data/eu-data-manifest.json data/federal-register-manifest.json data/met-manifest.json data/fooddata-manifest.json data/glottolog-manifest.json data/worldbank-projects-manifest.json data/geonames-manifest.json data/exoplanets-manifest.json data/ghcn-manifest.json data/gbif-manifest.json data/usgs-manifest.json data/rfc-manifest.json data/pack-registry.json data/github-quality.json data/public-link-checks.json data/confirmed-missing.json third-party
           if git diff --cached --quiet; then exit 0; fi
           test -n "$COMMIT_NAME" && test -n "$COMMIT_EMAIL"
           branch="automation/catalog-$GITHUB_RUN_ID"

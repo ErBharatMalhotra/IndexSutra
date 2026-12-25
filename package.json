@@ -48,7 +48,9 @@
     "import:exoplanets": "node scripts/import-exoplanets.js",
     "import:ghcn": "node scripts/import-ghcn.js",
     "import:gbif": "node scripts/import-gbif.js",
-    "import:usgs": "node scripts/import-usgs.js"
+    "import:usgs": "node scripts/import-usgs.js",
+    "import:rfc": "node scripts/import-rfc.js",
+    "find:curated": "node scripts/find-curated.js"
   },
   "devDependencies": {
     "yaml": "^2.9.1"

@@ -1,5 +1,47 @@
 [
   {
+    "id": "rfc-data",
+    "file": "ietf-rfc-data.json.gz",
+    "domain": "data",
+    "source": "rfc",
+    "prefix": "ietf-rfc-data-"
+  },
+  {
+    "id": "rfc-development",
+    "file": "ietf-rfc-development.json.gz",
+    "domain": "development",
+    "source": "rfc",
+    "prefix": "ietf-rfc-development-"
+  },
+  {
+    "id": "rfc-engineering",
+    "file": "ietf-rfc-engineering.json.gz",
+    "domain": "engineering",
+    "source": "rfc",
+    "prefix": "ietf-rfc-engineering-"
+  },
+  {
+    "id": "rfc-infrastructure",
+    "file": "ietf-rfc-infrastructure.json.gz",
+    "domain": "infrastructure",
+    "source": "rfc",
+    "prefix": "ietf-rfc-infrastructure-"
+  },
+  {
+    "id": "rfc-mobile",
+    "file": "ietf-rfc-mobile.json.gz",
+    "domain": "mobile",
+    "source": "rfc",
+    "prefix": "ietf-rfc-mobile-"
+  },
+  {
+    "id": "rfc-security",
+    "file": "ietf-rfc-security.json.gz",
+    "domain": "security",
+    "source": "rfc",
+    "prefix": "ietf-rfc-security-"
+  },
+  {
     "id": "usgs-2000",
     "file": "usgs-2000.json.gz",
     "domain": "geology",
