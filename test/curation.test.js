@@ -84,7 +84,8 @@ test('static pages escape content and sitemap uses absolute URLs', () => {
   const entry = {id:'example',name:'<script>',summary:'A & B',type:'tool',domain:'ai',url:'https://example.org/',source:'https://example.org/'};
   const page = resourcePage(entry,[], 'https://index.example/');
   assert.ok(page.includes('&lt;script&gt;') && !page.includes('<script>'));
-  assert.ok(page.includes('https://index.example/resources/example.html'));
+  const canonical = page.match(/<link rel="canonical" href="([^"]+)">/)?.[1];
+  assert.equal(new URL(canonical,'https://index.example/resources/example.html').href,'https://index.example/resources/example.html');
   assert.ok(topicPage('ai',[entry],1,1).includes('../resources/example.html'));
   assert.ok(sitemap(['resources/example.html'],'https://index.example/').includes('https://index.example/resources/example.html'));
 });
