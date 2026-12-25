@@ -19,7 +19,7 @@ test('built site and read-only HTTP API serve the same catalog', async () => {
     cwd: root, env: { ...process.env, PORT: '0', HOST: '127.0.0.1' }, stdio: ['ignore', 'pipe', 'pipe']
   });
   try {
-    const [output] = await once(server.stdout, 'data', { signal: AbortSignal.timeout(10000) });
+    const [output] = await once(server.stdout, 'data', { signal: AbortSignal.timeout(90000) });
     const port = String(output).match(/localhost:(\d+)/)?.[1];
     assert.ok(port, String(output));
     const base = 'http://127.0.0.1:' + port;

@@ -9,16 +9,23 @@ const dist = resolve(root, 'dist');
 try { await stat(join(dist, 'index.html')); } catch {
   console.error('Build first with npm run build.'); process.exit(1);
 }
-const entries = JSON.parse(await readFile(join(dist, 'api/v1/resources.json'), 'utf8')).resources;
-const manifest = JSON.parse(await readFile(join(dist,'api/v2/manifest.json'),'utf8'));
-for (const shard of manifest.delta.shards) {
-  const bytes = await readFile(join(dist,'api/v2',shard.path));
-  entries.push(...JSON.parse(gunzipSync(bytes).toString('utf8')));
-}
 const packs=JSON.parse(await readFile(join(dist,'data/packs.json'),'utf8'));
-for (const pack of packs) {
-  const bytes=await readFile(join(root,'data/indexes',pack.file));
-  entries.push(...JSON.parse(gunzipSync(bytes).toString('utf8')));
+let catalogPromise;
+function apiCatalog() {
+  catalogPromise ||= (async () => {
+    const entries=JSON.parse(await readFile(join(dist,'api/v1/resources.json'),'utf8')).resources;
+    const manifest=JSON.parse(await readFile(join(dist,'api/v2/manifest.json'),'utf8'));
+    for (const shard of manifest.delta.shards) {
+      const bytes=await readFile(join(dist,'api/v2',shard.path));
+      for (const row of JSON.parse(gunzipSync(bytes).toString('utf8'))) entries.push(row);
+    }
+    for (const pack of packs) {
+      const bytes=await readFile(join(root,'data/indexes',pack.file));
+      for (const row of JSON.parse(gunzipSync(bytes).toString('utf8'))) entries.push(row);
+    }
+    return entries;
+  })().catch(error => { catalogPromise=null; throw error; });
+  return catalogPromise;
 }
 const mime = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml' };
 const sendJson = (res, status, body) => {
@@ -44,6 +51,8 @@ const server = createServer(async (req, res) => {
         throw error;
       }
     }
+    const dynamicCatalog = /^\/api\/v1\/(resources(?:\/[a-z0-9-]+(?:\.json)?)?|domains|types)$/.test(url.pathname);
+    const entries = dynamicCatalog ? await apiCatalog() : null;
     if (url.pathname === '/api/v1/resources') {
       const params = Object.fromEntries(url.searchParams);
       if (params.domain && !Object.hasOwn(DOMAINS, params.domain)) return sendJson(res, 400, { error: 'Unknown domain' });
