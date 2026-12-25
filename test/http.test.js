@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { spawn, spawnSync } from 'node:child_process';
 import { once } from 'node:events';
+import { gunzipSync } from 'node:zlib';
 import { root, canonicalUrl, TYPES } from '../src/catalog.js';
 
 test('canonical URLs deduplicate GitHub repository variants', () => {
@@ -42,11 +43,15 @@ test('built site and read-only HTTP API serve the same catalog', async () => {
     assert.equal((await get('/api/v1/domains')).status, 200);
     assert.equal((await get('/api/v1/domains/security.json')).status, 200);
     const domains = await (await get('/api/v1/domains')).json();
-    const shards = await Promise.all(domains.map(async d => (await get('/data/search/' + d.domain + '.json')).json()));
+    const shards = await Promise.all(domains.map(async d => {
+      const response=await get('/data/search/' + d.domain + '.json.gz');
+      assert.equal(response.status,200);
+      return JSON.parse(gunzipSync(Buffer.from(await response.arrayBuffer())).toString('utf8'));
+    }));
     assert.equal(shards.reduce((n,shard) => n+shard.length,0),all.count);
     assert.equal(shards.flat()[0].source, undefined);
     const preview = await (await get('/data/search-preview.json')).json();
-    const reading = await (await get('/data/search/reading.json')).json();
+    const reading = shards[domains.findIndex(d => d.domain === 'reading')];
     assert.ok(preview.length <= 48 && reading.length > 1000 && reading.every(r => r.domain === 'reading'));
     assert.equal((await get('/api/v1/coverage.json')).status, 200);
     assert.equal((await get('/resources/' + all.resources[0].id + '.html')).status, 200);

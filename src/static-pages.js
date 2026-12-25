@@ -11,6 +11,15 @@ function layout(title, description, body, prefix, canonical = '') {
     '<nav><a href="'+prefix+'topics/index.html">Topics</a><a href="'+prefix+'#explore">Explore</a></nav></div></header>' +
     '<main class="shell">'+body+'</main></body></html>';
 }
+// Compact pages retain their own URLs and source links for large catalogs.
+function compactLayout(title, description, body, prefix, canonical = '') {
+  return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
+    '<title>'+html(title)+' | IndexSutra</title><meta name="description" content="'+html(description)+'">' +
+    (canonical ? '<link rel="canonical" href="'+html(canonical)+'">' : '') +
+    '<link rel="stylesheet" href="'+prefix+'style.css"></head><body><nav class="shell">' +
+    '<a href="'+prefix+'">IndexSutra</a> · <a href="'+prefix+'topics/index.html">Topics</a> · <a href="'+prefix+'#explore">Explore</a>' +
+    '</nav><main class="shell">'+body+'</main></body></html>';
+}
 export function resourcePage(entry, related, base = '') {
   const domain = domainOf(entry), path = 'resources/'+entry.id+'.html', prefix = '../';
   const body = '<section class="panel"><p><a href="../topics/'+domain+'-1.html">'+html(DOMAINS[domain])+'</a></p>' +
@@ -34,11 +43,12 @@ export function resourcePage(entry, related, base = '') {
       (entry.selfhostedSource ? ' · <a href="../third-party/selfhosted-AUTHORS.txt">Authors</a> · <a href="../third-party/selfhosted-LICENSE.txt">License</a> · Metadata adapted.' :
         /^[\w.-]+\/[\w.-]+$/.test(entry.curatedSource.repo) ? ' · <a href="../third-party/curated/'+html(entry.curatedSource.repo.replace('/','--'))+'-LICENSE.txt">License notice</a>' : '')+'</p>' : '') +
     '<p><a class="detail-link" rel="noopener noreferrer" href="'+html(entry.url)+'">Visit resource ↗</a> ' +
-    '<a class="detail-link" rel="noopener noreferrer" href="'+html(entry.source)+'">Source ↗</a> ' +
+    (entry.source !== entry.url ? '<a class="detail-link" rel="noopener noreferrer" href="'+html(entry.source)+'">Source ↗</a> ' : '') +
     (entry.federalRegisterSource?.officialPdf ? '<a class="detail-link" href="'+html(entry.federalRegisterSource.officialPdf)+'">Official PDF ↗</a>' : '')+'</p></section>' +
     (related.length ? '<section class="panel"><h2>'+(entry.gutenbergSource ? 'More by this author' : 'Related resources')+'</h2><ul>'+related.map(e =>
       '<li><a href="'+html(e.id)+'.html">'+html(e.name)+'</a></li>').join('')+'</ul></section>' : '');
-  return layout(entry.name,entry.summary,body,prefix,base ? base+path : '');
+  const render = related.length ? layout : compactLayout;
+  return render(entry.name,entry.summary,body,prefix,base ? base+path : '');
 }
 export function topicPage(domain, entries, page, pages, base = '') {
   const body = '<section class="panel"><p><a href="index.html">All topics</a></p><h1>'+html(DOMAINS[domain])+'</h1>' +

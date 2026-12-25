@@ -1,4 +1,5 @@
 import { cp, mkdir, rm, writeFile } from 'node:fs/promises';
+import { gzipSync } from 'node:zlib';
 import { join, dirname } from 'node:path';
 import { root, TYPES, LABELS, DOMAINS, domainOf, loadCatalog, badgeSvg } from '../src/catalog.js';
 import { resourcePage, topicPage, topicsIndex, sitemap, html } from '../src/static-pages.js';
@@ -38,7 +39,7 @@ const searchEntries = entries.map((e,order) => ({
 // Publish topic shards rather than a second full copy of the search catalog.
 await write('data/search-preview.json',JSON.stringify(searchEntries.slice(0,48)));
 for (const domain of Object.keys(DOMAINS))
-  await write('data/search/' + domain + '.json',JSON.stringify(searchEntries.filter(e => e.domain === domain)));
+  await write('data/search/' + domain + '.json.gz',gzipSync(JSON.stringify(searchEntries.filter(e => e.domain === domain))));
 await write('badges/listed.svg',badgeSvg());
 await write('data/contributors.json', json(contributors));
 await write('api/v1/contributors.json', json(contributors.map(c => ({ ...c,

@@ -80,9 +80,11 @@ function addSearchRows(rows) {
 async function loadSearchDomain(domain) {
   if (loadedDomains.has(domain)) return;
   if (!pendingDomains.has(domain)) pendingDomains.set(domain,(async () => {
-    const response = await fetch('./data/search/' + domain + '.json');
+    const response = await fetch('./data/search/' + domain + '.json.gz');
     if (!response.ok) throw Error('Could not load this topic.');
-    addSearchRows(await response.json()); loadedDomains.add(domain);
+    if (typeof DecompressionStream === 'undefined') throw Error('This browser cannot decompress the catalog. Please update your browser.');
+    const stream = response.body.pipeThrough(new DecompressionStream('gzip'));
+    addSearchRows(await new Response(stream).json()); loadedDomains.add(domain);
   })().finally(() => pendingDomains.delete(domain)));
   return pendingDomains.get(domain);
 }

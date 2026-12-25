@@ -2,7 +2,7 @@
 
 ## Static exports
 
-Static search data is partitioned by topic at `/data/search/<domain>.json`. The former internal `/data/search.json` and `/data/catalog.json` full copies are no longer generated. Use `/api/v1/resources.json` for the full catalog or the topic shards for search.
+Static search data is partitioned by topic at `/data/search/<domain>.json.gz` as gzip-compressed JSON. The website uses the browser's DecompressionStream API. Download and gunzip the shards for programmatic use. The former internal uncompressed search files and `/data/catalog.json` are no longer generated. The public `/api/v1/resources.json` and domain/type endpoints remain uncompressed JSON.
 
 After building, serve `dist/` from any static host.
 
