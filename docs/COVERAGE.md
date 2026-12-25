@@ -68,3 +68,9 @@ across sources can remain. Run `npm run import:ror -- --refresh` for the monthly
 The [quality dashboard](https://erbharatmalhotra.github.io/IndexSutra/quality/) and `api/v1/quality.json` distinguish
 recorded HEAD results, stale checks, repository evidence and product pricing reviews.
 A recorded source alone does not establish that a website is currently reachable.
+
+Public-link auditing rotates eligible domains and hosts to distribute the request budget.
+Packed registry records and shared bibliographic resolvers are excluded from these
+website HEAD checks. Their source metadata is checked during import. A 404 or 410
+is excluded from the public catalog only after a separate GET confirms it.
+Redirects and network errors remain separate outcomes.

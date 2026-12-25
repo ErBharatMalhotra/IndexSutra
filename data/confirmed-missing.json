@@ -1758,5 +1758,645 @@
     "url": "https://www.tanzaniaparks.go.tz/national_parks/saadani-national-park",
     "status": 404,
     "checkedAt": "2026-12-24"
+  },
+  "wikidata-q1051345": {
+    "url": "https://togudv.ru/en",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q125583812": {
+    "url": "https://www.pmffdigitaltheatre.com/",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q139718464": {
+    "url": "https://www.pref.kagawa.lg.jp/bunshokan/bunshokan",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-169091": {
+    "url": "https://fdc.nal.usda.gov/food-details/169091/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "curated-f20faed558250cccabfb": {
+    "url": "https://apps.apple.com/us/app/zoolitaire/id6479218498",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "curated-d904d86d148968cc1e0c": {
+    "url": "https://www.w3.org/WAI/ARIA/apg/patterns/menu",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-174121": {
+    "url": "https://fdc.nal.usda.gov/food-details/174121/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "curated-7d9b6557076e1cfd5f95": {
+    "url": "https://binance-docs.github.io/apidocs/spot/en",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-172724": {
+    "url": "https://fdc.nal.usda.gov/food-details/172724/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-174159": {
+    "url": "https://fdc.nal.usda.gov/food-details/174159/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-168395": {
+    "url": "https://fdc.nal.usda.gov/food-details/168395/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "curated-9120e3e5c9fc2b1512f3": {
+    "url": "https://sites.ualberta.ca/~rabelo/COLIEE2020",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-172208": {
+    "url": "https://fdc.nal.usda.gov/food-details/172208/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-168269": {
+    "url": "https://fdc.nal.usda.gov/food-details/168269/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q108910228": {
+    "url": "https://westland.edu.ng/library",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q27479788": {
+    "url": "https://www.edi.admin.ch/edi/de/home/das-edi/organisation/bundesaemter/bundesamt-fuer-gesundheit.html",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-168034": {
+    "url": "https://fdc.nal.usda.gov/food-details/168034/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "curated-251625f6df2f7f1cedf5": {
+    "url": "https://gnews.io/docs/v4",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q101427497": {
+    "url": "https://www.trenholmstate.edu/future-students/student-resources/library",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-171089": {
+    "url": "https://fdc.nal.usda.gov/food-details/171089/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q113159754": {
+    "url": "https://www.tdc.ac.jp/lib",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-170438": {
+    "url": "https://fdc.nal.usda.gov/food-details/170438/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q27488928": {
+    "url": "https://www.bgs-so.ch/verwaltung/buergerarchiv",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-173760": {
+    "url": "https://fdc.nal.usda.gov/food-details/173760/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-172793": {
+    "url": "https://fdc.nal.usda.gov/food-details/172793/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-168448": {
+    "url": "https://fdc.nal.usda.gov/food-details/168448/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-174348": {
+    "url": "https://fdc.nal.usda.gov/food-details/174348/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q108917089": {
+    "url": "https://ccu.edu.ng/resources/library",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q16691952": {
+    "url": "https://cna.court.gov.ua/sud2590",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-168940": {
+    "url": "https://fdc.nal.usda.gov/food-details/168940/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q14568095": {
+    "url": "https://justice.public.lu/fr/organisation-justice/juridictions-judiciaires/cour-superieure-justice.html",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-171506": {
+    "url": "https://fdc.nal.usda.gov/food-details/171506/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-170774": {
+    "url": "https://fdc.nal.usda.gov/food-details/170774/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-172626": {
+    "url": "https://fdc.nal.usda.gov/food-details/172626/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q106808230": {
+    "url": "https://www.fcmc91.com/",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-168977": {
+    "url": "https://fdc.nal.usda.gov/food-details/168977/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "curated-0f40bba6631dbd09cf82": {
+    "url": "https://www.ausgrid.com.au/Industry/Our-Research/Data-to-share/Solar-home-electricity-data",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-168315": {
+    "url": "https://fdc.nal.usda.gov/food-details/168315/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-173419": {
+    "url": "https://fdc.nal.usda.gov/food-details/173419/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "curated-c40972473961f90c9d34": {
+    "url": "https://www.cs.washington.edu/sparta",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-171778": {
+    "url": "https://fdc.nal.usda.gov/food-details/171778/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-169454": {
+    "url": "https://fdc.nal.usda.gov/food-details/169454/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-167877": {
+    "url": "https://fdc.nal.usda.gov/food-details/167877/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-174572": {
+    "url": "https://fdc.nal.usda.gov/food-details/174572/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-2779259": {
+    "url": "https://fdc.nal.usda.gov/food-details/2779259/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "curated-46a3fe85e7d394a9d625": {
+    "url": "https://developer.box.com/en/guides/security",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-171904": {
+    "url": "https://fdc.nal.usda.gov/food-details/171904/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-173957": {
+    "url": "https://fdc.nal.usda.gov/food-details/173957/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "curated-e7e089e4154b6279c1ff": {
+    "url": "https://www.htbridge.com/mobile",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-173306": {
+    "url": "https://fdc.nal.usda.gov/food-details/173306/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q5178325": {
+    "url": "https://www.kehakiman.gov.my/ms/mahkamah-rayuan",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-172649": {
+    "url": "https://fdc.nal.usda.gov/food-details/172649/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "curated-975caab13d882c0b9f56": {
+    "url": "https://www.linkedin.com/learning/learning-android-malware-analysis",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-172989": {
+    "url": "https://fdc.nal.usda.gov/food-details/172989/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q105024767": {
+    "url": "https://www.msmnyc.edu/campus/libraries",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-174742": {
+    "url": "https://fdc.nal.usda.gov/food-details/174742/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-167803": {
+    "url": "https://fdc.nal.usda.gov/food-details/167803/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-169576": {
+    "url": "https://fdc.nal.usda.gov/food-details/169576/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-174514": {
+    "url": "https://fdc.nal.usda.gov/food-details/174514/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-173750": {
+    "url": "https://fdc.nal.usda.gov/food-details/173750/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "curated-8e282006c7ec8d7a8b78": {
+    "url": "https://pentestwiki.org/static-analysis-for-android-and-ios",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-170550": {
+    "url": "https://fdc.nal.usda.gov/food-details/170550/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-328841": {
+    "url": "https://fdc.nal.usda.gov/food-details/328841/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-171020": {
+    "url": "https://fdc.nal.usda.gov/food-details/171020/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q111222784": {
+    "url": "https://www.tv-malsch.de/index.html",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-171634": {
+    "url": "https://fdc.nal.usda.gov/food-details/171634/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "curated-110158f38717a3e55d0e": {
+    "url": "https://www.w3.org/WAI/ARIA/apg/patterns/dialogmodal",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-168499": {
+    "url": "https://fdc.nal.usda.gov/food-details/168499/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-171851": {
+    "url": "https://fdc.nal.usda.gov/food-details/171851/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "curated-b2a1a3168a723d7863bf": {
+    "url": "https://marcoramilli.com/2022/06/15/running-shellcode-through-windows-callbacks?utm_source=twitter&utm_medium=social&utm_campaign=ReviveOldPost",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q99587281": {
+    "url": "https://tables.area120.google.com/",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-171293": {
+    "url": "https://fdc.nal.usda.gov/food-details/171293/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q111735228": {
+    "url": "https://www2.sed.tohoku.ac.jp/library",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-170806": {
+    "url": "https://fdc.nal.usda.gov/food-details/170806/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-167723": {
+    "url": "https://fdc.nal.usda.gov/food-details/167723/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-170457": {
+    "url": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-167525": {
+    "url": "https://fdc.nal.usda.gov/food-details/167525/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-174494": {
+    "url": "https://fdc.nal.usda.gov/food-details/174494/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q108910320": {
+    "url": "https://www.trinityuniversity.edu.ng/library.php",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-175138": {
+    "url": "https://fdc.nal.usda.gov/food-details/175138/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "curated-5771df8d719d17fd186d": {
+    "url": "https://www.halaltrip.com/other/china",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-169526": {
+    "url": "https://fdc.nal.usda.gov/food-details/169526/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q101424877": {
+    "url": "https://www.dillard.edu/_academics/library/index.php",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-171209": {
+    "url": "https://fdc.nal.usda.gov/food-details/171209/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-173439": {
+    "url": "https://fdc.nal.usda.gov/food-details/173439/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-173617": {
+    "url": "https://fdc.nal.usda.gov/food-details/173617/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q108916909": {
+    "url": "https://clifforduni.edu.ng/?ref=page&name=library%20regulations",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "curated-69bebbd0bf6d843c2018": {
+    "url": "https://www.mux.com/blog/open-source-video-conferencing-app",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-168304": {
+    "url": "https://fdc.nal.usda.gov/food-details/168304/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-169448": {
+    "url": "https://fdc.nal.usda.gov/food-details/169448/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-167889": {
+    "url": "https://fdc.nal.usda.gov/food-details/167889/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q111735569": {
+    "url": "https://www.tsuru.ac.jp/facility/library",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-169939": {
+    "url": "https://fdc.nal.usda.gov/food-details/169939/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q109279210": {
+    "url": "https://www.fedpodam.edu.ng/tedfund/Library-development.aspx",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "curated-ac01a1bec115bbac02ef": {
+    "url": "https://www.w3.org/WAI/ARIA/apg/patterns/menubutton",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-174937": {
+    "url": "https://fdc.nal.usda.gov/food-details/174937/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "curated-c3d2890973a806da47dd": {
+    "url": "https://captmeelo.com/pentest/2019/12/30/lesser-known-tools-for-android-pentest.html",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "curated-840a833505dd53e4cb5b": {
+    "url": "https://www.edx.org/professional-certificate/harvardx-computer-science-and-mobile-apps",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-167769": {
+    "url": "https://fdc.nal.usda.gov/food-details/167769/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-172483": {
+    "url": "https://fdc.nal.usda.gov/food-details/172483/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-172766": {
+    "url": "https://fdc.nal.usda.gov/food-details/172766/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q1503953": {
+    "url": "https://itdesign.de/en/open-workbench",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-173396": {
+    "url": "https://fdc.nal.usda.gov/food-details/173396/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q101424863": {
+    "url": "https://cheyney.edu/for-current-students/library-home",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-168172": {
+    "url": "https://fdc.nal.usda.gov/food-details/168172/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-167645": {
+    "url": "https://fdc.nal.usda.gov/food-details/167645/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-167997": {
+    "url": "https://fdc.nal.usda.gov/food-details/167997/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q111735764": {
+    "url": "https://www.isu.ac.jp/library",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q113160338": {
+    "url": "https://www.gpi.ac.jp/guidance/outline/library",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-167775": {
+    "url": "https://fdc.nal.usda.gov/food-details/167775/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-170817": {
+    "url": "https://fdc.nal.usda.gov/food-details/170817/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-172838": {
+    "url": "https://fdc.nal.usda.gov/food-details/172838/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-174571": {
+    "url": "https://fdc.nal.usda.gov/food-details/174571/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "curated-cd8c2864d1e7ca963e66": {
+    "url": "https://docs.google.com/presentation/d/1pYB522E71hXrp4m3fL3E3fnAaOIboJKqpbyE5gSsOes/edit",
+    "status": 410,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-173913": {
+    "url": "https://fdc.nal.usda.gov/food-details/173913/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-746780": {
+    "url": "https://fdc.nal.usda.gov/food-details/746780/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-168462": {
+    "url": "https://fdc.nal.usda.gov/food-details/168462/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-174951": {
+    "url": "https://fdc.nal.usda.gov/food-details/174951/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "wikidata-q150933": {
+    "url": "https://www.hsv.de/volksparkstadion/uebersicht/das-volksparkstadion",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-168048": {
+    "url": "https://fdc.nal.usda.gov/food-details/168048/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-168687": {
+    "url": "https://fdc.nal.usda.gov/food-details/168687/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-172625": {
+    "url": "https://fdc.nal.usda.gov/food-details/172625/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-168530": {
+    "url": "https://fdc.nal.usda.gov/food-details/168530/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-172456": {
+    "url": "https://fdc.nal.usda.gov/food-details/172456/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-170744": {
+    "url": "https://fdc.nal.usda.gov/food-details/170744/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-2258588": {
+    "url": "https://fdc.nal.usda.gov/food-details/2258588/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-172222": {
+    "url": "https://fdc.nal.usda.gov/food-details/172222/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "fdc-food-173480": {
+    "url": "https://fdc.nal.usda.gov/food-details/173480/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-25"
   }
 }
