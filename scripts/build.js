@@ -87,7 +87,7 @@ for (const members of Object.values(groups)) members.forEach((e,i) =>
   related.set(e.id,Array.from({length:Math.min(5,members.length-1)},(_,n) => members[(i+n+1)%members.length])));
 // Shared themes alone do not establish a relationship between individual records.
 for (const entry of entries) if (entry.euDataSource || entry.federalRegisterSource ||
-    entry.worldBankSource || entry.censusSource || entry.crossrefSource || entry.dataciteSource || entry.metSource || entry.foodDataSource || entry.glottologSource)
+    entry.worldBankSource || entry.censusSource || entry.crossrefSource || entry.dataciteSource || entry.metSource || entry.foodDataSource || entry.glottologSource || entry.worldBankProjectSource)
   related.set(entry.id,[]);
 // Gutenberg records link to other works by the same credited author and language.
 // Unattributed works have no inferred related titles.
@@ -109,7 +109,7 @@ for (let i=0; i<entries.length; i+=80) {
     return [
       write('api/v1/resources/' + entry.id + '.json', JSON.stringify(entry)),
       // Preserve old per-resource badge URLs. New bulk catalog records use the shared badge.
-      ...(entry.gutenbergSource ? [] : [write('badges/listed/' + entry.id + '.svg', badgeSvg())]),
+      ...(entry.gutenbergSource || entry.worldBankProjectSource ? [] : [write('badges/listed/' + entry.id + '.svg', badgeSvg())]),
       write('resources/'+entry.id+'.html',resourcePage(entry,related.get(entry.id),base))
     ];
   }));

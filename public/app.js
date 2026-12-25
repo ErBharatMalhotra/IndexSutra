@@ -307,6 +307,7 @@ async function openResource(id) {
     (e.metSource ? '<p class="detail-meta">Metropolitan Museum of Art · ' + escapeHtml(e.metSource.department) + ' · ' + escapeHtml(e.metSource.date) + '. Public-domain flag from the collection metadata.</p>' : '') +
     (e.foodDataSource ? '<p class="detail-meta">USDA FoodData Central · ' + escapeHtml(e.foodDataSource.dataset) + ' · ' + escapeHtml(e.foodDataSource.category) + '. Consult the source for nutrient values.</p>' : '') +
     (e.glottologSource ? '<p class="detail-meta">Glottolog · ' + escapeHtml(e.glottologSource.code) + ' · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Hammarström, Forkel, Haspelmath &amp; Bank, Max Planck Institute for Evolutionary Anthropology. Metadata adapted.</p>' : '') +
+    (e.worldBankProjectSource ? '<p class="detail-meta">World Bank project ' + escapeHtml(e.worldBankProjectSource.id) + ' · ' + escapeHtml(e.worldBankProjectSource.country) + ' · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Metadata adapted.</p>' : '') +
     (e.worldBankSource ? '<p class="detail-meta">World Development Indicators · ' + escapeHtml(e.worldBankSource.code) + ' · ' + escapeHtml(e.worldBankSource.organization) + '.</p>' : '') +
     (e.censusSource ? '<p class="detail-meta">U.S. Census Bureau catalog · CC0 metadata.</p>' : '') +
     (e.curatedSource ? '<p class="detail-meta">Curated source: ' + escapeHtml(e.curatedSource.repo) + ' · ' + escapeHtml(e.curatedSource.section) +

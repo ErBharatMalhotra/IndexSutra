@@ -11,7 +11,7 @@ export const TYPES = ['tool', 'agent', 'mcp', 'skill', 'api', 'model', 'dataset'
 export const LABELS = {
   tool: 'AI Tools', agent: 'Agents', mcp: 'MCP Servers', skill: 'Skills',
   api: 'APIs', model: 'Models', dataset: 'Datasets', framework: 'Frameworks',
-  plugin: 'Plugins', prompt: 'Prompts', workflow: 'Workflows', project: 'GitHub Projects', list: 'Curated Lists', website: 'Websites', course: 'Courses', book: 'Books', paper:'Research Papers', reference: 'References', community: 'Communities', software: 'Software', service: 'Services'
+  plugin: 'Plugins', prompt: 'Prompts', workflow: 'Workflows', project: 'Projects', list: 'Curated Lists', website: 'Websites', course: 'Courses', book: 'Books', paper:'Research Papers', reference: 'References', community: 'Communities', software: 'Software', service: 'Services'
 };
 export const DOMAINS = {
   ai: 'AI & ML', development: 'Development', security: 'Security & Privacy',

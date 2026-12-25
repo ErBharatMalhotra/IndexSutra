@@ -25,6 +25,7 @@ export function resourcePage(entry, related, base = '') {
     (entry.metSource ? '<p>Metropolitan Museum of Art · '+html(entry.metSource.department)+' · '+html(entry.metSource.date)+'. Public-domain collection metadata.</p>' : '') +
     (entry.foodDataSource ? '<p>USDA FoodData Central · '+html(entry.foodDataSource.dataset)+' · '+html(entry.foodDataSource.category)+'.</p>' : '') +
     (entry.glottologSource ? '<p>Glottolog · '+html(entry.glottologSource.code)+' · CC BY 4.0 · Hammarström, Forkel, Haspelmath &amp; Bank, Max Planck Institute for Evolutionary Anthropology. Metadata adapted. <a href="https://creativecommons.org/licenses/by/4.0/">License</a></p>' : '') +
+    (entry.worldBankProjectSource ? '<p>World Bank project '+html(entry.worldBankProjectSource.id)+' · '+html(entry.worldBankProjectSource.country)+' · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Metadata adapted.</p>' : '') +
     (entry.federalRegisterSource ? '<p>U.S. Federal Register · '+html(entry.federalRegisterSource.documentType)+' · '+html(entry.federalRegisterSource.publicationDate)+'. Consult the official edition for legal research.</p>' : '') +
     (entry.repositoryHealth ? '<p>GitHub repository checked '+html(entry.repositoryHealth.checkedAt)+
       (entry.repositoryHealth.archived ? ' · Archived' : ' · Public, not archived')+'.</p>' : '') +

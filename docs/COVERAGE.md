@@ -12,6 +12,8 @@ The coverage report also includes `byType` and `bySource` counts for the whole c
 
 ## Sources
 
+- `data/indexes/worldbank-projects.json` indexes [World Bank Projects & Operations](https://datacatalog.worldbank.org/search/dataset/0037800/world-bank-projects-operations), licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Titles, project IDs, countries, dates and sectors are adapted from the public Projects API. Multi-sector records retain recognized sectors in tags, with the first used as the primary domain. Run `npm run import:worldbank-projects -- --refresh` for weekly updates.
+
 - `data/indexes/glottolog.json` adapts language-level records from [Glottolog](https://glottolog.org/), by Harald Hammarström, Robert Forkel, Martin Haspelmath and Sebastian Bank, Max Planck Institute for Evolutionary Anthropology. The [CLDF metadata](https://github.com/glottolog/glottolog-cldf) is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). IndexSutra selects language-level entries, formats summaries and adds catalog links. Families and dialects are excluded. The manifest pins the source revision. Run `npm run import:glottolog -- --refresh`.
 
 - `data/indexes/fooddata.json` indexes food names, identifiers and categories from USDA [FoodData Central](https://fdc.nal.usda.gov/download-datasets/) SR Legacy and the latest Foundation Foods release. [USDA publishes the data under CC0](https://fdc.nal.usda.gov/). Individual nutrient values are not copied. The importer records archive checksums and checks weekly for updated Foundation releases. Run `npm run import:fooddata -- --refresh`.
