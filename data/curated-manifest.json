@@ -67,7 +67,8 @@
     "notice": "third-party/curated/awesomedata--awesome-public-datasets-LICENSE.txt",
     "found": 1003,
     "added": 983,
-    "status": "indexed"
+    "status": "indexed",
+    "retained": 4
   },
   {
     "repo": "bradtraversy/design-resources-for-developers",
@@ -287,7 +288,8 @@
     "notice": "third-party/curated/academic--awesome-datascience-LICENSE.txt",
     "found": 688,
     "added": 645,
-    "status": "indexed"
+    "status": "indexed",
+    "retained": 1
   },
   {
     "repo": "pangeo-data/awesome-open-climate-science",

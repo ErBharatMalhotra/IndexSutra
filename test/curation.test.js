@@ -54,7 +54,7 @@ test('published catalog covers every domain and quality filters use scoped evide
   assert.ok(reachable.every(e => e.linkHealth.status >= 200 && e.linkHealth.status < 300));
   const manifest = JSON.parse(await readFile(join(root,'data/curated-manifest.json'),'utf8'));
   const raw = JSON.parse(await readFile(join(root,'data/indexes/curated-resources.json'),'utf8'));
-  assert.equal(manifest.reduce((n,m) => n+m.added,0),raw.length);
+  assert.equal(manifest.reduce((n,m) => n+m.added+(m.retained || 0),0),raw.length);
 });
 test('large source adapters retain distinct provenance without article text', async () => {
   const entries = await loadCatalog();

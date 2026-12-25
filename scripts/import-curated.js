@@ -75,6 +75,13 @@ for (const entry of prior) {
   if (existing.has(key)) continue;
   existing.add(key);
   records.push({...entry,curatedSource:{...entry.curatedSource,retained:true}});
+  let item=manifest.find(m => m.repo === entry.curatedSource.repo);
+  if (!item) {
+    item={repo:entry.curatedSource.repo,domain:entry.domain,revision:entry.curatedSource.revision,
+      license:entry.curatedSource.license,found:0,added:0,status:'retained'};
+    manifest.push(item);
+  }
+  item.retained=(item.retained || 0)+1;
 }
 if (records.length < 100) throw Error('Unexpectedly small curated import');
 records.sort((a,b) => a.id.localeCompare(b.id));

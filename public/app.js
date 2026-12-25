@@ -393,6 +393,7 @@ async function openResource(id) {
     (e.worldBankSource ? '<p class="detail-meta">World Development Indicators · ' + escapeHtml(e.worldBankSource.code) + ' · ' + escapeHtml(e.worldBankSource.organization) + '.</p>' : '') +
     (e.censusSource ? '<p class="detail-meta">U.S. Census Bureau catalog · CC0 metadata.</p>' : '') +
     (e.curatedSource ? '<p class="detail-meta">Curated source: ' + escapeHtml(e.curatedSource.repo) + ' · ' + escapeHtml(e.curatedSource.section) +
+      (e.curatedSource.retained ? ' · Retained from a previous source revision' : '') +
       (e.curatedSource.license ? ' · ' + escapeHtml(e.curatedSource.license) : '') +
       (e.selfhostedSource ? ' · <a href="./third-party/selfhosted-AUTHORS.txt">Authors</a> · <a href="./third-party/selfhosted-LICENSE.txt">License</a> · Metadata adapted and deduplicated.' :
         /^[\w.-]+\/[\w.-]+$/.test(e.curatedSource.repo) ? ' · <a href="./third-party/curated/' + escapeHtml(e.curatedSource.repo.replace('/','--')) + '-LICENSE.txt">License notice</a>' : '') + '</p>' : '') +
