@@ -1,12 +1,16 @@
 import { DOMAINS, domainOf } from './catalog.js';
+import { sourceKind } from './provenance.js';
 export function coverage(entries) {
   const empty = () => ({resources:0,curated:0,wikidata:0,researchPapers:0,dataciteDatasets:0,gutenbergBooks:0,worldBankIndicators:0,censusDatasets:0,repositoryEntries:0,publicRepositories:0,notArchivedRepositories:0,
-    reachableLinks:0,linkChecked:0,productPricingReviewed:0});
+    reachableLinks:0,linkChecked:0,productPricingReviewed:0,byType:{},bySource:{}});
   const total = empty(), domains = Object.fromEntries(Object.keys(DOMAINS).map(d => [d,empty()]));
   const repos = new Map();
   for (const entry of entries) {
     for (const counts of [total,domains[domainOf(entry)]]) {
       counts.resources++;
+      counts.byType[entry.type] = (counts.byType[entry.type] || 0) + 1;
+      const source = sourceKind(entry);
+      counts.bySource[source] = (counts.bySource[source] || 0) + 1;
       if (entry.curatedSource) counts.curated++;
       if (entry.wikidataSource) counts.wikidata++;
       if (entry.crossrefSource) counts.researchPapers++;

@@ -8,6 +8,8 @@ Run `npm run import:worldbank -- --refresh` for the weekly indicator refresh.
 
 IndexSutra indexes resources across all configured topics together. The taxonomy lives in `src/catalog.js`. Topic totals are available through `npm run stats` and the built `api/v1/coverage.json`. A resource is one canonical URL, not a unique organization or an independently certified product.
 
+The coverage report also includes `byType` and `bySource` counts for the whole catalog and each domain. These expose uneven coverage and dependence on individual sources. Missing keys mean zero entries in that breakdown. Counts describe listings, not verified quality.
+
 ## Sources
 
 - `data/indexes/awesome.json` and `awelist.json` are CC0 list references. `public-apis.json` is MIT-licensed API metadata.
