@@ -1,8 +1,9 @@
 export const SOURCES = {
   gutenberg:'Project Gutenberg', crossref:'Crossref', datacite:'DataCite',
-  worldbank:'World Bank', census:'U.S. Census Bureau', openlibrary:'Open Library', eudata:'European data portal', federalregister:'Federal Register', wikidata:'Wikidata', curated:'Curated lists', community:'Other submissions'
+  worldbank:'World Bank', census:'U.S. Census Bureau', openlibrary:'Open Library', eudata:'European data portal', federalregister:'Federal Register', met:'Metropolitan Museum of Art', wikidata:'Wikidata', curated:'Curated lists', community:'Other submissions'
 };
 export function sourceKind(entry) {
+  if (entry.metSource) return 'met';
   if (entry.federalRegisterSource) return 'federalregister';
   if (entry.euDataSource) return 'eudata';
   if (entry.openLibrarySource) return 'openlibrary';

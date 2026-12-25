@@ -12,6 +12,8 @@ The coverage report also includes `byType` and `bySource` counts for the whole c
 
 ## Sources
 
+- `data/indexes/met-collection.json` samples up to 500 public-domain objects per department from the [Metropolitan Museum Open Access CSV](https://github.com/metmuseum/openaccess), released under CC0. Only title, object ID, department, date and artist metadata are indexed. No images are copied. The importer checks the Git LFS SHA-256 and skips unchanged snapshots. Run `npm run import:met -- --refresh`.
+
 - `data/indexes/federal-register.json` indexes titles and publication metadata for U.S. rules and proposed rules from the [Federal Register API](https://www.federalregister.gov/developers/documentation/api/v1). The web rendition is unofficial. Official GovInfo PDFs are linked when provided. The weekly refresh samples up to 150 recent documents per configured agency. Run `npm run import:federalregister -- --refresh`.
 
 - `data/indexes/eu-data.json` contains dataset titles and identifiers from the [European data portal SPARQL endpoint](https://data.europa.eu/en/about/sparql). The portal's [copyright notice](https://data.europa.eu/en/copyright-notice) describes its metadata waiver. Dataset rights remain with the original publishers. English titles are sampled at up to 500 bindings per theme. Run `npm run import:eudata -- --refresh` for the weekly refresh.

@@ -22,6 +22,7 @@ export function resourcePage(entry, related, base = '') {
     (entry.censusSource ? '<p>U.S. Census Bureau catalog · CC0 metadata.</p>' : '') +
     (entry.openLibrarySource ? '<p>Open Library work · Subject '+html(entry.openLibrarySource.subject)+'. Rights vary by edition.</p>' : '') +
     (entry.euDataSource ? '<p>European data portal · Theme '+html(entry.euDataSource.theme)+'. Check publisher for dataset rights.</p>' : '') +
+    (entry.metSource ? '<p>Metropolitan Museum of Art · '+html(entry.metSource.department)+' · '+html(entry.metSource.date)+'. Public-domain collection metadata.</p>' : '') +
     (entry.federalRegisterSource ? '<p>U.S. Federal Register · '+html(entry.federalRegisterSource.documentType)+' · '+html(entry.federalRegisterSource.publicationDate)+'. Consult the official edition for legal research.</p>' : '') +
     (entry.repositoryHealth ? '<p>GitHub repository checked '+html(entry.repositoryHealth.checkedAt)+
       (entry.repositoryHealth.archived ? ' · Archived' : ' · Public, not archived')+'.</p>' : '') +

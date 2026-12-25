@@ -1,0 +1,8 @@
+{
+  "checkedAt": "2026-12-25T05:59:18.535Z",
+  "sha256": "80a36c9f1ee744fcfa243f2a5ba01fdadad9e1525800e4496015650df1a65189",
+  "limitPerDepartment": 500,
+  "eligible": 260633,
+  "indexed": 9250,
+  "departments": 19
+}
