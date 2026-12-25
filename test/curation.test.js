@@ -8,7 +8,16 @@ import { githubRepository } from '../src/quality.js';
 import { checkableUrl, publicIPv4 } from '../src/public-links.js';
 import { resourcePage, topicPage, sitemap } from '../src/static-pages.js';
 import { catalogRows, bookDomain, bookLanguages } from '../src/gutenberg.js';
+import { censusRecord } from '../src/census.js';
 const revision = 'a'.repeat(40);
+test('Census importer accepts public CC0 catalog entries only', () => {
+  const item = {'@type':'Dataset',rights:'public',license:'https://creativecommons.org/publicdomain/zero/1.0/',
+    identifier:'http://api.census.gov/data/id/Test2020',title:'Health survey',
+    distribution:[{accessURL:'https://api.census.gov/data/2020/test'}]};
+  assert.equal(censusRecord(item).domain,'health');
+  assert.equal(censusRecord({...item,rights:'restricted'}),null);
+  assert.equal(censusRecord({...item,license:'unknown'}),null);
+});
 test('Gutenberg CSV handles quoted lines and classifies editorial shelves', () => {
   assert.deepEqual([...catalogRows('Title,Authors\r\n"A, B","One ""Two""\nThree"\r\n')],
     [['Title','Authors'],['A, B','One "Two"\nThree']]);
@@ -68,6 +77,8 @@ test('large source adapters retain distinct provenance without article text', as
   assert.ok(indicators.length > 1000);
   assert.ok(indicators.every(e => e.type === 'dataset' && e.url === 'https://data.worldbank.org/indicator/' + e.worldBankSource.code &&
     e.source.startsWith('https://api.worldbank.org/v2/indicator/')));
+  const census = entries.filter(e => e.censusSource);
+  assert.ok(census.length > 500 && census.every(e => e.censusSource.license === 'CC0-1.0'));
 });
 test('static pages escape content and sitemap uses absolute URLs', () => {
   const entry = {id:'example',name:'<script>',summary:'A & B',type:'tool',domain:'ai',url:'https://example.org/',source:'https://example.org/'};
