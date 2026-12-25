@@ -1,4 +1,5 @@
 import { searchExternal, providers } from './external-search.js';
+import { resourceBucket } from './resource-buckets.js';
 import { rankResults } from './search-ranking.js';
 const taxonomy = await (await fetch('./data/taxonomy.json')).json();
 const TYPES = taxonomy.types.map(t => t.type);
@@ -112,11 +113,12 @@ function route() {
   return { path, params: new URLSearchParams(search) };
 }
 function card(e) {
+  const href = e.virtual ? './#resource/' + e.id : './resources/' + e.id + '.html';
   const [bg, fg] = COLORS[e.type] || COLORS.tool;
   return '<article class="card" style="--tbg:' + bg + ';--tfg:' + fg + '">' +
-    '<div class="card-top">' + icon(e.type) + '<div><h3><a class="card-title" href="./resources/' + e.id + '.html" data-resource="' + e.id + '">' + escapeHtml(e.name) + '</a></h3><div class="type-label">' + LABELS[e.type] + '</div></div></div>' +
+    '<div class="card-top">' + icon(e.type) + '<div><h3><a class="card-title" href="' + href + '" data-resource="' + e.id + '">' + escapeHtml(e.name) + '</a></h3><div class="type-label">' + LABELS[e.type] + '</div></div></div>' +
     '<p>' + escapeHtml(e.summary) + '</p><div class="tags">' + e.tags.map(t => '<button class="tag" data-tag="' + escapeHtml(t) + '">' + escapeHtml(t) + '</button>').join('') + '</div>' +
-    '<div class="card-bottom"><span>' + (e.pricingEvidence?.scope === 'list-access' ? 'Free to read' : e.reviewedAt ? 'Reviewed ' + escapeHtml(e.reviewedAt) : 'Source listed') + '</span><a class="text-button" href="./resources/' + e.id + '.html" data-resource="' + e.id + '">View details →</a></div></article>';
+    '<div class="card-bottom"><span>' + (e.pricingEvidence?.scope === 'list-access' ? 'Free to read' : e.reviewedAt ? 'Reviewed ' + escapeHtml(e.reviewedAt) : 'Source listed') + '</span><a class="text-button" href="' + href + '" data-resource="' + e.id + '">View details →</a></div></article>';
 }
 function matches(e) {
   let text = searchText.get(e);
@@ -224,7 +226,7 @@ async function renderCollection(i) {
   $('#hero').hidden = true;
   const selected = (await Promise.all(c.ids.map(async id => {
     if (searchById.has(id)) return searchById.get(id);
-    try { const r = await fetch('./api/v1/resources/' + id + '.json'); return r.ok ? await r.json() : null; }
+    try { const r = await fetch('./api/v1/resources/' + id + '.json'); return r.ok ? await r.json() : await virtualResource(id); }
     catch { return null; }
   }))).filter(Boolean);
   if (route().path !== 'collection/' + i) return;
@@ -268,21 +270,36 @@ function renderContributor(handle) {
 function renderDevelopers() {
   $('#hero').hidden = true;
   $('#view').innerHTML = '<section class="panel"><div class="overline">DEVELOPER ACCESS</div><h2 class="page-title">Use the index</h2><p>Read the public catalog as JSON or run the local read-only MCP server.</p></section>' +
-    '<section class="panel"><h3>Static JSON endpoints</h3><p>These files work on static hosting.</p><a class="detail-link" href="./api/v1/resources.json">Full catalog ↗</a><a class="detail-link" href="./api/v1/types.json">Categories ↗</a><a class="detail-link" href="./api/v1/types/mcp.json">MCP resources ↗</a></section>' +
+    '<section class="panel"><h3>Static JSON endpoints</h3><p>These files work on static hosting.</p><a class="detail-link" href="./api/v1/resources.json">Legacy catalog ↗</a><a class="detail-link" href="./api/v1/types.json">Categories ↗</a><a class="detail-link" href="./api/v1/types/mcp.json">MCP resources ↗</a></section>' +
+    '<section class="panel"><h3>Complete catalog</h3><p>Read the v2 manifest for the legacy catalog and compressed resource shards.</p><a class="detail-link" href="./api/v2/manifest.json">V2 manifest ↗</a></section>' +
     '<section class="panel"><h3>Coverage report</h3><p>Counts by topic and evidence type.</p><a class="detail-link" href="./api/v1/coverage.json">Coverage JSON ↗</a><a class="detail-link" href="./topics/index.html">Static topic pages ↗</a></section>' +
     '<section class="panel"><h3>Local search API</h3><p>With the Node server running, use this route for filtered results.</p><pre>GET /api/v1/resources?q=coding&amp;type=agent&amp;limit=20</pre></section>' +
     '<section class="panel"><h3>MCP server</h3><p>Run from the project directory. The server provides search_resources, get_resource, list_categories and list_domains.</p><pre>node scripts/mcp.js</pre><p class="muted">Configure your MCP client with the absolute path to scripts/mcp.js.</p></section>';
 }
-const detailCache = new Map();
+const detailCache = new Map(), shardCache = new Map();
+async function virtualResource(id) {
+  const bucket = resourceBucket(id);
+  if (!shardCache.has(bucket)) shardCache.set(bucket,(async () => {
+    const response = await fetch('./api/v2/shards/' + bucket + '.json.gz');
+    if (!response.ok) throw Error('Shard unavailable');
+    const stream = response.body.pipeThrough(new DecompressionStream('gzip'));
+    return JSON.parse(await new Response(stream).text());
+  })().catch(error => { shardCache.delete(bucket); throw error; }));
+  return (await shardCache.get(bucket)).find(e => e.id === id);
+}
 async function openResource(id) {
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id || '')) return;
   const dialog = $('#resource-dialog');
   let e = detailCache.get(id);
   if (!e) {
     try {
-      const response = await fetch('./api/v1/resources/' + id + '.json');
-      if (!response.ok) throw Error('Resource details unavailable');
-      e = await response.json(); detailCache.set(id,e);
+      if (searchById.get(id)?.virtual) e = await virtualResource(id);
+      else {
+        const response = await fetch('./api/v1/resources/' + id + '.json');
+        e = response.ok ? await response.json() : await virtualResource(id);
+      }
+      if (!e) throw Error('Resource details unavailable');
+      detailCache.set(id,e);
     } catch {
       if (route().path === 'resource/' + id) {
         $('#resource-content').innerHTML = '<button class="close" data-close aria-label="Close">×</button><p>Resource details could not be loaded. Please try again.</p>';

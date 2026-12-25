@@ -6,8 +6,11 @@ import { resourcePage, topicPage, topicsIndex, sitemap, html } from '../src/stat
 import { coverage } from '../src/coverage.js';
 import { bookLanguages } from '../src/gutenberg.js';
 import { sourceKind, SOURCES } from '../src/provenance.js';
+import { resourceBucket, isVirtualResource } from '../public/resource-buckets.js';
 import { createBuildStats, recordCopiedFiles } from '../src/build-stats.js';
 const entries = await loadCatalog();
+const legacyEntries = entries.filter(e => !isVirtualResource(e));
+const virtualEntries = entries.filter(isVirtualResource);
 const { readFile } = await import('node:fs/promises');
 const contributors = JSON.parse(await readFile(join(root,'data','contributors.json'),'utf8'));
 for (const c of contributors) if (!/^[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,37}[a-zA-Z0-9])?$/.test(c.handle)) throw Error('Invalid contributor handle');
@@ -26,7 +29,7 @@ async function write(path, content) {
 }
 const json = value => JSON.stringify(value, null, 2) + '\n';
 const searchEntries = entries.map((e,order) => ({
-  order,
+  order,virtual:e.virtual || undefined,
   id:e.id,name:e.name,summary:e.summary,url:e.url,type:e.type,domain:domainOf(e),tags:e.tags,aliases:e.aliases,
   languages:e.gutenbergSource ? bookLanguages(e.gutenbergSource.language) : undefined,
   sourceKind:sourceKind(e),
@@ -64,17 +67,32 @@ await write('data/taxonomy.json', json({ sources:[...sourceCounts].sort((a,b) =>
   languages:[...languageCounts].sort((a,b) => b[1]-a[1]).map(([language,count]) => ({language,count})),
   types: TYPES.map(type => ({ type, label: LABELS[type] })),
   domains: Object.entries(DOMAINS).map(([domain, label]) => ({ domain, label, count: entries.filter(e => domainOf(e) === domain).length })) }));
-await write('api/v1/resources.json', JSON.stringify({ version: 1, count: entries.length, resources: entries }));
+await write('api/v1/resources.json', JSON.stringify({ version: 1, count: legacyEntries.length, resources: legacyEntries }));
 await write('api/v1/coverage.json',json(coverage(entries)));
-await write('api/v1/types.json', json(TYPES.map(type => ({ type, label: LABELS[type], count: entries.filter(e => e.type === type).length }))));
+await write('api/v1/types.json', json(TYPES.map(type => ({ type, label: LABELS[type], count: legacyEntries.filter(e => e.type === type).length }))));
 for (const domain of Object.keys(DOMAINS)) {
-  const resources = entries.filter(e => domainOf(e) === domain);
+  const resources = legacyEntries.filter(e => domainOf(e) === domain);
   await write('api/v1/domains/' + domain + '.json', JSON.stringify({ count: resources.length, resources }));
 }
 for (const type of TYPES) {
-  const resources = entries.filter(e => e.type === type);
+  const resources = legacyEntries.filter(e => e.type === type);
   await write('api/v1/types/' + type + '.json', JSON.stringify({ count: resources.length, resources }));
 }
+const buckets = new Map();
+for (const entry of virtualEntries) {
+  const bucket = resourceBucket(entry.id);
+  if (!buckets.has(bucket)) buckets.set(bucket,[]);
+  buckets.get(bucket).push(entry);
+}
+const shards = [];
+for (const [bucket, resources] of [...buckets].sort(([a],[b]) => a.localeCompare(b))) {
+  const path = 'shards/' + bucket + '.json.gz';
+  await write('api/v2/' + path,gzipSync(JSON.stringify(resources)));
+  shards.push({bucket,count:resources.length,path});
+}
+await write('api/v2/manifest.json',json({version:2,total:entries.length,
+  base:{count:legacyEntries.length,path:'../v1/resources.json'},
+  delta:{count:virtualEntries.length,hash:'fnv1a32-high-byte',shards}}));
 let base = process.env.INDEXSUTRA_SITE_URL || '';
 if (base) {
   const url = new URL(base);
@@ -103,9 +121,10 @@ for (const entry of entries) if (entry.gutenbergSource) {
 }
 for (const members of authorGroups.values()) members.forEach((entry,i) =>
   related.set(entry.id,Array.from({length:Math.min(5,members.length-1)},(_,n) => members[(i+n+1)%members.length])));
+for (const [id, members] of related) related.set(id,members.filter(e => !isVirtualResource(e)));
 const paths = ['', 'topics/index.html'];
-for (let i=0; i<entries.length; i+=80) {
-  await Promise.all(entries.slice(i,i+80).flatMap(entry => {
+for (let i=0; i<legacyEntries.length; i+=80) {
+  await Promise.all(legacyEntries.slice(i,i+80).flatMap(entry => {
     paths.push('resources/'+entry.id+'.html');
     return [
       write('api/v1/resources/' + entry.id + '.json', JSON.stringify(entry)),

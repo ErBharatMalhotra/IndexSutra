@@ -1,4 +1,5 @@
 import { spawn } from 'node:child_process';
+import { gunzipSync } from 'node:zlib';
 import { createServer } from 'node:http';
 import { readFile, stat } from 'node:fs/promises';
 import { join, resolve, extname, sep } from 'node:path';
@@ -9,6 +10,11 @@ try { await stat(join(dist, 'index.html')); } catch {
   console.error('Build first with npm run build.'); process.exit(1);
 }
 const entries = JSON.parse(await readFile(join(dist, 'api/v1/resources.json'), 'utf8')).resources;
+const manifest = JSON.parse(await readFile(join(dist,'api/v2/manifest.json'),'utf8'));
+for (const shard of manifest.delta.shards) {
+  const bytes = await readFile(join(dist,'api/v2',shard.path));
+  entries.push(...JSON.parse(gunzipSync(bytes).toString('utf8')));
+}
 const mime = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml' };
 const sendJson = (res, status, body) => {
   res.writeHead(status, { 'Content-Type': mime['.json'], 'Access-Control-Allow-Origin': '*', 'X-Content-Type-Options': 'nosniff' });
@@ -44,6 +50,11 @@ const server = createServer(async (req, res) => {
     if (/^\/api\/v1\/resources\/[a-z0-9-]+$/.test(url.pathname)) {
       const entry = entries.find(e => e.id === url.pathname.split('/').at(-1));
       return sendJson(res, entry ? 200 : 404, entry || { error: 'Resource not found' });
+    }
+    const detail = url.pathname.match(/^\/api\/v1\/resources\/([a-z0-9-]+)\.json$/);
+    if (detail) {
+      const entry = entries.find(e => e.id === detail[1]);
+      return sendJson(res,entry ? 200 : 404,entry || {error:'Resource not found'});
     }
     const pathname = decodeURIComponent(url.pathname);
     const target = resolve(dist, '.' + (pathname === '/' ? '/index.html' : pathname));

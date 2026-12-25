@@ -71,3 +71,14 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md), [the data format](docs/DATA.md) and [op
 ## License
 
 Code is MIT-licensed. Original contributions are covered by [DATA-LICENSE.md](DATA-LICENSE.md). Imported datasets retain their upstream terms, including CC BY-SA 3.0 for the adapted Awesome Selfhosted snapshot. Linked projects retain their own licenses and trademarks.
+
+## Static catalog v2
+
+The complete static catalog is described by `api/v2/manifest.json`. Read its
+`base.path` relative to the manifest, then download and gunzip each
+`delta.shards[].path` relative to the same directory. Concatenate the base
+resources and delta arrays. IDs are unique across both. Existing v1 resource
+pages and endpoints remain available as a legacy snapshot. New virtual records
+are available through v2 shards and the shareable `/#resource/<id>` view.
+The local Node search API includes both sets. To locate a virtual ID directly,
+use the high byte of its unsigned 32-bit FNV-1a hash as the two-digit shard name.

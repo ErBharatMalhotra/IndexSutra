@@ -63,7 +63,7 @@ export function resourcePage(entry, related, base = '') {
 export function topicPage(domain, entries, page, pages, base = '') {
   const body = '<section class="panel"><p><a href="index.html">All topics</a></p><h1>'+html(DOMAINS[domain])+'</h1>' +
     '<p>Page '+page+' of '+pages+'</p><ul>'+entries.map(e =>
-      '<li><a href="../resources/'+e.id+'.html">'+html(e.name)+'</a> · '+html(LABELS[e.type])+'</li>').join('')+'</ul>' +
+      '<li><a href="'+(e.virtual ? '../#resource/'+e.id : '../resources/'+e.id+'.html')+'">'+html(e.name)+'</a> · '+html(LABELS[e.type])+'</li>').join('')+'</ul>' +
     '<nav>'+ (page>1 ? '<a href="'+domain+'-'+(page-1)+'.html">Previous</a> ' : '') +
     (page<pages ? '<a href="'+domain+'-'+(page+1)+'.html">Next</a>' : '')+'</nav></section>';
   return layout(DOMAINS[domain]+' — '+page, 'Browse '+DOMAINS[domain]+' resources.',body,'../',

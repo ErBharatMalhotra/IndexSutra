@@ -48,7 +48,19 @@ test('built site and read-only HTTP API serve the same catalog', async () => {
       assert.equal(response.status,200);
       return JSON.parse(gunzipSync(Buffer.from(await response.arrayBuffer())).toString('utf8'));
     }));
-    assert.equal(shards.reduce((n,shard) => n+shard.length,0),all.count);
+    const manifest = await (await get('/api/v2/manifest.json')).json();
+    assert.equal(manifest.base.count,all.count);
+    assert.equal(shards.reduce((n,shard) => n+shard.length,0),manifest.total);
+    assert.equal(manifest.total,manifest.base.count + manifest.delta.count);
+    if (manifest.delta.count) {
+      const part = manifest.delta.shards[0];
+      const response = await get('/api/v2/' + part.path);
+      const rows = JSON.parse(gunzipSync(Buffer.from(await response.arrayBuffer())).toString('utf8'));
+      assert.equal(rows.length,part.count);
+      assert.ok(rows.every(r => r.virtual));
+      const detail = await (await get('/api/v1/resources/' + rows[0].id + '.json')).json();
+      assert.equal(detail.id,rows[0].id);
+    }
     assert.equal(shards.flat()[0].source, undefined);
     const preview = await (await get('/data/search-preview.json')).json();
     const reading = shards[domains.findIndex(d => d.domain === 'reading')];
