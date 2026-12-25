@@ -138,3 +138,8 @@ primary domain. Existing Wikidata items linked by ROR are cross-referenced inste
 indexed again. ROR IDs identify organizations, while website links are unverified.
 Other cross-source overlaps may remain. The release DOI and checksum are recorded in
 data/ror-manifest.json. Refresh with npm run import:ror -- --refresh.
+
+Packed catalog search uses a generated trigram filter per pack. A negative filter result
+skips the download, while possible matches are checked against the actual resource text.
+Short queries fall back to the full catalog. Filters are built from the same searchable
+fields as the browser and may produce false positives.

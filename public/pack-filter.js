@@ -1,0 +1,38 @@
+// A negative result is definitive for the indexed lowercase substring text.
+function hashes(gram, size) {
+  let a=2166136261, b=5381;
+  for (let i=0;i<gram.length;i++) {
+    const c=gram.charCodeAt(i);
+    a=Math.imul(a ^ c,16777619);
+    b=Math.imul(b,33) ^ c;
+  }
+  return [(a >>> 0) % size, (b >>> 0) % size, ((a ^ b ^ (a >>> 13)) >>> 0) % size];
+}
+function grams(text) {
+  const out=[];
+  for (let i=0;i+3<=text.length;i++) out.push(text.slice(i,i+3));
+  return out;
+}
+export function searchableText(e) {
+  return [e.name,e.summary,e.type,e.domain || 'ai',e.curatedSource?.section,
+    ...(e.tags || []),...(e.aliases || [])].join(' ').toLowerCase();
+}
+export function createPackFilter(entries) {
+  const unique=new Set();
+  for (const e of entries) for (const gram of grams(searchableText(e))) unique.add(gram);
+  const size=Math.max(64,Math.ceil(unique.size*12/8)*8), bytes=new Uint8Array(size/8);
+  for (const gram of unique) for (const bit of hashes(gram,size)) bytes[bit >>> 3] |= 1 << (bit & 7);
+  // Keep the wire format independent of Node's Buffer.
+  let binary='';
+  for (let i=0;i<bytes.length;i+=8192) binary+=String.fromCharCode(...bytes.subarray(i,i+8192));
+  return btoa(binary);
+}
+export function packMayMatch(encoded, query) {
+  if (!encoded) return true;
+  const words=String(query || '').toLowerCase().trim().split(/\s+/).filter(Boolean);
+  const required=words.flatMap(grams);
+  if (!required.length) return true;
+  const binary=atob(encoded), size=binary.length*8;
+  return required.every(gram => hashes(gram,size).every(bit =>
+    (binary.charCodeAt(bit >>> 3) & (1 << (bit & 7))) !== 0));
+}

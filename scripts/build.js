@@ -8,6 +8,7 @@ import { bookLanguages } from '../src/gutenberg.js';
 import { sourceKind, SOURCES } from '../src/provenance.js';
 import { resourceBucket, isVirtualResource } from '../public/resource-buckets.js';
 import { createBuildStats, recordCopiedFiles } from '../src/build-stats.js';
+import { createPackFilter } from '../public/pack-filter.js';
 const entries = await loadCatalog();
 const legacyEntries = entries.filter(e => !isVirtualResource(e));
 const virtualEntries = entries.filter(e => isVirtualResource(e) && !e.pack);
@@ -34,6 +35,7 @@ async function write(path, content) {
 }
 const json = value => JSON.stringify(value, null, 2) + '\n';
 const packs = [];
+const packFilters = {};
 let packOrder = entries.length;
 for (const spec of packRegistry) {
   if (!/^[a-z0-9-]+$/.test(spec.id) || !/^[a-z0-9-]+\.json\.gz$/.test(spec.file) ||
@@ -41,6 +43,7 @@ for (const spec of packRegistry) {
   const members = entries.filter(e => e.pack === spec.id);
   if (!members.length || members.some(e => !e.virtual || domainOf(e) !== spec.domain ||
       sourceKind(e) !== spec.source || !e.id.startsWith(spec.prefix))) throw Error('Invalid pack members: ' + spec.id);
+  packFilters[spec.id] = createPackFilter(members);
   const url = remotePacks
     ? 'https://raw.githubusercontent.com/' + repo + '/' + sha + '/data/indexes/' + spec.file
     : './packs/' + spec.file;
@@ -50,6 +53,7 @@ for (const spec of packRegistry) {
 }
 if (entries.some(e => e.pack && !packs.some(p => p.id === e.pack))) throw Error('Unregistered catalog pack');
 await write('data/packs.json',json(packs));
+await write('data/pack-filters.json.gz',gzipSync(JSON.stringify(packFilters)));
 const searchEntries = entries.map((e,order) => ({
   order,virtual:e.virtual || undefined,
   id:e.id,name:e.name,summary:e.summary,url:e.url,type:e.type,domain:domainOf(e),tags:e.tags,aliases:e.aliases,

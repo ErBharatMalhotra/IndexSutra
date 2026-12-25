@@ -3,6 +3,7 @@ import { resourceBucket } from './resource-buckets.js';
 import { fmhyPages, fmhyUrl, parseFmhyLive } from './fmhy-live.js';
 import { packSearchRow } from './pack-search.js';
 import { rankResults } from './search-ranking.js';
+import { packMayMatch, searchableText } from './pack-filter.js';
 const taxonomy = await (await fetch('./data/taxonomy.json')).json();
 const packs = await (await fetch('./data/packs.json')).json();
 const packCache = new Map();
@@ -58,6 +59,9 @@ const icon = type => {
 };
 let entries = [], contributors = [], config = {}, pageSize = 12, activeType = '', activeDomain = '', activeTag = '', activePricing = '', activeQuality = '', query = '', lastPage = '#explore', rendered = false;
 const searchById = new Map(), loadedDomains = new Set(), pendingDomains = new Map();
+const staticDomains = new Set(), pendingStatic = new Map(), loadedPackRows = new Set(), pendingPackRows = new Map();
+const readyQueries = new Set();
+let entriesDirty = false, filterPromise;
 let allSearchLoaded = false, allSearchPromise;
 let externalRequest;
 function resetExternalSearch() {
@@ -94,25 +98,69 @@ async function runExternalSearch() {
 }
 function addSearchRows(rows) {
   for (const row of rows) searchById.set(row.id,row);
-  entries = [...searchById.values()].sort((a,b) => a.order-b.order);
+  entriesDirty = true;
 }
-async function loadSearchDomain(domain) {
-  if (loadedDomains.has(domain)) return;
-  if (!pendingDomains.has(domain)) pendingDomains.set(domain,(async () => {
+function currentEntries() {
+  if (entriesDirty) {
+    entries = [...searchById.values()].sort((a,b) => a.order-b.order);
+    entriesDirty = false;
+  }
+  return entries;
+}
+async function loadStaticDomain(domain) {
+  if (staticDomains.has(domain)) return;
+  if (!pendingStatic.has(domain)) pendingStatic.set(domain,(async () => {
     const response = await fetch('./data/search/' + domain + '.json.gz');
     if (!response.ok) throw Error('Could not load this topic.');
     if (typeof DecompressionStream === 'undefined') throw Error('This browser cannot decompress the catalog. Please update your browser.');
     const stream = response.body.pipeThrough(new DecompressionStream('gzip'));
     addSearchRows(await new Response(stream).json());
+    staticDomains.add(domain);
+  })().finally(() => pendingStatic.delete(domain)));
+  return pendingStatic.get(domain);
+}
+async function loadPackRows(pack) {
+  if (loadedPackRows.has(pack.id)) return;
+  if (!pendingPackRows.has(pack.id)) pendingPackRows.set(pack.id,(async () => {
+    const rows=await loadPack(pack);
+    addSearchRows(rows.map((entry,index) => packSearchRow(entry,pack,index)));
+    loadedPackRows.add(pack.id);
+  })().finally(() => pendingPackRows.delete(pack.id)));
+  return pendingPackRows.get(pack.id);
+}
+async function loadSearchDomain(domain) {
+  if (loadedDomains.has(domain)) return;
+  if (!pendingDomains.has(domain)) pendingDomains.set(domain,(async () => {
+    await loadStaticDomain(domain);
     const matching=packs.filter(pack => pack.domain === domain);
     for (let i=0;i<matching.length;i+=4) {
-      const batch=await Promise.all(matching.slice(i,i+4).map(async pack =>
-        (await loadPack(pack)).map((entry,index) => packSearchRow(entry,pack,index))));
-      for (const rows of batch) addSearchRows(rows);
+      await Promise.all(matching.slice(i,i+4).map(loadPackRows));
     }
     loadedDomains.add(domain);
   })().finally(() => pendingDomains.delete(domain)));
   return pendingDomains.get(domain);
+}
+function queryKey(q, domain, source) { return JSON.stringify([q,domain,source]); }
+function loadPackFilters() {
+  filterPromise ||= (async () => {
+    const response=await fetch('./data/pack-filters.json.gz');
+    if (!response.ok) throw Error('Could not load search filters.');
+    return new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).json();
+  })().catch(error => { filterPromise=null; throw error; });
+  return filterPromise;
+}
+async function loadQuerySearch(q, domain, source) {
+  const key=queryKey(q,domain,source);
+  if (readyQueries.has(key)) return;
+  const filters=await loadPackFilters();
+  const domains=domain ? [domain] : Object.keys(DOMAINS);
+  for (let i=0;i<domains.length;i+=4)
+    await Promise.all(domains.slice(i,i+4).map(loadStaticDomain));
+  const matching=packs.filter(p => (!domain || p.domain === domain) && (!source || p.source === source)
+    && packMayMatch(filters[p.id],q));
+  for (let i=0;i<matching.length;i+=4)
+    await Promise.all(matching.slice(i,i+4).map(loadPackRows));
+  readyQueries.add(key);
 }
 function loadAllSearch() {
   if (allSearchLoaded) return Promise.resolve();
@@ -148,7 +196,7 @@ function card(e) {
 function matches(e) {
   let text = searchText.get(e);
   if (!text) {
-    text = [e.name,e.summary,e.type,domainOf(e),e.curatedSource?.section,...e.tags,...(e.aliases || [])].join(' ').toLowerCase();
+    text = searchableText(e);
     searchText.set(e,text);
   }
   return (!activeSource || e.sourceKind === activeSource) && (!activeLanguage || e.languages?.includes(activeLanguage)) && (!activeType || e.type === activeType) && (!activeDomain || domainOf(e) === activeDomain) && (!activeTag || e.tags.includes(activeTag)) && (!activePricing || (e.pricing || 'unknown') === activePricing) &&
@@ -158,17 +206,20 @@ function matches(e) {
 }
 function renderResults() {
   const filtered = !!(activeType || activeDomain || activeTag || activePricing || activeQuality || activeLanguage || activeSource || query.trim());
-  const ready = activeDomain ? loadedDomains.has(activeDomain) : allSearchLoaded;
+  const selective = !!activeSource || query.trim().split(/\s+/).some(word => word.length >= 3);
+  const ready = allSearchLoaded || (activeDomain && loadedDomains.has(activeDomain))
+    || (selective && readyQueries.has(queryKey(query,activeDomain,activeSource)));
   if ((filtered && !ready) || (!filtered && pageSize > 48 && !allSearchLoaded)) {
     $('#result-count').textContent = 'Loading…';
     $('#card-list').innerHTML = '<p class="empty">Loading matching resources…</p>';
     $('#more').hidden = true;
-    const request = activeDomain ? loadSearchDomain(activeDomain) : loadAllSearch();
+    const request = selective ? loadQuerySearch(query,activeDomain,activeSource)
+      : activeDomain ? loadSearchDomain(activeDomain) : loadAllSearch();
     request.then(() => { if (route().path === 'explore' || !location.hash) renderResults(); })
       .catch(error => { if ($('#card-list')) $('#card-list').textContent = error.message + ' Try again.'; });
     return;
   }
-  const results = rankResults(entries.filter(matches),query);
+  const results = rankResults(currentEntries().filter(matches),query);
   const count = !filtered && !allSearchLoaded ? taxonomy.domains.reduce((n,d) => n+d.count,0) : results.length;
   $('#result-count').textContent = count + ' resources';
   $('#card-list').innerHTML = results.length ? results.slice(0,pageSize).map(card).join('') : '<div class="empty">No resources match these filters. Pricing is shown only when recorded. ' +
@@ -289,7 +340,7 @@ async function renderCollection(i) {
 }
 function contributorRows() {
   const people = new Map(contributors.map(c => [c.handle.toLowerCase(), {...c, count:0}]));
-  for (const e of entries) if (e.contributor) {
+ for (const e of currentEntries()) if (e.contributor) {
     const key = e.contributor.toLowerCase();
     if (!people.has(key)) people.set(key, {handle:e.contributor, displayName:e.contributor, role:'Contributor', count:0});
     people.get(key).count++;
@@ -308,7 +359,7 @@ function renderContributor(handle) {
   if (!/^[a-z0-9](?:[a-z0-9-]{0,37}[a-z0-9])?$/.test(handle)) return renderCommunity();
   const person = contributorRows().find(p => p.handle.toLowerCase() === handle);
   if (!person) return renderCommunity();
-  const credited = entries.filter(e => e.contributor?.toLowerCase() === handle);
+  const credited = currentEntries().filter(e => e.contributor?.toLowerCase() === handle);
   $('#hero').hidden = true;
   const badge = new URL('./badges/contributor/' + handle + '.svg', document.baseURI).href;
   const page = location.href.split('#')[0] + '#contributor/' + handle;
@@ -535,8 +586,8 @@ $('#submit-form').addEventListener('submit', async e => {
     if (!id || !tags.length || !tags.every(t => /^[a-z0-9-]+$/.test(t))) throw Error('Use a name and valid English tags.');
     if (![f.url,f.source].every(v => new URL(v).protocol === 'https:')) throw Error('Use HTTPS URLs.');
     if (!f.summary.trim()) throw Error('Add a description.');
-    await loadAllSearch();
-    if (entries.some(x => x.id === id || x.url?.replace(/\/$/,'') === f.url.replace(/\/$/,''))) throw Error('This ID or URL is already listed.');
+ await loadAllSearch();
+  if (currentEntries().some(x => x.id === id || x.url?.replace(/\/$/,'') === f.url.replace(/\/$/,''))) throw Error('This ID or URL is already listed.');
     if (f.contributor && !/^[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,37}[a-zA-Z0-9])?$/.test(f.contributor)) throw Error('Invalid GitHub handle.');
     const record = {id,type:f.type,domain:f.domain,name:f.name.trim(),summary:f.summary.trim(),url:f.url,source:f.source,tags,pricing:'unknown',reviewedAt:null};
     if (f.contributor) record.contributor = f.contributor;
