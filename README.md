@@ -126,3 +126,8 @@ coverage is a sample and may change as Wikidata changes. New sports and legal
 classes use virtual records to keep the static build small. The source item
 and snapshot date are shown on each record. A Wikidata website claim does not
 establish that the linked site is currently reachable.
+
+Additional Wikidata discovery covers productivity software, tourist attractions, fitness apps,
+nonprofit organizations and trade unions. These are direct instance-of matches with HTTPS
+official-website claims, capped at 500 rows per class. Records retain Wikidata item and class
+provenance. These claims are not independent website or pricing verification.

@@ -247,5 +247,71 @@
     "label": "academic library",
     "domain": "reading",
     "virtual": true
+  },
+  {
+    "id": "Q167035",
+    "label": "project management software",
+    "domain": "productivity",
+    "virtual": true
+  },
+  {
+    "id": "Q5155929",
+    "label": "note-taking software",
+    "domain": "productivity",
+    "virtual": true
+  },
+  {
+    "id": "Q2933820",
+    "label": "digital calendar",
+    "domain": "productivity",
+    "virtual": true
+  },
+  {
+    "id": "Q1568118",
+    "label": "personal information manager",
+    "domain": "productivity",
+    "virtual": true
+  },
+  {
+    "id": "Q84177695",
+    "label": "to-do list manager",
+    "domain": "productivity",
+    "virtual": true
+  },
+  {
+    "id": "Q7805487",
+    "label": "time tracking software",
+    "domain": "productivity",
+    "virtual": true
+  },
+  {
+    "id": "Q1427675",
+    "label": "knowledge management software",
+    "domain": "productivity",
+    "virtual": true
+  },
+  {
+    "id": "Q570116",
+    "label": "tourist attraction",
+    "domain": "travel",
+    "virtual": true
+  },
+  {
+    "id": "Q25104632",
+    "label": "fitness app",
+    "domain": "lifestyle",
+    "virtual": true
+  },
+  {
+    "id": "Q163740",
+    "label": "nonprofit organization",
+    "domain": "general",
+    "virtual": true
+  },
+  {
+    "id": "Q178790",
+    "label": "trade union",
+    "domain": "business",
+    "virtual": true
   }
 ]
