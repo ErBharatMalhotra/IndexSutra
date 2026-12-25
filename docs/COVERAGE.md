@@ -12,6 +12,8 @@ The coverage report also includes `byType` and `bySource` counts for the whole c
 
 ## Sources
 
+- `data/indexes/glottolog.json` adapts language-level records from [Glottolog](https://glottolog.org/), by Harald Hammarström, Robert Forkel, Martin Haspelmath and Sebastian Bank, Max Planck Institute for Evolutionary Anthropology. The [CLDF metadata](https://github.com/glottolog/glottolog-cldf) is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). IndexSutra selects language-level entries, formats summaries and adds catalog links. Families and dialects are excluded. The manifest pins the source revision. Run `npm run import:glottolog -- --refresh`.
+
 - `data/indexes/fooddata.json` indexes food names, identifiers and categories from USDA [FoodData Central](https://fdc.nal.usda.gov/download-datasets/) SR Legacy and the latest Foundation Foods release. [USDA publishes the data under CC0](https://fdc.nal.usda.gov/). Individual nutrient values are not copied. The importer records archive checksums and checks weekly for updated Foundation releases. Run `npm run import:fooddata -- --refresh`.
 
 - `data/indexes/met-collection.json` samples up to 500 public-domain objects per department from the [Metropolitan Museum Open Access CSV](https://github.com/metmuseum/openaccess), released under CC0. Only title, object ID, department, date and artist metadata are indexed. No images are copied. The importer checks the Git LFS SHA-256 and skips unchanged snapshots. Run `npm run import:met -- --refresh`.

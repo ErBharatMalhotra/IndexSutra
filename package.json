@@ -41,6 +41,7 @@
     "import:federalregister": "node scripts/import-federal-register.js",
     "import:met": "node scripts/import-met.js",
     "import:fooddata": "node scripts/import-fooddata.js",
+    "import:glottolog": "node scripts/import-glottolog.js",
     "confirm:missing": "node scripts/confirm-missing-links.js"
   },
   "devDependencies": {
