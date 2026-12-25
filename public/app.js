@@ -302,6 +302,7 @@ async function openResource(id) {
     (e.dataciteSource ? '<p class="detail-meta">DataCite · ' + escapeHtml(e.dataciteSource.doi) + '. Dataset access and licensing depend on the provider.</p>' : '') +
     (e.gutenbergSource ? '<p class="detail-meta">Project Gutenberg catalog · Language ' + escapeHtml(e.gutenbergSource.language) + '. Access and rights vary by jurisdiction.</p>' : '') +
     (e.openLibrarySource ? '<p class="detail-meta">Open Library work · Subject ' + escapeHtml(e.openLibrarySource.subject) + '. Availability and rights vary by edition.</p>' : '') +
+    (e.euDataSource ? '<p class="detail-meta">European data portal · Theme ' + escapeHtml(e.euDataSource.theme) + '. Check the publisher for dataset rights.</p>' : '') +
     (e.worldBankSource ? '<p class="detail-meta">World Development Indicators · ' + escapeHtml(e.worldBankSource.code) + ' · ' + escapeHtml(e.worldBankSource.organization) + '.</p>' : '') +
     (e.censusSource ? '<p class="detail-meta">U.S. Census Bureau catalog · CC0 metadata.</p>' : '') +
     (e.curatedSource ? '<p class="detail-meta">Curated source: ' + escapeHtml(e.curatedSource.repo) + ' · ' + escapeHtml(e.curatedSource.section) +

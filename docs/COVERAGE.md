@@ -12,6 +12,8 @@ The coverage report also includes `byType` and `bySource` counts for the whole c
 
 ## Sources
 
+- `data/indexes/eu-data.json` contains dataset titles and identifiers from the [European data portal SPARQL endpoint](https://data.europa.eu/en/about/sparql). The portal's [copyright notice](https://data.europa.eu/en/copyright-notice) describes its metadata waiver. Dataset rights remain with the original publishers. English titles are sampled at up to 500 bindings per theme. Run `npm run import:eudata -- --refresh` for the weekly refresh.
+
 - `data/indexes/openlibrary.json` indexes Open Library work identifiers, titles, first publication years and credited author names from configured subject endpoints. The [catalog data is dedicated to the public domain](https://openlibrary.org/help/faq/using). The [subject API](https://openlibrary.org/dev/docs/api/subjects) is experimental. Requests are paced and limited to 50 works per subject, so this is a sample. No book text, covers or descriptions are copied. A work listing does not establish access rights to any edition. Run `npm run import:openlibrary -- --refresh` for the weekly refresh.
 
 - `data/indexes/awesome.json` and `awelist.json` are CC0 list references. `public-apis.json` is MIT-licensed API metadata.

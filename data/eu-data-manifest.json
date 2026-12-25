@@ -1,0 +1,72 @@
+{
+  "checkedAt": "2026-12-25T05:36:21.487Z",
+  "limitPerTheme": 500,
+  "indexed": 5315,
+  "checks": [
+    {
+      "theme": "AGRI",
+      "rows": 500,
+      "added": 499
+    },
+    {
+      "theme": "ECON",
+      "rows": 500,
+      "added": 478
+    },
+    {
+      "theme": "EDUC",
+      "rows": 500,
+      "added": 487
+    },
+    {
+      "theme": "ENER",
+      "rows": 500,
+      "added": 493
+    },
+    {
+      "theme": "ENVI",
+      "rows": 500,
+      "added": 415
+    },
+    {
+      "theme": "GOVE",
+      "rows": 500,
+      "added": 402
+    },
+    {
+      "theme": "HEAL",
+      "rows": 500,
+      "added": 428
+    },
+    {
+      "theme": "INTR",
+      "rows": 500,
+      "added": 493
+    },
+    {
+      "theme": "JUST",
+      "rows": 500,
+      "added": 144
+    },
+    {
+      "theme": "REGI",
+      "rows": 500,
+      "added": 416
+    },
+    {
+      "theme": "SOCI",
+      "rows": 500,
+      "added": 390
+    },
+    {
+      "theme": "TECH",
+      "rows": 500,
+      "added": 387
+    },
+    {
+      "theme": "TRAN",
+      "rows": 500,
+      "added": 283
+    }
+  ]
+}
