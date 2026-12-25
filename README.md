@@ -6,6 +6,8 @@ An open, community-maintained resource index spanning technology, education, sci
 
 The website provides search, topic and type filters, source evidence, resource pages, contributor credits and listing badges. Static JSON exports and a local read-only HTTP API and MCP server support reuse.
 
+An optional external search sends the entered query to Crossref, DataCite and Open Library only after the visitor selects the search button. Live results link to their providers and are excluded from local catalog counts.
+
 ## Run locally
 
 Requirements are Node.js 20+, Git and npm. The site itself needs no paid service.

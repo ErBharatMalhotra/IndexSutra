@@ -54,11 +54,11 @@ await write('api/v1/coverage.json',json(coverage(entries)));
 await write('api/v1/types.json', json(TYPES.map(type => ({ type, label: LABELS[type], count: entries.filter(e => e.type === type).length }))));
 for (const domain of Object.keys(DOMAINS)) {
   const resources = entries.filter(e => domainOf(e) === domain);
-  await write('api/v1/domains/' + domain + '.json', json({ count: resources.length, resources }));
+  await write('api/v1/domains/' + domain + '.json', JSON.stringify({ count: resources.length, resources }));
 }
 for (const type of TYPES) {
   const resources = entries.filter(e => e.type === type);
-  await write('api/v1/types/' + type + '.json', json({ count: resources.length, resources }));
+  await write('api/v1/types/' + type + '.json', JSON.stringify({ count: resources.length, resources }));
 }
 let base = process.env.INDEXSUTRA_SITE_URL || '';
 if (base) {
@@ -71,12 +71,25 @@ for (const entry of entries) groups[domainOf(entry)].push(entry);
 const related = new Map();
 for (const members of Object.values(groups)) members.forEach((e,i) =>
   related.set(e.id,Array.from({length:Math.min(5,members.length-1)},(_,n) => members[(i+n+1)%members.length])));
+// Gutenberg records link to other works by the same credited author and language.
+// Unattributed works have no inferred related titles.
+const authorGroups = new Map();
+for (const entry of entries) if (entry.gutenbergSource) {
+  const {authors,language} = entry.gutenbergSource;
+  related.set(entry.id,[]);
+  if (!authors || /^(anonymous|various|unknown)(,|$)/i.test(authors)) continue;
+  const key = authors.toLowerCase() + '|' + language.toLowerCase();
+  if (!authorGroups.has(key)) authorGroups.set(key,[]);
+  authorGroups.get(key).push(entry);
+}
+for (const members of authorGroups.values()) members.forEach((entry,i) =>
+  related.set(entry.id,Array.from({length:Math.min(5,members.length-1)},(_,n) => members[(i+n+1)%members.length])));
 const paths = ['', 'topics/index.html'];
 for (let i=0; i<entries.length; i+=80) {
   await Promise.all(entries.slice(i,i+80).flatMap(entry => {
     paths.push('resources/'+entry.id+'.html');
     return [
-      write('api/v1/resources/' + entry.id + '.json', json(entry)),
+      write('api/v1/resources/' + entry.id + '.json', JSON.stringify(entry)),
       // Preserve old per-resource badge URLs. New bulk catalog records use the shared badge.
       ...(entry.gutenbergSource ? [] : [write('badges/listed/' + entry.id + '.svg', badgeSvg())]),
       write('resources/'+entry.id+'.html',resourcePage(entry,related.get(entry.id),base))

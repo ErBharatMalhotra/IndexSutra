@@ -26,8 +26,8 @@ export function resourcePage(entry, related, base = '') {
         /^[\w.-]+\/[\w.-]+$/.test(entry.curatedSource.repo) ? ' · <a href="../third-party/curated/'+html(entry.curatedSource.repo.replace('/','--'))+'-LICENSE.txt">License notice</a>' : '')+'</p>' : '') +
     '<p><a class="detail-link" rel="noopener noreferrer" href="'+html(entry.url)+'">Visit resource ↗</a> ' +
     '<a class="detail-link" rel="noopener noreferrer" href="'+html(entry.source)+'">Source ↗</a></p></section>' +
-    '<section class="panel"><h2>Related resources</h2><ul>'+related.map(e =>
-      '<li><a href="'+html(e.id)+'.html">'+html(e.name)+'</a></li>').join('')+'</ul></section>';
+    (related.length ? '<section class="panel"><h2>'+(entry.gutenbergSource ? 'More by this author' : 'Related resources')+'</h2><ul>'+related.map(e =>
+      '<li><a href="'+html(e.id)+'.html">'+html(e.name)+'</a></li>').join('')+'</ul></section>' : '');
   return layout(entry.name,entry.summary,body,prefix,base ? base+path : '');
 }
 export function topicPage(domain, entries, page, pages, base = '') {

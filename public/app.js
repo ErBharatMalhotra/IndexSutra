@@ -1,3 +1,4 @@
+import { searchExternal, providers } from './external-search.js';
 const taxonomy = await (await fetch('./data/taxonomy.json')).json();
 const TYPES = taxonomy.types.map(t => t.type);
 const LABELS = Object.fromEntries(taxonomy.types.map(t => [t.type, t.label]));
@@ -33,6 +34,39 @@ const icon = type => {
 let entries = [], contributors = [], config = {}, pageSize = 12, activeType = '', activeDomain = '', activeTag = '', activePricing = '', activeQuality = '', query = '', lastPage = '#explore', rendered = false;
 const searchById = new Map(), loadedDomains = new Set(), pendingDomains = new Map();
 let allSearchLoaded = false, allSearchPromise;
+let externalRequest;
+function resetExternalSearch() {
+  externalRequest?.abort(); externalRequest = null;
+  const panel = $('#external-results');
+  if (panel) panel.replaceChildren();
+  const button = $('#external-search');
+  if (button) button.disabled = query.trim().length < 3;
+}
+async function runExternalSearch() {
+  const panel = $('#external-results');
+  if (!panel || query.trim().length < 3) return;
+  resetExternalSearch();
+  const controller = new AbortController(); externalRequest = controller;
+  const button = $('#external-search'); button.disabled = true;
+  const sections = new Map();
+  for (const provider of providers) {
+    const section = document.createElement('section'); section.className = 'panel';
+    section.innerHTML = '<h3>' + escapeHtml(provider.label) + '</h3><p>Searching…</p>';
+    panel.append(section); sections.set(provider.id,section);
+  }
+  await searchExternal(query,controller.signal,result => {
+    const section = sections.get(result.id);
+    if (result.error) { section.innerHTML = '<h3>' + escapeHtml(result.label) + '</h3><p>Source unavailable or rate limited. Try again later.</p>'; return; }
+    section.innerHTML = '<h3>' + escapeHtml(result.label) + '</h3>' + (result.results.length ?
+      '<ul>' + result.results.map(item => '<li><a target="_blank" rel="noopener noreferrer" href="' + safeUrl(item.url) + '">' +
+        escapeHtml(item.title) + ' ↗</a>' + (item.description ? ' · ' + escapeHtml(item.description) : '') + '</li>').join('') + '</ul>' :
+      '<p>No matching results returned.</p>');
+  });
+  if (externalRequest === controller) {
+    externalRequest = null;
+    if (button.isConnected) button.disabled = query.trim().length < 3;
+  }
+}
 function addSearchRows(rows) {
   for (const row of rows) searchById.set(row.id,row);
   entries = [...searchById.values()].sort((a,b) => a.order-b.order);
@@ -122,7 +156,9 @@ function explore() {
     ['free','freemium','paid','unknown'].map(p => '<option value="' + p + '"' + (p === activePricing ? ' selected' : '') + '>' + p[0].toUpperCase() + p.slice(1) + '</option>').join('') + '</select></div>' +
     '<div class="filter-row"><label for="quality-filter">Source checks</label><select id="quality-filter"><option value="">All sources</option>' +
     [['public-repo','Public GitHub repository'],['active-repo','Public, not archived'],['reachable-link','Link returned 2xx']].map(([v,label]) => '<option value="' + v + '"' + (v === activeQuality ? ' selected' : '') + '>' + label + '</option>').join('') + '</select></div>' +
-    '<div class="cards" id="card-list"></div><button class="more" id="more">Load more</button></section>';
+    '<div class="cards" id="card-list"></div><button class="more" id="more">Load more</button>' +
+    '<section class="panel"><h3>Search external catalogs</h3><p>Send your search text to Crossref, DataCite and Open Library for additional live results. These results are separate from the index.</p>' +
+    '<button class="text-button" id="external-search"' + (query.trim().length < 3 ? ' disabled' : '') + '>Search external catalogs →</button><div id="external-results" aria-live="polite"></div></section></section>';
   renderResults();
 }
 const titleCase = s => s.split('-').map(w => w ? w[0].toUpperCase() + w.slice(1) : '').join(' ');
@@ -275,6 +311,7 @@ async function openResource(id) {
 }
 function renderRoute() {
   const {path, params} = route();
+  externalRequest?.abort(); externalRequest = null;
   const section = path.split('/')[0];
   document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('active', a.dataset.nav === (section === 'resource' || section === 'collection' ? (section === 'resource' ? 'explore' : 'collections') : section)));
   if (section === 'resource') {
@@ -338,6 +375,7 @@ document.addEventListener('change', event => {
   }
 });
 document.addEventListener('click', event => {
+  if (event.target.closest('#external-search')) { runExternalSearch(); return; }
   const resource = event.target.closest('[data-resource]');
   if (resource && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey && event.button === 0) {
     event.preventDefault(); location.hash = '#resource/' + resource.dataset.resource; return;
@@ -359,6 +397,7 @@ $('#resource-dialog').addEventListener('close', () => {
 let searchTimer;
 $('#search').addEventListener('input', e => {
   query = e.target.value; pageSize = 12; clearTimeout(searchTimer);
+  resetExternalSearch();
   searchTimer = setTimeout(() => { syncExploreUrl(); renderResults(); },120);
 });
 document.addEventListener('keydown', e => {

@@ -16,6 +16,8 @@ After building, serve `dist/` from any static host.
 
 Legacy per-resource badge URLs remain available for previously published entries.
 
+The website also offers an opt-in live search of Crossref, DataCite and Open Library. Queries are sent directly to those providers after the visitor requests it. These transient results are outside the local catalog and its coverage counts. Provider availability and rate limits apply.
+
 For GitHub Pages, prefix paths with the repository base URL. Static files do not support server-side query parameters.
 
 ## Local HTTP API
