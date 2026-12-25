@@ -42,6 +42,62 @@
     "prefix": "ietf-rfc-security-"
   },
   {
+    "id": "ror-business",
+    "file": "ror-business.json.gz",
+    "domain": "business",
+    "source": "ror",
+    "prefix": "ror-business-org-"
+  },
+  {
+    "id": "ror-education",
+    "file": "ror-education.json.gz",
+    "domain": "education",
+    "source": "ror",
+    "prefix": "ror-education-org-"
+  },
+  {
+    "id": "ror-finance",
+    "file": "ror-finance.json.gz",
+    "domain": "finance",
+    "source": "ror",
+    "prefix": "ror-finance-org-"
+  },
+  {
+    "id": "ror-general",
+    "file": "ror-general.json.gz",
+    "domain": "general",
+    "source": "ror",
+    "prefix": "ror-general-org-"
+  },
+  {
+    "id": "ror-government",
+    "file": "ror-government.json.gz",
+    "domain": "government",
+    "source": "ror",
+    "prefix": "ror-government-org-"
+  },
+  {
+    "id": "ror-health",
+    "file": "ror-health.json.gz",
+    "domain": "health",
+    "source": "ror",
+    "prefix": "ror-health-org-"
+  },
+  {
+    "id": "ror-reading",
+    "file": "ror-reading.json.gz",
+    "domain": "reading",
+    "source": "ror",
+    "prefix": "ror-reading-org-"
+  },
+  {
+    "id": "ror-science",
+    "file": "ror-science.json.gz",
+    "domain": "science",
+    "source": "ror",
+    "prefix": "ror-science-org-"
+  },
+  {
     "id": "usgs-2000",
     "file": "usgs-2000.json.gz",
     "domain": "geology",

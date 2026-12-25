@@ -2,7 +2,7 @@ import { DOMAINS, domainOf } from './catalog.js';
 import { sourceKind } from './provenance.js';
 export function coverage(entries) {
   const empty = () => ({resources:0,curated:0,wikidata:0,researchPapers:0,dataciteDatasets:0,gutenbergBooks:0,worldBankIndicators:0,censusDatasets:0,repositoryEntries:0,publicRepositories:0,notArchivedRepositories:0,
-    openLibraryWorks:0,euDataDatasets:0,federalRegisterDocuments:0,metObjects:0,foodDataRecords:0,glottologLanguages:0,worldBankProjects:0,geoNamesPlaces:0,ghcnStations:0,exoplanets:0,gbifSpecies:0,usgsEarthquakes:0,rfcDocuments:0,reachableLinks:0,linkChecked:0,productPricingReviewed:0,byType:{},bySource:{}});
+    openLibraryWorks:0,euDataDatasets:0,federalRegisterDocuments:0,metObjects:0,foodDataRecords:0,glottologLanguages:0,worldBankProjects:0,geoNamesPlaces:0,ghcnStations:0,exoplanets:0,gbifSpecies:0,usgsEarthquakes:0,rfcDocuments:0,rorOrganizations:0,reachableLinks:0,linkChecked:0,productPricingReviewed:0,byType:{},bySource:{}});
   const total = empty(), domains = Object.fromEntries(Object.keys(DOMAINS).map(d => [d,empty()]));
   const repos = new Map();
   for (const entry of entries) {
@@ -31,6 +31,7 @@ export function coverage(entries) {
       if (entry.gbifSource) counts.gbifSpecies++;
       if (entry.usgsSource) counts.usgsEarthquakes++;
       if (entry.rfcSource) counts.rfcDocuments++;
+      if (entry.rorSource) counts.rorOrganizations++;
       if (entry.repositoryHealth?.status === 'public') {
         counts.repositoryEntries++;
         if (!repos.has(counts)) repos.set(counts,{public:new Set(),active:new Set()});

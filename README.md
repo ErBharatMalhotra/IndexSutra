@@ -131,3 +131,10 @@ Additional Wikidata discovery covers productivity software, tourist attractions,
 nonprofit organizations and trade unions. These are direct instance-of matches with HTTPS
 official-website claims, capped at 500 rows per class. Records retain Wikidata item and class
 provenance. These claims are not independent website or pricing verification.
+
+ROR organization records are imported from the CC0 Research Organization Registry.
+Only active records with display names are included. Organization types determine the
+primary domain. Existing Wikidata items linked by ROR are cross-referenced instead of
+indexed again. ROR IDs identify organizations, while website links are unverified.
+Other cross-source overlaps may remain. The release DOI and checksum are recorded in
+data/ror-manifest.json. Refresh with npm run import:ror -- --refresh.

@@ -50,9 +50,11 @@
     "import:gbif": "node scripts/import-gbif.js",
     "import:usgs": "node scripts/import-usgs.js",
     "import:rfc": "node scripts/import-rfc.js",
-    "find:curated": "node scripts/find-curated.js"
+    "find:curated": "node scripts/find-curated.js",
+    "import:ror": "node scripts/import-ror.js"
   },
   "devDependencies": {
+    "fflate": "^0.8.4",
     "yaml": "^2.9.1"
   }
 }

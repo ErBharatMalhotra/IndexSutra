@@ -139,7 +139,12 @@ export async function loadCatalog({excludeIndexes = [], includeUnavailable = fal
   let missingChecks = {};
   try { missingChecks = JSON.parse(await readFile(join(root,'data','confirmed-missing.json'),'utf8')); }
   catch (error) { if (error.code !== 'ENOENT') throw error; }
+  let rorLinks = {};
+  try { rorLinks = JSON.parse(await readFile(join(root,'data','ror-wikidata-links.json'),'utf8')); }
+  catch (error) { if (error.code !== 'ENOENT') throw error; }
   return entries.filter(entry => {
+    if (entry.wikidataSource && rorLinks[entry.wikidataSource.item])
+      entry.relatedRor = rorLinks[entry.wikidataSource.item];
     const link = linkChecks[entry.id];
     if (link?.url === entry.url) entry.linkHealth = {status:link.status,checkedAt:link.checkedAt,scope:'head'};
     const missing = missingChecks[entry.id];

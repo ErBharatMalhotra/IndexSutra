@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-12-25T09:14:17.529Z",
+  "release": 25205091,
+  "doi": "10.5281/zenodo.25205091",
+  "source": "https://zenodo.org/api/records/25205091/files/v2.17-2026-12-14-ror-data.zip/content",
+  "checksum": "md5:1cbe52036e1c87792a16935adf1daf88",
+  "license": "CC0-1.0",
+  "indexed": 149144,
+  "linkedToExistingWikidata": 759,
+  "scope": "Active ROR records with a display name, excluding records linked to an existing Wikidata item. Domain assigned from organization types. Website links are not independently checked.",
+  "domains": {
+    "education": 31282,
+    "business": 37804,
+    "science": 16151,
+    "general": 31878,
+    "government": 9992,
+    "health": 16078,
+    "finance": 2739,
+    "reading": 3220
+  }
+}
