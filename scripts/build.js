@@ -5,6 +5,7 @@ import { resourcePage, topicPage, topicsIndex, sitemap, html } from '../src/stat
 import { coverage } from '../src/coverage.js';
 import { bookLanguages } from '../src/gutenberg.js';
 import { sourceKind, SOURCES } from '../src/provenance.js';
+import { createBuildStats, recordCopiedFiles } from '../src/build-stats.js';
 const entries = await loadCatalog();
 const { readFile } = await import('node:fs/promises');
 const contributors = JSON.parse(await readFile(join(root,'data','contributors.json'),'utf8'));
@@ -13,10 +14,14 @@ const dist = join(root, 'dist');
 await rm(dist, { recursive: true, force: true });
 await cp(join(root, 'public'), dist, { recursive: true });
 await cp(join(root, 'third-party'), join(dist, 'third-party'), { recursive: true });
+const buildStats = createBuildStats();
+await recordCopiedFiles(buildStats,join(root,'public'),'');
+await recordCopiedFiles(buildStats,join(root,'third-party'),'third-party');
 async function write(path, content) {
   const target = join(dist, path);
   await mkdir(dirname(target), { recursive: true });
   await writeFile(target, content);
+  buildStats.record(path,Buffer.byteLength(content));
 }
 const json = value => JSON.stringify(value, null, 2) + '\n';
 await write('data/catalog.json', JSON.stringify(entries));
@@ -82,6 +87,10 @@ for (const entry of entries) groups[domainOf(entry)].push(entry);
 const related = new Map();
 for (const members of Object.values(groups)) members.forEach((e,i) =>
   related.set(e.id,Array.from({length:Math.min(5,members.length-1)},(_,n) => members[(i+n+1)%members.length])));
+// Shared themes alone do not establish a relationship between individual records.
+for (const entry of entries) if (entry.euDataSource || entry.federalRegisterSource ||
+    entry.worldBankSource || entry.censusSource || entry.crossrefSource || entry.dataciteSource)
+  related.set(entry.id,[]);
 // Gutenberg records link to other works by the same credited author and language.
 // Unattributed works have no inferred related titles.
 const authorGroups = new Map();
@@ -133,7 +142,12 @@ if (base) {
 for (const handle of new Set([...entries.map(e => e.contributor), ...contributors.map(c => c.handle)].filter(h => typeof h === 'string' && /^[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,37}[a-zA-Z0-9])?$/.test(h)))) {
   await write('badges/contributor/' + handle.toLowerCase() + '.svg', badgeSvg('IndexSutra Contributor'));
 }
-await write('badges/listed.svg', badgeSvg());
 const config = { repository: process.env.INDEXSUTRA_REPOSITORY || process.env.GITHUB_REPOSITORY || '' };
 await write('data/config.json', json(config));
+const report = {...buildStats.report(),resources:entries.length};
+const maxBytes = Number(process.env.INDEXSUTRA_MAX_SITE_BYTES || 0);
+if (maxBytes && report.bytes >= maxBytes) throw Error('Site exceeds byte budget: ' + report.bytes + ' >= ' + maxBytes);
+// The report excludes its own small file.
+await writeFile(join(dist,'build-stats.json'),json(report));
+console.log('Site size: ' + report.bytes + ' bytes in ' + report.files + ' files.');
 console.log('Built ' + entries.length + ' resources into dist/.');

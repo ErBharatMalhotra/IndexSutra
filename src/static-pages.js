@@ -20,6 +20,9 @@ export function resourcePage(entry, related, base = '') {
     (entry.gutenbergSource ? '<p>Project Gutenberg catalog · Language '+html(entry.gutenbergSource.language)+'. Access and rights vary by jurisdiction.</p>' : '') +
     (entry.worldBankSource ? '<p>World Development Indicators · '+html(entry.worldBankSource.code)+' · '+html(entry.worldBankSource.organization)+'.</p>' : '') +
     (entry.censusSource ? '<p>U.S. Census Bureau catalog · CC0 metadata.</p>' : '') +
+    (entry.openLibrarySource ? '<p>Open Library work · Subject '+html(entry.openLibrarySource.subject)+'. Rights vary by edition.</p>' : '') +
+    (entry.euDataSource ? '<p>European data portal · Theme '+html(entry.euDataSource.theme)+'. Check publisher for dataset rights.</p>' : '') +
+    (entry.federalRegisterSource ? '<p>U.S. Federal Register · '+html(entry.federalRegisterSource.documentType)+' · '+html(entry.federalRegisterSource.publicationDate)+'. Consult the official edition for legal research.</p>' : '') +
     (entry.repositoryHealth ? '<p>GitHub repository checked '+html(entry.repositoryHealth.checkedAt)+
       (entry.repositoryHealth.archived ? ' · Archived' : ' · Public, not archived')+'.</p>' : '') +
     (entry.linkHealth ? '<p>Link HEAD check '+html(entry.linkHealth.status)+' · '+html(entry.linkHealth.checkedAt)+'.</p>' : '') +
@@ -27,7 +30,8 @@ export function resourcePage(entry, related, base = '') {
       (entry.selfhostedSource ? ' · <a href="../third-party/selfhosted-AUTHORS.txt">Authors</a> · <a href="../third-party/selfhosted-LICENSE.txt">License</a> · Metadata adapted.' :
         /^[\w.-]+\/[\w.-]+$/.test(entry.curatedSource.repo) ? ' · <a href="../third-party/curated/'+html(entry.curatedSource.repo.replace('/','--'))+'-LICENSE.txt">License notice</a>' : '')+'</p>' : '') +
     '<p><a class="detail-link" rel="noopener noreferrer" href="'+html(entry.url)+'">Visit resource ↗</a> ' +
-    '<a class="detail-link" rel="noopener noreferrer" href="'+html(entry.source)+'">Source ↗</a></p></section>' +
+    '<a class="detail-link" rel="noopener noreferrer" href="'+html(entry.source)+'">Source ↗</a> ' +
+    (entry.federalRegisterSource?.officialPdf ? '<a class="detail-link" href="'+html(entry.federalRegisterSource.officialPdf)+'">Official PDF ↗</a>' : '')+'</p></section>' +
     (related.length ? '<section class="panel"><h2>'+(entry.gutenbergSource ? 'More by this author' : 'Related resources')+'</h2><ul>'+related.map(e =>
       '<li><a href="'+html(e.id)+'.html">'+html(e.name)+'</a></li>').join('')+'</ul></section>' : '');
   return layout(entry.name,entry.summary,body,prefix,base ? base+path : '');

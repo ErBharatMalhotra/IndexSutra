@@ -25,6 +25,7 @@ jobs:
       - run: npm run build && INDEXSUTRA_TEST_EXISTING_BUILD=1 npm test
         env:
           INDEXSUTRA_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+          INDEXSUTRA_MAX_SITE_BYTES: '1000000000'
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

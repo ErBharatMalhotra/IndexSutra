@@ -29,6 +29,8 @@ The catalog includes licensed snapshots of Awesome lists, Public APIs and Awesom
 See [Coverage and sources](docs/COVERAGE.md) for provenance, limits, refresh commands and quality checks.
 See [Competitive position](docs/POSITIONING.md) for comparable strengths and the limits of size rankings.
 
+Each build writes `build-stats.json` with generated file counts and uncompressed bytes by directory. The Pages workflow checks a 1 GB budget before publishing. The report excludes its own small file.
+
 ## Commands
 
 | Command | Purpose |
