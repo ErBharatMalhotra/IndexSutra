@@ -19,5 +19,47 @@
     "source": "https://openrouter.ai/collections/free-models/",
     "checkedAt": "2026-12-24",
     "note": "Free model variants coexist with paid models; limits and provider terms apply."
+  },
+  "api-google-maps-e37185a6ff": {
+    "url": "https://developers.google.com/maps",
+    "pricing": "paid",
+    "source": "https://developers.google.com/maps/billing-and-pricing/overview",
+    "checkedAt": "2026-12-25",
+    "note": "Pay-as-you-go pricing with SKU-specific monthly free usage thresholds."
+  },
+  "api-news-cdf5f585f8": {
+    "url": "https://newsapi.org/",
+    "pricing": "paid",
+    "source": "https://newsapi.org/pricing",
+    "checkedAt": "2026-12-25",
+    "note": "Free Developer plan is for development and testing; commercial plans are paid."
+  },
+  "api-weatherapi-4612831ab3": {
+    "url": "https://www.weatherapi.com/",
+    "pricing": "freemium",
+    "source": "https://www.weatherapi.com/pricing",
+    "checkedAt": "2026-12-25",
+    "note": "Free and paid plans are offered; features and quotas vary by plan."
+  },
+  "api-openweathermap-95eac036c6": {
+    "url": "https://openweathermap.org/api",
+    "pricing": "freemium",
+    "source": "https://openweathermap.org/price",
+    "checkedAt": "2026-12-25",
+    "note": "Free and paid weather subscriptions exist; One Call allowances and charges differ."
+  },
+  "api-geocod-io-c64c0721d5": {
+    "url": "https://www.geocod.io/",
+    "pricing": "freemium",
+    "source": "https://www.geocod.io/guides/credits",
+    "checkedAt": "2026-12-25",
+    "note": "Pay-as-you-go and Self-Service Flex accounts include 2,500 free lookups per day."
+  },
+  "api-exchangerate-api-0c7764ecf1": {
+    "url": "https://www.exchangerate-api.com/",
+    "pricing": "freemium",
+    "source": "https://www.exchangerate-api.com/docs/free",
+    "checkedAt": "2026-12-25",
+    "note": "Open access endpoint requires no key and requires attribution; paid plans also exist."
   }
 }
