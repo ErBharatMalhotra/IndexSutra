@@ -44,6 +44,8 @@ await write('data/search-preview.json',JSON.stringify(searchEntries.slice(0,48))
 for (const domain of Object.keys(DOMAINS))
   await write('data/search/' + domain + '.json.gz',gzipSync(JSON.stringify(searchEntries.filter(e => e.domain === domain))));
 await write('badges/listed.svg',badgeSvg());
+// Keep historical per-resource badge URLs while reducing repeated SVG bytes.
+const compactListedBadge = '<svg xmlns="http://www.w3.org/2000/svg" width="171" height="26" role="img" aria-label="Listed on IndexSutra"><rect width="171" height="26" rx="6" fill="#25204a"/><text x="9" y="17" fill="white" font-family="Arial" font-size="11">Listed on IndexSutra</text></svg>';
 await write('data/contributors.json', json(contributors));
 await write('api/v1/contributors.json', json(contributors.map(c => ({ ...c,
   contributions:entries.filter(e => e.contributor?.toLowerCase() === c.handle.toLowerCase()).length }))));
@@ -129,7 +131,7 @@ for (let i=0; i<legacyEntries.length; i+=80) {
     return [
       write('api/v1/resources/' + entry.id + '.json', JSON.stringify(entry)),
       // Preserve old per-resource badge URLs. New bulk catalog records use the shared badge.
-      ...(entry.gutenbergSource || entry.worldBankProjectSource || entry.geoNamesSource ? [] : [write('badges/listed/' + entry.id + '.svg', badgeSvg())]),
+      ...(entry.gutenbergSource || entry.worldBankProjectSource || entry.geoNamesSource ? [] : [write('badges/listed/' + entry.id + '.svg', compactListedBadge)]),
       write('resources/'+entry.id+'.html',resourcePage(entry,related.get(entry.id),base))
     ];
   }));

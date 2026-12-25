@@ -46,7 +46,8 @@
     "import:geonames": "node scripts/import-geonames.js",
     "confirm:missing": "node scripts/confirm-missing-links.js",
     "import:exoplanets": "node scripts/import-exoplanets.js",
-    "import:ghcn": "node scripts/import-ghcn.js"
+    "import:ghcn": "node scripts/import-ghcn.js",
+    "import:gbif": "node scripts/import-gbif.js"
   },
   "devDependencies": {
     "yaml": "^2.9.1"

@@ -1,0 +1,304 @@
+{
+  "checkedAt": "2026-12-25T07:58:22.155Z",
+  "indexed": 38132,
+  "dataset": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+  "license": "CC BY 4.0",
+  "attribution": "GBIF Secretariat, GBIF Backbone Taxonomy",
+  "doi": "10.15468/39omei",
+  "scope": "Sample of accepted species from named clades, first API page per clade; not a complete backbone",
+  "sha256": "56229ecdd617b7a3fb4bf12a2f81e81d379a21f16cd56e48d1019e0622124a73",
+  "windows": [
+    {
+      "clade": "Mammalia",
+      "key": 359,
+      "returned": 1000,
+      "reportedCount": 21100
+    },
+    {
+      "clade": "Aves",
+      "key": 212,
+      "returned": 1000,
+      "reportedCount": 14641
+    },
+    {
+      "clade": "Reptilia",
+      "skipped": "No exact match"
+    },
+    {
+      "clade": "Amphibia",
+      "skipped": "No exact match"
+    },
+    {
+      "clade": "Actinopterygii",
+      "skipped": "No exact match"
+    },
+    {
+      "clade": "Insecta",
+      "key": 216,
+      "returned": 1000,
+      "reportedCount": 1105104
+    },
+    {
+      "clade": "Arachnida",
+      "key": 367,
+      "returned": 1000,
+      "reportedCount": 112575
+    },
+    {
+      "clade": "Gastropoda",
+      "key": 225,
+      "returned": 1000,
+      "reportedCount": 122355
+    },
+    {
+      "clade": "Anthozoa",
+      "key": 206,
+      "returned": 1000,
+      "reportedCount": 17615
+    },
+    {
+      "clade": "Magnoliopsida",
+      "key": 220,
+      "returned": 1000,
+      "reportedCount": 298898
+    },
+    {
+      "clade": "Liliopsida",
+      "key": 196,
+      "returned": 1000,
+      "reportedCount": 92798
+    },
+    {
+      "clade": "Pinopsida",
+      "key": 194,
+      "returned": 1000,
+      "reportedCount": 2233
+    },
+    {
+      "clade": "Polypodiopsida",
+      "key": 7228684,
+      "returned": 1000,
+      "reportedCount": 14537
+    },
+    {
+      "clade": "Bryopsida",
+      "key": 327,
+      "returned": 1000,
+      "reportedCount": 12163
+    },
+    {
+      "clade": "Agaricomycetes",
+      "key": 186,
+      "returned": 1000,
+      "reportedCount": 42982
+    },
+    {
+      "clade": "Ascomycota",
+      "key": 95,
+      "returned": 1000,
+      "reportedCount": 112645
+    },
+    {
+      "clade": "Basidiomycota",
+      "key": 34,
+      "returned": 1000,
+      "reportedCount": 56155
+    },
+    {
+      "clade": "Cyanobacteria",
+      "key": 68,
+      "returned": 1000,
+      "reportedCount": 2564
+    },
+    {
+      "clade": "Proteobacteria",
+      "key": 111,
+      "returned": 1000,
+      "reportedCount": 11659
+    },
+    {
+      "clade": "Euryarchaeota",
+      "skipped": "No exact match"
+    },
+    {
+      "clade": "Ciliophora",
+      "skipped": "No exact match"
+    },
+    {
+      "clade": "Bacillariophyta",
+      "key": 8176985,
+      "returned": 0,
+      "reportedCount": 0
+    },
+    {
+      "clade": "Dinoflagellata",
+      "skipped": "No exact match"
+    },
+    {
+      "clade": "Chlorophyta",
+      "skipped": "No exact match"
+    },
+    {
+      "clade": "Carnivora",
+      "key": 732,
+      "returned": 1000,
+      "reportedCount": 1736
+    },
+    {
+      "clade": "Primates",
+      "key": 798,
+      "returned": 1000,
+      "reportedCount": 1301
+    },
+    {
+      "clade": "Chiroptera",
+      "key": 734,
+      "returned": 1000,
+      "reportedCount": 1798
+    },
+    {
+      "clade": "Lepidoptera",
+      "key": 797,
+      "returned": 1000,
+      "reportedCount": 181487
+    },
+    {
+      "clade": "Coleoptera",
+      "key": 1470,
+      "returned": 1000,
+      "reportedCount": 373306
+    },
+    {
+      "clade": "Hymenoptera",
+      "key": 1457,
+      "returned": 1000,
+      "reportedCount": 151666
+    },
+    {
+      "clade": "Diptera",
+      "skipped": "No exact match"
+    },
+    {
+      "clade": "Odonata",
+      "key": 789,
+      "returned": 1000,
+      "reportedCount": 7524
+    },
+    {
+      "clade": "Anura",
+      "skipped": "No exact match"
+    },
+    {
+      "clade": "Squamata",
+      "key": 11592253,
+      "returned": 1000,
+      "reportedCount": 12784
+    },
+    {
+      "clade": "Rosaceae",
+      "key": 5015,
+      "returned": 1000,
+      "reportedCount": 7848
+    },
+    {
+      "clade": "Fabaceae",
+      "key": 5386,
+      "returned": 1000,
+      "reportedCount": 24496
+    },
+    {
+      "clade": "Asteraceae",
+      "key": 3065,
+      "returned": 1000,
+      "reportedCount": 41756
+    },
+    {
+      "clade": "Orchidaceae",
+      "key": 7689,
+      "returned": 1000,
+      "reportedCount": 33355
+    },
+    {
+      "clade": "Poaceae",
+      "key": 3073,
+      "returned": 1000,
+      "reportedCount": 14546
+    },
+    {
+      "clade": "Solanaceae",
+      "key": 7717,
+      "returned": 1000,
+      "reportedCount": 3078
+    },
+    {
+      "clade": "Lamiaceae",
+      "key": 2497,
+      "returned": 1000,
+      "reportedCount": 9398
+    },
+    {
+      "clade": "Arecaceae",
+      "key": 7681,
+      "returned": 1000,
+      "reportedCount": 3171
+    },
+    {
+      "clade": "Brassicaceae",
+      "key": 3112,
+      "returned": 1000,
+      "reportedCount": 4900
+    },
+    {
+      "clade": "Fagaceae",
+      "key": 4689,
+      "returned": 1000,
+      "reportedCount": 1610
+    },
+    {
+      "clade": "Ericaceae",
+      "key": 2505,
+      "returned": 1000,
+      "reportedCount": 5144
+    },
+    {
+      "clade": "Amanitaceae",
+      "key": 4171,
+      "returned": 856,
+      "reportedCount": 856
+    },
+    {
+      "clade": "Polyporaceae",
+      "key": 3286,
+      "returned": 1000,
+      "reportedCount": 1942
+    },
+    {
+      "clade": "Russulaceae",
+      "key": 7609,
+      "returned": 1000,
+      "reportedCount": 2493
+    },
+    {
+      "clade": "Boletaceae",
+      "key": 8789,
+      "returned": 1000,
+      "reportedCount": 1699
+    },
+    {
+      "clade": "Bacillus",
+      "skipped": "No exact match"
+    },
+    {
+      "clade": "Escherichia",
+      "key": 3221780,
+      "returned": 8,
+      "reportedCount": 8
+    },
+    {
+      "clade": "Streptomyces",
+      "key": 2584528,
+      "returned": 707,
+      "reportedCount": 707
+    }
+  ]
+}

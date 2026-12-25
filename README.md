@@ -82,3 +82,11 @@ pages and endpoints remain available as a legacy snapshot. New virtual records
 are available through v2 shards and the shareable `/#resource/<id>` view.
 The local Node search API includes both sets. To locate a virtual ID directly,
 use the high byte of its unsigned 32-bit FNV-1a hash as the two-digit shard name.
+
+### Biodiversity coverage
+
+The GBIF importer indexes a sample of accepted species from named clades in the
+GBIF Backbone Taxonomy. It does not cover the full backbone. Each record links
+to its GBIF taxon page and attributes the [GBIF Secretariat dataset](https://doi.org/10.15468/39omei)
+under CC BY 4.0. The manifest records selected clades and upstream counts.
+Run `npm run import:gbif` to refresh the sample.
