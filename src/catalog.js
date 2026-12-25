@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import { githubRepository, evidenceRank } from './quality.js';
 import { bookLanguages } from './gutenberg.js';
 import { sourceKind } from './provenance.js';
+import { rankResults } from '../public/search-ranking.js';
 
 export const root = fileURLToPath(new URL('../', import.meta.url));
 export const TYPES = ['tool', 'agent', 'mcp', 'skill', 'api', 'model', 'dataset', 'framework', 'plugin', 'prompt', 'workflow', 'project', 'list', 'website', 'course', 'book', 'paper', 'reference', 'community', 'software', 'service'];
@@ -149,7 +150,7 @@ export async function loadCatalog({excludeIndexes = [], includeUnavailable = fal
 }
 export function searchCatalog(entries, params = {}) {
   const words = String(params.q || '').toLowerCase().trim().split(/\s+/).filter(Boolean);
-  return entries.filter(e => {
+  const filtered = entries.filter(e => {
     const haystack = [e.name, e.summary, e.type, domainOf(e), e.curatedSource?.section, ...(e.tags || [])].join(' ').toLowerCase();
     return (!params.type || e.type === params.type) &&
       (!params.domain || domainOf(e) === params.domain) &&
@@ -162,6 +163,7 @@ export function searchCatalog(entries, params = {}) {
         (params.quality === 'active-repo' && e.repositoryHealth?.status === 'public' && !e.repositoryHealth.archived)) &&
       words.every(w => haystack.includes(w));
   });
+  return rankResults(filtered,params.q);
 }
 export function badgeSvg(label = 'Listed on IndexSutra') {
   const safe = String(label).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));

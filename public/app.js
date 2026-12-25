@@ -1,4 +1,5 @@
 import { searchExternal, providers } from './external-search.js';
+import { rankResults } from './search-ranking.js';
 const taxonomy = await (await fetch('./data/taxonomy.json')).json();
 const TYPES = taxonomy.types.map(t => t.type);
 const LABELS = Object.fromEntries(taxonomy.types.map(t => [t.type, t.label]));
@@ -138,7 +139,7 @@ function renderResults() {
       .catch(error => { if ($('#card-list')) $('#card-list').textContent = error.message + ' Try again.'; });
     return;
   }
-  const results = entries.filter(matches);
+  const results = rankResults(entries.filter(matches),query);
   const count = !filtered && !allSearchLoaded ? taxonomy.domains.reduce((n,d) => n+d.count,0) : results.length;
   $('#result-count').textContent = count + ' resources';
   $('#card-list').innerHTML = results.length ? results.slice(0,pageSize).map(card).join('') : '<div class="empty">No resources match these filters. Pricing is shown only when recorded. ' +
