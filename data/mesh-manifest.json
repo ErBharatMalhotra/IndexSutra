@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-12-26T11:26:10.491Z",
+  "version": 2027,
+  "sources": {
+    "descriptor": {
+      "url": "https://nlmpubs.nlm.nih.gov/projects/mesh/MESH_FILES/xmlmesh/desc2027.xml",
+      "etag": "\"12b85661-6619344c34a80\"",
+      "length": 314070625,
+      "sha256": "00b79e2785b9f2ffb344cb7f6681e0ff5b9344c0858637d89b6b5687d4a79cbe",
+      "bytes": 314070625
+    },
+    "supplemental": {
+      "url": "https://nlmpubs.nlm.nih.gov/projects/mesh/MESH_FILES/xmlmesh/supp2027.xml",
+      "etag": "\"2ed75a65-661935831a800\"",
+      "length": 785865317,
+      "sha256": "7246125f08fc45120de0ec0f54be7b2d7ff3d78de1dac4acfa69c186e551d85f",
+      "bytes": 785865317
+    }
+  },
+  "counts": {
+    "descriptor": {
+      "scanned": 31218,
+      "indexed": 31212
+    },
+    "supplemental": {
+      "scanned": 323697,
+      "indexed": 323696
+    }
+  },
+  "terms": "https://www.nlm.nih.gov/databases/download/terms_and_conditions_mesh.html",
+  "attribution": "National Library of Medicine. MeSH 2027. NLM does not endorse this project."
+}

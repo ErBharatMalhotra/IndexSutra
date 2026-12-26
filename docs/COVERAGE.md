@@ -146,3 +146,16 @@ authority for operational decisions.
 
 Run `npm run import:ourairports -- --refresh` for the weekly refresh.
 
+## National Library of Medicine MeSH
+
+MeSH 2027 descriptors and supplementary concept records are indexed from
+[NLM XML releases](https://nlmpubs.nlm.nih.gov/projects/mesh/MESH_FILES/xmlmesh/).
+Records retain the preferred label, NLM identifier, release version, and
+available tree numbers or mapped descriptor identifiers. The index is a
+discovery aid and provides no medical recommendations.
+
+NLM is the source and does not endorse IndexSutra. See the
+[MeSH terms](https://www.nlm.nih.gov/databases/download/terms_and_conditions_mesh.html).
+The manifest records release version, upstream ETags and SHA-256 hashes.
+Run `npm run import:mesh -- --refresh` for the weekly release check.
+

@@ -1218,6 +1218,97 @@
     "prefix": "doajjournal-travel-"
   },
   {
+    "id": "mesh-descriptors",
+    "file": "mesh-descriptors.json.gz",
+    "domain": "health",
+    "source": "mesh",
+    "prefix": "mesh-d"
+  },
+  {
+    "id": "mesh-supp-0",
+    "file": "mesh-supp-0.json.gz",
+    "domain": "health",
+    "source": "mesh",
+    "prefix": "mesh-c"
+  },
+  {
+    "id": "mesh-supp-1",
+    "file": "mesh-supp-1.json.gz",
+    "domain": "health",
+    "source": "mesh",
+    "prefix": "mesh-c"
+  },
+  {
+    "id": "mesh-supp-10",
+    "file": "mesh-supp-10.json.gz",
+    "domain": "health",
+    "source": "mesh",
+    "prefix": "mesh-c"
+  },
+  {
+    "id": "mesh-supp-11",
+    "file": "mesh-supp-11.json.gz",
+    "domain": "health",
+    "source": "mesh",
+    "prefix": "mesh-c"
+  },
+  {
+    "id": "mesh-supp-2",
+    "file": "mesh-supp-2.json.gz",
+    "domain": "health",
+    "source": "mesh",
+    "prefix": "mesh-c"
+  },
+  {
+    "id": "mesh-supp-3",
+    "file": "mesh-supp-3.json.gz",
+    "domain": "health",
+    "source": "mesh",
+    "prefix": "mesh-c"
+  },
+  {
+    "id": "mesh-supp-4",
+    "file": "mesh-supp-4.json.gz",
+    "domain": "health",
+    "source": "mesh",
+    "prefix": "mesh-c"
+  },
+  {
+    "id": "mesh-supp-5",
+    "file": "mesh-supp-5.json.gz",
+    "domain": "health",
+    "source": "mesh",
+    "prefix": "mesh-c"
+  },
+  {
+    "id": "mesh-supp-6",
+    "file": "mesh-supp-6.json.gz",
+    "domain": "health",
+    "source": "mesh",
+    "prefix": "mesh-c"
+  },
+  {
+    "id": "mesh-supp-7",
+    "file": "mesh-supp-7.json.gz",
+    "domain": "health",
+    "source": "mesh",
+    "prefix": "mesh-c"
+  },
+  {
+    "id": "mesh-supp-8",
+    "file": "mesh-supp-8.json.gz",
+    "domain": "health",
+    "source": "mesh",
+    "prefix": "mesh-c"
+  },
+  {
+    "id": "mesh-supp-9",
+    "file": "mesh-supp-9.json.gz",
+    "domain": "health",
+    "source": "mesh",
+    "prefix": "mesh-c"
+  },
+  {
     "id": "nvd-2002",
     "file": "nvd-2002.json.gz",
     "domain": "security",

@@ -11,6 +11,7 @@ export function coverage(entries) {
       if (entry.ukDataSource) counts.ukDatasets=(counts.ukDatasets || 0)+1;
       if (entry.nvdSource) counts.nvdVulnerabilities=(counts.nvdVulnerabilities || 0)+1;
       if (entry.airportSource) counts.airports=(counts.airports || 0)+1;
+      if (entry.meshSource) counts.meshTerms=(counts.meshTerms || 0)+1;
       if (entry.canadaSource) counts.canadaDatasets=(counts.canadaDatasets || 0)+1;
       if (entry.clinicalTrialSource) counts.clinicalTrials=(counts.clinicalTrials || 0)+1;
       counts.byType[entry.type] = (counts.byType[entry.type] || 0) + 1;
