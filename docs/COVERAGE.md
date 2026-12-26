@@ -118,3 +118,20 @@ The monthly [Open Library works dump](https://openlibrary.org/developers/dumps) 
 The monthly workflow downloads the official dump and proposes changes in a draft pull request. To reproduce a snapshot locally, run `npm run download:openlibrary-dump -- --date=YYYY-MM-DD` followed by `npm run import:openlibrary-dump -- --date=YYYY-MM-DD`. The compressed download is several GB and stays in the ignored local cache. The importer also accepts `--per-domain=10000`.
 
 The OpenAlex topic and DOAJ-listed journal snapshots contain OpenAlex CC0 metadata. Journal inclusion and open-access flags are reported by OpenAlex and do not establish access rights to every article. See [OpenAlex data](https://help.openalex.org/data/) and [source attributes](https://help.openalex.org/data/sources/attributes/).
+## NIST National Vulnerability Database
+
+The annual NVD 2.0 feeds from 2002 through the current year are indexed as
+security reference records. Each record links to its official CVE detail page
+and retains publication and modification timestamps, NVD status, available
+CVSS score and version, and recorded CWE identifiers. Rejected records are
+excluded. The feed year is preserved separately from the CVE identifier.
+
+Run `npm run import:nvd` to rebuild, or `npm run import:nvd -- --refresh`
+for the weekly metadata check. The importer verifies each downloaded
+uncompressed feed against NVD's published size and SHA-256. The manifest
+records per-year checksums and counts. Scores can change; consult the NVD
+record and vendor advisories before making remediation decisions.
+
+This product uses data from the NVD API but is not endorsed or certified by
+the NVD. Source: https://nvd.nist.gov/vuln/data-feeds
+

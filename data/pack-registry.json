@@ -1218,6 +1218,181 @@
     "prefix": "doajjournal-travel-"
   },
   {
+    "id": "nvd-2002",
+    "file": "nvd-2002.json.gz",
+    "domain": "security",
+    "source": "nvd",
+    "prefix": "nvd-cve-2002-"
+  },
+  {
+    "id": "nvd-2003",
+    "file": "nvd-2003.json.gz",
+    "domain": "security",
+    "source": "nvd",
+    "prefix": "nvd-cve-2003-"
+  },
+  {
+    "id": "nvd-2004",
+    "file": "nvd-2004.json.gz",
+    "domain": "security",
+    "source": "nvd",
+    "prefix": "nvd-cve-2004-"
+  },
+  {
+    "id": "nvd-2005",
+    "file": "nvd-2005.json.gz",
+    "domain": "security",
+    "source": "nvd",
+    "prefix": "nvd-cve-2005-"
+  },
+  {
+    "id": "nvd-2006",
+    "file": "nvd-2006.json.gz",
+    "domain": "security",
+    "source": "nvd",
+    "prefix": "nvd-cve-2006-"
+  },
+  {
+    "id": "nvd-2007",
+    "file": "nvd-2007.json.gz",
+    "domain": "security",
+    "source": "nvd",
+    "prefix": "nvd-cve-2007-"
+  },
+  {
+    "id": "nvd-2008",
+    "file": "nvd-2008.json.gz",
+    "domain": "security",
+    "source": "nvd",
+    "prefix": "nvd-cve-2008-"
+  },
+  {
+    "id": "nvd-2009",
+    "file": "nvd-2009.json.gz",
+    "domain": "security",
+    "source": "nvd",
+    "prefix": "nvd-cve-2009-"
+  },
+  {
+    "id": "nvd-2010",
+    "file": "nvd-2010.json.gz",
+    "domain": "security",
+    "source": "nvd",
+    "prefix": "nvd-cve-2010-"
+  },
+  {
+    "id": "nvd-2011",
+    "file": "nvd-2011.json.gz",
+    "domain": "security",
+    "source": "nvd",
+    "prefix": "nvd-cve-2011-"
+  },
+  {
+    "id": "nvd-2012",
+    "file": "nvd-2012.json.gz",
+    "domain": "security",
+    "source": "nvd",
+    "prefix": "nvd-cve-2012-"
+  },
+  {
+    "id": "nvd-2013",
+    "file": "nvd-2013.json.gz",
+    "domain": "security",
+    "source": "nvd",
+    "prefix": "nvd-cve-2013-"
+  },
+  {
+    "id": "nvd-2014",
+    "file": "nvd-2014.json.gz",
+    "domain": "security",
+    "source": "nvd",
+    "prefix": "nvd-cve-2014-"
+  },
+  {
+    "id": "nvd-2015",
+    "file": "nvd-2015.json.gz",
+    "domain": "security",
+    "source": "nvd",
+    "prefix": "nvd-cve-2015-"
+  },
+  {
+    "id": "nvd-2016",
+    "file": "nvd-2016.json.gz",
+    "domain": "security",
+    "source": "nvd",
+    "prefix": "nvd-cve-2016-"
+  },
+  {
+    "id": "nvd-2017",
+    "file": "nvd-2017.json.gz",
+    "domain": "security",
+    "source": "nvd",
+    "prefix": "nvd-cve-2017-"
+  },
+  {
+    "id": "nvd-2018",
+    "file": "nvd-2018.json.gz",
+    "domain": "security",
+    "source": "nvd",
+    "prefix": "nvd-cve-2018-"
+  },
+  {
+    "id": "nvd-2019",
+    "file": "nvd-2019.json.gz",
+    "domain": "security",
+    "source": "nvd",
+    "prefix": "nvd-cve-2019-"
+  },
+  {
+    "id": "nvd-2020",
+    "file": "nvd-2020.json.gz",
+    "domain": "security",
+    "source": "nvd",
+    "prefix": "nvd-cve-2020-"
+  },
+  {
+    "id": "nvd-2021",
+    "file": "nvd-2021.json.gz",
+    "domain": "security",
+    "source": "nvd",
+    "prefix": "nvd-cve-2021-"
+  },
+  {
+    "id": "nvd-2022",
+    "file": "nvd-2022.json.gz",
+    "domain": "security",
+    "source": "nvd",
+    "prefix": "nvd-cve-2022-"
+  },
+  {
+    "id": "nvd-2023",
+    "file": "nvd-2023.json.gz",
+    "domain": "security",
+    "source": "nvd",
+    "prefix": "nvd-cve-2023-"
+  },
+  {
+    "id": "nvd-2024",
+    "file": "nvd-2024.json.gz",
+    "domain": "security",
+    "source": "nvd",
+    "prefix": "nvd-cve-2024-"
+  },
+  {
+    "id": "nvd-2025",
+    "file": "nvd-2025.json.gz",
+    "domain": "security",
+    "source": "nvd",
+    "prefix": "nvd-cve-2025-"
+  },
+  {
+    "id": "nvd-2026",
+    "file": "nvd-2026.json.gz",
+    "domain": "security",
+    "source": "nvd",
+    "prefix": "nvd-cve-2026-"
+  },
+  {
     "id": "olwork-agriculture",
     "file": "olwork-agriculture.json.gz",
     "domain": "agriculture",

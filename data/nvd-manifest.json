@@ -1,0 +1,133 @@
+{
+  "checkedAt": "2026-12-26T10:49:28.935Z",
+  "source": "https://nvd.nist.gov/vuln/data-feeds",
+  "notice": "This product uses data from the NVD API but is not endorsed or certified by the NVD.",
+  "scope": "Published non-rejected CVE metadata from annual NVD feeds; no exploit content.",
+  "years": {
+    "2002": {
+      "sha256": "d7bb6863c179cc05f52639ffd008caa533bec69753800ceb7577a3a05f39bb3b",
+      "scanned": 6771,
+      "indexed": 6670
+    },
+    "2003": {
+      "sha256": "e702d92623ee4dc1f1a134942dbbd28349c83fe1edf7c730ba8229a8a2de9037",
+      "scanned": 1556,
+      "indexed": 1505
+    },
+    "2004": {
+      "sha256": "7843942c0a5e7135fd485bac364aac430615c9af26431ae6fbe1428209f8eda8",
+      "scanned": 2707,
+      "indexed": 2644
+    },
+    "2005": {
+      "sha256": "ef0783fd2178dfe857a9c8c7df4dcee5eb1400bdfab01b5fa329f69365a47b6d",
+      "scanned": 4770,
+      "indexed": 4627
+    },
+    "2006": {
+      "sha256": "be69198f81abe1055a16ecd66b90caf2a9773dcda5a8bc9a7d4ee215225fd671",
+      "scanned": 7145,
+      "indexed": 6995
+    },
+    "2007": {
+      "sha256": "bc27fa84f376dd1077606d2d1dc67a74e06307792daecff0a1d4fa8c7cb98661",
+      "scanned": 6580,
+      "indexed": 6458
+    },
+    "2008": {
+      "sha256": "ac5bfae53405159317866e9233afabbe7f45d32156aceba5212e9a33593c7d28",
+      "scanned": 7179,
+      "indexed": 7005
+    },
+    "2009": {
+      "sha256": "bdce87fbc0946c9ae4158904713a8c99c8730756ca09dfecbce0c83687f505be",
+      "scanned": 5054,
+      "indexed": 4921
+    },
+    "2010": {
+      "sha256": "38da76d8e031e1585e3b6370a39333930b4d817872fd7e452a405eba54723142",
+      "scanned": 5251,
+      "indexed": 5076
+    },
+    "2011": {
+      "sha256": "d592d89c2f5db3d9ca57aa8cd1101847ee27ba1df97fec996dbe5edfe919b880",
+      "scanned": 4900,
+      "indexed": 4647
+    },
+    "2012": {
+      "sha256": "e78c841b6e5e36b955436afbbe92292ca9d18f362c6e5a2ec1e88eb0290c08bd",
+      "scanned": 5946,
+      "indexed": 5494
+    },
+    "2013": {
+      "sha256": "0daa5338c37cfc38f28a78527ad24e7eb6df56dff0923a048fe0c07d9a8d856f",
+      "scanned": 6836,
+      "indexed": 6226
+    },
+    "2014": {
+      "sha256": "c214b624d09ade80238fa2578eab1b02975d00d838ebeb66a3e28ada52639671",
+      "scanned": 9011,
+      "indexed": 8436
+    },
+    "2015": {
+      "sha256": "2a0b1ef5cd237f0bacc63c9b4c4950e8c4dea031b59913bf0e7cd63a2722a298",
+      "scanned": 8788,
+      "indexed": 8120
+    },
+    "2016": {
+      "sha256": "8b50573d1dc3484f1bde5cefdf9a7d2b99477d11472e95afd0e071e4ecffddeb",
+      "scanned": 10658,
+      "indexed": 9377
+    },
+    "2017": {
+      "sha256": "7cf5273a4e6c07739032d5cae8efc2c507e74f94a05ff9a4da4c58dc430dc840",
+      "scanned": 17116,
+      "indexed": 14772
+    },
+    "2018": {
+      "sha256": "9ae30070f47b3e56044ebdbd9edae47a93781c5e720fe7f7a325b1a69c3e8345",
+      "scanned": 17823,
+      "indexed": 16194
+    },
+    "2019": {
+      "sha256": "d417f2a19fdf90e7493b133425b695a87088a45ea2cb7bd6ef735e28143d18b9",
+      "scanned": 17692,
+      "indexed": 16110
+    },
+    "2020": {
+      "sha256": "04bad324c50e564bf4b3e6358223a2ed0680951858e8403e4c0c4bc4c6d1851b",
+      "scanned": 21147,
+      "indexed": 19410
+    },
+    "2021": {
+      "sha256": "d19c05f9a7c32957ee15dad6f534a82519d0097d1eba3957277a62eef5340f9a",
+      "scanned": 23507,
+      "indexed": 22626
+    },
+    "2022": {
+      "sha256": "5e667c6887406f76486b57e48ee6b991e41928d7a1f5dbf182aa2bc9c3f482a7",
+      "scanned": 27646,
+      "indexed": 26471
+    },
+    "2023": {
+      "sha256": "c37507ae625e4608cd9cc32aa410469601eb9f790eddd119075df236c61f85ed",
+      "scanned": 31524,
+      "indexed": 30684
+    },
+    "2024": {
+      "sha256": "ef11258909ea47d8293c8ace0d420d0d21c4526c6f4ea245836251fda015efab",
+      "scanned": 39393,
+      "indexed": 38523
+    },
+    "2025": {
+      "sha256": "432e1db5fa7185698072d5308ef6c0517cc463223d94b1aac4e39134fe868048",
+      "scanned": 45781,
+      "indexed": 43811
+    },
+    "2026": {
+      "sha256": "c7f975f1b0dd80f4d7f4ad33ffaf78db4734f34831a17b272ec074a04474551e",
+      "scanned": 119310,
+      "indexed": 117704
+    }
+  }
+}

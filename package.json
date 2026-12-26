@@ -61,7 +61,8 @@
     "import:openlibrary-dump": "node scripts/import-openlibrary-dump.js",
     "import:debian": "node scripts/import-debian.js",
     "import:artic": "node scripts/import-artic.js",
-    "import:apis-guru": "node scripts/import-apis-guru.js"
+    "import:apis-guru": "node scripts/import-apis-guru.js",
+    "import:nvd": "node scripts/import-nvd.js"
   },
   "devDependencies": {
     "fflate": "^0.8.4",
