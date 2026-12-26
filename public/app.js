@@ -656,4 +656,6 @@ try {
   try { config = await (await fetch('./data/config.json')).json(); } catch {}
   window.addEventListener('hashchange', renderRoute);
   renderRoute();
+  $('#search').disabled=false;
+  $('#search').placeholder='Search resources, tags, tools…';
 } catch (error) { $('#view').innerHTML = '<p class="empty">' + escapeHtml(error.message) + ' Run the build first.</p>'; }
