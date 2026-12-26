@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { writeFile, mkdir } from 'node:fs/promises';
 import { join } from 'node:path';
-import { root, loadCatalog, canonicalUrl } from '../src/catalog.js';
+import { root, catalogUrlSet, canonicalUrl } from '../src/catalog.js';
 
 const upstream = 'https://github.com/public-apis/public-apis';
 async function get(url) {
@@ -25,7 +25,7 @@ const groups = {
   lifestyle:['Food & Drink','Travel','Weather'], infrastructure:['Cloud Storage & File Sharing','Blockchain','Cryptocurrency']
 };
 const domainMap = Object.fromEntries(Object.entries(groups).flatMap(([domain, names]) => names.map(name => [name, domain])));
-const existing = new Set((await loadCatalog()).filter(e => !e.via?.startsWith(upstream + '/blob/')).map(e => canonicalUrl(e.url)));
+const existing = await catalogUrlSet({},e => !e.via?.startsWith(upstream + '/blob/'));
 const entries = [];
 let section = '', index = false;
 for (const line of markdown.split(/\r?\n/)) {

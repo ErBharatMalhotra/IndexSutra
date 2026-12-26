@@ -1,10 +1,10 @@
 import { join } from 'node:path';
-import { root, loadCatalog, canonicalUrl } from '../src/catalog.js';
+import { root, catalogUrlSet, canonicalUrl } from '../src/catalog.js';
 import { candidateResource, readJson, writeProposal, saveDecision } from '../src/review.js';
 const args = process.argv.slice(2), command = args[0] || 'list';
 const data = await readJson(join(root,'.cache','candidates.json'), { candidates:[] });
 const decisions = await readJson(join(root,'data','review-decisions.json'), {});
-const existing = new Set((await loadCatalog({includeUnavailable:true})).map(e => canonicalUrl(e.url)));
+const existing = await catalogUrlSet({includeUnavailable:true});
 const candidates = [];
 for (const c of data.candidates || []) {
   try {

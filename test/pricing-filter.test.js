@@ -14,7 +14,7 @@ test('free tier includes freemium products and excludes free-to-read lists', () 
 });
 
 test('reviewed free API search includes free tiers and exposes source evidence', async () => {
-  const entries = await loadCatalog();
+  const entries = await loadCatalog({select:e=>e.type==='api'});
   const results = searchCatalog(entries, {type:'api', pricing:'free-available'});
   for (const id of ['api-open-meteo-9062de7246','api-frankfurter-9eeab4d982','api-nasa-6db62fa479']) {
     const entry = results.find(e => e.id === id);

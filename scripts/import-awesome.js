@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { root, loadCatalog, canonicalUrl } from '../src/catalog.js';
+import { root, catalogUrlSet, canonicalUrl } from '../src/catalog.js';
 
 const upstream = 'https://github.com/sindresorhus/awesome';
 const headers = { 'User-Agent': 'IndexSutra-import', Accept: 'application/vnd.github+json' };
@@ -25,7 +25,7 @@ const sectionDomains = {
   Networking:'infrastructure', 'Decentralized Systems':'infrastructure',
   'Health and Social Science':'science', Events:'general', Testing:'development', Miscellaneous:'general'
 };
-const existing = new Set((await loadCatalog()).filter(e => !e.via?.startsWith(upstream + '/blob/')).map(e => canonicalUrl(e.url)));
+const existing = await catalogUrlSet({},e => !e.via?.startsWith(upstream + '/blob/'));
 const entries = [];
 let section = '';
 for (const line of markdown.split(/\r?\n/)) {

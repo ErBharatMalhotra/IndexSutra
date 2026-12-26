@@ -2,7 +2,7 @@ import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { root, loadCatalog } from '../src/catalog.js';
+import { root, iterateCatalog } from '../src/catalog.js';
 import { githubRepository } from '../src/quality.js';
 let token = process.env.GITHUB_TOKEN;
 if (!token) {
@@ -11,8 +11,12 @@ if (!token) {
 if (!token) throw Error('GitHub token or authenticated gh CLI required');
 // Include community submissions and legacy imports as well as curated snapshots.
 // Unavailable repositories must remain eligible for later checks and recovery.
-const entries = await loadCatalog({includeUnavailable:true});
-const repos = [...new Set(entries.map(e => githubRepository(e.url)).filter(Boolean))].sort();
+const repoSet=new Set();
+for await (const entry of iterateCatalog({includeUnavailable:true})) {
+  const repo=githubRepository(entry.url);
+  if (repo) repoSet.add(repo);
+}
+const repos=[...repoSet].sort();
 const target = join(root,'data/github-quality.json');
 const refresh = process.argv.includes('--refresh');
 let previous = {};

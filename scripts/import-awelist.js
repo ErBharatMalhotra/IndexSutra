@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { root, loadCatalog, canonicalUrl } from '../src/catalog.js';
+import { root, catalogUrlSet, canonicalUrl } from '../src/catalog.js';
 
 const upstream = 'https://github.com/awelist/awesome';
 async function get(url) {
@@ -21,7 +21,7 @@ const sections = {
   'Lifestyle, Productivity & Travel':'lifestyle', 'Media, Design & Experience':'design',
   'Society, Policy & Sustainability':'general', 'Software Engineering & Web Technologies':'development'
 };
-const existing = new Set((await loadCatalog()).filter(e => !e.via?.startsWith(upstream + '/blob/')).map(e => canonicalUrl(e.url)));
+const existing = await catalogUrlSet({},e => !e.via?.startsWith(upstream + '/blob/'));
 const entries = [];
 let section = '';
 for (const line of markdown.split(/\r?\n/)) {

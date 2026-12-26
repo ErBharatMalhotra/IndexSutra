@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { root, loadCatalog, canonicalUrl } from '../src/catalog.js';
+import { root, catalogUrlSet, canonicalUrl } from '../src/catalog.js';
 
 const feed = 'https://api.worldbank.org/v2/indicator?source=2&format=json&per_page=20000';
 const manifestPath = join(root,'data/worldbank-manifest.json');
@@ -22,8 +22,7 @@ const topics = {1:'agriculture',2:'business',3:'finance',4:'education',5:'energy
   7:'finance',8:'health',9:'infrastructure',10:'business',11:'finance',12:'business',13:'government',
   14:'science',15:'government',16:'engineering',17:'government',18:'government',19:'environment',
   20:'finance',21:'business'};
-const existing = new Set((await loadCatalog({includeUnavailable:true,excludeIndexes:['worldbank.json']}))
-  .map(e => canonicalUrl(e.url)));
+const existing = await catalogUrlSet({includeUnavailable:true,excludeIndexes:['worldbank.json']});
 const records = [], seen = new Set();
 for (const item of items) {
   const code = String(item.id || ''), name = String(item.name || '').trim();

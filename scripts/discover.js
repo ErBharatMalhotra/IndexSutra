@@ -1,6 +1,6 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { root, loadCatalog, canonicalUrl } from '../src/catalog.js';
+import { root, catalogUrlSet, canonicalUrl } from '../src/catalog.js';
 
 // Discovery produces suggestions only. Nothing is added to the public catalog.
 // Every domain is searched on every run. Candidates remain subject to review.
@@ -24,7 +24,7 @@ const searches = [
   ['open-source','project','general'],
   ['awesome-lists','list','general']
 ];
-const existing = new Set((await loadCatalog({includeUnavailable:true})).map(e => canonicalUrl(e.url)));
+const existing = await catalogUrlSet({includeUnavailable:true});
 const candidates = new Map(), errors = [];
 const headers = { Accept: 'application/vnd.github+json', 'User-Agent': 'IndexSutra-discovery', 'X-GitHub-Api-Version': '2022-11-28' };
 if (process.env.GITHUB_TOKEN) headers.Authorization = 'Bearer ' + process.env.GITHUB_TOKEN;

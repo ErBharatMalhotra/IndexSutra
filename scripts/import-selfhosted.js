@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { parse } from 'yaml';
-import { root, loadCatalog, canonicalUrl, DOMAINS } from '../src/catalog.js';
+import { root, catalogUrlSet, canonicalUrl, DOMAINS } from '../src/catalog.js';
 
 const upstream = 'https://github.com/awesome-selfhosted/awesome-selfhosted-data.git';
 const cache = join(root,'.cache','selfhosted-data');
@@ -23,8 +23,8 @@ if (!/^[a-f0-9]{40}$/.test(revision)) throw Error('Invalid source revision');
 const license = await readFile(join(cache,'LICENSE'),'utf8');
 if (!license.includes('Creative Commons Attribution-ShareAlike 3.0 Unported')) throw Error('Source license changed');
 const authors = await readFile(join(cache,'AUTHORS'),'utf8');
-const existing = new Set((await loadCatalog({includeUnavailable:true,excludeIndexes:['selfhosted.json','wikidata.json',
-  ...Object.keys(DOMAINS).map(d => 'papers-'+d+'.json')]})).map(e => canonicalUrl(e.url)));
+const existing = await catalogUrlSet({includeUnavailable:true,excludeIndexes:['selfhosted.json','wikidata.json',
+  ...Object.keys(DOMAINS).map(d => 'papers-'+d+'.json')]});
 const rules = [
   ['ai',/artificial intelligence|machine learning|\bai\b/i],
   ['health',/health|fitness|medical|medicine/i], ['finance',/finance|budgeting|accounting|money/i],

@@ -3,7 +3,7 @@ import { gunzipSync } from 'node:zlib';
 import { createServer } from 'node:http';
 import { readFile, stat } from 'node:fs/promises';
 import { join, resolve, extname, sep } from 'node:path';
-import { root, TYPES, LABELS, DOMAINS, searchCatalog } from '../src/catalog.js';
+import { root, TYPES, LABELS, DOMAINS, searchCatalogStream, findCatalogResource } from '../src/catalog.js';
 import { SOURCES } from '../src/provenance.js';
 const dist = resolve(root, 'dist');
 try { await stat(join(dist, 'index.html')); } catch {
@@ -11,23 +11,7 @@ try { await stat(join(dist, 'index.html')); } catch {
 }
 const packs=JSON.parse(await readFile(join(dist,'data/packs.json'),'utf8'));
 const ukRedirects=JSON.parse(await readFile(join(dist,'data/ukdata-redirects.json'),'utf8'));
-let catalogPromise;
-function apiCatalog() {
-  catalogPromise ||= (async () => {
-    const entries=JSON.parse(await readFile(join(dist,'api/v1/resources.json'),'utf8')).resources;
-    const manifest=JSON.parse(await readFile(join(dist,'api/v2/manifest.json'),'utf8'));
-    for (const shard of manifest.delta.shards) {
-      const bytes=await readFile(join(dist,'api/v2',shard.path));
-      for (const row of JSON.parse(gunzipSync(bytes).toString('utf8'))) entries.push(row);
-    }
-    for (const pack of packs) {
-      const bytes=await readFile(join(root,'data/indexes',pack.file));
-      for (const row of JSON.parse(gunzipSync(bytes).toString('utf8'))) entries.push(row);
-    }
-    return entries;
-  })().catch(error => { catalogPromise=null; throw error; });
-  return catalogPromise;
-}
+const coverage=JSON.parse(await readFile(join(dist,'api/v1/coverage.json'),'utf8'));
 const mime = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml' };
 const sendJson = (res, status, body) => {
   res.writeHead(status, { 'Content-Type': mime['.json'], 'Access-Control-Allow-Origin': '*', 'X-Content-Type-Options': 'nosniff' });
@@ -52,8 +36,6 @@ const server = createServer(async (req, res) => {
         throw error;
       }
     }
-    const dynamicCatalog = /^\/api\/v1\/(resources(?:\/[a-z0-9-]+(?:\.json)?)?|domains|types)$/.test(url.pathname);
-    const entries = dynamicCatalog ? await apiCatalog() : null;
     if (url.pathname === '/api/v1/resources') {
       const params = Object.fromEntries(url.searchParams);
       if (params.domain && !Object.hasOwn(DOMAINS, params.domain)) return sendJson(res, 400, { error: 'Unknown domain' });
@@ -63,19 +45,19 @@ const server = createServer(async (req, res) => {
       if (params.quality && !['public-repo','active-repo','reachable-link'].includes(params.quality)) return sendJson(res, 400, { error: 'Unknown quality filter' });
       const limit = Math.min(100, Math.max(1, Number.parseInt(params.limit || '30', 10) || 30));
       const offset = Math.max(0, Number.parseInt(params.offset || '0', 10) || 0);
-      const results = searchCatalog(entries, params);
-      return sendJson(res, 200, { total: results.length, limit, offset, resources: results.slice(offset, offset + limit) });
+      const results = await searchCatalogStream(params,limit,offset);
+      return sendJson(res,200,{...results,limit,offset});
     }
-    if (url.pathname === '/api/v1/domains') return sendJson(res, 200, Object.entries(DOMAINS).map(([domain, label]) => ({ domain, label, count: entries.filter(e => (e.domain || 'ai') === domain).length })));
-    if (url.pathname === '/api/v1/types') return sendJson(res, 200, TYPES.map(type => ({ type, label: LABELS[type], count: entries.filter(e => e.type === type).length })));
+    if (url.pathname === '/api/v1/domains') return sendJson(res, 200, Object.entries(DOMAINS).map(([domain, label]) => ({ domain, label, count: coverage.domains[domain]?.resources || 0 })));
+    if (url.pathname === '/api/v1/types') return sendJson(res, 200, TYPES.map(type => ({ type, label: LABELS[type], count: coverage.total.byType[type] || 0 })));
     if (/^\/api\/v1\/resources\/[a-z0-9-]+$/.test(url.pathname)) {
       const id=url.pathname.split('/').at(-1);
-      const entry = entries.find(e => e.id === (ukRedirects[id] || id));
+      const entry = await findCatalogResource(ukRedirects[id] || id);
       return sendJson(res, entry ? 200 : 404, entry || { error: 'Resource not found' });
     }
     const detail = url.pathname.match(/^\/api\/v1\/resources\/([a-z0-9-]+)\.json$/);
     if (detail) {
-      const entry = entries.find(e => e.id === (ukRedirects[detail[1]] || detail[1]));
+      const entry = await findCatalogResource(ukRedirects[detail[1]] || detail[1]);
       return sendJson(res,entry ? 200 : 404,entry || {error:'Resource not found'});
     }
     const pathname = decodeURIComponent(url.pathname);

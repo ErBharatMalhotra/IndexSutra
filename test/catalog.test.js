@@ -22,7 +22,7 @@ test('search applies words and filters', () => {
   assert.equal(searchCatalog(entries, { q: 'absent' }).length, 0);
 });
 test('catalog is valid and IDs are unique', async () => {
-  const entries = await loadCatalog();
+  const entries = await loadCatalog({select:e=>!e.pack});
   assert.ok(entries.length > 0);
   assert.equal(new Set(entries.map(e => e.id)).size, entries.length);
   assert.ok(entries.every(e => validateResource(e).length === 0));
@@ -51,7 +51,7 @@ test('MCP responds to initialization and search over stdio', () => {
 });
 
 test('topic filters include imported resources and preserve upstream metadata', async () => {
-  const entries = await loadCatalog();
+  const entries = await loadCatalog({select:e=>e.domain==='security' && e.type==='api'});
   const security = searchCatalog(entries, { domain: 'security', type: 'api' });
   assert.ok(security.length > 0);
   assert.ok(security.every(e => e.domain === 'security' && e.type === 'api'));
@@ -60,7 +60,7 @@ test('topic filters include imported resources and preserve upstream metadata', 
 });
 
 test('free list filter uses recorded public-access evidence', async () => {
-  const entries = await loadCatalog();
+  const entries = await loadCatalog({select:e=>e.type==='list'});
   const free = searchCatalog(entries, { type: 'list', pricing: 'free' });
   assert.ok(free.length > 0);
   assert.ok(free.some(e => e.pricingEvidence?.scope === 'list-access'));

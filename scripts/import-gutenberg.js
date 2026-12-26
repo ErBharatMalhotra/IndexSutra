@@ -1,6 +1,6 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { root, DOMAINS, loadCatalog, canonicalUrl } from '../src/catalog.js';
+import { root, DOMAINS, catalogUrlSet, canonicalUrl } from '../src/catalog.js';
 import { catalogRows, bookDomain } from '../src/gutenberg.js';
 
 const feed = 'https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv';
@@ -28,8 +28,8 @@ const columns = Object.fromEntries(header.map((name,index) => [name,index]));
 for (const key of ['Text#','Type','Issued','Title','Language','Authors','Bookshelves'])
   if (!(key in columns)) throw Error('Missing CSV column '+key);
 const domains = Object.keys(DOMAINS);
-const existing = new Set((await loadCatalog({includeUnavailable:true,
-  excludeIndexes:domains.map(d => 'gutenberg-'+d+'.json')})).map(e => canonicalUrl(e.url)));
+const existing = await catalogUrlSet({includeUnavailable:true,
+  excludeIndexes:domains.map(d => 'gutenberg-'+d+'.json')});
 const grouped = Object.fromEntries(domains.map(d => [d,[]]));
 const descriptions = new Set(), ids = new Set();
 const clean = s => String(s || '').replace(/\s+/g,' ').trim();

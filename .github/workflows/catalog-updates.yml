@@ -62,6 +62,7 @@ jobs:
           npm run import:nvd -- --refresh
           npm run import:ourairports -- --refresh
           npm run import:mesh -- --refresh
+          npm run import:uniprot -- --refresh
           npm run audit:curated -- --refresh
           npm run audit:links -- --limit=1000 --concurrency=32
           npm run confirm:missing

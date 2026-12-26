@@ -25,7 +25,7 @@ test('discovery drafts have stable IDs and reject external URLs', () => {
 });
 
 test('pricing evidence distinguishes product, list access and software licenses', async () => {
-  const entries = await loadCatalog();
+  const entries = await loadCatalog({select:e=>!e.pack});
   assert.ok(searchCatalog(entries,{pricing:'freemium'}).some(e => e.pricingEvidence?.scope === 'product'));
   assert.ok(entries.some(e => e.repositoryLicense?.license));
   assert.ok(entries.every(e => e.pricingEvidence?.scope !== 'repository-license'));

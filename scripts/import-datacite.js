@@ -1,13 +1,13 @@
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { root, loadCatalog, canonicalUrl } from '../src/catalog.js';
+import { root, catalogUrlSet, canonicalUrl } from '../src/catalog.js';
 
 const read = async path => JSON.parse(await readFile(join(root,path),'utf8'));
 const write = async (path,value) => writeFile(join(root,path),JSON.stringify(value,null,2)+'\n');
 const topics = await read('data/datacite-topics.json'), domains = Object.keys(topics);
-const existing = new Set((await loadCatalog({includeUnavailable:true,
-  excludeIndexes:domains.map(d => 'datacite-'+d+'.json')})).map(e => canonicalUrl(e.url)));
+const existing = await catalogUrlSet({includeUnavailable:true,
+  excludeIndexes:domains.map(d => 'datacite-'+d+'.json')});
 let manifest = {};
 try { manifest = await read('data/datacite-manifest.json'); }
 catch (error) { if (error.code !== 'ENOENT') throw error; }

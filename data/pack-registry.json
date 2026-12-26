@@ -2261,6 +2261,118 @@
     "prefix": "ukdata-travel-dataset-"
   },
   {
+    "id": "uniprot-0",
+    "file": "uniprot-0.json.gz",
+    "domain": "biology",
+    "source": "uniprot",
+    "prefix": "uniprot-"
+  },
+  {
+    "id": "uniprot-1",
+    "file": "uniprot-1.json.gz",
+    "domain": "biology",
+    "source": "uniprot",
+    "prefix": "uniprot-"
+  },
+  {
+    "id": "uniprot-10",
+    "file": "uniprot-10.json.gz",
+    "domain": "biology",
+    "source": "uniprot",
+    "prefix": "uniprot-"
+  },
+  {
+    "id": "uniprot-11",
+    "file": "uniprot-11.json.gz",
+    "domain": "biology",
+    "source": "uniprot",
+    "prefix": "uniprot-"
+  },
+  {
+    "id": "uniprot-12",
+    "file": "uniprot-12.json.gz",
+    "domain": "biology",
+    "source": "uniprot",
+    "prefix": "uniprot-"
+  },
+  {
+    "id": "uniprot-13",
+    "file": "uniprot-13.json.gz",
+    "domain": "biology",
+    "source": "uniprot",
+    "prefix": "uniprot-"
+  },
+  {
+    "id": "uniprot-14",
+    "file": "uniprot-14.json.gz",
+    "domain": "biology",
+    "source": "uniprot",
+    "prefix": "uniprot-"
+  },
+  {
+    "id": "uniprot-15",
+    "file": "uniprot-15.json.gz",
+    "domain": "biology",
+    "source": "uniprot",
+    "prefix": "uniprot-"
+  },
+  {
+    "id": "uniprot-2",
+    "file": "uniprot-2.json.gz",
+    "domain": "biology",
+    "source": "uniprot",
+    "prefix": "uniprot-"
+  },
+  {
+    "id": "uniprot-3",
+    "file": "uniprot-3.json.gz",
+    "domain": "biology",
+    "source": "uniprot",
+    "prefix": "uniprot-"
+  },
+  {
+    "id": "uniprot-4",
+    "file": "uniprot-4.json.gz",
+    "domain": "biology",
+    "source": "uniprot",
+    "prefix": "uniprot-"
+  },
+  {
+    "id": "uniprot-5",
+    "file": "uniprot-5.json.gz",
+    "domain": "biology",
+    "source": "uniprot",
+    "prefix": "uniprot-"
+  },
+  {
+    "id": "uniprot-6",
+    "file": "uniprot-6.json.gz",
+    "domain": "biology",
+    "source": "uniprot",
+    "prefix": "uniprot-"
+  },
+  {
+    "id": "uniprot-7",
+    "file": "uniprot-7.json.gz",
+    "domain": "biology",
+    "source": "uniprot",
+    "prefix": "uniprot-"
+  },
+  {
+    "id": "uniprot-8",
+    "file": "uniprot-8.json.gz",
+    "domain": "biology",
+    "source": "uniprot",
+    "prefix": "uniprot-"
+  },
+  {
+    "id": "uniprot-9",
+    "file": "uniprot-9.json.gz",
+    "domain": "biology",
+    "source": "uniprot",
+    "prefix": "uniprot-"
+  },
+  {
     "id": "usgs-2000",
     "file": "usgs-2000.json.gz",
     "domain": "geology",

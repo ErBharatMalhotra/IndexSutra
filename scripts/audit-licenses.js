@@ -8,7 +8,7 @@ if (!token) throw Error('Set GITHUB_TOKEN or sign in with gh');
 const allowed = new Set(['MIT','Apache-2.0','BSD-2-Clause','BSD-3-Clause','ISC','MPL-2.0',
   'GPL-2.0','GPL-3.0','AGPL-3.0','LGPL-2.1','LGPL-3.0','Unlicense','0BSD','CC0-1.0']);
 const types = new Set(['tool','agent','mcp','skill','framework','plugin','project','software']);
-const entries = (await loadCatalog()).filter(e => types.has(e.type) && e.pricing === 'unknown');
+const entries = (await loadCatalog({select:e=>types.has(e.type)})).filter(e=>e.pricing==='unknown');
 const targets = [];
 for (const e of entries) {
   const u = new URL(e.url);

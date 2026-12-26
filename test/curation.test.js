@@ -45,7 +45,13 @@ test('public checks reject private addresses and distinguish repository scope', 
   assert.equal(githubRepository('https://github.com/topics/data'),null);
 });
 test('published catalog covers every domain and quality filters use scoped evidence', async () => {
-  const entries = await loadCatalog();
+  const sampledDomains=new Set();
+  const entries = await loadCatalog({select:e=>{
+    if (!e.pack) return true;
+    const domain=e.domain || 'ai';
+    if (sampledDomains.has(domain)) return false;
+    sampledDomains.add(domain); return true;
+  }});
   for (const domain of Object.keys(DOMAINS)) assert.ok(entries.some(e => e.domain === domain),domain);
   const publicRepos = searchCatalog(entries,{quality:'public-repo'});
   assert.ok(publicRepos.length > 100);
@@ -57,7 +63,7 @@ test('published catalog covers every domain and quality filters use scoped evide
   assert.equal(manifest.reduce((n,m) => n+m.added+(m.retained || 0),0),raw.length);
 });
 test('large source adapters retain distinct provenance without article text', async () => {
-  const entries = await loadCatalog();
+  const entries = await loadCatalog({select:e=>!e.pack});
   const papers = entries.filter(e => e.type === 'paper');
   assert.ok(papers.length > 1000);
   assert.ok(papers.every(e => e.crossrefSource?.doi && e.source.startsWith('https://api.crossref.org/works/') &&

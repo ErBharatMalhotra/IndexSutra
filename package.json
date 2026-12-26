@@ -64,7 +64,8 @@
     "import:apis-guru": "node scripts/import-apis-guru.js",
     "import:nvd": "node scripts/import-nvd.js",
     "import:ourairports": "node scripts/import-ourairports.js",
-    "import:mesh": "node scripts/import-mesh.js"
+    "import:mesh": "node scripts/import-mesh.js",
+    "import:uniprot": "node scripts/import-uniprot.js"
   },
   "devDependencies": {
     "fflate": "^0.8.4",

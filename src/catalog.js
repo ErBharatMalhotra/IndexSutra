@@ -65,7 +65,7 @@ export function validateResource(r) {
   if (r.reviewedAt != null && (typeof r.reviewedAt !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(r.reviewedAt) || Number.isNaN(Date.parse(r.reviewedAt)))) errors.push('Invalid reviewedAt');
   return errors;
 }
-export async function loadCatalog({excludeIndexes = [], includeUnavailable = false} = {}) {
+export async function loadCatalog({excludeIndexes = [], includeUnavailable = false, select = () => true} = {}) {
   const dir = join(root, 'data', 'resources');
   const files = (await readdir(dir)).filter(f => f.endsWith('.json')).sort();
   const entries = [];
@@ -74,7 +74,7 @@ export async function loadCatalog({excludeIndexes = [], includeUnavailable = fal
     const errors = validateResource(value);
     if (file !== value.id + '.json') errors.push('Filename must match id');
     if (errors.length) throw Error(file + ': ' + errors.join(', '));
-    entries.push(value);
+    if (select(value)) entries.push(value);
   }
   const indexDir = join(root, 'data', 'indexes');
   let indexes = [];
@@ -87,75 +87,100 @@ export async function loadCatalog({excludeIndexes = [], includeUnavailable = fal
     for (const entry of index) {
       const errors = validateResource(entry);
       if (errors.length) throw Error(entry.id + ': ' + errors.join(', '));
-      entries.push(entry);
+      if (select(entry)) entries.push(entry);
     }
   }
-  // Public list access is checked separately from the prices of linked products.
-  let evidence = {};
-  try { evidence = JSON.parse(await readFile(join(root, 'data', 'list-access.json'), 'utf8')); }
-  catch (error) { if (error.code !== 'ENOENT') throw error; }
+  const enrich=await catalogEnricher({includeUnavailable});
+  const ids=new Set(), urls=new Set(), result=[];
   for (const entry of entries) {
-    const check = evidence[entry.id];
-    if (entry.type === 'list' && (!entry.pricing || entry.pricing === 'unknown') &&
-        check?.url === entry.url && check.status === 200 && /^\d{4}-\d{2}-\d{2}$/.test(check.checkedAt)) {
-      entry.pricing = 'free';
-      entry.pricingEvidence = { url: check.url, checkedAt: check.checkedAt, scope: 'list-access' };
+    const url=canonicalUrl(entry.url);
+    if (ids.has(entry.id) || urls.has(url)) throw Error('Duplicate id or URL: '+entry.id);
+    ids.add(entry.id); urls.add(url);
+    const enriched=enrich(entry);
+    if (enriched) result.push(enriched);
+  }
+  return result.sort((a,b)=>evidenceRank(b)-evidenceRank(a) || a.name.localeCompare(b.name));
+}
+// Shared by the full catalog and the streaming build.
+export async function catalogEnricher({includeUnavailable=false}={}) {
+  async function load(name) {
+    try { return JSON.parse(await readFile(join(root,'data',name),'utf8')); }
+    catch (error) { if (error.code==='ENOENT') return {}; throw error; }
+  }
+  const [access,licenses,reviews,quality,linkChecks,missingChecks,rorLinks]=await Promise.all(
+    ['list-access.json','repository-licenses.json','pricing-reviews.json','github-quality.json',
+      'public-link-checks.json','confirmed-missing.json','ror-wikidata-links.json'].map(load));
+  return entry => {
+    const check=access[entry.id];
+    if (entry.type==='list' && (!entry.pricing || entry.pricing==='unknown') &&
+        check?.url===entry.url && check.status===200 && /^\d{4}-\d{2}-\d{2}$/.test(check.checkedAt)) {
+      entry.pricing='free'; entry.pricingEvidence={url:check.url,checkedAt:check.checkedAt,scope:'list-access'};
+    }
+    const license=licenses[entry.id];
+    if (license?.url===entry.url && typeof license.license==='string' && /^\d{4}-\d{2}-\d{2}$/.test(license.checkedAt))
+      entry.repositoryLicense={url:license.source,license:license.license,checkedAt:license.checkedAt};
+    const review=reviews[entry.id];
+    if (review?.url===entry.url && ['free','freemium','paid'].includes(review.pricing) &&
+        /^\d{4}-\d{2}-\d{2}$/.test(review.checkedAt) && typeof review.note==='string') {
+      let source; try { source=new URL(review.source); } catch {}
+      if (source?.protocol==='https:' && !source.username && !source.password) {
+        entry.pricing=review.pricing;
+        entry.pricingEvidence={scope:'product',url:source.href,checkedAt:review.checkedAt,note:review.note};
+      }
+    }
+    if (entry.wikidataSource && rorLinks[entry.wikidataSource.item]) entry.relatedRor=rorLinks[entry.wikidataSource.item];
+    const link=linkChecks[entry.id], missing=missingChecks[entry.id];
+    if (link?.url===entry.url) entry.linkHealth={status:link.status,checkedAt:link.checkedAt,scope:'head'};
+    if (!includeUnavailable && link?.url===entry.url && [404,410].includes(link.status) &&
+        missing?.url===entry.url && [404,410].includes(missing.status)) return null;
+    const repo=githubRepository(entry.url), health=repo && quality[repo];
+    if (health) entry.repositoryHealth={...health,scope:'repository'};
+    return includeUnavailable || health?.status!=='unavailable' ? entry : null;
+  };
+}
+// Stream complete records for API clients without retaining the bulk catalog.
+export async function* iterateCatalog({includeUnavailable=false,excludeIndexes=[]}={}) {
+  const enrich=await catalogEnricher({includeUnavailable});
+  const dir=join(root,'data','resources');
+  for (const file of (await readdir(dir)).filter(f=>f.endsWith('.json')).sort()) {
+    const entry=JSON.parse(await readFile(join(dir,file),'utf8'));
+    const result=enrich(entry);
+    if (result) yield result;
+  }
+  const indexes=join(root,'data','indexes');
+  for (const file of (await readdir(indexes)).filter(f=>(f.endsWith('.json') || f.endsWith('.json.gz')) && !excludeIndexes.includes(f)).sort()) {
+    const bytes=await readFile(join(indexes,file));
+    const rows=JSON.parse((file.endsWith('.gz') ? gunzipSync(bytes) : bytes).toString('utf8'));
+    for (const entry of rows) {
+      const result=enrich(entry);
+      if (result) yield result;
     }
   }
-  let licenses = {};
-  try { licenses = JSON.parse(await readFile(join(root, 'data', 'repository-licenses.json'), 'utf8')); }
-  catch (error) { if (error.code !== 'ENOENT') throw error; }
-  for (const entry of entries) {
-    const license = licenses[entry.id];
-    if (license?.url === entry.url && typeof license.license === 'string' &&
-        /^\d{4}-\d{2}-\d{2}$/.test(license.checkedAt)) {
-      entry.repositoryLicense = { url:license.source, license:license.license, checkedAt:license.checkedAt };
-    }
+}
+export async function catalogUrlSet(options={}, select=()=>true) {
+  const urls=new Set();
+  for await (const entry of iterateCatalog(options)) if (select(entry)) urls.add(canonicalUrl(entry.url));
+  return urls;
+}
+export async function searchCatalogStream(params={}, limit=30, offset=0) {
+  const size=limit+offset;
+  let best=[], batch=[], total=0;
+  function consume() {
+    const matches=searchCatalog(batch,params);
+    total+=matches.length;
+    best=rankResults([...best,...matches].sort((a,b)=>evidenceRank(b)-evidenceRank(a) || a.name.localeCompare(b.name)),params.q).slice(0,size);
+    batch=[];
   }
-  let reviews = {};
-  try { reviews = JSON.parse(await readFile(join(root,'data','pricing-reviews.json'),'utf8')); }
-  catch (error) { if (error.code !== 'ENOENT') throw error; }
-  for (const entry of entries) {
-    const review = reviews[entry.id];
-    if (review?.url === entry.url && ['free','freemium','paid'].includes(review.pricing) &&
-        /^\d{4}-\d{2}-\d{2}$/.test(review.checkedAt) && typeof review.note === 'string') {
-      let source;
-      try { source = new URL(review.source); } catch { continue; }
-      if (source.protocol !== 'https:' || source.username || source.password) continue;
-      entry.pricing = review.pricing;
-      entry.pricingEvidence = { scope:'product', url:source.href, checkedAt:review.checkedAt, note:review.note };
-    }
+  for await (const entry of iterateCatalog()) {
+    batch.push(entry);
+    if (batch.length>=2048) consume();
   }
-  const ids = new Set(), urls = new Set();
-  for (const e of entries) {
-    const url = canonicalUrl(e.url);
-    if (ids.has(e.id) || urls.has(url)) throw Error('Duplicate id or URL: ' + e.id);
-    ids.add(e.id); urls.add(url);
-  }
-  let quality = {};
-  try { quality = JSON.parse(await readFile(join(root,'data','github-quality.json'),'utf8')); }
-  catch (error) { if (error.code !== 'ENOENT') throw error; }
-  let linkChecks = {};
-  try { linkChecks = JSON.parse(await readFile(join(root,'data','public-link-checks.json'),'utf8')); }
-  catch (error) { if (error.code !== 'ENOENT') throw error; }
-  let missingChecks = {};
-  try { missingChecks = JSON.parse(await readFile(join(root,'data','confirmed-missing.json'),'utf8')); }
-  catch (error) { if (error.code !== 'ENOENT') throw error; }
-  let rorLinks = {};
-  try { rorLinks = JSON.parse(await readFile(join(root,'data','ror-wikidata-links.json'),'utf8')); }
-  catch (error) { if (error.code !== 'ENOENT') throw error; }
-  return entries.filter(entry => {
-    if (entry.wikidataSource && rorLinks[entry.wikidataSource.item])
-      entry.relatedRor = rorLinks[entry.wikidataSource.item];
-    const link = linkChecks[entry.id];
-    if (link?.url === entry.url) entry.linkHealth = {status:link.status,checkedAt:link.checkedAt,scope:'head'};
-    const missing = missingChecks[entry.id];
-    if (!includeUnavailable && link?.url === entry.url && [404,410].includes(link.status) &&
-        missing?.url === entry.url && [404,410].includes(missing.status)) return false;
-    const repo = githubRepository(entry.url), check = repo && quality[repo];
-    if (check) entry.repositoryHealth = { ...check, scope:'repository' };
-    return includeUnavailable || check?.status !== 'unavailable';
-  }).sort((a, b) => evidenceRank(b)-evidenceRank(a) || a.name.localeCompare(b.name));
+  if (batch.length) consume();
+  return {total,resources:best.slice(offset,offset+limit)};
+}
+export async function findCatalogResource(id) {
+  for await (const entry of iterateCatalog()) if (entry.id===id) return entry;
+  return null;
 }
 export function searchCatalog(entries, params = {}) {
   const words = String(params.q || '').toLowerCase().trim().split(/\s+/).filter(Boolean);

@@ -1,7 +1,7 @@
 import { execFileSync } from 'node:child_process';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { root, loadCatalog, canonicalUrl, DOMAINS } from '../src/catalog.js';
+import { root, catalogUrlSet, canonicalUrl, DOMAINS } from '../src/catalog.js';
 import { parseCurated } from '../src/curation.js';
 
 let token = process.env.GITHUB_TOKEN;
@@ -47,8 +47,7 @@ async function worker() {
 }
 await Promise.all(Array.from({length:4},worker));
 // Keep existing resources from every other source in the deduplication set.
-const existing = new Set((await loadCatalog({includeUnavailable:true,excludeIndexes:['curated-resources.json']}))
-  .map(e => canonicalUrl(e.url)));
+const existing = await catalogUrlSet({includeUnavailable:true,excludeIndexes:['curated-resources.json']});
 const records = [], manifest = [];
 const notices = join(root,'third-party/curated');
 await mkdir(notices,{recursive:true});

@@ -8,13 +8,14 @@ let evidence = {};
 try { evidence = JSON.parse(await readFile(file, 'utf8')); }
 catch (error) { if (error.code !== 'ENOENT') throw error; }
 const limit = Number(process.env.LIST_CHECK_LIMIT || 60);
-const lists = (await loadCatalog()).filter(e => {
+const lists = await loadCatalog({select:e=>e.type==='list'});
+const eligible = lists.filter(e => {
   const u = new URL(e.url);
   return e.type === 'list' && u.protocol === 'https:' && !u.username && !u.password && !u.port &&
     ['github.com', 'fmhy.net'].includes(u.hostname) && (!e.pricing || ['unknown','free'].includes(e.pricing));
 });
 const groups = new Map();
-for (const e of lists) {
+for (const e of eligible) {
   const group = e.domain || 'ai';
   if (!groups.has(group)) groups.set(group, []);
   groups.get(group).push(e);

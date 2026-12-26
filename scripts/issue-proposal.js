@@ -1,6 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { root, validateResource, canonicalUrl, loadCatalog } from '../src/catalog.js';
+import { root, validateResource, canonicalUrl, iterateCatalog } from '../src/catalog.js';
 import { writeProposal } from '../src/review.js';
 const event = JSON.parse(await readFile(process.env.GITHUB_EVENT_PATH,'utf8'));
 const issue = event.issue;
@@ -16,6 +16,8 @@ resource.reviewedAt = null;
 if (/^[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,37}[a-zA-Z0-9])?$/.test(issue.user?.login || '')) resource.contributor = issue.user.login;
 const errors = validateResource(resource);
 if (errors.length) throw Error(errors.join(', '));
-if ((await loadCatalog()).some(e => e.id === resource.id || canonicalUrl(e.url) === canonicalUrl(resource.url))) throw Error('Duplicate resource');
+for await (const e of iterateCatalog()) {
+  if (e.id===resource.id || canonicalUrl(e.url)===canonicalUrl(resource.url)) throw Error('Duplicate resource');
+}
 await writeProposal(resource);
 console.log('Prepared resource for maintainer review.');

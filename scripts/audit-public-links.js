@@ -1,13 +1,18 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { root, loadCatalog } from '../src/catalog.js';
+import { root, iterateCatalog } from '../src/catalog.js';
 import { checkableUrl, probePublicUrl } from '../src/public-links.js';
 import { balancedAuditQueue } from '../src/audit-queue.js';
 const path = join(root,'data/public-link-checks.json');
 let previous = {};
 try { previous = JSON.parse(await readFile(path,'utf8')); }
 catch (error) { if (error.code !== 'ENOENT') throw error; }
-const entries = await loadCatalog({includeUnavailable:true});
+const entries=[], current=new Set();
+for await (const entry of iterateCatalog({includeUnavailable:true})) {
+  current.add(entry.id);
+  if (!entry.pack && !entry.crossrefSource && !entry.dataciteSource && !entry.gutenbergSource &&
+      !entry.worldBankSource && !entry.censusSource && !entry.rorSource) entries.push(entry);
+}
 const limitArg = process.argv.find(a => a.startsWith('--limit='));
 const limit = limitArg ? Number(limitArg.slice(8)) : 250;
 if (!Number.isInteger(limit) || limit < 1 || limit > 5000) throw Error('Limit must be 1 to 5000');
@@ -45,7 +50,6 @@ async function worker() {
   }
 }
 await Promise.all(Array.from({length:concurrency},worker));
-const current = new Set(entries.map(e => e.id));
 for (const id of Object.keys(next)) if (!current.has(id)) delete next[id];
 await writeFile(path,JSON.stringify(next,null,2)+'\n');
 console.log('Checked '+done+' public HTTPS links. Redirects were not followed.');

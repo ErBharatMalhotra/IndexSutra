@@ -3,20 +3,20 @@ import { gzipSync } from 'node:zlib';
 import { join, dirname } from 'node:path';
 import { root, TYPES, LABELS, DOMAINS, domainOf, loadCatalog, badgeSvg } from '../src/catalog.js';
 import { resourcePage, topicPage, topicsIndex, sitemap, html } from '../src/static-pages.js';
-import { coverage } from '../src/coverage.js';
-import { bookLanguages } from '../src/gutenberg.js';
 import { sourceKind, SOURCES } from '../src/provenance.js';
 import { resourceBucket, isVirtualResource } from '../public/resource-buckets.js';
 import { createBuildStats, recordCopiedFiles } from '../src/build-stats.js';
-import { createPackFilter } from '../public/pack-filter.js';
+import { scanPackedBuild } from '../src/packed-build.js';
 import { resourceIdentifiers } from '../public/resource-identifiers.js';
-import { qualityReport, qualityPage } from '../src/quality-report.js';
-const entries = await loadCatalog();
+import { qualityPage } from '../src/quality-report.js';
+const { readFile } = await import('node:fs/promises');
+const packRegistry = JSON.parse(await readFile(join(root,'data','pack-registry.json'),'utf8'));
+const entries = await loadCatalog({excludeIndexes:packRegistry.map(p=>p.file)});
+if (entries.some(e=>e.pack)) throw Error('Unregistered catalog pack');
+const packed = await scanPackedBuild(entries,packRegistry);
 const legacyEntries = entries.filter(e => !isVirtualResource(e));
 const virtualEntries = entries.filter(e => isVirtualResource(e) && !e.pack);
-const { readFile } = await import('node:fs/promises');
 const contributors = JSON.parse(await readFile(join(root,'data','contributors.json'),'utf8'));
-const packRegistry = JSON.parse(await readFile(join(root,'data','pack-registry.json'),'utf8'));
 const remotePacks = process.env.INDEXSUTRA_PACK_REMOTE === '1';
 const repo = process.env.GITHUB_REPOSITORY, sha = process.env.GITHUB_SHA;
 if (remotePacks && (!/^[\w.-]+\/[\w.-]+$/.test(repo || '') || !/^[a-f0-9]{40}$/.test(sha || '')))
@@ -36,24 +36,16 @@ async function write(path, content) {
   buildStats.record(path,Buffer.byteLength(content));
 }
 const json = value => JSON.stringify(value, null, 2) + '\n';
-const packs = [];
-const packFilters = {};
-let packOrder = entries.length;
+const {packs,filters:packFilters}=packed;
 for (const spec of packRegistry) {
   if (!/^[a-z0-9-]+$/.test(spec.id) || !/^[a-z0-9-]+\.json\.gz$/.test(spec.file) ||
       !Object.hasOwn(DOMAINS,spec.domain) || !Object.hasOwn(SOURCES,spec.source)) throw Error('Invalid pack registry');
-  const members = entries.filter(e => e.pack === spec.id);
-  if (!members.length || members.some(e => !e.virtual || domainOf(e) !== spec.domain ||
-      sourceKind(e) !== spec.source || !e.id.startsWith(spec.prefix))) throw Error('Invalid pack members: ' + spec.id);
-  packFilters[spec.id] = createPackFilter(members);
   const url = remotePacks
     ? 'https://raw.githubusercontent.com/' + repo + '/' + sha + '/data/indexes/' + spec.file
     : './packs/' + spec.file;
-  packs.push({...spec,url,count:members.length,orderBase:packOrder});
-  packOrder += members.length;
+  packs.find(p=>p.id===spec.id).url=url;
   if (!remotePacks) await write('packs/' + spec.file,await readFile(join(root,'data/indexes',spec.file)));
 }
-if (entries.some(e => e.pack && !packs.some(p => p.id === e.pack))) throw Error('Unregistered catalog pack');
 await write('data/packs.json',json(packs));
 await write('data/ukdata-redirects.json',await readFile(join(root,'data/ukdata-redirects.json')));
 await write('data/pack-filters.json.gz',gzipSync(JSON.stringify(packFilters)));
@@ -85,28 +77,20 @@ await write('data/contributors.json', json(contributors));
 await write('api/v1/contributors.json', json(contributors.map(c => ({ ...c,
   contributions:entries.filter(e => e.contributor?.toLowerCase() === c.handle.toLowerCase()).length }))));
 const browse = Object.keys(DOMAINS).map(domain => {
-  const members = entries.filter(e => domainOf(e) === domain);
-  const tags = new Map();
-  for (const e of members) for (const tag of e.tags) {
-    if ([domain,'api','curated-list'].includes(tag)) continue;
-    tags.set(tag, (tags.get(tag) || 0) + 1);
-  }
-  return { domain, label: DOMAINS[domain], count: members.length,
+  const {count=0,tags=new Map()}=packed.browseCounts.get(domain) || {};
+  return { domain, label: DOMAINS[domain], count,
     sections: [...tags].sort((a,b) => b[1]-a[1] || a[0].localeCompare(b[0])).map(([tag,count]) => ({tag,count})) };
 });
 await write('data/browse.json', json(browse));
-const languageCounts = new Map();
-for (const e of entries) for (const language of bookLanguages(e.gutenbergSource?.language))
-  languageCounts.set(language,(languageCounts.get(language) || 0)+1);
-const sourceCounts = new Map();
-for (const e of entries) { const key = sourceKind(e); sourceCounts.set(key,(sourceCounts.get(key) || 0)+1); }
+const languageCounts=packed.languageCounts;
+const sourceCounts=new Map(Object.entries(packed.coverage.total.bySource));
 await write('data/taxonomy.json', json({ sources:[...sourceCounts].sort((a,b) => b[1]-a[1]).map(([source,count]) => ({source,label:SOURCES[source],count})),
   languages:[...languageCounts].sort((a,b) => b[1]-a[1]).map(([language,count]) => ({language,count})),
   types: TYPES.map(type => ({ type, label: LABELS[type] })),
-  domains: Object.entries(DOMAINS).map(([domain, label]) => ({ domain, label, count: entries.filter(e => domainOf(e) === domain).length })) }));
+  domains: Object.entries(DOMAINS).map(([domain, label]) => ({ domain, label, count: packed.coverage.domains[domain].resources })) }));
 await write('api/v1/resources.json', JSON.stringify({ version: 1, count: legacyEntries.length, resources: legacyEntries }));
-await write('api/v1/coverage.json',json(coverage(entries)));
-const quality=qualityReport(entries);
+await write('api/v1/coverage.json',json(packed.coverage));
+const quality=packed.quality;
 await write('api/v1/quality.json',json(quality));
 await write('quality/index.html',qualityPage(quality));
 await write('api/v1/types.json', json(TYPES.map(type => ({ type, label: LABELS[type], count: legacyEntries.filter(e => e.type === type).length }))));
@@ -133,7 +117,7 @@ for (const [bucket, resources] of [...buckets].sort(([a],[b]) => a.localeCompare
 await write('api/v2/manifest.json',json({version:2,total:legacyEntries.length+virtualEntries.length,
   base:{count:legacyEntries.length,path:'../v1/resources.json'},
   delta:{count:virtualEntries.length,hash:'fnv1a32-high-byte',shards}}));
-await write('api/v3/manifest.json',json({version:3,total:entries.length,
+await write('api/v3/manifest.json',json({version:3,total:packed.total,
   base:'../v2/manifest.json',packUrlsRelativeTo:'site-root',packs}));
 let base = process.env.INDEXSUTRA_SITE_URL || '';
 if (base) {
@@ -204,10 +188,10 @@ for (const handle of new Set([...entries.map(e => e.contributor), ...contributor
 }
 const config = { repository: process.env.INDEXSUTRA_REPOSITORY || process.env.GITHUB_REPOSITORY || '' };
 await write('data/config.json', json(config));
-const report = {...buildStats.report(),resources:entries.length};
+const report = {...buildStats.report(),resources:packed.total};
 const maxBytes = Number(process.env.INDEXSUTRA_MAX_SITE_BYTES || 0);
 if (maxBytes && report.bytes >= maxBytes) throw Error('Site exceeds byte budget: ' + report.bytes + ' >= ' + maxBytes);
 // The report excludes its own small file.
 await writeFile(join(dist,'build-stats.json'),json(report));
 console.log('Site size: ' + report.bytes + ' bytes in ' + report.files + ' files.');
-console.log('Built ' + entries.length + ' resources into dist/.');
+console.log('Built ' + packed.total + ' resources into dist/.');

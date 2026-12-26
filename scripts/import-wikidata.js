@@ -1,6 +1,6 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { root, loadCatalog, canonicalUrl, DOMAINS } from '../src/catalog.js';
+import { root, catalogUrlSet, canonicalUrl, DOMAINS } from '../src/catalog.js';
 const read = async path => JSON.parse(await readFile(join(root,path),'utf8'));
 const write = async (path,data) => writeFile(join(root,path),JSON.stringify(data,null,2)+'\n');
 const classes = await read('data/wikidata-classes.json');
@@ -48,8 +48,8 @@ for (let i=0; i<classes.length; i++) {
   console.log(c.id+' '+c.label+': '+rows.length+' rows');
   await sleep(2200);
 }
-const existing = new Set((await loadCatalog({includeUnavailable:true,excludeIndexes:['wikidata.json',
-  ...Object.keys(DOMAINS).map(d => 'papers-'+d+'.json')]})).map(e => canonicalUrl(e.url)));
+const existing = await catalogUrlSet({includeUnavailable:true,excludeIndexes:['wikidata.json',
+  ...Object.keys(DOMAINS).map(d => 'papers-'+d+'.json')]});
 const items = new Set(), records = [];
 for (const c of classes) for (const row of snapshots[c.id]?.rows || []) {
   if (!/^Q[0-9]+$/.test(row.id) || items.has(row.id) || !row.label.trim()) continue;

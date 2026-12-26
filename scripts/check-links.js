@@ -1,21 +1,20 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { createHash } from 'node:crypto';
-import { root, loadCatalog } from '../src/catalog.js';
+import { root, iterateCatalog } from '../src/catalog.js';
 
 const hosts = new Set(JSON.parse(await readFile(join(root, 'data/check-hosts.json'), 'utf8')));
 const baselinePath = process.env.INDEXSUTRA_LINK_BASELINE || join(root, 'data/link-baseline.json');
 let baseline = {};
 try { baseline = JSON.parse(await readFile(baselinePath, 'utf8')); }
 catch (error) { if (error.code !== 'ENOENT') throw error; }
-const entries = await loadCatalog();
 const results = [];
 const daily = process.argv.includes('--daily');
 const shard = Math.floor(Date.now() / 86400000) % 7;
 const inShard = id => createHash('sha256').update(id).digest().readUInt32BE(0) % 7 === shard;
 const nextBaseline = { ...baseline };
 // Only explicitly approved hosts are contacted. Redirects are reported, never followed.
-for (const entry of entries) {
+for await (const entry of iterateCatalog()) {
   if (daily && !inShard(entry.id)) continue;
   const url = new URL(entry.source);
   let result = { id: entry.id, url: url.href, status: 'skipped-host' };

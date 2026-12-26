@@ -159,3 +159,14 @@ NLM is the source and does not endorse IndexSutra. See the
 The manifest records release version, upstream ETags and SHA-256 hashes.
 Run `npm run import:mesh -- --refresh` for the weekly release check.
 
+## UniProtKB/Swiss-Prot
+
+Reviewed protein metadata is indexed from the
+[UniProt Consortium](https://www.uniprot.org/UniProt/) under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The catalog retains accessions, names, gene aliases, organism identifiers,
+existence evidence and release information. Protein sequences are not imported.
+Metadata has been reformatted for discovery. The manifest records the release,
+expected and processed counts and stream SHA-256. Run
+`npm run import:uniprot -- --refresh` for the weekly release check.
+

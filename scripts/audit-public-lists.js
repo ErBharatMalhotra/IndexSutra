@@ -6,7 +6,7 @@ const token = process.env.GITHUB_TOKEN || spawnSync('gh',['auth','token'],{encod
 if (!token) throw Error('Set GITHUB_TOKEN or sign in with gh');
 const file = join(root,'data','list-access.json');
 const evidence = await readJson(file,{});
-const targets = (await loadCatalog()).filter(e => {
+const targets = (await loadCatalog({select:e=>e.type==='list'})).filter(e => {
   const u = new URL(e.url), parts = u.pathname.split('/').filter(Boolean);
   return e.type === 'list' && u.hostname === 'github.com' && parts.length === 2 &&
     parts.every(p => /^[\w.-]+$/.test(p));

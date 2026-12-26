@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { root, loadCatalog, canonicalUrl } from '../src/catalog.js';
+import { root, catalogUrlSet, canonicalUrl } from '../src/catalog.js';
 import { censusRecord } from '../src/census.js';
 const feed = 'https://api.census.gov/data.json', manifest = join(root,'data/census-manifest.json');
 let previous = {};
@@ -15,8 +15,7 @@ const response = await fetch(feed,{signal:AbortSignal.timeout(120000)});
 if (!response.ok) throw Error('Census HTTP '+response.status);
 const data = await response.json();
 if (!Array.isArray(data.dataset) || data.dataset.length < 1000) throw Error('Incomplete Census catalog');
-const existing = new Set((await loadCatalog({includeUnavailable:true,excludeIndexes:['census.json']}))
-  .map(e => canonicalUrl(e.url)));
+const existing = await catalogUrlSet({includeUnavailable:true,excludeIndexes:['census.json']});
 const records = [], seen = new Set();
 for (const item of data.dataset) {
   const r = censusRecord(item);

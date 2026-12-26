@@ -1,0 +1,12 @@
+{
+  "checkedAt": "2026-12-26T11:45:43.917Z",
+  "release": "2026_04",
+  "expected": 576073,
+  "scanned": 576073,
+  "indexed": 576073,
+  "skipped": 0,
+  "sha256": "ab03c02374291caa6fdcc791236f5540275f6636265242445de654795901022b",
+  "source": "https://rest.uniprot.org/uniprotkb/stream?query=reviewed%3Atrue&format=tsv&fields=accession%2Cprotein_name%2Cgene_names%2Corganism_name%2Corganism_id%2Cprotein_existence%2Cannotation_score",
+  "attribution": "UniProt Consortium · CC BY 4.0",
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+}
