@@ -471,6 +471,8 @@ async function openResource(id) {
       (e.debianSource ? '<p class="detail-meta">Debian ' + escapeHtml(e.debianSource.suite) +
         ' · ' + escapeHtml(e.debianSource.version) + ' · ' + escapeHtml(e.debianSource.architecture) +
         ' · Section ' + escapeHtml(e.debianSource.section) + '. Check the package copyright for license terms.</p>' : '') +
+      (e.articSource ? '<p class="detail-meta">Art Institute of Chicago · ' + escapeHtml(e.articSource.department) +
+        ' · Public-domain flag from museum metadata. Image rights should be checked at the source.</p>' : '') +
       (e.openAlexJournalSource ? '<p class="detail-meta">OpenAlex reports DOAJ inclusion' +
         (e.openAlexJournalSource.issn ? ' · ISSN ' + escapeHtml(e.openAlexJournalSource.issn) : '') +
         ' · ' + escapeHtml(e.openAlexJournalSource.worksCount) + ' indexed works.</p>' : '') +

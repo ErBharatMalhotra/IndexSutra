@@ -1,5 +1,12 @@
 [
   {
+    "id": "aic-artworks",
+    "file": "aic-artworks.json.gz",
+    "domain": "arts",
+    "source": "artic",
+    "prefix": "aic-artwork-"
+  },
+  {
     "id": "canada-agriculture",
     "file": "canada-agriculture.json.gz",
     "domain": "agriculture",

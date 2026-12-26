@@ -1,0 +1,10 @@
+{
+  "checkedAt": "2026-12-26T09:35:36.537Z",
+  "source": "https://artic-api-data.s3.amazonaws.com/artic-api-data.tar.bz2",
+  "etag": "\"6edafe41cc9dbc40d4f74be04adddbca-24\"",
+  "sha256": "c876ff3284fe8921740f54744a4643a0c4425d3402e276b03928090c84d949e9",
+  "scanned": 140380,
+  "indexed": 62311,
+  "metadataLicense": "CC0",
+  "scope": "Artwork metadata flagged is_public_domain. Images and descriptive essays are not imported."
+}

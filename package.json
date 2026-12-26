@@ -59,7 +59,8 @@
     "import:doaj-journals": "node scripts/import-doaj-journals.js",
     "download:openlibrary-dump": "node scripts/download-openlibrary-dump.js",
     "import:openlibrary-dump": "node scripts/import-openlibrary-dump.js",
-    "import:debian": "node scripts/import-debian.js"
+    "import:debian": "node scripts/import-debian.js",
+    "import:artic": "node scripts/import-artic.js"
   },
   "devDependencies": {
     "fflate": "^0.8.4",
