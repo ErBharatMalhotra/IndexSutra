@@ -6,6 +6,7 @@ import { bookLanguages } from './gutenberg.js';
 import { sourceKind } from './provenance.js';
 import { rankResults } from '../public/search-ranking.js';
 import { searchableText } from '../public/pack-filter.js';
+import { matchesPricing } from '../public/pricing-filter.js';
 
 export const root = fileURLToPath(new URL('../', import.meta.url));
 export const TYPES = ['tool', 'agent', 'mcp', 'skill', 'api', 'model', 'dataset', 'framework', 'plugin', 'prompt', 'workflow', 'project', 'list', 'website', 'course', 'book', 'paper', 'reference', 'community', 'software', 'service'];
@@ -165,7 +166,7 @@ export function searchCatalog(entries, params = {}) {
       (!params.language || bookLanguages(e.gutenbergSource?.language).includes(params.language)) &&
       (!params.source || sourceKind(e) === params.source) &&
       (!params.tag || e.tags.includes(String(params.tag).toLowerCase())) &&
-      (!params.pricing || e.pricing === params.pricing) &&
+      matchesPricing(e, params.pricing) &&
       (!params.quality || (params.quality === 'reachable-link' && e.linkHealth?.status >= 200 && e.linkHealth.status < 300) ||
         (params.quality === 'public-repo' && e.repositoryHealth?.status === 'public') ||
         (params.quality === 'active-repo' && e.repositoryHealth?.status === 'public' && !e.repositoryHealth.archived)) &&

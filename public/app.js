@@ -4,6 +4,7 @@ import { fmhyPages, fmhyUrl, parseFmhyLive } from './fmhy-live.js';
 import { packSearchRow } from './pack-search.js';
 import { rankResults } from './search-ranking.js';
 import { packMayMatch, searchableText } from './pack-filter.js';
+import { matchesPricing, PRICING_OPTIONS } from './pricing-filter.js';
 const taxonomy = await (await fetch('./data/taxonomy.json')).json();
 const packs = await (await fetch('./data/packs.json')).json();
 const packCache = new Map();
@@ -217,7 +218,7 @@ function matches(e) {
     text = searchableText(e);
     searchText.set(e,text);
   }
-  return (!activeSource || e.sourceKind === activeSource) && (!activeLanguage || e.languages?.includes(activeLanguage)) && (!activeType || e.type === activeType) && (!activeDomain || domainOf(e) === activeDomain) && (!activeTag || e.tags.includes(activeTag)) && (!activePricing || (e.pricing || 'unknown') === activePricing) &&
+  return (!activeSource || e.sourceKind === activeSource) && (!activeLanguage || e.languages?.includes(activeLanguage)) && (!activeType || e.type === activeType) && (!activeDomain || domainOf(e) === activeDomain) && (!activeTag || e.tags.includes(activeTag)) && matchesPricing(e, activePricing) &&
     (!activeQuality || (activeQuality === 'reachable-link' ? e.linkHealth?.status >= 200 && e.linkHealth.status < 300 :
       e.repositoryHealth?.status === 'public' && (activeQuality !== 'active-repo' || !e.repositoryHealth.archived))) &&
     query.toLowerCase().trim().split(/\s+/).filter(Boolean).every(w => text.includes(w));
@@ -261,7 +262,7 @@ function explore() {
     taxonomy.domains.map(d => '<option value="' + d.domain + '"' + (d.domain === activeDomain ? ' selected' : '') + '>' + escapeHtml(d.label) + ' (' + d.count + ')</option>').join('') + '</select></div>' +
     '<div class="filters" aria-label="Resource categories">' + ['',...TYPES].map(t => '<button class="chip" data-type="' + t + '" aria-pressed="false">' + (t ? LABELS[t] : 'All resources') + '</button>').join('') + '</div>' +
     '<div class="filter-row"><label for="pricing-filter">Pricing / access</label><select id="pricing-filter"><option value="">Any pricing</option>' +
-    ['free','freemium','paid','unknown'].map(p => '<option value="' + p + '"' + (p === activePricing ? ' selected' : '') + '>' + p[0].toUpperCase() + p.slice(1) + '</option>').join('') + '</select></div>' +
+    PRICING_OPTIONS.map(p => '<option value="' + p + '"' + (p === activePricing ? ' selected' : '') + '>' + (p === 'free-available' ? 'Free or free tier' : p[0].toUpperCase() + p.slice(1)) + '</option>').join('') + '</select></div>' +
     '<div class="filter-row"><label for="source-filter">Catalog source</label><select id="source-filter"><option value="">All sources</option>' +
     [...sources.values()].map(s => '<option value="' + s.source + '"' + (s.source === activeSource ? ' selected' : '') + '>' + escapeHtml(s.label) + ' (' + s.count + ')</option>').join('') + '</select></div>' +
     '<div class="filter-row"><label for="language-filter">Book language</label><select id="language-filter"><option value="">Any language</option>' +
@@ -549,7 +550,7 @@ function renderRoute() {
     activeDomain = Object.hasOwn(DOMAINS, params.get('domain')) ? params.get('domain') : '';
     activeType = TYPES.includes(params.get('type')) ? params.get('type') : '';
     query = params.get('q') || '';
-    activePricing = ['free','freemium','paid','unknown'].includes(params.get('pricing')) ? params.get('pricing') : '';
+    activePricing = PRICING_OPTIONS.includes(params.get('pricing')) ? params.get('pricing') : '';
     activeLanguage = languages.has(params.get('language')) ? params.get('language') : '';
     activeSource = sources.has(params.get('source')) ? params.get('source') : '';
     activeQuality = ['public-repo','active-repo','reachable-link'].includes(params.get('quality')) ? params.get('quality') : '';

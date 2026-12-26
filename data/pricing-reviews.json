@@ -1,4 +1,25 @@
 {
+  "api-open-meteo-9062de7246": {
+    "url": "https://open-meteo.com/",
+    "pricing": "freemium",
+    "source": "https://open-meteo.com/en/pricing",
+    "checkedAt": "2026-12-26",
+    "note": "Free API is for non-commercial use, limited to 10,000 calls per day. Commercial use requires a subscription."
+  },
+  "api-frankfurter-9eeab4d982": {
+    "url": "https://frankfurter.dev/",
+    "pricing": "free",
+    "source": "https://frankfurter.dev/",
+    "checkedAt": "2026-12-26",
+    "note": "Public exchange-rate API is free and does not require an API key. Rates are reference rates."
+  },
+  "api-nasa-6db62fa479": {
+    "url": "https://api.nasa.gov/",
+    "pricing": "free",
+    "source": "https://api.nasa.gov/assets/html/authentication.html",
+    "checkedAt": "2026-12-26",
+    "note": "Public NASA data can be explored without authentication; DEMO_KEY has lower limits. Registered keys have service-specific limits."
+  },
   "gemini-api": {
     "url": "https://ai.google.dev/gemini-api/docs",
     "pricing": "freemium",
