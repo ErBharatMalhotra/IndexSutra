@@ -1,9 +1,11 @@
+import { resourceIdentifiers } from './resource-identifiers.js';
 const normalize = value => String(value || '').normalize('NFKC').toLowerCase().trim().replace(/\s+/g,' ');
 export function rankResults(entries, query) {
   const phrase = normalize(query);
   if (!phrase) return entries;
   const words = phrase.split(' ');
   function score(entry) {
+    if ([entry.id,...resourceIdentifiers(entry)].some(id => normalize(id)===phrase)) return 1200;
     const title = normalize(entry.name);
     let points = title === phrase ? 1000 : title.startsWith(phrase) ? 500 : title.includes(phrase) ? 250 : 0;
     for (const word of words) {

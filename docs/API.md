@@ -54,3 +54,7 @@ Run `node scripts/mcp.js` from the project directory. Configure your MCP client 
 ```
 
 Available tools are `search_resources`, `get_resource`, `list_categories` and `list_domains`. The server reads only the local catalog. On Windows, escape backslashes in JSON or use forward slashes in the path.
+# Identifier search
+
+The catalog search also matches IndexSutra IDs and recorded source identifiers, including DOI, ClinicalTrials.gov, ROR, RFC, OpenAlex and Open Library identifiers. Use the identifier as the `q` parameter. Search uses the metadata recorded in the snapshot and does not resolve external URLs.
+

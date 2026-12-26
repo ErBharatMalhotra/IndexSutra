@@ -9,6 +9,7 @@ import { sourceKind, SOURCES } from '../src/provenance.js';
 import { resourceBucket, isVirtualResource } from '../public/resource-buckets.js';
 import { createBuildStats, recordCopiedFiles } from '../src/build-stats.js';
 import { createPackFilter } from '../public/pack-filter.js';
+import { resourceIdentifiers } from '../public/resource-identifiers.js';
 import { qualityReport, qualityPage } from '../src/quality-report.js';
 const entries = await loadCatalog();
 const legacyEntries = entries.filter(e => !isVirtualResource(e));
@@ -63,6 +64,7 @@ for (const [order,e] of entries.entries()) {
   staticSearch.push({
   order,virtual:e.virtual || undefined,
   id:e.id,name:e.name,summary:e.summary,url:e.url,type:e.type,domain:domainOf(e),tags:e.tags,aliases:e.aliases,
+    identifiers:resourceIdentifiers(e),
   languages:e.gutenbergSource ? bookLanguages(e.gutenbergSource.language) : undefined,
   sourceKind:sourceKind(e),
   pricing:e.pricing,reviewedAt:e.reviewedAt,contributor:e.contributor,

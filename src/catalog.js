@@ -5,6 +5,7 @@ import { githubRepository, evidenceRank } from './quality.js';
 import { bookLanguages } from './gutenberg.js';
 import { sourceKind } from './provenance.js';
 import { rankResults } from '../public/search-ranking.js';
+import { searchableText } from '../public/pack-filter.js';
 
 export const root = fileURLToPath(new URL('../', import.meta.url));
 export const TYPES = ['tool', 'agent', 'mcp', 'skill', 'api', 'model', 'dataset', 'framework', 'plugin', 'prompt', 'workflow', 'project', 'list', 'website', 'course', 'book', 'paper', 'reference', 'community', 'software', 'service'];
@@ -158,7 +159,7 @@ export async function loadCatalog({excludeIndexes = [], includeUnavailable = fal
 export function searchCatalog(entries, params = {}) {
   const words = String(params.q || '').toLowerCase().trim().split(/\s+/).filter(Boolean);
   const filtered = entries.filter(e => {
-    const haystack = [e.name, e.summary, e.type, domainOf(e), e.curatedSource?.section, ...(e.tags || []), ...(e.aliases || [])].join(' ').toLowerCase();
+    const haystack = searchableText(e);
     return (!params.type || e.type === params.type) &&
       (!params.domain || domainOf(e) === params.domain) &&
       (!params.language || bookLanguages(e.gutenbergSource?.language).includes(params.language)) &&

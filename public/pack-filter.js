@@ -1,3 +1,4 @@
+import { resourceIdentifiers } from './resource-identifiers.js';
 // A negative result is definitive for the indexed lowercase substring text.
 function hashes(gram, size) {
   let a=2166136261, b=5381;
@@ -14,7 +15,7 @@ function grams(text) {
   return out;
 }
 export function searchableText(e) {
-  return [e.name,e.summary,e.type,e.domain || 'ai',e.curatedSource?.section,
+  return [e.name,e.summary,e.id,e.type,e.domain || 'ai',e.curatedSource?.section,...resourceIdentifiers(e),
     ...(e.tags || []),...(e.aliases || [])].join(' ').toLowerCase();
 }
 export function createPackFilter(entries) {

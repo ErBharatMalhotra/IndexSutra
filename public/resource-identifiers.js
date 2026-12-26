@@ -1,0 +1,15 @@
+// Only documented identifier fields are searchable. Avoid indexing arbitrary source payloads.
+export function resourceIdentifiers(e) {
+  if (Array.isArray(e.identifiers)) return e.identifiers;
+  const fields=[
+    e.crossrefSource?.doi,e.dataciteSource?.doi,e.clinicalTrialSource?.id,e.rorSource?.id,
+    e.rfcSource?.number != null ? 'RFC '+e.rfcSource.number : null,
+    e.gutenbergSource?.id != null ? 'Gutenberg '+e.gutenbergSource.id : null,
+    e.openLibrarySource?.work,e.openLibraryDumpSource?.work,e.openAlexSource?.id,
+    e.openAlexJournalSource?.id,e.openAlexJournalSource?.issn,e.debianSource?.sourcePackage,
+    e.articSource?.id,e.worldBankSource?.code,e.worldBankProjectSource?.id,
+    e.geoNamesSource?.id,e.gbifSource?.key,e.usgsSource?.id,e.glottologSource?.code
+  ];
+  return [...new Set(fields.filter(v => (typeof v==='string' || typeof v==='number') &&
+    String(v).length>0 && String(v).length<=120).map(String))];
+}
