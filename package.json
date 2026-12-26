@@ -55,7 +55,8 @@
     "import:clinical-trials": "node scripts/import-clinical-trials.js",
     "import:canada": "node scripts/import-canada-data.js",
     "import:ukdata": "node scripts/import-uk-data.js",
-    "import:openalex": "node scripts/import-openalex.js"
+    "import:openalex": "node scripts/import-openalex.js",
+    "import:doaj-journals": "node scripts/import-doaj-journals.js"
   },
   "devDependencies": {
     "fflate": "^0.8.4",

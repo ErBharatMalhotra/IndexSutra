@@ -41,12 +41,15 @@ const titleRules=[
   [/\b(video games?|game design|esports|gaming)\b/i,'gaming'],
   [/\b(sports analytics|athletic performance|sports training)\b/i,'sports']
 ];
+export function openAlexDomain(name, field, subfield) {
+  return titleRules.find(([rule]) => rule.test(name))?.[1] || subfields[subfield] || fieldDomains[field];
+}
 export function openAlexTopic(item, existingDomain) {
   const id=String(item?.id || '').match(/^https:\/\/openalex\.org\/(T\d+)$/)?.[1];
   const name=String(item?.display_name || '').replace(/\s+/g,' ').trim();
   const field=String(item?.field?.display_name || '');
   const subfield=String(item?.subfield?.display_name || '');
-  const domain=existingDomain || titleRules.find(([rule]) => rule.test(name))?.[1] || subfields[subfield] || fieldDomains[field];
+  const domain=existingDomain || openAlexDomain(name,field,subfield);
   if (!id || !name || !domain || !field || !subfield ||
       !Number.isSafeInteger(item.works_count) || item.works_count<0) return null;
   const url='https://openalex.org/'+id;

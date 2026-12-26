@@ -742,6 +742,237 @@
     "prefix": "ctgov-080-nct-"
   },
   {
+    "id": "doajjournal-agriculture",
+    "file": "doajjournal-agriculture.json.gz",
+    "domain": "agriculture",
+    "source": "doajjournals",
+    "prefix": "doajjournal-agriculture-"
+  },
+  {
+    "id": "doajjournal-ai",
+    "file": "doajjournal-ai.json.gz",
+    "domain": "ai",
+    "source": "doajjournals",
+    "prefix": "doajjournal-ai-"
+  },
+  {
+    "id": "doajjournal-arts",
+    "file": "doajjournal-arts.json.gz",
+    "domain": "arts",
+    "source": "doajjournals",
+    "prefix": "doajjournal-arts-"
+  },
+  {
+    "id": "doajjournal-astronomy",
+    "file": "doajjournal-astronomy.json.gz",
+    "domain": "astronomy",
+    "source": "doajjournals",
+    "prefix": "doajjournal-astronomy-"
+  },
+  {
+    "id": "doajjournal-biology",
+    "file": "doajjournal-biology.json.gz",
+    "domain": "biology",
+    "source": "doajjournals",
+    "prefix": "doajjournal-biology-"
+  },
+  {
+    "id": "doajjournal-business",
+    "file": "doajjournal-business.json.gz",
+    "domain": "business",
+    "source": "doajjournals",
+    "prefix": "doajjournal-business-"
+  },
+  {
+    "id": "doajjournal-data",
+    "file": "doajjournal-data.json.gz",
+    "domain": "data",
+    "source": "doajjournals",
+    "prefix": "doajjournal-data-"
+  },
+  {
+    "id": "doajjournal-design",
+    "file": "doajjournal-design.json.gz",
+    "domain": "design",
+    "source": "doajjournals",
+    "prefix": "doajjournal-design-"
+  },
+  {
+    "id": "doajjournal-development",
+    "file": "doajjournal-development.json.gz",
+    "domain": "development",
+    "source": "doajjournals",
+    "prefix": "doajjournal-development-"
+  },
+  {
+    "id": "doajjournal-education",
+    "file": "doajjournal-education.json.gz",
+    "domain": "education",
+    "source": "doajjournals",
+    "prefix": "doajjournal-education-"
+  },
+  {
+    "id": "doajjournal-energy",
+    "file": "doajjournal-energy.json.gz",
+    "domain": "energy",
+    "source": "doajjournals",
+    "prefix": "doajjournal-energy-"
+  },
+  {
+    "id": "doajjournal-engineering",
+    "file": "doajjournal-engineering.json.gz",
+    "domain": "engineering",
+    "source": "doajjournals",
+    "prefix": "doajjournal-engineering-"
+  },
+  {
+    "id": "doajjournal-environment",
+    "file": "doajjournal-environment.json.gz",
+    "domain": "environment",
+    "source": "doajjournals",
+    "prefix": "doajjournal-environment-"
+  },
+  {
+    "id": "doajjournal-finance",
+    "file": "doajjournal-finance.json.gz",
+    "domain": "finance",
+    "source": "doajjournals",
+    "prefix": "doajjournal-finance-"
+  },
+  {
+    "id": "doajjournal-food",
+    "file": "doajjournal-food.json.gz",
+    "domain": "food",
+    "source": "doajjournals",
+    "prefix": "doajjournal-food-"
+  },
+  {
+    "id": "doajjournal-general",
+    "file": "doajjournal-general.json.gz",
+    "domain": "general",
+    "source": "doajjournals",
+    "prefix": "doajjournal-general-"
+  },
+  {
+    "id": "doajjournal-geography",
+    "file": "doajjournal-geography.json.gz",
+    "domain": "geography",
+    "source": "doajjournals",
+    "prefix": "doajjournal-geography-"
+  },
+  {
+    "id": "doajjournal-geology",
+    "file": "doajjournal-geology.json.gz",
+    "domain": "geology",
+    "source": "doajjournals",
+    "prefix": "doajjournal-geology-"
+  },
+  {
+    "id": "doajjournal-government",
+    "file": "doajjournal-government.json.gz",
+    "domain": "government",
+    "source": "doajjournals",
+    "prefix": "doajjournal-government-"
+  },
+  {
+    "id": "doajjournal-health",
+    "file": "doajjournal-health.json.gz",
+    "domain": "health",
+    "source": "doajjournals",
+    "prefix": "doajjournal-health-"
+  },
+  {
+    "id": "doajjournal-history",
+    "file": "doajjournal-history.json.gz",
+    "domain": "history",
+    "source": "doajjournals",
+    "prefix": "doajjournal-history-"
+  },
+  {
+    "id": "doajjournal-infrastructure",
+    "file": "doajjournal-infrastructure.json.gz",
+    "domain": "infrastructure",
+    "source": "doajjournals",
+    "prefix": "doajjournal-infrastructure-"
+  },
+  {
+    "id": "doajjournal-languages",
+    "file": "doajjournal-languages.json.gz",
+    "domain": "languages",
+    "source": "doajjournals",
+    "prefix": "doajjournal-languages-"
+  },
+  {
+    "id": "doajjournal-law",
+    "file": "doajjournal-law.json.gz",
+    "domain": "law",
+    "source": "doajjournals",
+    "prefix": "doajjournal-law-"
+  },
+  {
+    "id": "doajjournal-media",
+    "file": "doajjournal-media.json.gz",
+    "domain": "media",
+    "source": "doajjournals",
+    "prefix": "doajjournal-media-"
+  },
+  {
+    "id": "doajjournal-mobile",
+    "file": "doajjournal-mobile.json.gz",
+    "domain": "mobile",
+    "source": "doajjournals",
+    "prefix": "doajjournal-mobile-"
+  },
+  {
+    "id": "doajjournal-productivity",
+    "file": "doajjournal-productivity.json.gz",
+    "domain": "productivity",
+    "source": "doajjournals",
+    "prefix": "doajjournal-productivity-"
+  },
+  {
+    "id": "doajjournal-reading",
+    "file": "doajjournal-reading.json.gz",
+    "domain": "reading",
+    "source": "doajjournals",
+    "prefix": "doajjournal-reading-"
+  },
+  {
+    "id": "doajjournal-science",
+    "file": "doajjournal-science.json.gz",
+    "domain": "science",
+    "source": "doajjournals",
+    "prefix": "doajjournal-science-"
+  },
+  {
+    "id": "doajjournal-security",
+    "file": "doajjournal-security.json.gz",
+    "domain": "security",
+    "source": "doajjournals",
+    "prefix": "doajjournal-security-"
+  },
+  {
+    "id": "doajjournal-sports",
+    "file": "doajjournal-sports.json.gz",
+    "domain": "sports",
+    "source": "doajjournals",
+    "prefix": "doajjournal-sports-"
+  },
+  {
+    "id": "doajjournal-transport",
+    "file": "doajjournal-transport.json.gz",
+    "domain": "transport",
+    "source": "doajjournals",
+    "prefix": "doajjournal-transport-"
+  },
+  {
+    "id": "doajjournal-travel",
+    "file": "doajjournal-travel.json.gz",
+    "domain": "travel",
+    "source": "doajjournals",
+    "prefix": "doajjournal-travel-"
+  },
+  {
     "id": "openalex-agriculture",
     "file": "openalex-agriculture.json.gz",
     "domain": "agriculture",
