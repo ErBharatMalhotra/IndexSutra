@@ -1869,6 +1869,55 @@
     "prefix": "openalex-travel-"
   },
   {
+    "id": "ourairports-af",
+    "file": "ourairports-af.json.gz",
+    "domain": "transport",
+    "source": "ourairports",
+    "prefix": "ourairports-af-"
+  },
+  {
+    "id": "ourairports-an",
+    "file": "ourairports-an.json.gz",
+    "domain": "transport",
+    "source": "ourairports",
+    "prefix": "ourairports-an-"
+  },
+  {
+    "id": "ourairports-as",
+    "file": "ourairports-as.json.gz",
+    "domain": "transport",
+    "source": "ourairports",
+    "prefix": "ourairports-as-"
+  },
+  {
+    "id": "ourairports-eu",
+    "file": "ourairports-eu.json.gz",
+    "domain": "transport",
+    "source": "ourairports",
+    "prefix": "ourairports-eu-"
+  },
+  {
+    "id": "ourairports-na",
+    "file": "ourairports-na.json.gz",
+    "domain": "transport",
+    "source": "ourairports",
+    "prefix": "ourairports-na-"
+  },
+  {
+    "id": "ourairports-oc",
+    "file": "ourairports-oc.json.gz",
+    "domain": "transport",
+    "source": "ourairports",
+    "prefix": "ourairports-oc-"
+  },
+  {
+    "id": "ourairports-sa",
+    "file": "ourairports-sa.json.gz",
+    "domain": "transport",
+    "source": "ourairports",
+    "prefix": "ourairports-sa-"
+  },
+  {
     "id": "rfc-data",
     "file": "ietf-rfc-data.json.gz",
     "domain": "data",

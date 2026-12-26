@@ -135,3 +135,14 @@ record and vendor advisories before making remediation decisions.
 This product uses data from the NVD API but is not endorsed or certified by
 the NVD. Source: https://nvd.nist.gov/vuln/data-feeds
 
+## OurAirports
+
+Worldwide airport, heliport, seaplane base, balloonport and closed-airport
+records come from the [public-domain OurAirports downloads](https://ourairports.com/data/).
+The importer pins the upstream Git revision and records SHA-256 hashes of the
+airport and country CSV files. Locations, codes and scheduled-service flags
+are community-maintained and may be incomplete. Consult the relevant aviation
+authority for operational decisions.
+
+Run `npm run import:ourairports -- --refresh` for the weekly refresh.
+

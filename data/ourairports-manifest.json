@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-12-26T11:04:00.626Z",
+  "revision": "2dcbf5ce719c477e73aaa4b1c6013bbd73fa0bc4",
+  "source": "https://ourairports.com/data/",
+  "license": "Public domain",
+  "hashes": {
+    "countries.csv": "2a9dbee691125b0cdb8ceb5fe227c48c903f99c488963b8e53e2ab366521c639",
+    "airports.csv": "ed64faa610eb4897fc6f0a2cd4b825221d78147a727b8c71f0d3c784132e9024"
+  },
+  "scanned": 86602,
+  "indexed": 86602,
+  "skipped": 0,
+  "continents": {
+    "ourairports-na": 40000,
+    "ourairports-oc": 4256,
+    "ourairports-af": 4269,
+    "ourairports-an": 46,
+    "ourairports-sa": 12508,
+    "ourairports-eu": 12660,
+    "ourairports-as": 12863
+  }
+}

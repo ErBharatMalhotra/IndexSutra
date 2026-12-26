@@ -60,6 +60,7 @@ jobs:
           npm run import:artic -- --refresh
           npm run import:apis-guru -- --refresh
           npm run import:nvd -- --refresh
+          npm run import:ourairports -- --refresh
           npm run audit:curated -- --refresh
           npm run audit:links -- --limit=1000 --concurrency=32
           npm run confirm:missing
