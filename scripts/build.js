@@ -50,6 +50,7 @@ for (const spec of packRegistry) {
 await write('data/packs.json',json(packs));
 await write('data/ukdata-redirects.json',await readFile(join(root,'data/ukdata-redirects.json')));
 await write('data/pack-filters.json.gz',gzipSync(JSON.stringify(packFilters)));
+await write('data/pack-overlays.json.gz',gzipSync(JSON.stringify(packed.overlays)));
 // Packed records already carry their search fields in the pack itself.
 const staticSearch = [];
 for (const [order,e] of entries.entries()) {
@@ -75,8 +76,9 @@ await write('badges/listed.svg',badgeSvg());
 // Keep historical per-resource badge URLs while reducing repeated SVG bytes.
 const compactListedBadge = '<svg xmlns="http://www.w3.org/2000/svg" width="171" height="26" role="img" aria-label="Listed on IndexSutra"><rect width="171" height="26" rx="6" fill="#25204a"/><text x="9" y="17" fill="white" font-family="Arial" font-size="11">Listed on IndexSutra</text></svg>';
 await write('data/contributors.json', json(contributors));
+await write('data/contributor-resources.json',json(packed.contributions));
 await write('api/v1/contributors.json', json(contributors.map(c => ({ ...c,
-  contributions:entries.filter(e => e.contributor?.toLowerCase() === c.handle.toLowerCase()).length }))));
+  contributions:packed.contributions.filter(e => e.contributor.toLowerCase() === c.handle.toLowerCase()).length }))));
 const browse = Object.keys(DOMAINS).map(domain => {
   const {count=0,tags=new Map()}=packed.browseCounts.get(domain) || {};
   return { domain, label: DOMAINS[domain], count,

@@ -7,6 +7,7 @@ import { coverage } from './coverage.js';
 import { qualityReport } from './quality-report.js';
 import { bookLanguages } from './gutenberg.js';
 import { createPackFilter } from '../public/pack-filter.js';
+import { matchesPricing } from '../public/pricing-filter.js';
 
 function addCounts(target, source) {
   for (const [key,value] of Object.entries(source)) {
@@ -21,11 +22,15 @@ function addCounts(target, source) {
 // Only one bulk pack is materialized at a time. The browser receives the
 // original pack, while the build keeps its filter and aggregate evidence.
 export async function scanPackedBuild(entries, registry, {buildFilters=true}={}) {
-  const enrich=await catalogEnricher(), packs=[], filters={}, browseCounts=new Map(),
+  const enrich=await catalogEnricher(), packs=[], filters={}, overlays={}, browseCounts=new Map(), contributions=[],
     languageCounts=new Map(), quality=qualityReport(entries);
   const ids=new Set(entries.map(e=>e.id)), urls=new Set(entries.map(e=>canonicalUrl(e.url)));
   let order=entries.length;
   function count(entry) {
+    if (entry.contributor) {
+      const {id,name,summary,url,type,domain,tags,virtual,contributor}=entry;
+      contributions.push({id,name,summary,url,type,domain,tags,virtual,contributor});
+    }
     const domain=domainOf(entry);
     if (!browseCounts.has(domain)) browseCounts.set(domain,{count:0,tags:new Map()});
     const group=browseCounts.get(domain); group.count++;
@@ -44,6 +49,7 @@ export async function scanPackedBuild(entries, registry, {buildFilters=true}={})
         throw Error('Invalid pack registry');
       const rows=JSON.parse(gunzipSync(readFileSync(join(root,'data/indexes',spec.file))).toString('utf8'));
       if (!Array.isArray(rows) || !rows.length) throw Error('Empty pack '+spec.id);
+      const facet={types:new Set(),pricing:new Set(),quality:new Set(),languages:new Set(),tags:new Set()};
       for (const row of rows) {
         const errors=validateResource(row);
         if (errors.length || !row.virtual || row.pack!==spec.id || domainOf(row)!==spec.domain ||
@@ -51,10 +57,26 @@ export async function scanPackedBuild(entries, registry, {buildFilters=true}={})
         const url=canonicalUrl(row.url);
         if (ids.has(row.id) || urls.has(url)) throw Error('Duplicate id or URL: '+row.id);
         ids.add(row.id); urls.add(url);
+        const before=row.pricing;
         if (!enrich(row)) throw Error('Unavailable packed member requires source refresh: '+row.id);
+        const overlay={};
+        if (row.pricing!==before) overlay.pricing=row.pricing;
+        for (const key of ['pricingEvidence','repositoryHealth','repositoryLicense','linkHealth','relatedRor'])
+          if (row[key]) overlay[key]=row[key];
+        if (Object.keys(overlay).length) overlays[row.id]=overlay;
+        facet.types.add(row.type); facet.pricing.add(row.pricing || 'unknown');
+        if (matchesPricing(row,'free-available')) facet.pricing.add('free-available');
+        if (row.linkHealth?.status>=200 && row.linkHealth.status<300) facet.quality.add('reachable-link');
+        if (row.repositoryHealth?.status==='public') {
+          facet.quality.add('public-repo');
+          if (!row.repositoryHealth.archived) facet.quality.add('active-repo');
+        }
+        for (const language of bookLanguages(row.gutenbergSource?.language)) facet.languages.add(language);
+        for (const tag of row.tags) facet.tags.add(tag);
       }
       if (buildFilters) filters[spec.id]=createPackFilter(rows);
-      packs.push({...spec,count:rows.length,orderBase:order}); order+=rows.length;
+      packs.push({...spec,count:rows.length,orderBase:order,
+        facets:Object.fromEntries(Object.entries(facet).map(([k,v])=>[k,[...v]]))}); order+=rows.length;
       const report=qualityReport(rows);
       addCounts(quality.total,report.total);
       for (const domain of Object.keys(DOMAINS)) addCounts(quality.domains[domain],report.domains[domain]);
@@ -62,5 +84,5 @@ export async function scanPackedBuild(entries, registry, {buildFilters=true}={})
     }
   }
   const catalogCoverage=coverage(scan());
-  return {packs,filters,browseCounts,languageCounts,quality,coverage:catalogCoverage,total:order};
+  return {packs,filters,overlays,browseCounts,languageCounts,quality,contributions,coverage:catalogCoverage,total:order};
 }

@@ -1,10 +1,8 @@
 import { searchExternal, providers } from './external-search.js';
 import { resourceBucket } from './resource-buckets.js';
 import { fmhyPages, fmhyUrl, parseFmhyLive } from './fmhy-live.js';
-import { packSearchRow } from './pack-search.js';
-import { rankResults } from './search-ranking.js';
-import { packMayMatch, searchableText } from './pack-filter.js';
-import { matchesPricing, PRICING_OPTIONS } from './pricing-filter.js';
+import { packForResource } from './pack-routing.js';
+import { PRICING_OPTIONS } from './pricing-filter.js';
 const taxonomy = await (await fetch('./data/taxonomy.json')).json();
 const packs = await (await fetch('./data/packs.json')).json();
 const packCache = new Map();
@@ -58,14 +56,64 @@ const icon = type => {
   const [bg, fg] = COLORS[type] || COLORS.tool;
   return '<span class="type-icon" style="--tbg:' + bg + ';--tfg:' + fg + '"><svg viewBox="0 0 24 24" aria-hidden="true">' + (ICONS[type] || '<path d="M4 5h7l2 2h7v13H4Z"/>') + '</svg></span>';
 };
-let entries = [], contributors = [], config = {}, pageSize = 12, activeType = '', activeDomain = '', activeTag = '', activePricing = '', activeQuality = '', query = '', lastPage = '#explore', rendered = false;
-const searchById = new Map(), loadedDomains = new Set(), pendingDomains = new Map();
-const staticDomains = new Set(), pendingStatic = new Map(), loadedPackRows = new Set(), pendingPackRows = new Map();
-const staticCounts = new Map();
-const readyQueries = new Set();
-let entriesDirty = false, filterPromise;
-let allSearchLoaded = false, allSearchPromise;
+let contributors = [], config = {}, pageSize = 12, activeType = '', activeDomain = '', activeTag = '', activePricing = '', activeQuality = '', query = '', lastPage = '#explore', rendered = false;
+const searchById = new Map();
 let externalRequest;
+let searchWorker, workerSequence=0, workerPending='', workerRequest, workerResult;
+const visibleSearchRows=new Map();
+let contributionRows, contributionPromise;
+function loadContributions() {
+  contributionPromise ||= fetch('./data/contributor-resources.json').then(response=>{
+    if (!response.ok) throw Error('Contributor index unavailable.');
+    return response.json();
+  }).then(rows=>{contributionRows=rows;}).catch(error=>{contributionPromise=null;throw error;});
+  return contributionPromise;
+}
+function lookupDuplicate(item) {
+  return new Promise((resolve,reject)=>{
+    const worker=new Worker(new URL('./catalog-search-worker.js',import.meta.url),{type:'module'});
+    worker.onmessage=({data})=>{
+      worker.terminate();
+      data.error ? reject(Error(data.error)) : resolve(data.exists);
+    };
+    worker.onerror=()=>{worker.terminate();reject(Error('Duplicate check unavailable.'));};
+    worker.postMessage({domains:Object.keys(DOMAINS)});
+    worker.postMessage({id:1,lookup:item});
+  });
+}
+function workerSearch(filters,limit) {
+  if (!searchWorker) {
+    searchWorker=new Worker(new URL('./catalog-search-worker.js',import.meta.url),{type:'module'});
+    searchWorker.postMessage({domains:Object.keys(DOMAINS)});
+    searchWorker.onmessage=({data})=>{
+      if (data.id!==workerSequence) return;
+      if (data.progress) {
+        if ($('#result-count')) $('#result-count').textContent='Searching '+data.progress.done+'/'+data.progress.total+' catalog shards…';
+        return;
+      }
+      workerPending='';
+      if (data.error) {
+        if (route().path==='explore' || !location.hash) {
+          $('#result-count').textContent='Search unavailable';
+          $('#card-list').textContent=data.error+' Try changing the filters.';
+        }
+        return;
+      }
+      workerResult={key:workerRequest.key,capacity:workerRequest.limit,rows:data.rows,total:data.total};
+      if (route().path==='explore' || !location.hash) renderResults();
+    };
+    searchWorker.onerror=()=>{
+      workerPending='';
+      if ($('#card-list')) $('#card-list').textContent='Search could not start. Please reload the page.';
+      searchWorker?.terminate(); searchWorker=null;
+    };
+  }
+  const key=JSON.stringify(filters), pending=key+'|'+limit;
+  if (workerPending===pending) return;
+  workerPending=pending;
+  workerRequest={key,limit};
+  searchWorker.postMessage({id:++workerSequence,filters,limit});
+}
 function resetExternalSearch() {
   externalRequest?.abort(); externalRequest = null;
   const panel = $('#external-results');
@@ -100,97 +148,10 @@ async function runExternalSearch() {
 }
 function addSearchRows(rows) {
   for (const row of rows) searchById.set(row.id,row);
-  entriesDirty = true;
 }
 function currentEntries() {
-  if (entriesDirty) {
-    entries = [...searchById.values()].sort((a,b) => a.order-b.order);
-    entriesDirty = false;
-  }
-  return entries;
+  return [...searchById.values()].sort((a,b)=>a.order-b.order);
 }
-async function loadStaticDomain(domain) {
-  if (staticDomains.has(domain)) return;
-  if (!pendingStatic.has(domain)) pendingStatic.set(domain,(async () => {
-    const response = await fetch('./data/search/' + domain + '.json.gz');
-    if (!response.ok) throw Error('Could not load this topic.');
-    if (typeof DecompressionStream === 'undefined') throw Error('This browser cannot decompress the catalog. Please update your browser.');
-    const stream = response.body.pipeThrough(new DecompressionStream('gzip'));
-    const rows=await new Response(stream).json();
-    addSearchRows(rows);
-    staticCounts.set(domain,rows.length);
-    staticDomains.add(domain);
-  })().finally(() => pendingStatic.delete(domain)));
-  return pendingStatic.get(domain);
-}
-async function loadPackRows(pack) {
-  if (loadedPackRows.has(pack.id)) return;
-  if (!pendingPackRows.has(pack.id)) pendingPackRows.set(pack.id,(async () => {
-    const rows=await loadPack(pack);
-    addSearchRows(rows.map((entry,index) => packSearchRow(entry,pack,index)));
-    loadedPackRows.add(pack.id);
-  })().finally(() => pendingPackRows.delete(pack.id)));
-  return pendingPackRows.get(pack.id);
-}
-async function loadSearchDomain(domain) {
-  if (loadedDomains.has(domain)) return;
-  if (!pendingDomains.has(domain)) pendingDomains.set(domain,(async () => {
-    await loadStaticDomain(domain);
-    const matching=packs.filter(pack => pack.domain === domain);
-    for (let i=0;i<matching.length;i+=4) {
-      await Promise.all(matching.slice(i,i+4).map(loadPackRows));
-    }
-    loadedDomains.add(domain);
-  })().finally(() => pendingDomains.delete(domain)));
-  return pendingDomains.get(domain);
-}
-function availableInDomain(domain) {
-  let count=staticCounts.get(domain) || 0;
-  for (const pack of packs.filter(p => p.domain === domain)) {
-    if (!loadedPackRows.has(pack.id)) break;
-    count+=pack.count;
-  }
-  return count;
-}
-async function loadBrowseDomain(domain, size) {
-  await loadStaticDomain(domain);
-  for (const pack of packs.filter(p => p.domain === domain)) {
-    if (availableInDomain(domain) >= size) break;
-    await loadPackRows(pack);
-  }
-}
-function queryKey(q, domain, source) { return JSON.stringify([q,domain,source]); }
-function loadPackFilters() {
-  filterPromise ||= (async () => {
-    const response=await fetch('./data/pack-filters.json.gz');
-    if (!response.ok) throw Error('Could not load search filters.');
-    return new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).json();
-  })().catch(error => { filterPromise=null; throw error; });
-  return filterPromise;
-}
-async function loadQuerySearch(q, domain, source) {
-  const key=queryKey(q,domain,source);
-  if (readyQueries.has(key)) return;
-  const filters=await loadPackFilters();
-  const domains=domain ? [domain] : Object.keys(DOMAINS);
-  for (let i=0;i<domains.length;i+=4)
-    await Promise.all(domains.slice(i,i+4).map(loadStaticDomain));
-  const matching=packs.filter(p => (!domain || p.domain === domain) && (!source || p.source === source)
-    && packMayMatch(filters[p.id],q));
-  for (let i=0;i<matching.length;i+=4)
-    await Promise.all(matching.slice(i,i+4).map(loadPackRows));
-  readyQueries.add(key);
-}
-function loadAllSearch() {
-  if (allSearchLoaded) return Promise.resolve();
-  allSearchPromise ||= (async () => {
-    const domains = Object.keys(DOMAINS);
-    for (let i=0; i<domains.length; i+=4) await Promise.all(domains.slice(i,i+4).map(loadSearchDomain));
-    allSearchLoaded = true;
-  })().finally(() => { allSearchPromise = null; });
-  return allSearchPromise;
-}
-const searchText = new WeakMap();
 const collections = [
   {name:'Learning resources', description:'Courses and textbooks for independent study.', ids:['khan-academy','mit-opencourseware','openstax','nptel']},
   {name:'Privacy essentials', description:'Practical privacy guidance and software.', ids:['privacy-guides','keepassxc','bitwarden','eff-surveillance-self-defense']},
@@ -212,38 +173,23 @@ function card(e) {
     '<p>' + escapeHtml(e.summary) + '</p><div class="tags">' + e.tags.map(t => '<button class="tag" data-tag="' + escapeHtml(t) + '">' + escapeHtml(t) + '</button>').join('') + '</div>' +
     '<div class="card-bottom"><span>' + (e.pricingEvidence?.scope === 'list-access' ? 'Free to read' : e.reviewedAt ? 'Reviewed ' + escapeHtml(e.reviewedAt) : 'Source listed') + '</span><a class="text-button" href="' + href + '" data-resource="' + e.id + '">View details →</a></div></article>';
 }
-function matches(e) {
-  let text = searchText.get(e);
-  if (!text) {
-    text = searchableText(e);
-    searchText.set(e,text);
-  }
-  return (!activeSource || e.sourceKind === activeSource) && (!activeLanguage || e.languages?.includes(activeLanguage)) && (!activeType || e.type === activeType) && (!activeDomain || domainOf(e) === activeDomain) && (!activeTag || e.tags.includes(activeTag)) && matchesPricing(e, activePricing) &&
-    (!activeQuality || (activeQuality === 'reachable-link' ? e.linkHealth?.status >= 200 && e.linkHealth.status < 300 :
-      e.repositoryHealth?.status === 'public' && (activeQuality !== 'active-repo' || !e.repositoryHealth.archived))) &&
-    query.toLowerCase().trim().split(/\s+/).filter(Boolean).every(w => text.includes(w));
-}
 function renderResults() {
   const filtered = !!(activeType || activeDomain || activeTag || activePricing || activeQuality || activeLanguage || activeSource || query.trim());
-  const selective = !!activeSource || query.trim().split(/\s+/).some(word => word.length >= 3);
-  const browseOnly = !!activeDomain && !(activeType || activeTag || activePricing || activeQuality || activeLanguage || activeSource || query.trim());
-  const domainTotal = browseOnly ? taxonomy.domains.find(d => d.domain === activeDomain)?.count || 0 : 0;
-  const ready = browseOnly ? staticDomains.has(activeDomain) && availableInDomain(activeDomain) >= Math.min(pageSize,domainTotal)
-    : allSearchLoaded || (activeDomain && loadedDomains.has(activeDomain))
-    || (selective && readyQueries.has(queryKey(query,activeDomain,activeSource)));
-  if ((filtered && !ready) || (!filtered && pageSize > 48 && !allSearchLoaded)) {
+  const filters={q:query.trim(),type:activeType,domain:activeDomain,tag:activeTag,pricing:activePricing,
+    quality:activeQuality,language:activeLanguage,source:activeSource};
+  const key=JSON.stringify(filters);
+  if ((filtered || pageSize>48) && !(workerResult?.key===key && workerResult.capacity>=pageSize)) {
     $('#result-count').textContent = 'Loading…';
     $('#card-list').innerHTML = '<p class="empty">Loading matching resources…</p>';
     $('#more').hidden = true;
-    const request = browseOnly ? loadBrowseDomain(activeDomain,pageSize)
-      : selective ? loadQuerySearch(query,activeDomain,activeSource)
-      : activeDomain ? loadSearchDomain(activeDomain) : loadAllSearch();
-    request.then(() => { if (route().path === 'explore' || !location.hash) renderResults(); })
-      .catch(error => { if ($('#card-list')) $('#card-list').textContent = error.message + ' Try again.'; });
+    workerSearch(filters,pageSize);
     return;
   }
-  const results = rankResults(currentEntries().filter(matches),query);
-  const count = browseOnly ? domainTotal : !filtered && !allSearchLoaded ? taxonomy.domains.reduce((n,d) => n+d.count,0) : results.length;
+  const useWorker=filtered || pageSize>48;
+  const results=useWorker ? workerResult.rows : currentEntries().filter(e=>e.order<48);
+  const count=useWorker ? workerResult.total : taxonomy.domains.reduce((n,d)=>n+d.count,0);
+  visibleSearchRows.clear();
+  for (const row of results.slice(0,pageSize)) visibleSearchRows.set(row.id,row);
   $('#result-count').textContent = count + ' resources';
   $('#card-list').innerHTML = results.length ? results.slice(0,pageSize).map(card).join('') : '<div class="empty">No resources match these filters. Pricing is shown only when recorded. ' +
     (activePricing ? '<button class="text-button" data-clear-pricing>Clear pricing filter</button>' : 'Try a different search or category.') + '</div>';
@@ -363,7 +309,7 @@ async function renderCollection(i) {
 }
 function contributorRows() {
   const people = new Map(contributors.map(c => [c.handle.toLowerCase(), {...c, count:0}]));
- for (const e of currentEntries()) if (e.contributor) {
+ for (const e of contributionRows || []) if (e.contributor) {
     const key = e.contributor.toLowerCase();
     if (!people.has(key)) people.set(key, {handle:e.contributor, displayName:e.contributor, role:'Contributor', count:0});
     people.get(key).count++;
@@ -382,7 +328,7 @@ function renderContributor(handle) {
   if (!/^[a-z0-9](?:[a-z0-9-]{0,37}[a-z0-9])?$/.test(handle)) return renderCommunity();
   const person = contributorRows().find(p => p.handle.toLowerCase() === handle);
   if (!person) return renderCommunity();
-  const credited = currentEntries().filter(e => e.contributor?.toLowerCase() === handle);
+  const credited = (contributionRows || []).filter(e => e.contributor?.toLowerCase() === handle);
   $('#hero').hidden = true;
   const badge = new URL('./badges/contributor/' + handle + '.svg', document.baseURI).href;
   const page = location.href.split('#')[0] + '#contributor/' + handle;
@@ -406,6 +352,14 @@ function renderDevelopers() {
     '<section class="panel"><h3>MCP server</h3><p>Run from the project directory. The server provides search_resources, get_resource, list_categories and list_domains.</p><pre>node scripts/mcp.js</pre><p class="muted">Configure your MCP client with the absolute path to scripts/mcp.js.</p></section>';
 }
 const detailCache = new Map(), shardCache = new Map();
+let overlayPromise;
+function packOverlays() {
+  overlayPromise ||= fetch('./data/pack-overlays.json.gz').then(response=>{
+    if (!response.ok) throw Error('Catalog evidence unavailable.');
+    return new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).json();
+  }).catch(error=>{overlayPromise=null;throw error;});
+  return overlayPromise;
+}
   let ukRedirectPromise;
   async function virtualResource(id) {
     if (id.startsWith('ukdata-')) {
@@ -416,8 +370,12 @@ const detailCache = new Map(), shardCache = new Map();
       const redirects=await ukRedirectPromise;
       id=redirects[id] || id;
     }
-  const pack=packs.find(p => id.startsWith(p.prefix));
-  if (pack) return (await loadPack(pack)).find(e => e.id === id);
+  const pack=packForResource(id,packs);
+  if (pack) {
+    const [rows,overlays]=await Promise.all([loadPack(pack),packOverlays()]);
+    const entry=rows.find(e=>e.id===id);
+    return entry ? {...entry,...overlays[id]} : undefined;
+  }
   const bucket = resourceBucket(id);
   if (!shardCache.has(bucket)) shardCache.set(bucket,(async () => {
     const response = await fetch('./api/v2/shards/' + bucket + '.json.gz');
@@ -433,7 +391,7 @@ async function openResource(id) {
   let e = detailCache.get(id);
   if (!e) {
     try {
-      if (packs.some(p => id.startsWith(p.prefix)) || searchById.get(id)?.virtual) e = await virtualResource(id);
+      if (packForResource(id,packs) || visibleSearchRows.get(id)?.virtual || searchById.get(id)?.virtual) e = await virtualResource(id);
       else {
         const response = await fetch('./api/v1/resources/' + id + '.json');
         e = response.ok ? await response.json() : await virtualResource(id);
@@ -535,10 +493,10 @@ function renderRoute() {
   if ($('#resource-dialog').open) $('#resource-dialog').close();
   lastPage = location.hash || '#explore';
   rendered = true;
-  if (['community','contributor'].includes(section) && !allSearchLoaded) {
+  if (['community','contributor'].includes(section) && !contributionRows) {
     $('#hero').hidden = true;
     $('#view').innerHTML = '<p class="empty">Loading community index…</p>';
-    loadAllSearch().then(() => { if (route().path === path) renderRoute(); })
+    loadContributions().then(() => { if (route().path === path) renderRoute(); })
       .catch(error => { if (route().path === path) $('#view').textContent = error.message; });
     return;
   }
@@ -642,8 +600,7 @@ $('#submit-form').addEventListener('submit', async e => {
     if (!id || !tags.length || !tags.every(t => /^[a-z0-9-]+$/.test(t))) throw Error('Use a name and valid English tags.');
     if (![f.url,f.source].every(v => new URL(v).protocol === 'https:')) throw Error('Use HTTPS URLs.');
     if (!f.summary.trim()) throw Error('Add a description.');
- await loadAllSearch();
-  if (currentEntries().some(x => x.id === id || x.url?.replace(/\/$/,'') === f.url.replace(/\/$/,''))) throw Error('This ID or URL is already listed.');
+    if (await lookupDuplicate({id,url:f.url})) throw Error('This ID or URL is already listed.');
     if (f.contributor && !/^[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,37}[a-zA-Z0-9])?$/.test(f.contributor)) throw Error('Invalid GitHub handle.');
     const record = {id,type:f.type,domain:f.domain,name:f.name.trim(),summary:f.summary.trim(),url:f.url,source:f.source,tags,pricing:'unknown',reviewedAt:null};
     if (f.contributor) record.contributor = f.contributor;

@@ -19,3 +19,10 @@ test('pack filters never reject a substring in searchable catalog fields', () =>
   assert.equal(packMayMatch(undefined,'anything'),true);
   assert.equal(packMayMatch(filter,'zzzzzzqqqqqq'),false);
 });
+
+test('duplicate lookup can prune by URL without changing search text', () => {
+  const row={name:'Example',url:'https://example.org/path/unique-123'};
+  const filter=createPackFilter([row]);
+  assert.ok(packMayMatch(filter,row.url));
+  assert.ok(!searchableText(row).includes(row.url));
+});
