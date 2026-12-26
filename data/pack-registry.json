@@ -742,6 +742,237 @@
     "prefix": "ctgov-080-nct-"
   },
   {
+    "id": "openalex-agriculture",
+    "file": "openalex-agriculture.json.gz",
+    "domain": "agriculture",
+    "source": "openalex",
+    "prefix": "openalex-agriculture-"
+  },
+  {
+    "id": "openalex-ai",
+    "file": "openalex-ai.json.gz",
+    "domain": "ai",
+    "source": "openalex",
+    "prefix": "openalex-ai-"
+  },
+  {
+    "id": "openalex-arts",
+    "file": "openalex-arts.json.gz",
+    "domain": "arts",
+    "source": "openalex",
+    "prefix": "openalex-arts-"
+  },
+  {
+    "id": "openalex-astronomy",
+    "file": "openalex-astronomy.json.gz",
+    "domain": "astronomy",
+    "source": "openalex",
+    "prefix": "openalex-astronomy-"
+  },
+  {
+    "id": "openalex-biology",
+    "file": "openalex-biology.json.gz",
+    "domain": "biology",
+    "source": "openalex",
+    "prefix": "openalex-biology-"
+  },
+  {
+    "id": "openalex-business",
+    "file": "openalex-business.json.gz",
+    "domain": "business",
+    "source": "openalex",
+    "prefix": "openalex-business-"
+  },
+  {
+    "id": "openalex-data",
+    "file": "openalex-data.json.gz",
+    "domain": "data",
+    "source": "openalex",
+    "prefix": "openalex-data-"
+  },
+  {
+    "id": "openalex-design",
+    "file": "openalex-design.json.gz",
+    "domain": "design",
+    "source": "openalex",
+    "prefix": "openalex-design-"
+  },
+  {
+    "id": "openalex-development",
+    "file": "openalex-development.json.gz",
+    "domain": "development",
+    "source": "openalex",
+    "prefix": "openalex-development-"
+  },
+  {
+    "id": "openalex-education",
+    "file": "openalex-education.json.gz",
+    "domain": "education",
+    "source": "openalex",
+    "prefix": "openalex-education-"
+  },
+  {
+    "id": "openalex-energy",
+    "file": "openalex-energy.json.gz",
+    "domain": "energy",
+    "source": "openalex",
+    "prefix": "openalex-energy-"
+  },
+  {
+    "id": "openalex-engineering",
+    "file": "openalex-engineering.json.gz",
+    "domain": "engineering",
+    "source": "openalex",
+    "prefix": "openalex-engineering-"
+  },
+  {
+    "id": "openalex-environment",
+    "file": "openalex-environment.json.gz",
+    "domain": "environment",
+    "source": "openalex",
+    "prefix": "openalex-environment-"
+  },
+  {
+    "id": "openalex-finance",
+    "file": "openalex-finance.json.gz",
+    "domain": "finance",
+    "source": "openalex",
+    "prefix": "openalex-finance-"
+  },
+  {
+    "id": "openalex-food",
+    "file": "openalex-food.json.gz",
+    "domain": "food",
+    "source": "openalex",
+    "prefix": "openalex-food-"
+  },
+  {
+    "id": "openalex-general",
+    "file": "openalex-general.json.gz",
+    "domain": "general",
+    "source": "openalex",
+    "prefix": "openalex-general-"
+  },
+  {
+    "id": "openalex-geography",
+    "file": "openalex-geography.json.gz",
+    "domain": "geography",
+    "source": "openalex",
+    "prefix": "openalex-geography-"
+  },
+  {
+    "id": "openalex-geology",
+    "file": "openalex-geology.json.gz",
+    "domain": "geology",
+    "source": "openalex",
+    "prefix": "openalex-geology-"
+  },
+  {
+    "id": "openalex-government",
+    "file": "openalex-government.json.gz",
+    "domain": "government",
+    "source": "openalex",
+    "prefix": "openalex-government-"
+  },
+  {
+    "id": "openalex-health",
+    "file": "openalex-health.json.gz",
+    "domain": "health",
+    "source": "openalex",
+    "prefix": "openalex-health-"
+  },
+  {
+    "id": "openalex-history",
+    "file": "openalex-history.json.gz",
+    "domain": "history",
+    "source": "openalex",
+    "prefix": "openalex-history-"
+  },
+  {
+    "id": "openalex-infrastructure",
+    "file": "openalex-infrastructure.json.gz",
+    "domain": "infrastructure",
+    "source": "openalex",
+    "prefix": "openalex-infrastructure-"
+  },
+  {
+    "id": "openalex-languages",
+    "file": "openalex-languages.json.gz",
+    "domain": "languages",
+    "source": "openalex",
+    "prefix": "openalex-languages-"
+  },
+  {
+    "id": "openalex-law",
+    "file": "openalex-law.json.gz",
+    "domain": "law",
+    "source": "openalex",
+    "prefix": "openalex-law-"
+  },
+  {
+    "id": "openalex-media",
+    "file": "openalex-media.json.gz",
+    "domain": "media",
+    "source": "openalex",
+    "prefix": "openalex-media-"
+  },
+  {
+    "id": "openalex-mobile",
+    "file": "openalex-mobile.json.gz",
+    "domain": "mobile",
+    "source": "openalex",
+    "prefix": "openalex-mobile-"
+  },
+  {
+    "id": "openalex-productivity",
+    "file": "openalex-productivity.json.gz",
+    "domain": "productivity",
+    "source": "openalex",
+    "prefix": "openalex-productivity-"
+  },
+  {
+    "id": "openalex-reading",
+    "file": "openalex-reading.json.gz",
+    "domain": "reading",
+    "source": "openalex",
+    "prefix": "openalex-reading-"
+  },
+  {
+    "id": "openalex-science",
+    "file": "openalex-science.json.gz",
+    "domain": "science",
+    "source": "openalex",
+    "prefix": "openalex-science-"
+  },
+  {
+    "id": "openalex-security",
+    "file": "openalex-security.json.gz",
+    "domain": "security",
+    "source": "openalex",
+    "prefix": "openalex-security-"
+  },
+  {
+    "id": "openalex-sports",
+    "file": "openalex-sports.json.gz",
+    "domain": "sports",
+    "source": "openalex",
+    "prefix": "openalex-sports-"
+  },
+  {
+    "id": "openalex-transport",
+    "file": "openalex-transport.json.gz",
+    "domain": "transport",
+    "source": "openalex",
+    "prefix": "openalex-transport-"
+  },
+  {
+    "id": "openalex-travel",
+    "file": "openalex-travel.json.gz",
+    "domain": "travel",
+    "source": "openalex",
+    "prefix": "openalex-travel-"
+  },
+  {
     "id": "rfc-data",
     "file": "ietf-rfc-data.json.gz",
     "domain": "data",
