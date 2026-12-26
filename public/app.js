@@ -473,6 +473,11 @@ async function openResource(id) {
         ' · Section ' + escapeHtml(e.debianSource.section) + '. Check the package copyright for license terms.</p>' : '') +
       (e.articSource ? '<p class="detail-meta">Art Institute of Chicago · ' + escapeHtml(e.articSource.department) +
         ' · Public-domain flag from museum metadata. Image rights should be checked at the source.</p>' : '') +
+      (e.apisGuruSource ? '<p class="detail-meta">APIs.guru · OpenAPI ' + escapeHtml(e.apisGuruSource.openapiVersion || 'version unknown') +
+        ' · ' + escapeHtml(e.apisGuruSource.key) + ' · Updated ' + escapeHtml(e.apisGuruSource.updated || 'unknown') +
+        (e.apisGuruSource.docs ? ' · <a href="' + safeUrl(e.apisGuruSource.docs) + '" target="_blank" rel="noopener noreferrer">Documentation ↗</a>' : '') +
+        (e.apisGuruSource.origin ? ' · <a href="' + safeUrl(e.apisGuruSource.origin) + '" target="_blank" rel="noopener noreferrer">Upstream spec ↗</a>' : '') +
+        '. API availability and pricing are unverified.</p>' : '') +
       (e.openAlexJournalSource ? '<p class="detail-meta">OpenAlex reports DOAJ inclusion' +
         (e.openAlexJournalSource.issn ? ' · ISSN ' + escapeHtml(e.openAlexJournalSource.issn) : '') +
         ' · ' + escapeHtml(e.openAlexJournalSource.worksCount) + ' indexed works.</p>' : '') +

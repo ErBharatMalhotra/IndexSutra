@@ -7,6 +7,111 @@
     "prefix": "aic-artwork-"
   },
   {
+    "id": "apisguru-ai",
+    "file": "apisguru-ai.json.gz",
+    "domain": "ai",
+    "source": "apisguru",
+    "prefix": "apisguru-ai-"
+  },
+  {
+    "id": "apisguru-business",
+    "file": "apisguru-business.json.gz",
+    "domain": "business",
+    "source": "apisguru",
+    "prefix": "apisguru-business-"
+  },
+  {
+    "id": "apisguru-data",
+    "file": "apisguru-data.json.gz",
+    "domain": "data",
+    "source": "apisguru",
+    "prefix": "apisguru-data-"
+  },
+  {
+    "id": "apisguru-development",
+    "file": "apisguru-development.json.gz",
+    "domain": "development",
+    "source": "apisguru",
+    "prefix": "apisguru-development-"
+  },
+  {
+    "id": "apisguru-education",
+    "file": "apisguru-education.json.gz",
+    "domain": "education",
+    "source": "apisguru",
+    "prefix": "apisguru-education-"
+  },
+  {
+    "id": "apisguru-finance",
+    "file": "apisguru-finance.json.gz",
+    "domain": "finance",
+    "source": "apisguru",
+    "prefix": "apisguru-finance-"
+  },
+  {
+    "id": "apisguru-general",
+    "file": "apisguru-general.json.gz",
+    "domain": "general",
+    "source": "apisguru",
+    "prefix": "apisguru-general-"
+  },
+  {
+    "id": "apisguru-geography",
+    "file": "apisguru-geography.json.gz",
+    "domain": "geography",
+    "source": "apisguru",
+    "prefix": "apisguru-geography-"
+  },
+  {
+    "id": "apisguru-infrastructure",
+    "file": "apisguru-infrastructure.json.gz",
+    "domain": "infrastructure",
+    "source": "apisguru",
+    "prefix": "apisguru-infrastructure-"
+  },
+  {
+    "id": "apisguru-languages",
+    "file": "apisguru-languages.json.gz",
+    "domain": "languages",
+    "source": "apisguru",
+    "prefix": "apisguru-languages-"
+  },
+  {
+    "id": "apisguru-media",
+    "file": "apisguru-media.json.gz",
+    "domain": "media",
+    "source": "apisguru",
+    "prefix": "apisguru-media-"
+  },
+  {
+    "id": "apisguru-mobile",
+    "file": "apisguru-mobile.json.gz",
+    "domain": "mobile",
+    "source": "apisguru",
+    "prefix": "apisguru-mobile-"
+  },
+  {
+    "id": "apisguru-productivity",
+    "file": "apisguru-productivity.json.gz",
+    "domain": "productivity",
+    "source": "apisguru",
+    "prefix": "apisguru-productivity-"
+  },
+  {
+    "id": "apisguru-security",
+    "file": "apisguru-security.json.gz",
+    "domain": "security",
+    "source": "apisguru",
+    "prefix": "apisguru-security-"
+  },
+  {
+    "id": "apisguru-transport",
+    "file": "apisguru-transport.json.gz",
+    "domain": "transport",
+    "source": "apisguru",
+    "prefix": "apisguru-transport-"
+  },
+  {
     "id": "canada-agriculture",
     "file": "canada-agriculture.json.gz",
     "domain": "agriculture",

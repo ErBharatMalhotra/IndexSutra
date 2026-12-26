@@ -1,5 +1,7 @@
 # Coverage and evidence
 
+The [APIs.guru directory](https://github.com/APIs-guru/openapi-directory) supplies one preferred OpenAPI specification link per API entry. IndexSutra stores titles, categories, version and source links, not the specification bodies. Directory inclusion does not verify API uptime, pricing or access. The weekly refresh uses `npm run import:apis-guru -- --refresh`.
+
 The [Art Institute of Chicago public API dump](https://github.com/art-institute-of-chicago/api-data) supplies artwork metadata. Only records flagged public domain are indexed. The snapshot records the archive ETag and SHA-256. Images and essays are excluded, and image rights should be checked with the museum. Run `npm run import:artic -- --refresh` to refresh the archive.
 
 The [Debian trixie archive](https://deb.debian.org/debian/dists/trixie/) supplies package metadata for the main amd64 index, including architecture-independent packages. Listings preserve package name, version, section, architecture and source package. The importer checks the compressed index SHA-256 against the HTTPS Release file; it does not independently verify the Release signature. Debug and transitional packages are excluded. Package licenses vary, so consult the linked package copyright information. Run `npm run import:debian -- --refresh` for the weekly refresh.

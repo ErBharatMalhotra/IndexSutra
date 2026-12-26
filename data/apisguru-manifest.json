@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-12-26T10:17:01.018Z",
+  "source": "https://api.apis.guru/v2/list.json",
+  "sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+  "reported": 2529,
+  "indexed": 2517,
+  "scope": "One preferred OpenAPI specification per directory entry. API availability, pricing and specification accuracy are unverified.",
+  "domains": {
+    "finance": 102,
+    "security": 19,
+    "infrastructure": 965,
+    "geography": 50,
+    "mobile": 15,
+    "business": 105,
+    "ai": 10,
+    "development": 165,
+    "transport": 28,
+    "general": 225,
+    "media": 458,
+    "productivity": 22,
+    "data": 296,
+    "languages": 53,
+    "education": 4
+  }
+}
