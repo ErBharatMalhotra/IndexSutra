@@ -973,6 +973,251 @@
     "prefix": "doajjournal-travel-"
   },
   {
+    "id": "olwork-agriculture",
+    "file": "olwork-agriculture.json.gz",
+    "domain": "agriculture",
+    "source": "openlibrarydump",
+    "prefix": "olwork-agriculture-"
+  },
+  {
+    "id": "olwork-ai",
+    "file": "olwork-ai.json.gz",
+    "domain": "ai",
+    "source": "openlibrarydump",
+    "prefix": "olwork-ai-"
+  },
+  {
+    "id": "olwork-arts",
+    "file": "olwork-arts.json.gz",
+    "domain": "arts",
+    "source": "openlibrarydump",
+    "prefix": "olwork-arts-"
+  },
+  {
+    "id": "olwork-astronomy",
+    "file": "olwork-astronomy.json.gz",
+    "domain": "astronomy",
+    "source": "openlibrarydump",
+    "prefix": "olwork-astronomy-"
+  },
+  {
+    "id": "olwork-biology",
+    "file": "olwork-biology.json.gz",
+    "domain": "biology",
+    "source": "openlibrarydump",
+    "prefix": "olwork-biology-"
+  },
+  {
+    "id": "olwork-business",
+    "file": "olwork-business.json.gz",
+    "domain": "business",
+    "source": "openlibrarydump",
+    "prefix": "olwork-business-"
+  },
+  {
+    "id": "olwork-data",
+    "file": "olwork-data.json.gz",
+    "domain": "data",
+    "source": "openlibrarydump",
+    "prefix": "olwork-data-"
+  },
+  {
+    "id": "olwork-design",
+    "file": "olwork-design.json.gz",
+    "domain": "design",
+    "source": "openlibrarydump",
+    "prefix": "olwork-design-"
+  },
+  {
+    "id": "olwork-development",
+    "file": "olwork-development.json.gz",
+    "domain": "development",
+    "source": "openlibrarydump",
+    "prefix": "olwork-development-"
+  },
+  {
+    "id": "olwork-education",
+    "file": "olwork-education.json.gz",
+    "domain": "education",
+    "source": "openlibrarydump",
+    "prefix": "olwork-education-"
+  },
+  {
+    "id": "olwork-energy",
+    "file": "olwork-energy.json.gz",
+    "domain": "energy",
+    "source": "openlibrarydump",
+    "prefix": "olwork-energy-"
+  },
+  {
+    "id": "olwork-engineering",
+    "file": "olwork-engineering.json.gz",
+    "domain": "engineering",
+    "source": "openlibrarydump",
+    "prefix": "olwork-engineering-"
+  },
+  {
+    "id": "olwork-environment",
+    "file": "olwork-environment.json.gz",
+    "domain": "environment",
+    "source": "openlibrarydump",
+    "prefix": "olwork-environment-"
+  },
+  {
+    "id": "olwork-finance",
+    "file": "olwork-finance.json.gz",
+    "domain": "finance",
+    "source": "openlibrarydump",
+    "prefix": "olwork-finance-"
+  },
+  {
+    "id": "olwork-food",
+    "file": "olwork-food.json.gz",
+    "domain": "food",
+    "source": "openlibrarydump",
+    "prefix": "olwork-food-"
+  },
+  {
+    "id": "olwork-gaming",
+    "file": "olwork-gaming.json.gz",
+    "domain": "gaming",
+    "source": "openlibrarydump",
+    "prefix": "olwork-gaming-"
+  },
+  {
+    "id": "olwork-general",
+    "file": "olwork-general.json.gz",
+    "domain": "general",
+    "source": "openlibrarydump",
+    "prefix": "olwork-general-"
+  },
+  {
+    "id": "olwork-geography",
+    "file": "olwork-geography.json.gz",
+    "domain": "geography",
+    "source": "openlibrarydump",
+    "prefix": "olwork-geography-"
+  },
+  {
+    "id": "olwork-geology",
+    "file": "olwork-geology.json.gz",
+    "domain": "geology",
+    "source": "openlibrarydump",
+    "prefix": "olwork-geology-"
+  },
+  {
+    "id": "olwork-government",
+    "file": "olwork-government.json.gz",
+    "domain": "government",
+    "source": "openlibrarydump",
+    "prefix": "olwork-government-"
+  },
+  {
+    "id": "olwork-health",
+    "file": "olwork-health.json.gz",
+    "domain": "health",
+    "source": "openlibrarydump",
+    "prefix": "olwork-health-"
+  },
+  {
+    "id": "olwork-history",
+    "file": "olwork-history.json.gz",
+    "domain": "history",
+    "source": "openlibrarydump",
+    "prefix": "olwork-history-"
+  },
+  {
+    "id": "olwork-infrastructure",
+    "file": "olwork-infrastructure.json.gz",
+    "domain": "infrastructure",
+    "source": "openlibrarydump",
+    "prefix": "olwork-infrastructure-"
+  },
+  {
+    "id": "olwork-languages",
+    "file": "olwork-languages.json.gz",
+    "domain": "languages",
+    "source": "openlibrarydump",
+    "prefix": "olwork-languages-"
+  },
+  {
+    "id": "olwork-law",
+    "file": "olwork-law.json.gz",
+    "domain": "law",
+    "source": "openlibrarydump",
+    "prefix": "olwork-law-"
+  },
+  {
+    "id": "olwork-lifestyle",
+    "file": "olwork-lifestyle.json.gz",
+    "domain": "lifestyle",
+    "source": "openlibrarydump",
+    "prefix": "olwork-lifestyle-"
+  },
+  {
+    "id": "olwork-media",
+    "file": "olwork-media.json.gz",
+    "domain": "media",
+    "source": "openlibrarydump",
+    "prefix": "olwork-media-"
+  },
+  {
+    "id": "olwork-mobile",
+    "file": "olwork-mobile.json.gz",
+    "domain": "mobile",
+    "source": "openlibrarydump",
+    "prefix": "olwork-mobile-"
+  },
+  {
+    "id": "olwork-productivity",
+    "file": "olwork-productivity.json.gz",
+    "domain": "productivity",
+    "source": "openlibrarydump",
+    "prefix": "olwork-productivity-"
+  },
+  {
+    "id": "olwork-reading",
+    "file": "olwork-reading.json.gz",
+    "domain": "reading",
+    "source": "openlibrarydump",
+    "prefix": "olwork-reading-"
+  },
+  {
+    "id": "olwork-science",
+    "file": "olwork-science.json.gz",
+    "domain": "science",
+    "source": "openlibrarydump",
+    "prefix": "olwork-science-"
+  },
+  {
+    "id": "olwork-security",
+    "file": "olwork-security.json.gz",
+    "domain": "security",
+    "source": "openlibrarydump",
+    "prefix": "olwork-security-"
+  },
+  {
+    "id": "olwork-sports",
+    "file": "olwork-sports.json.gz",
+    "domain": "sports",
+    "source": "openlibrarydump",
+    "prefix": "olwork-sports-"
+  },
+  {
+    "id": "olwork-transport",
+    "file": "olwork-transport.json.gz",
+    "domain": "transport",
+    "source": "openlibrarydump",
+    "prefix": "olwork-transport-"
+  },
+  {
+    "id": "olwork-travel",
+    "file": "olwork-travel.json.gz",
+    "domain": "travel",
+    "source": "openlibrarydump",
+    "prefix": "olwork-travel-"
+  },
+  {
     "id": "openalex-agriculture",
     "file": "openalex-agriculture.json.gz",
     "domain": "agriculture",

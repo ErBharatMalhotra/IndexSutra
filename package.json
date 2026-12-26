@@ -56,7 +56,9 @@
     "import:canada": "node scripts/import-canada-data.js",
     "import:ukdata": "node scripts/import-uk-data.js",
     "import:openalex": "node scripts/import-openalex.js",
-    "import:doaj-journals": "node scripts/import-doaj-journals.js"
+    "import:doaj-journals": "node scripts/import-doaj-journals.js",
+    "download:openlibrary-dump": "node scripts/download-openlibrary-dump.js",
+    "import:openlibrary-dump": "node scripts/import-openlibrary-dump.js"
   },
   "devDependencies": {
     "fflate": "^0.8.4",

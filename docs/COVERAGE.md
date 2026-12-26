@@ -105,3 +105,10 @@ retained. Where the source gives a generic OGL identifier, IndexSutra does not a
 licence version. See the [Open Government Licence](https://www.nationalarchives.gov.uk/doc/open-government-licence/).
 Titles and primary themes guide classification. Dataset contents are not copied.
 Run `npm run import:ukdata -- --refresh` for the weekly refresh.
+# Bulk Open Library works
+
+The monthly [Open Library works dump](https://openlibrary.org/developers/dumps) supplies bibliographic metadata. IndexSutra selects works with a configured subject and an author identifier, excludes works already indexed through the older API, and keeps a deterministic hash sample of up to 10,000 works per domain. This is a sample of the dump, not a complete catalog. The source work and author identifiers remain available in each listing. No book text, covers or descriptions are imported. Rights and access vary by edition.
+
+The monthly workflow downloads the official dump and proposes changes in a draft pull request. To reproduce a snapshot locally, run `npm run download:openlibrary-dump -- --date=YYYY-MM-DD` followed by `npm run import:openlibrary-dump -- --date=YYYY-MM-DD`. The compressed download is several GB and stays in the ignored local cache. The importer also accepts `--per-domain=10000`.
+
+The OpenAlex topic and DOAJ-listed journal snapshots contain OpenAlex CC0 metadata. Journal inclusion and open-access flags are reported by OpenAlex and do not establish access rights to every article. See [OpenAlex data](https://help.openalex.org/data/) and [source attributes](https://help.openalex.org/data/sources/attributes/).

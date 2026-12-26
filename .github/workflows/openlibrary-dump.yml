@@ -1,0 +1,71 @@
+name: Refresh Open Library bulk index
+on:
+  schedule:
+    - cron: '23 6 12 * *'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: Monthly dump date (YYYY-MM-DD), or leave blank for latest
+        required: false
+        type: string
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: openlibrary-dump
+  cancel-in-progress: false
+jobs:
+  propose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Resolve dump date and check pending proposals
+        id: source
+        env:
+          REQUESTED_DATE: ${{ inputs.date }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node --input-type=module <<'NODE' >> "$GITHUB_OUTPUT"
+          const requested=process.env.REQUESTED_DATE;
+          const response=await fetch('https://openlibrary.org/data/ol_dump_works_latest.txt.gz',{method:'HEAD'});
+          const date=requested || response.url.match(/ol_dump_works_(\d{4}-\d{2}-\d{2})\.txt\.gz/)?.[1];
+          if (!response.ok || !/^\d{4}-\d{2}-\d{2}$/.test(date || '')) throw Error('Cannot resolve dump date');
+          console.log('date='+date);
+          NODE
+          date=$(grep '^date=' "$GITHUB_OUTPUT" | cut -d= -f2)
+          current=$(node -p "require('./data/openlibrary-dump-manifest.json').dumpDate")
+          pending=$(gh pr list --state open --limit 100 --json headRefName --jq '[.[] | select(.headRefName | startswith("automation/catalog-"))] | length')
+          if [ "$date" = "$current" ] || [ "$pending" != 0 ]; then
+            echo 'run=false' >> "$GITHUB_OUTPUT"
+          else
+            echo 'run=true' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Download and index monthly snapshot
+        if: steps.source.outputs.run == 'true'
+        env:
+          DUMP_DATE: ${{ steps.source.outputs.date }}
+        run: |
+          npm ci
+          npm run download:openlibrary-dump -- --date="$DUMP_DATE"
+          npm run import:openlibrary-dump -- --date="$DUMP_DATE"
+          npm run validate
+      - name: Open draft proposal
+        if: steps.source.outputs.run == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          COMMIT_NAME: ${{ vars.CATALOG_COMMIT_NAME }}
+          COMMIT_EMAIL: ${{ vars.CATALOG_COMMIT_EMAIL }}
+          DUMP_DATE: ${{ steps.source.outputs.date }}
+        run: |
+          git add data/indexes data/pack-registry.json data/openlibrary-dump-manifest.json
+          if git diff --cached --quiet; then exit 0; fi
+          test -n "$COMMIT_NAME" && test -n "$COMMIT_EMAIL"
+          branch="automation/catalog-openlibrary-$DUMP_DATE-$GITHUB_RUN_ID"
+          git switch -c "$branch"
+          git -c user.name="$COMMIT_NAME" -c user.email="$COMMIT_EMAIL" commit -m "Refresh Open Library works dump"
+          git push origin "$branch"
+          gh pr create --draft --head "$branch" --title "Review Open Library bulk index" --body "Monthly bibliographic metadata snapshot. Review domain coverage and sample quality before merging."

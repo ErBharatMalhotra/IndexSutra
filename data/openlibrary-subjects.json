@@ -29,5 +29,9 @@
   "languages":["linguistics","language_learning"],
   "engineering":["engineering","mechanical_engineering"],
   "energy":["renewable_energy","energy"],
-  "transport":["transportation","urban_transportation"]
+  "transport":["transportation","urban_transportation"],
+  "astronomy":["astronomy","astrophysics","planetary_science","cosmology"],
+  "biology":["biology","biodiversity","ecology","genetics","botany","zoology"],
+  "geology":["geology","geophysics","mineralogy","earth_sciences"],
+  "geography":["geography","cartography","human_geography","geographic_information_systems"]
 }

@@ -59,8 +59,8 @@ export function resourcePage(entry, related, base = '') {
     (entry.federalRegisterSource?.officialPdf ? '<a class="detail-link" href="'+html(entry.federalRegisterSource.officialPdf)+'">Official PDF ↗</a>' : '')+'</p></section>' +
     (related.length ? '<section class="panel"><h2>'+(entry.gutenbergSource ? 'More by this author' : 'Related resources')+'</h2><ul>'+related.map(e =>
       '<li><a href="'+html(e.id)+'.html">'+html(e.name)+'</a></li>').join('')+'</ul></section>' : '');
-  const render = related.length ? layout : compactLayout;
-  return render(entry.name,entry.summary,body,prefix,base ? base+path : '');
+  // Bulk resource pages retain their content and links without repeating the full site header.
+  return compactLayout(entry.name,entry.summary,body,prefix,base ? base+path : '');
 }
 export function topicPage(domain, entries, page, pages, base = '') {
   const body = '<section class="panel"><p><a href="index.html">All topics</a></p><h1>'+html(DOMAINS[domain])+'</h1>' +

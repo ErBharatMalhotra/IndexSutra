@@ -466,6 +466,13 @@ async function openResource(id) {
     (e.dataciteSource ? '<p class="detail-meta">DataCite · ' + escapeHtml(e.dataciteSource.doi) + '. Dataset access and licensing depend on the provider.</p>' : '') +
     (e.gutenbergSource ? '<p class="detail-meta">Project Gutenberg catalog · Language ' + escapeHtml(e.gutenbergSource.language) + '. Access and rights vary by jurisdiction.</p>' : '') +
     (e.openLibrarySource ? '<p class="detail-meta">Open Library work · Subject ' + escapeHtml(e.openLibrarySource.subject) + '. Availability and rights vary by edition.</p>' : '') +
+      (e.openLibraryDumpSource ? '<p class="detail-meta">Open Library work · Subject ' + escapeHtml(e.openLibraryDumpSource.subject) +
+        ' · Snapshot ' + escapeHtml(e.openLibraryDumpSource.dumpDate) + '. Rights vary by edition.</p>' : '') +
+      (e.openAlexJournalSource ? '<p class="detail-meta">OpenAlex reports DOAJ inclusion' +
+        (e.openAlexJournalSource.issn ? ' · ISSN ' + escapeHtml(e.openAlexJournalSource.issn) : '') +
+        ' · ' + escapeHtml(e.openAlexJournalSource.worksCount) + ' indexed works.</p>' : '') +
+      (e.openAlexSource ? '<p class="detail-meta">OpenAlex topic · ' + escapeHtml(e.openAlexSource.subfield) +
+        ' · ' + escapeHtml(e.openAlexSource.worksCount) + ' indexed works.</p>' : '') +
     (e.euDataSource ? '<p class="detail-meta">European data portal · Theme ' + escapeHtml(e.euDataSource.theme) + '. Check the publisher for dataset rights.</p>' : '') +
     (e.federalRegisterSource ? '<p class="detail-meta">U.S. Federal Register · ' + escapeHtml(e.federalRegisterSource.documentType) + ' · Published ' + escapeHtml(e.federalRegisterSource.publicationDate) + '. Consult the official edition for legal research.</p>' : '') +
     (e.metSource ? '<p class="detail-meta">Metropolitan Museum of Art · ' + escapeHtml(e.metSource.department) + ' · ' + escapeHtml(e.metSource.date) + '. Public-domain flag from the collection metadata.</p>' : '') +
