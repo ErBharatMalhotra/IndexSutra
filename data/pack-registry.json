@@ -742,6 +742,139 @@
     "prefix": "ctgov-080-nct-"
   },
   {
+    "id": "debian-ai",
+    "file": "debian-ai.json.gz",
+    "domain": "ai",
+    "source": "debian",
+    "prefix": "debian-ai-"
+  },
+  {
+    "id": "debian-astronomy",
+    "file": "debian-astronomy.json.gz",
+    "domain": "astronomy",
+    "source": "debian",
+    "prefix": "debian-astronomy-"
+  },
+  {
+    "id": "debian-biology",
+    "file": "debian-biology.json.gz",
+    "domain": "biology",
+    "source": "debian",
+    "prefix": "debian-biology-"
+  },
+  {
+    "id": "debian-data",
+    "file": "debian-data.json.gz",
+    "domain": "data",
+    "source": "debian",
+    "prefix": "debian-data-"
+  },
+  {
+    "id": "debian-design",
+    "file": "debian-design.json.gz",
+    "domain": "design",
+    "source": "debian",
+    "prefix": "debian-design-"
+  },
+  {
+    "id": "debian-development",
+    "file": "debian-development.json.gz",
+    "domain": "development",
+    "source": "debian",
+    "prefix": "debian-development-"
+  },
+  {
+    "id": "debian-education",
+    "file": "debian-education.json.gz",
+    "domain": "education",
+    "source": "debian",
+    "prefix": "debian-education-"
+  },
+  {
+    "id": "debian-engineering",
+    "file": "debian-engineering.json.gz",
+    "domain": "engineering",
+    "source": "debian",
+    "prefix": "debian-engineering-"
+  },
+  {
+    "id": "debian-environment",
+    "file": "debian-environment.json.gz",
+    "domain": "environment",
+    "source": "debian",
+    "prefix": "debian-environment-"
+  },
+  {
+    "id": "debian-gaming",
+    "file": "debian-gaming.json.gz",
+    "domain": "gaming",
+    "source": "debian",
+    "prefix": "debian-gaming-"
+  },
+  {
+    "id": "debian-general",
+    "file": "debian-general.json.gz",
+    "domain": "general",
+    "source": "debian",
+    "prefix": "debian-general-"
+  },
+  {
+    "id": "debian-geography",
+    "file": "debian-geography.json.gz",
+    "domain": "geography",
+    "source": "debian",
+    "prefix": "debian-geography-"
+  },
+  {
+    "id": "debian-infrastructure",
+    "file": "debian-infrastructure.json.gz",
+    "domain": "infrastructure",
+    "source": "debian",
+    "prefix": "debian-infrastructure-"
+  },
+  {
+    "id": "debian-languages",
+    "file": "debian-languages.json.gz",
+    "domain": "languages",
+    "source": "debian",
+    "prefix": "debian-languages-"
+  },
+  {
+    "id": "debian-media",
+    "file": "debian-media.json.gz",
+    "domain": "media",
+    "source": "debian",
+    "prefix": "debian-media-"
+  },
+  {
+    "id": "debian-mobile",
+    "file": "debian-mobile.json.gz",
+    "domain": "mobile",
+    "source": "debian",
+    "prefix": "debian-mobile-"
+  },
+  {
+    "id": "debian-productivity",
+    "file": "debian-productivity.json.gz",
+    "domain": "productivity",
+    "source": "debian",
+    "prefix": "debian-productivity-"
+  },
+  {
+    "id": "debian-science",
+    "file": "debian-science.json.gz",
+    "domain": "science",
+    "source": "debian",
+    "prefix": "debian-science-"
+  },
+  {
+    "id": "debian-security",
+    "file": "debian-security.json.gz",
+    "domain": "security",
+    "source": "debian",
+    "prefix": "debian-security-"
+  },
+  {
     "id": "doajjournal-agriculture",
     "file": "doajjournal-agriculture.json.gz",
     "domain": "agriculture",

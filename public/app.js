@@ -468,6 +468,9 @@ async function openResource(id) {
     (e.openLibrarySource ? '<p class="detail-meta">Open Library work · Subject ' + escapeHtml(e.openLibrarySource.subject) + '. Availability and rights vary by edition.</p>' : '') +
       (e.openLibraryDumpSource ? '<p class="detail-meta">Open Library work · Subject ' + escapeHtml(e.openLibraryDumpSource.subject) +
         ' · Snapshot ' + escapeHtml(e.openLibraryDumpSource.dumpDate) + '. Rights vary by edition.</p>' : '') +
+      (e.debianSource ? '<p class="detail-meta">Debian ' + escapeHtml(e.debianSource.suite) +
+        ' · ' + escapeHtml(e.debianSource.version) + ' · ' + escapeHtml(e.debianSource.architecture) +
+        ' · Section ' + escapeHtml(e.debianSource.section) + '. Check the package copyright for license terms.</p>' : '') +
       (e.openAlexJournalSource ? '<p class="detail-meta">OpenAlex reports DOAJ inclusion' +
         (e.openAlexJournalSource.issn ? ' · ISSN ' + escapeHtml(e.openAlexJournalSource.issn) : '') +
         ' · ' + escapeHtml(e.openAlexJournalSource.worksCount) + ' indexed works.</p>' : '') +

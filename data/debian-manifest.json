@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-12-26T09:19:42.369Z",
+  "suite": "trixie",
+  "architecture": "amd64",
+  "source": "https://deb.debian.org/debian/dists/trixie/main/binary-amd64/Packages.gz",
+  "release": "https://deb.debian.org/debian/dists/trixie/Release",
+  "sha256": "4967137e99422deb3b08e4eab8d6e756abfc826ef2c3744f50c1ab8ed053bf7e",
+  "indexed": 68325,
+  "scope": "Main archive amd64 and architecture-independent packages. Debug, transitional and selected excluded packages omitted. SHA256 checked against HTTPS Release metadata.",
+  "domains": {
+    "gaming": 1065,
+    "development": 43435,
+    "general": 1671,
+    "infrastructure": 5854,
+    "productivity": 4206,
+    "design": 1297,
+    "science": 3323,
+    "education": 4754,
+    "engineering": 359,
+    "media": 1176,
+    "languages": 366,
+    "ai": 73,
+    "data": 258,
+    "astronomy": 53,
+    "security": 333,
+    "biology": 43,
+    "geography": 34,
+    "mobile": 23,
+    "environment": 2
+  }
+}

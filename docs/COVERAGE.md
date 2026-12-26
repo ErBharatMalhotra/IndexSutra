@@ -1,5 +1,7 @@
 # Coverage and evidence
 
+The [Debian trixie archive](https://deb.debian.org/debian/dists/trixie/) supplies package metadata for the main amd64 index, including architecture-independent packages. Listings preserve package name, version, section, architecture and source package. The importer checks the compressed index SHA-256 against the HTTPS Release file; it does not independently verify the Release signature. Debug and transitional packages are excluded. Package licenses vary, so consult the linked package copyright information. Run `npm run import:debian -- --refresh` for the weekly refresh.
+
 The [U.S. Census API discovery feed](https://api.census.gov/data.json) supplies dataset titles and API endpoints. Only public records explicitly marked CC0 are imported. API access may require a key. Run `npm run import:census -- --refresh` for the weekly refresh.
 
 World Development Indicators metadata is indexed from the [World Bank API](https://api.worldbank.org/v2/indicator?source=2&format=json). Each record retains the indicator code and source organization. The [World Bank terms](https://data.worldbank.org/summary-terms-of-use) generally permit reuse under CC BY 4.0 with additional terms and exceptions for third-party data. Check individual indicator metadata before reusing data values. This index contains catalog metadata only.
