@@ -95,3 +95,13 @@ supplies active public dataset metadata. Only records explicitly marked
 Metadata is adapted and classified by IndexSutra using portal topics, title rules
 and subjects. Dataset contents are not copied. Check individual records for third-party rights.
 Run `npm run import:canada -- --refresh` for the weekly refresh.
+
+## UK Government Data Catalogue
+
+The [UK catalog API](https://guidance.data.gov.uk/get_data/api_documentation/) supplies
+public dataset metadata. Records are limited to explicit UK Open Government Licence
+identifiers and recognized licence URLs. The original publisher and record link are
+retained. Where the source gives a generic OGL identifier, IndexSutra does not assume a
+licence version. See the [Open Government Licence](https://www.nationalarchives.gov.uk/doc/open-government-licence/).
+Titles and primary themes guide classification. Dataset contents are not copied.
+Run `npm run import:ukdata -- --refresh` for the weekly refresh.

@@ -1,4 +1,5 @@
 export const SOURCES = {
+  ukdata:'UK Government Data Catalogue',
   canada:'Canada Open Government Portal',
   clinicaltrials:'ClinicalTrials.gov',
   ror:'Research Organization Registry',
@@ -6,6 +7,7 @@ export const SOURCES = {
   worldbank:'World Bank', worldbankprojects:'World Bank Projects', census:'U.S. Census Bureau', openlibrary:'Open Library', eudata:'European data portal', federalregister:'Federal Register', met:'Metropolitan Museum of Art', fooddata:'USDA FoodData Central', glottolog:'Glottolog', geonames:'GeoNames', wikidata:'Wikidata', curated:'Curated lists', community:'Other submissions'
 };
 export function sourceKind(entry) {
+  if (entry.ukDataSource) return 'ukdata';
   if (entry.canadaSource) return 'canada';
   if (entry.clinicalTrialSource) return 'clinicaltrials';
   if (entry.rorSource) return 'ror';

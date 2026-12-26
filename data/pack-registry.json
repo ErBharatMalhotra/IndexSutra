@@ -840,6 +840,146 @@
     "prefix": "ror-science-org-"
   },
   {
+    "id": "ukdata-agriculture",
+    "file": "ukdata-agriculture.json.gz",
+    "domain": "agriculture",
+    "source": "ukdata",
+    "prefix": "ukdata-agriculture-dataset-"
+  },
+  {
+    "id": "ukdata-arts",
+    "file": "ukdata-arts.json.gz",
+    "domain": "arts",
+    "source": "ukdata",
+    "prefix": "ukdata-arts-dataset-"
+  },
+  {
+    "id": "ukdata-business",
+    "file": "ukdata-business.json.gz",
+    "domain": "business",
+    "source": "ukdata",
+    "prefix": "ukdata-business-dataset-"
+  },
+  {
+    "id": "ukdata-data",
+    "file": "ukdata-data.json.gz",
+    "domain": "data",
+    "source": "ukdata",
+    "prefix": "ukdata-data-dataset-"
+  },
+  {
+    "id": "ukdata-education",
+    "file": "ukdata-education.json.gz",
+    "domain": "education",
+    "source": "ukdata",
+    "prefix": "ukdata-education-dataset-"
+  },
+  {
+    "id": "ukdata-energy",
+    "file": "ukdata-energy.json.gz",
+    "domain": "energy",
+    "source": "ukdata",
+    "prefix": "ukdata-energy-dataset-"
+  },
+  {
+    "id": "ukdata-environment",
+    "file": "ukdata-environment.json.gz",
+    "domain": "environment",
+    "source": "ukdata",
+    "prefix": "ukdata-environment-dataset-"
+  },
+  {
+    "id": "ukdata-finance",
+    "file": "ukdata-finance.json.gz",
+    "domain": "finance",
+    "source": "ukdata",
+    "prefix": "ukdata-finance-dataset-"
+  },
+  {
+    "id": "ukdata-food",
+    "file": "ukdata-food.json.gz",
+    "domain": "food",
+    "source": "ukdata",
+    "prefix": "ukdata-food-dataset-"
+  },
+  {
+    "id": "ukdata-general",
+    "file": "ukdata-general.json.gz",
+    "domain": "general",
+    "source": "ukdata",
+    "prefix": "ukdata-general-dataset-"
+  },
+  {
+    "id": "ukdata-geography",
+    "file": "ukdata-geography.json.gz",
+    "domain": "geography",
+    "source": "ukdata",
+    "prefix": "ukdata-geography-dataset-"
+  },
+  {
+    "id": "ukdata-geology",
+    "file": "ukdata-geology.json.gz",
+    "domain": "geology",
+    "source": "ukdata",
+    "prefix": "ukdata-geology-dataset-"
+  },
+  {
+    "id": "ukdata-government",
+    "file": "ukdata-government.json.gz",
+    "domain": "government",
+    "source": "ukdata",
+    "prefix": "ukdata-government-dataset-"
+  },
+  {
+    "id": "ukdata-health",
+    "file": "ukdata-health.json.gz",
+    "domain": "health",
+    "source": "ukdata",
+    "prefix": "ukdata-health-dataset-"
+  },
+  {
+    "id": "ukdata-history",
+    "file": "ukdata-history.json.gz",
+    "domain": "history",
+    "source": "ukdata",
+    "prefix": "ukdata-history-dataset-"
+  },
+  {
+    "id": "ukdata-law",
+    "file": "ukdata-law.json.gz",
+    "domain": "law",
+    "source": "ukdata",
+    "prefix": "ukdata-law-dataset-"
+  },
+  {
+    "id": "ukdata-lifestyle",
+    "file": "ukdata-lifestyle.json.gz",
+    "domain": "lifestyle",
+    "source": "ukdata",
+    "prefix": "ukdata-lifestyle-dataset-"
+  },
+  {
+    "id": "ukdata-sports",
+    "file": "ukdata-sports.json.gz",
+    "domain": "sports",
+    "source": "ukdata",
+    "prefix": "ukdata-sports-dataset-"
+  },
+  {
+    "id": "ukdata-transport",
+    "file": "ukdata-transport.json.gz",
+    "domain": "transport",
+    "source": "ukdata",
+    "prefix": "ukdata-transport-dataset-"
+  },
+  {
+    "id": "ukdata-travel",
+    "file": "ukdata-travel.json.gz",
+    "domain": "travel",
+    "source": "ukdata",
+    "prefix": "ukdata-travel-dataset-"
+  },
+  {
     "id": "usgs-2000",
     "file": "usgs-2000.json.gz",
     "domain": "geology",

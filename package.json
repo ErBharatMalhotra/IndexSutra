@@ -53,7 +53,8 @@
     "find:curated": "node scripts/find-curated.js",
     "import:ror": "node scripts/import-ror.js",
     "import:clinical-trials": "node scripts/import-clinical-trials.js",
-    "import:canada": "node scripts/import-canada-data.js"
+    "import:canada": "node scripts/import-canada-data.js",
+    "import:ukdata": "node scripts/import-uk-data.js"
   },
   "devDependencies": {
     "fflate": "^0.8.4",

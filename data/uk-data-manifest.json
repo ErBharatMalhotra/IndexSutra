@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-12-25T11:21:27.735Z",
+  "reported": 20925,
+  "indexed": 20923,
+  "fetched": 20925,
+  "excluded": 2,
+  "source": "https://ckan.publishing.service.gov.uk/api/3/action/package_search",
+  "license": "UK-OGL",
+  "scope": "Active public datasets explicitly marked UK OGL. Domain inferred from title and primary theme.",
+  "domains": {
+    "geography": 4090,
+    "government": 1392,
+    "environment": 2565,
+    "general": 5412,
+    "finance": 1638,
+    "geology": 24,
+    "education": 715,
+    "lifestyle": 1818,
+    "transport": 468,
+    "law": 460,
+    "health": 1338,
+    "business": 627,
+    "history": 59,
+    "energy": 96,
+    "sports": 15,
+    "travel": 13,
+    "food": 93,
+    "agriculture": 71,
+    "data": 17,
+    "arts": 12
+  }
+}
