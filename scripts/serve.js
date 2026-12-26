@@ -10,6 +10,7 @@ try { await stat(join(dist, 'index.html')); } catch {
   console.error('Build first with npm run build.'); process.exit(1);
 }
 const packs=JSON.parse(await readFile(join(dist,'data/packs.json'),'utf8'));
+const ukRedirects=JSON.parse(await readFile(join(dist,'data/ukdata-redirects.json'),'utf8'));
 let catalogPromise;
 function apiCatalog() {
   catalogPromise ||= (async () => {
@@ -68,12 +69,13 @@ const server = createServer(async (req, res) => {
     if (url.pathname === '/api/v1/domains') return sendJson(res, 200, Object.entries(DOMAINS).map(([domain, label]) => ({ domain, label, count: entries.filter(e => (e.domain || 'ai') === domain).length })));
     if (url.pathname === '/api/v1/types') return sendJson(res, 200, TYPES.map(type => ({ type, label: LABELS[type], count: entries.filter(e => e.type === type).length })));
     if (/^\/api\/v1\/resources\/[a-z0-9-]+$/.test(url.pathname)) {
-      const entry = entries.find(e => e.id === url.pathname.split('/').at(-1));
+      const id=url.pathname.split('/').at(-1);
+      const entry = entries.find(e => e.id === (ukRedirects[id] || id));
       return sendJson(res, entry ? 200 : 404, entry || { error: 'Resource not found' });
     }
     const detail = url.pathname.match(/^\/api\/v1\/resources\/([a-z0-9-]+)\.json$/);
     if (detail) {
-      const entry = entries.find(e => e.id === detail[1]);
+      const entry = entries.find(e => e.id === (ukRedirects[detail[1]] || detail[1]));
       return sendJson(res,entry ? 200 : 404,entry || {error:'Resource not found'});
     }
     const pathname = decodeURIComponent(url.pathname);

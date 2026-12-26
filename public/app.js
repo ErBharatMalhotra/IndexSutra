@@ -405,7 +405,16 @@ function renderDevelopers() {
     '<section class="panel"><h3>MCP server</h3><p>Run from the project directory. The server provides search_resources, get_resource, list_categories and list_domains.</p><pre>node scripts/mcp.js</pre><p class="muted">Configure your MCP client with the absolute path to scripts/mcp.js.</p></section>';
 }
 const detailCache = new Map(), shardCache = new Map();
-async function virtualResource(id) {
+  let ukRedirectPromise;
+  async function virtualResource(id) {
+    if (id.startsWith('ukdata-')) {
+      ukRedirectPromise ||= fetch('./data/ukdata-redirects.json').then(response => {
+        if (!response.ok) throw Error('Redirects unavailable');
+        return response.json();
+      }).catch(error => { ukRedirectPromise=null; throw error; });
+      const redirects=await ukRedirectPromise;
+      id=redirects[id] || id;
+    }
   const pack=packs.find(p => id.startsWith(p.prefix));
   if (pack) return (await loadPack(pack)).find(e => e.id === id);
   const bucket = resourceBucket(id);

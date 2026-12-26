@@ -11,6 +11,9 @@ test('UK catalog accepts explicit OGL and preserves its version scope', () => {
     organization:{title:'Example publisher'}};
   const row=ukDataset(input);
   assert.equal(row.domain,'education');
+  assert.equal(ukDataset({...input,'theme-primary':'health',title:'School education health survey'}).domain,'health');
+  assert.equal(ukDataset({...input,'theme-primary':'',title:'River water quality monitoring'}).domain,'environment');
+  assert.equal(ukDataset({...input,'theme-primary':'',title:'Geophysical survey grids'}).domain,'geology');
   assert.equal(row.ukDataSource.license,'OGL-UK');
   assert.equal(sourceKind(row),'ukdata');
   assert.equal(ukDataset({...input,license_id:'other-closed'}),null);

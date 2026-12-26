@@ -54,6 +54,7 @@ for (const spec of packRegistry) {
 }
 if (entries.some(e => e.pack && !packs.some(p => p.id === e.pack))) throw Error('Unregistered catalog pack');
 await write('data/packs.json',json(packs));
+await write('data/ukdata-redirects.json',await readFile(join(root,'data/ukdata-redirects.json')));
 await write('data/pack-filters.json.gz',gzipSync(JSON.stringify(packFilters)));
 // Packed records already carry their search fields in the pack itself.
 const staticSearch = [];

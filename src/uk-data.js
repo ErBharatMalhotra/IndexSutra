@@ -10,6 +10,24 @@ const titleRules=[
   [/\b(museums|art collection|music)\b/i,'arts'],[/\b(history|historic|heritage)\b/i,'history'],
   [/\b(sports|athletics)\b/i,'sports'],[/\b(tourism|tourist)\b/i,'travel']
 ];
+// Apply these specific terms only when the portal supplies no recognized theme.
+const fallbackRules=[
+  [/\b(data protection|personal data|privacy)\b/i,'security'],
+  [/\b(personal injury claims|court proceedings|legislation|statutory instruments)\b/i,'law'],
+  [/\b(business rates|rateable value|corporation tax)\b/i,'finance'],
+  [/\b(aquaculture|fisheries|farm census)\b/i,'agriculture'],
+  [/\b(geological|geology|geophysical|bedrock|lithology)\b/i,'geology'],
+  [/\b(historical|historic|archaeology|heritage)\b/i,'history'],
+  [/\b(habitat|ecosystems|biodiversity|species distribution)\b/i,'biology'],
+  [/\b(water quality|groundwater|pollution|contaminated land|flood risk)\b/i,'environment'],
+  [/\b(boundaries|boundary|townlands|orthophotography|orthophoto|ortho|lidar|raster|coverage grid|maps|mapping|digital terrain model|digital surface model)\b/i,'geography'],
+  [/\b(river water quality|water monitoring|marine protected areas|local nature reserves|waste management)\b/i,'environment'],
+  [/\b(cancer|hospital|clinical|health|screening|patients|mortality)\b/i,'health'],
+  [/\b(pension|taxation|income|expenditure|financial|credit|spending)\b/i,'finance'],
+  [/\b(roads|railway|traffic|transport|cycling|public rights of way)\b/i,'transport'],
+  [/\b(farm|farming|agriculture|livestock|crop)\b/i,'agriculture'],
+  [/\b(school|schools|education|students|curriculum)\b/i,'education']
+];
 export function ukDataset(row) {
   const id=String(row?.id || '').toLowerCase(), slug=String(row?.name || '');
   const title=String(row?.title || '').replace(/\s+/g,' ').trim();
@@ -22,7 +40,10 @@ export function ukDataset(row) {
   const generic=licenceUrl === 'http://reference.data.gov.uk/id/open-government-licence';
   if (license === 'uk-ogl' && !version3 && !generic) return null;
   const theme=String(row['theme-primary'] || '');
-  const domain=titleRules.find(([pattern]) => pattern.test(title))?.[1] || themes[theme] || 'general';
+  const domain=themes[theme] ||
+    (theme === 'defence' ? 'government' : null) ||
+    fallbackRules.find(([pattern]) => pattern.test(title))?.[1] ||
+    titleRules.find(([pattern]) => pattern.test(title))?.[1] || 'general';
   const publisher=String(row.organization?.title || 'UK public sector').trim().slice(0,200);
   const url='https://www.data.gov.uk/dataset/'+id+'/'+slug;
   return {id:'ukdata-'+domain+'-dataset-'+id,name:title.slice(0,500),type:'dataset',domain,

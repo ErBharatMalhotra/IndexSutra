@@ -1,6 +1,8 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
+import { gunzipSync } from 'node:zlib';
+import { createUkRedirects } from '../src/uk-redirects.js';
 import { root } from '../src/catalog.js';
 import { ukDataset } from '../src/uk-data.js';
 import { replaceSourcePacks } from '../src/pack-registry.js';
@@ -45,6 +47,16 @@ for (let start=0;start<total;start+=size) {
 }
 if (ids.size<10000 || fetched<total*0.99) throw Error('Incomplete UK snapshot: '+fetched+' / '+total);
 const specs=[];
+const registry=JSON.parse(await readFile(join(root,'data/pack-registry.json'),'utf8'));
+const previousRows=[];
+for (const pack of registry.filter(p => p.source === 'ukdata')) {
+  previousRows.push(...JSON.parse(gunzipSync(await readFile(join(root,'data/indexes',pack.file)))));
+}
+const redirectPath=join(root,'data/ukdata-redirects.json');
+let oldRedirects={};
+try { oldRedirects=JSON.parse(await readFile(redirectPath,'utf8')); }
+catch (error) { if (error.code !== 'ENOENT') throw error; }
+const redirects=createUkRedirects(previousRows,[...groups.values()].flat(),oldRedirects);
 for (const [domain,rows] of groups) {
   rows.sort((a,b) => a.id.localeCompare(b.id));
   const file='ukdata-'+domain+'.json.gz';
@@ -52,6 +64,7 @@ for (const [domain,rows] of groups) {
   specs.push({id:'ukdata-'+domain,file,domain,source:'ukdata',prefix:'ukdata-'+domain+'-dataset-'});
 }
 await replaceSourcePacks('ukdata',specs);
+await writeFile(redirectPath,JSON.stringify(redirects,null,2)+'\n');
 await writeFile(manifestPath,JSON.stringify({checkedAt:new Date().toISOString(),reported:total,indexed:ids.size,
   fetched,excluded:fetched-ids.size,source:'https://ckan.publishing.service.gov.uk/api/3/action/package_search',license:'UK-OGL',
   scope:'Active public datasets explicitly marked UK OGL. Domain inferred from title and primary theme.',

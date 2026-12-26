@@ -854,6 +854,13 @@
     "prefix": "ukdata-arts-dataset-"
   },
   {
+    "id": "ukdata-biology",
+    "file": "ukdata-biology.json.gz",
+    "domain": "biology",
+    "source": "ukdata",
+    "prefix": "ukdata-biology-dataset-"
+  },
+  {
     "id": "ukdata-business",
     "file": "ukdata-business.json.gz",
     "domain": "business",
@@ -957,6 +964,13 @@
     "domain": "lifestyle",
     "source": "ukdata",
     "prefix": "ukdata-lifestyle-dataset-"
+  },
+  {
+    "id": "ukdata-security",
+    "file": "ukdata-security.json.gz",
+    "domain": "security",
+    "source": "ukdata",
+    "prefix": "ukdata-security-dataset-"
   },
   {
     "id": "ukdata-sports",

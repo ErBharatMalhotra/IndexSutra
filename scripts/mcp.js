@@ -1,5 +1,9 @@
 import { createInterface } from 'node:readline';
 import { loadCatalog, searchCatalog, TYPES, LABELS, DOMAINS } from '../src/catalog.js';
+import { readFile } from 'node:fs/promises';
+import { root } from '../src/catalog.js';
+import { join } from 'node:path';
+const ukRedirects=JSON.parse(await readFile(join(root,'data/ukdata-redirects.json'),'utf8'));
 const entries = await loadCatalog();
 const tools = [
   { name: 'search_resources', description: 'Search the IndexSutra catalog.', inputSchema: { type: 'object', properties: { q: { type: 'string' }, domain: { type: 'string', enum: Object.keys(DOMAINS) }, type: { type: 'string', enum: TYPES }, limit: { type: 'integer', minimum: 1, maximum: 100 } }, additionalProperties: false } },
@@ -24,7 +28,7 @@ function handle(method, params = {}) {
       const limit = Math.min(100, Math.max(1, Number(args.limit) || 20));
       result = searchCatalog(entries, args).slice(0, limit);
     } else if (params.name === 'get_resource') {
-      result = entries.find(e => e.id === args.id);
+      result = entries.find(e => e.id === (ukRedirects[args.id] || args.id));
       if (!result) throw Error('Resource not found');
     } else if (params.name === 'list_domains') {
       result = Object.entries(DOMAINS).map(([domain, label]) => ({ domain, label, count: entries.filter(e => (e.domain || 'ai') === domain).length }));
