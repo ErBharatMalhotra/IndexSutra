@@ -3,6 +3,7 @@ import { gzipSync } from 'node:zlib';
 import { join, dirname } from 'node:path';
 import { root, TYPES, LABELS, DOMAINS, domainOf, loadCatalog, badgeSvg } from '../src/catalog.js';
 import { resourcePage, topicPage, topicsIndex, sitemap, html } from '../src/static-pages.js';
+import { bookLanguages } from '../src/gutenberg.js';
 import { sourceKind, SOURCES } from '../src/provenance.js';
 import { resourceBucket, isVirtualResource } from '../public/resource-buckets.js';
 import { createBuildStats, recordCopiedFiles } from '../src/build-stats.js';
