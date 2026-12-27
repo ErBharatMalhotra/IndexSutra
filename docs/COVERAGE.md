@@ -205,6 +205,18 @@ Run npm run import:openalex-works -- --refresh to refresh a rotating subset
 of domains. An optional OPENALEX_API_KEY provides a dedicated API budget.
 See https://help.openalex.org/access/pricing/ for terms.
 
+## OpenAlex journal sources
+
+The [OpenAlex sources API](https://api.openalex.org/sources) supplies CC0
+metadata for journals outside the DOAJ-flagged subset. The importer requires
+more than 100 indexed works, a checksum-valid ISSN-L and topic metadata.
+OpenAlex IDs and ISSN-L values are deduplicated against the DOAJ snapshot.
+The domain is inferred from the leading topic. Inclusion does not certify
+peer review, quality, access or journal legitimacy.
+
+Run npm run import:openalex-journals -- --refresh for the weekly refresh.
+The importer caches projected pages locally for same-day retries.
+
 ## Mozilla Firefox extensions
 
 The public [Mozilla Add-ons API](https://mozilla.github.io/addons-server/topics/api/addons)

@@ -1,4 +1,5 @@
 export const SOURCES = {
+  openalexjournals:'OpenAlex journal sources',
   mozillaaddons:'Mozilla Add-ons',
   openalexworks:'OpenAlex scholarly works',
   homebrew:'Homebrew formulae and casks',
@@ -21,6 +22,7 @@ export const SOURCES = {
   worldbank:'World Bank', worldbankprojects:'World Bank Projects', census:'U.S. Census Bureau', openlibrary:'Open Library', eudata:'European data portal', federalregister:'Federal Register', met:'Metropolitan Museum of Art', fooddata:'USDA FoodData Central', glottolog:'Glottolog', geonames:'GeoNames', wikidata:'Wikidata', curated:'Curated lists', community:'Other submissions'
 };
 export function sourceKind(entry) {
+  if (entry.openAlexIndexJournalSource) return 'openalexjournals';
   if (entry.mozillaAddonSource) return 'mozillaaddons';
   if (entry.openAlexWorkSource) return 'openalexworks';
   if (entry.homebrewSource) return 'homebrew';

@@ -59,6 +59,7 @@ jobs:
           npm run import:openalex -- --refresh
           npm run import:openalex-works -- --refresh
           npm run import:doaj-journals -- --refresh
+          npm run import:openalex-journals -- --refresh
           npm run import:debian -- --refresh
           npm run import:homebrew -- --refresh
           npm run import:mozilla-addons -- --refresh

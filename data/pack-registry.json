@@ -1659,6 +1659,237 @@
     "prefix": "nvd-cve-2026-"
   },
   {
+    "id": "oajournal-agriculture",
+    "file": "oajournal-agriculture.json.gz",
+    "domain": "agriculture",
+    "source": "openalexjournals",
+    "prefix": "oajournal-agriculture-"
+  },
+  {
+    "id": "oajournal-ai",
+    "file": "oajournal-ai.json.gz",
+    "domain": "ai",
+    "source": "openalexjournals",
+    "prefix": "oajournal-ai-"
+  },
+  {
+    "id": "oajournal-arts",
+    "file": "oajournal-arts.json.gz",
+    "domain": "arts",
+    "source": "openalexjournals",
+    "prefix": "oajournal-arts-"
+  },
+  {
+    "id": "oajournal-astronomy",
+    "file": "oajournal-astronomy.json.gz",
+    "domain": "astronomy",
+    "source": "openalexjournals",
+    "prefix": "oajournal-astronomy-"
+  },
+  {
+    "id": "oajournal-biology",
+    "file": "oajournal-biology.json.gz",
+    "domain": "biology",
+    "source": "openalexjournals",
+    "prefix": "oajournal-biology-"
+  },
+  {
+    "id": "oajournal-business",
+    "file": "oajournal-business.json.gz",
+    "domain": "business",
+    "source": "openalexjournals",
+    "prefix": "oajournal-business-"
+  },
+  {
+    "id": "oajournal-data",
+    "file": "oajournal-data.json.gz",
+    "domain": "data",
+    "source": "openalexjournals",
+    "prefix": "oajournal-data-"
+  },
+  {
+    "id": "oajournal-design",
+    "file": "oajournal-design.json.gz",
+    "domain": "design",
+    "source": "openalexjournals",
+    "prefix": "oajournal-design-"
+  },
+  {
+    "id": "oajournal-development",
+    "file": "oajournal-development.json.gz",
+    "domain": "development",
+    "source": "openalexjournals",
+    "prefix": "oajournal-development-"
+  },
+  {
+    "id": "oajournal-education",
+    "file": "oajournal-education.json.gz",
+    "domain": "education",
+    "source": "openalexjournals",
+    "prefix": "oajournal-education-"
+  },
+  {
+    "id": "oajournal-energy",
+    "file": "oajournal-energy.json.gz",
+    "domain": "energy",
+    "source": "openalexjournals",
+    "prefix": "oajournal-energy-"
+  },
+  {
+    "id": "oajournal-engineering",
+    "file": "oajournal-engineering.json.gz",
+    "domain": "engineering",
+    "source": "openalexjournals",
+    "prefix": "oajournal-engineering-"
+  },
+  {
+    "id": "oajournal-environment",
+    "file": "oajournal-environment.json.gz",
+    "domain": "environment",
+    "source": "openalexjournals",
+    "prefix": "oajournal-environment-"
+  },
+  {
+    "id": "oajournal-finance",
+    "file": "oajournal-finance.json.gz",
+    "domain": "finance",
+    "source": "openalexjournals",
+    "prefix": "oajournal-finance-"
+  },
+  {
+    "id": "oajournal-food",
+    "file": "oajournal-food.json.gz",
+    "domain": "food",
+    "source": "openalexjournals",
+    "prefix": "oajournal-food-"
+  },
+  {
+    "id": "oajournal-general",
+    "file": "oajournal-general.json.gz",
+    "domain": "general",
+    "source": "openalexjournals",
+    "prefix": "oajournal-general-"
+  },
+  {
+    "id": "oajournal-geography",
+    "file": "oajournal-geography.json.gz",
+    "domain": "geography",
+    "source": "openalexjournals",
+    "prefix": "oajournal-geography-"
+  },
+  {
+    "id": "oajournal-geology",
+    "file": "oajournal-geology.json.gz",
+    "domain": "geology",
+    "source": "openalexjournals",
+    "prefix": "oajournal-geology-"
+  },
+  {
+    "id": "oajournal-government",
+    "file": "oajournal-government.json.gz",
+    "domain": "government",
+    "source": "openalexjournals",
+    "prefix": "oajournal-government-"
+  },
+  {
+    "id": "oajournal-health",
+    "file": "oajournal-health.json.gz",
+    "domain": "health",
+    "source": "openalexjournals",
+    "prefix": "oajournal-health-"
+  },
+  {
+    "id": "oajournal-history",
+    "file": "oajournal-history.json.gz",
+    "domain": "history",
+    "source": "openalexjournals",
+    "prefix": "oajournal-history-"
+  },
+  {
+    "id": "oajournal-infrastructure",
+    "file": "oajournal-infrastructure.json.gz",
+    "domain": "infrastructure",
+    "source": "openalexjournals",
+    "prefix": "oajournal-infrastructure-"
+  },
+  {
+    "id": "oajournal-languages",
+    "file": "oajournal-languages.json.gz",
+    "domain": "languages",
+    "source": "openalexjournals",
+    "prefix": "oajournal-languages-"
+  },
+  {
+    "id": "oajournal-law",
+    "file": "oajournal-law.json.gz",
+    "domain": "law",
+    "source": "openalexjournals",
+    "prefix": "oajournal-law-"
+  },
+  {
+    "id": "oajournal-media",
+    "file": "oajournal-media.json.gz",
+    "domain": "media",
+    "source": "openalexjournals",
+    "prefix": "oajournal-media-"
+  },
+  {
+    "id": "oajournal-mobile",
+    "file": "oajournal-mobile.json.gz",
+    "domain": "mobile",
+    "source": "openalexjournals",
+    "prefix": "oajournal-mobile-"
+  },
+  {
+    "id": "oajournal-productivity",
+    "file": "oajournal-productivity.json.gz",
+    "domain": "productivity",
+    "source": "openalexjournals",
+    "prefix": "oajournal-productivity-"
+  },
+  {
+    "id": "oajournal-reading",
+    "file": "oajournal-reading.json.gz",
+    "domain": "reading",
+    "source": "openalexjournals",
+    "prefix": "oajournal-reading-"
+  },
+  {
+    "id": "oajournal-science",
+    "file": "oajournal-science.json.gz",
+    "domain": "science",
+    "source": "openalexjournals",
+    "prefix": "oajournal-science-"
+  },
+  {
+    "id": "oajournal-security",
+    "file": "oajournal-security.json.gz",
+    "domain": "security",
+    "source": "openalexjournals",
+    "prefix": "oajournal-security-"
+  },
+  {
+    "id": "oajournal-sports",
+    "file": "oajournal-sports.json.gz",
+    "domain": "sports",
+    "source": "openalexjournals",
+    "prefix": "oajournal-sports-"
+  },
+  {
+    "id": "oajournal-transport",
+    "file": "oajournal-transport.json.gz",
+    "domain": "transport",
+    "source": "openalexjournals",
+    "prefix": "oajournal-transport-"
+  },
+  {
+    "id": "oajournal-travel",
+    "file": "oajournal-travel.json.gz",
+    "domain": "travel",
+    "source": "openalexjournals",
+    "prefix": "oajournal-travel-"
+  },
+  {
     "id": "oawork-agriculture",
     "file": "oawork-agriculture.json.gz",
     "domain": "agriculture",
