@@ -1,0 +1,221 @@
+{
+  "checkedAt": "2026-12-27T14:17:58.378Z",
+  "indexed": 271949,
+  "domains": {
+    "gaming": 178640,
+    "development": 723,
+    "sports": 39399,
+    "design": 3029,
+    "arts": 34023,
+    "finance": 4738,
+    "business": 1726,
+    "travel": 1052,
+    "lifestyle": 907,
+    "food": 2628,
+    "agriculture": 5,
+    "astronomy": 2797,
+    "mobile": 1223,
+    "ai": 17,
+    "data": 121,
+    "infrastructure": 152,
+    "science": 111,
+    "media": 658
+  },
+  "counts": {
+    "Q7889": 174482,
+    "Q131436": 4153,
+    "Q8076": 0,
+    "Q141546978": 5,
+    "Q193564": 366,
+    "Q847017": 16973,
+    "Q483110": 7167,
+    "Q623109": 4308,
+    "Q12973014": 2473,
+    "Q1076486": 8478,
+    "Q17451": 1442,
+    "Q32880": 1587,
+    "Q968159": 883,
+    "Q11691": 1080,
+    "Q22687": 3658,
+    "Q18534542": 1726,
+    "Q570116": 204,
+    "Q1200957": 848,
+    "Q30313989": 236,
+    "Q1618899": 671,
+    "Q746549": 2550,
+    "Q1778821": 78,
+    "Q235352": 5,
+    "Q1254933": 2797,
+    "Q19723444": 1223,
+    "Q115215420": 17,
+    "Q271680": 357,
+    "Q176165": 121,
+    "Q671224": 152,
+    "Q33506": 33140,
+    "Q3099911": 111,
+    "Q201658": 658
+  },
+  "snapshots": {
+    "Q7889": {
+      "label": "video game",
+      "count": 174482,
+      "checkedAt": "2026-12-27T14:14:26.473Z"
+    },
+    "Q131436": {
+      "label": "board game",
+      "count": 4163,
+      "checkedAt": "2026-12-27T14:14:30.554Z"
+    },
+    "Q8076": {
+      "label": "video game console",
+      "count": 0,
+      "checkedAt": "2026-12-27T14:14:32.385Z"
+    },
+    "Q141546978": {
+      "label": "video game franchise",
+      "count": 5,
+      "checkedAt": "2026-12-27T14:14:34.704Z"
+    },
+    "Q193564": {
+      "label": "game engine",
+      "count": 374,
+      "checkedAt": "2026-12-27T14:14:37.379Z"
+    },
+    "Q847017": {
+      "label": "sports club",
+      "count": 17476,
+      "checkedAt": "2026-12-27T14:15:12.656Z"
+    },
+    "Q483110": {
+      "label": "stadium",
+      "count": 7646,
+      "checkedAt": "2026-12-27T14:15:18.386Z"
+    },
+    "Q623109": {
+      "label": "sports league",
+      "count": 4718,
+      "checkedAt": "2026-12-27T14:15:23.023Z"
+    },
+    "Q12973014": {
+      "label": "sports team",
+      "count": 2769,
+      "checkedAt": "2026-12-27T14:15:26.884Z"
+    },
+    "Q1076486": {
+      "label": "sports venue",
+      "count": 9277,
+      "checkedAt": "2026-12-27T14:15:34.068Z"
+    },
+    "Q17451": {
+      "label": "typeface",
+      "count": 1442,
+      "checkedAt": "2026-12-27T14:15:36.956Z"
+    },
+    "Q32880": {
+      "label": "architectural style",
+      "count": 1587,
+      "checkedAt": "2026-12-27T14:15:40.772Z"
+    },
+    "Q968159": {
+      "label": "art movement",
+      "count": 933,
+      "checkedAt": "2026-12-27T14:15:44.383Z"
+    },
+    "Q11691": {
+      "label": "stock exchange",
+      "count": 1080,
+      "checkedAt": "2026-12-27T14:15:50.361Z"
+    },
+    "Q22687": {
+      "label": "bank",
+      "count": 3670,
+      "checkedAt": "2026-12-27T14:15:53.540Z"
+    },
+    "Q18534542": {
+      "label": "restaurant chain",
+      "count": 1726,
+      "checkedAt": "2026-12-27T14:15:56.561Z"
+    },
+    "Q570116": {
+      "label": "tourist attraction",
+      "count": 250,
+      "checkedAt": "2026-12-27T14:15:59.020Z"
+    },
+    "Q1200957": {
+      "label": "tourist destination",
+      "count": 852,
+      "checkedAt": "2026-12-27T14:16:01.621Z"
+    },
+    "Q30313989": {
+      "label": "leisure center",
+      "count": 246,
+      "checkedAt": "2026-12-27T14:16:03.832Z"
+    },
+    "Q1618899": {
+      "label": "fashion label",
+      "count": 671,
+      "checkedAt": "2026-12-27T14:16:06.298Z"
+    },
+    "Q746549": {
+      "label": "dish",
+      "count": 2550,
+      "checkedAt": "2026-12-27T14:16:10.796Z"
+    },
+    "Q1778821": {
+      "label": "cuisine",
+      "count": 83,
+      "checkedAt": "2026-12-27T14:16:12.944Z"
+    },
+    "Q235352": {
+      "label": "crop",
+      "count": 5,
+      "checkedAt": "2026-12-27T14:16:14.823Z"
+    },
+    "Q1254933": {
+      "label": "astronomical observatory",
+      "count": 2798,
+      "checkedAt": "2026-12-27T14:16:19.231Z"
+    },
+    "Q19723444": {
+      "label": "mobile phone model",
+      "count": 1223,
+      "checkedAt": "2026-12-27T14:16:22.115Z"
+    },
+    "Q115215420": {
+      "label": "machine learning model",
+      "count": 17,
+      "checkedAt": "2026-12-27T14:16:26.736Z"
+    },
+    "Q271680": {
+      "label": "software framework",
+      "count": 358,
+      "checkedAt": "2026-12-27T14:16:29.040Z"
+    },
+    "Q176165": {
+      "label": "database management system",
+      "count": 122,
+      "checkedAt": "2026-12-27T14:16:31.140Z"
+    },
+    "Q671224": {
+      "label": "data center",
+      "count": 152,
+      "checkedAt": "2026-12-27T14:16:33.449Z"
+    },
+    "Q33506": {
+      "label": "museum",
+      "count": 33337,
+      "checkedAt": "2026-12-27T14:16:54.617Z"
+    },
+    "Q3099911": {
+      "label": "scientific instrument",
+      "count": 111,
+      "checkedAt": "2026-12-27T14:16:56.864Z"
+    },
+    "Q201658": {
+      "label": "film genre",
+      "count": 660,
+      "checkedAt": "2026-12-27T14:16:59.976Z"
+    }
+  },
+  "scope": "English labels for items directly declaring the selected P31 classes. One listing per item; existing Wikidata website entries are excluded. No subclass inference."
+}

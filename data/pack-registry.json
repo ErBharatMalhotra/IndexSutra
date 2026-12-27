@@ -8449,6 +8449,1917 @@
     "prefix": "wbcat-transport-"
   },
   {
+    "id": "wdentity-agriculture-6",
+    "file": "wdentity-agriculture-6.json.gz",
+    "domain": "agriculture",
+    "source": "wikidataentities",
+    "prefix": "wdentity-agriculture-6-"
+  },
+  {
+    "id": "wdentity-agriculture-8",
+    "file": "wdentity-agriculture-8.json.gz",
+    "domain": "agriculture",
+    "source": "wikidataentities",
+    "prefix": "wdentity-agriculture-8-"
+  },
+  {
+    "id": "wdentity-agriculture-9",
+    "file": "wdentity-agriculture-9.json.gz",
+    "domain": "agriculture",
+    "source": "wikidataentities",
+    "prefix": "wdentity-agriculture-9-"
+  },
+  {
+    "id": "wdentity-agriculture-d",
+    "file": "wdentity-agriculture-d.json.gz",
+    "domain": "agriculture",
+    "source": "wikidataentities",
+    "prefix": "wdentity-agriculture-d-"
+  },
+  {
+    "id": "wdentity-agriculture-e",
+    "file": "wdentity-agriculture-e.json.gz",
+    "domain": "agriculture",
+    "source": "wikidataentities",
+    "prefix": "wdentity-agriculture-e-"
+  },
+  {
+    "id": "wdentity-ai-0",
+    "file": "wdentity-ai-0.json.gz",
+    "domain": "ai",
+    "source": "wikidataentities",
+    "prefix": "wdentity-ai-0-"
+  },
+  {
+    "id": "wdentity-ai-1",
+    "file": "wdentity-ai-1.json.gz",
+    "domain": "ai",
+    "source": "wikidataentities",
+    "prefix": "wdentity-ai-1-"
+  },
+  {
+    "id": "wdentity-ai-2",
+    "file": "wdentity-ai-2.json.gz",
+    "domain": "ai",
+    "source": "wikidataentities",
+    "prefix": "wdentity-ai-2-"
+  },
+  {
+    "id": "wdentity-ai-4",
+    "file": "wdentity-ai-4.json.gz",
+    "domain": "ai",
+    "source": "wikidataentities",
+    "prefix": "wdentity-ai-4-"
+  },
+  {
+    "id": "wdentity-ai-5",
+    "file": "wdentity-ai-5.json.gz",
+    "domain": "ai",
+    "source": "wikidataentities",
+    "prefix": "wdentity-ai-5-"
+  },
+  {
+    "id": "wdentity-ai-7",
+    "file": "wdentity-ai-7.json.gz",
+    "domain": "ai",
+    "source": "wikidataentities",
+    "prefix": "wdentity-ai-7-"
+  },
+  {
+    "id": "wdentity-ai-8",
+    "file": "wdentity-ai-8.json.gz",
+    "domain": "ai",
+    "source": "wikidataentities",
+    "prefix": "wdentity-ai-8-"
+  },
+  {
+    "id": "wdentity-ai-9",
+    "file": "wdentity-ai-9.json.gz",
+    "domain": "ai",
+    "source": "wikidataentities",
+    "prefix": "wdentity-ai-9-"
+  },
+  {
+    "id": "wdentity-ai-a",
+    "file": "wdentity-ai-a.json.gz",
+    "domain": "ai",
+    "source": "wikidataentities",
+    "prefix": "wdentity-ai-a-"
+  },
+  {
+    "id": "wdentity-ai-b",
+    "file": "wdentity-ai-b.json.gz",
+    "domain": "ai",
+    "source": "wikidataentities",
+    "prefix": "wdentity-ai-b-"
+  },
+  {
+    "id": "wdentity-ai-e",
+    "file": "wdentity-ai-e.json.gz",
+    "domain": "ai",
+    "source": "wikidataentities",
+    "prefix": "wdentity-ai-e-"
+  },
+  {
+    "id": "wdentity-ai-f",
+    "file": "wdentity-ai-f.json.gz",
+    "domain": "ai",
+    "source": "wikidataentities",
+    "prefix": "wdentity-ai-f-"
+  },
+  {
+    "id": "wdentity-arts-0",
+    "file": "wdentity-arts-0.json.gz",
+    "domain": "arts",
+    "source": "wikidataentities",
+    "prefix": "wdentity-arts-0-"
+  },
+  {
+    "id": "wdentity-arts-1",
+    "file": "wdentity-arts-1.json.gz",
+    "domain": "arts",
+    "source": "wikidataentities",
+    "prefix": "wdentity-arts-1-"
+  },
+  {
+    "id": "wdentity-arts-2",
+    "file": "wdentity-arts-2.json.gz",
+    "domain": "arts",
+    "source": "wikidataentities",
+    "prefix": "wdentity-arts-2-"
+  },
+  {
+    "id": "wdentity-arts-3",
+    "file": "wdentity-arts-3.json.gz",
+    "domain": "arts",
+    "source": "wikidataentities",
+    "prefix": "wdentity-arts-3-"
+  },
+  {
+    "id": "wdentity-arts-4",
+    "file": "wdentity-arts-4.json.gz",
+    "domain": "arts",
+    "source": "wikidataentities",
+    "prefix": "wdentity-arts-4-"
+  },
+  {
+    "id": "wdentity-arts-5",
+    "file": "wdentity-arts-5.json.gz",
+    "domain": "arts",
+    "source": "wikidataentities",
+    "prefix": "wdentity-arts-5-"
+  },
+  {
+    "id": "wdentity-arts-6",
+    "file": "wdentity-arts-6.json.gz",
+    "domain": "arts",
+    "source": "wikidataentities",
+    "prefix": "wdentity-arts-6-"
+  },
+  {
+    "id": "wdentity-arts-7",
+    "file": "wdentity-arts-7.json.gz",
+    "domain": "arts",
+    "source": "wikidataentities",
+    "prefix": "wdentity-arts-7-"
+  },
+  {
+    "id": "wdentity-arts-8",
+    "file": "wdentity-arts-8.json.gz",
+    "domain": "arts",
+    "source": "wikidataentities",
+    "prefix": "wdentity-arts-8-"
+  },
+  {
+    "id": "wdentity-arts-9",
+    "file": "wdentity-arts-9.json.gz",
+    "domain": "arts",
+    "source": "wikidataentities",
+    "prefix": "wdentity-arts-9-"
+  },
+  {
+    "id": "wdentity-arts-a",
+    "file": "wdentity-arts-a.json.gz",
+    "domain": "arts",
+    "source": "wikidataentities",
+    "prefix": "wdentity-arts-a-"
+  },
+  {
+    "id": "wdentity-arts-b",
+    "file": "wdentity-arts-b.json.gz",
+    "domain": "arts",
+    "source": "wikidataentities",
+    "prefix": "wdentity-arts-b-"
+  },
+  {
+    "id": "wdentity-arts-c",
+    "file": "wdentity-arts-c.json.gz",
+    "domain": "arts",
+    "source": "wikidataentities",
+    "prefix": "wdentity-arts-c-"
+  },
+  {
+    "id": "wdentity-arts-d",
+    "file": "wdentity-arts-d.json.gz",
+    "domain": "arts",
+    "source": "wikidataentities",
+    "prefix": "wdentity-arts-d-"
+  },
+  {
+    "id": "wdentity-arts-e",
+    "file": "wdentity-arts-e.json.gz",
+    "domain": "arts",
+    "source": "wikidataentities",
+    "prefix": "wdentity-arts-e-"
+  },
+  {
+    "id": "wdentity-arts-f",
+    "file": "wdentity-arts-f.json.gz",
+    "domain": "arts",
+    "source": "wikidataentities",
+    "prefix": "wdentity-arts-f-"
+  },
+  {
+    "id": "wdentity-astronomy-0",
+    "file": "wdentity-astronomy-0.json.gz",
+    "domain": "astronomy",
+    "source": "wikidataentities",
+    "prefix": "wdentity-astronomy-0-"
+  },
+  {
+    "id": "wdentity-astronomy-1",
+    "file": "wdentity-astronomy-1.json.gz",
+    "domain": "astronomy",
+    "source": "wikidataentities",
+    "prefix": "wdentity-astronomy-1-"
+  },
+  {
+    "id": "wdentity-astronomy-2",
+    "file": "wdentity-astronomy-2.json.gz",
+    "domain": "astronomy",
+    "source": "wikidataentities",
+    "prefix": "wdentity-astronomy-2-"
+  },
+  {
+    "id": "wdentity-astronomy-3",
+    "file": "wdentity-astronomy-3.json.gz",
+    "domain": "astronomy",
+    "source": "wikidataentities",
+    "prefix": "wdentity-astronomy-3-"
+  },
+  {
+    "id": "wdentity-astronomy-4",
+    "file": "wdentity-astronomy-4.json.gz",
+    "domain": "astronomy",
+    "source": "wikidataentities",
+    "prefix": "wdentity-astronomy-4-"
+  },
+  {
+    "id": "wdentity-astronomy-5",
+    "file": "wdentity-astronomy-5.json.gz",
+    "domain": "astronomy",
+    "source": "wikidataentities",
+    "prefix": "wdentity-astronomy-5-"
+  },
+  {
+    "id": "wdentity-astronomy-6",
+    "file": "wdentity-astronomy-6.json.gz",
+    "domain": "astronomy",
+    "source": "wikidataentities",
+    "prefix": "wdentity-astronomy-6-"
+  },
+  {
+    "id": "wdentity-astronomy-7",
+    "file": "wdentity-astronomy-7.json.gz",
+    "domain": "astronomy",
+    "source": "wikidataentities",
+    "prefix": "wdentity-astronomy-7-"
+  },
+  {
+    "id": "wdentity-astronomy-8",
+    "file": "wdentity-astronomy-8.json.gz",
+    "domain": "astronomy",
+    "source": "wikidataentities",
+    "prefix": "wdentity-astronomy-8-"
+  },
+  {
+    "id": "wdentity-astronomy-9",
+    "file": "wdentity-astronomy-9.json.gz",
+    "domain": "astronomy",
+    "source": "wikidataentities",
+    "prefix": "wdentity-astronomy-9-"
+  },
+  {
+    "id": "wdentity-astronomy-a",
+    "file": "wdentity-astronomy-a.json.gz",
+    "domain": "astronomy",
+    "source": "wikidataentities",
+    "prefix": "wdentity-astronomy-a-"
+  },
+  {
+    "id": "wdentity-astronomy-b",
+    "file": "wdentity-astronomy-b.json.gz",
+    "domain": "astronomy",
+    "source": "wikidataentities",
+    "prefix": "wdentity-astronomy-b-"
+  },
+  {
+    "id": "wdentity-astronomy-c",
+    "file": "wdentity-astronomy-c.json.gz",
+    "domain": "astronomy",
+    "source": "wikidataentities",
+    "prefix": "wdentity-astronomy-c-"
+  },
+  {
+    "id": "wdentity-astronomy-d",
+    "file": "wdentity-astronomy-d.json.gz",
+    "domain": "astronomy",
+    "source": "wikidataentities",
+    "prefix": "wdentity-astronomy-d-"
+  },
+  {
+    "id": "wdentity-astronomy-e",
+    "file": "wdentity-astronomy-e.json.gz",
+    "domain": "astronomy",
+    "source": "wikidataentities",
+    "prefix": "wdentity-astronomy-e-"
+  },
+  {
+    "id": "wdentity-astronomy-f",
+    "file": "wdentity-astronomy-f.json.gz",
+    "domain": "astronomy",
+    "source": "wikidataentities",
+    "prefix": "wdentity-astronomy-f-"
+  },
+  {
+    "id": "wdentity-business-0",
+    "file": "wdentity-business-0.json.gz",
+    "domain": "business",
+    "source": "wikidataentities",
+    "prefix": "wdentity-business-0-"
+  },
+  {
+    "id": "wdentity-business-1",
+    "file": "wdentity-business-1.json.gz",
+    "domain": "business",
+    "source": "wikidataentities",
+    "prefix": "wdentity-business-1-"
+  },
+  {
+    "id": "wdentity-business-2",
+    "file": "wdentity-business-2.json.gz",
+    "domain": "business",
+    "source": "wikidataentities",
+    "prefix": "wdentity-business-2-"
+  },
+  {
+    "id": "wdentity-business-3",
+    "file": "wdentity-business-3.json.gz",
+    "domain": "business",
+    "source": "wikidataentities",
+    "prefix": "wdentity-business-3-"
+  },
+  {
+    "id": "wdentity-business-4",
+    "file": "wdentity-business-4.json.gz",
+    "domain": "business",
+    "source": "wikidataentities",
+    "prefix": "wdentity-business-4-"
+  },
+  {
+    "id": "wdentity-business-5",
+    "file": "wdentity-business-5.json.gz",
+    "domain": "business",
+    "source": "wikidataentities",
+    "prefix": "wdentity-business-5-"
+  },
+  {
+    "id": "wdentity-business-6",
+    "file": "wdentity-business-6.json.gz",
+    "domain": "business",
+    "source": "wikidataentities",
+    "prefix": "wdentity-business-6-"
+  },
+  {
+    "id": "wdentity-business-7",
+    "file": "wdentity-business-7.json.gz",
+    "domain": "business",
+    "source": "wikidataentities",
+    "prefix": "wdentity-business-7-"
+  },
+  {
+    "id": "wdentity-business-8",
+    "file": "wdentity-business-8.json.gz",
+    "domain": "business",
+    "source": "wikidataentities",
+    "prefix": "wdentity-business-8-"
+  },
+  {
+    "id": "wdentity-business-9",
+    "file": "wdentity-business-9.json.gz",
+    "domain": "business",
+    "source": "wikidataentities",
+    "prefix": "wdentity-business-9-"
+  },
+  {
+    "id": "wdentity-business-a",
+    "file": "wdentity-business-a.json.gz",
+    "domain": "business",
+    "source": "wikidataentities",
+    "prefix": "wdentity-business-a-"
+  },
+  {
+    "id": "wdentity-business-b",
+    "file": "wdentity-business-b.json.gz",
+    "domain": "business",
+    "source": "wikidataentities",
+    "prefix": "wdentity-business-b-"
+  },
+  {
+    "id": "wdentity-business-c",
+    "file": "wdentity-business-c.json.gz",
+    "domain": "business",
+    "source": "wikidataentities",
+    "prefix": "wdentity-business-c-"
+  },
+  {
+    "id": "wdentity-business-d",
+    "file": "wdentity-business-d.json.gz",
+    "domain": "business",
+    "source": "wikidataentities",
+    "prefix": "wdentity-business-d-"
+  },
+  {
+    "id": "wdentity-business-e",
+    "file": "wdentity-business-e.json.gz",
+    "domain": "business",
+    "source": "wikidataentities",
+    "prefix": "wdentity-business-e-"
+  },
+  {
+    "id": "wdentity-business-f",
+    "file": "wdentity-business-f.json.gz",
+    "domain": "business",
+    "source": "wikidataentities",
+    "prefix": "wdentity-business-f-"
+  },
+  {
+    "id": "wdentity-data-0",
+    "file": "wdentity-data-0.json.gz",
+    "domain": "data",
+    "source": "wikidataentities",
+    "prefix": "wdentity-data-0-"
+  },
+  {
+    "id": "wdentity-data-1",
+    "file": "wdentity-data-1.json.gz",
+    "domain": "data",
+    "source": "wikidataentities",
+    "prefix": "wdentity-data-1-"
+  },
+  {
+    "id": "wdentity-data-2",
+    "file": "wdentity-data-2.json.gz",
+    "domain": "data",
+    "source": "wikidataentities",
+    "prefix": "wdentity-data-2-"
+  },
+  {
+    "id": "wdentity-data-3",
+    "file": "wdentity-data-3.json.gz",
+    "domain": "data",
+    "source": "wikidataentities",
+    "prefix": "wdentity-data-3-"
+  },
+  {
+    "id": "wdentity-data-4",
+    "file": "wdentity-data-4.json.gz",
+    "domain": "data",
+    "source": "wikidataentities",
+    "prefix": "wdentity-data-4-"
+  },
+  {
+    "id": "wdentity-data-5",
+    "file": "wdentity-data-5.json.gz",
+    "domain": "data",
+    "source": "wikidataentities",
+    "prefix": "wdentity-data-5-"
+  },
+  {
+    "id": "wdentity-data-6",
+    "file": "wdentity-data-6.json.gz",
+    "domain": "data",
+    "source": "wikidataentities",
+    "prefix": "wdentity-data-6-"
+  },
+  {
+    "id": "wdentity-data-7",
+    "file": "wdentity-data-7.json.gz",
+    "domain": "data",
+    "source": "wikidataentities",
+    "prefix": "wdentity-data-7-"
+  },
+  {
+    "id": "wdentity-data-8",
+    "file": "wdentity-data-8.json.gz",
+    "domain": "data",
+    "source": "wikidataentities",
+    "prefix": "wdentity-data-8-"
+  },
+  {
+    "id": "wdentity-data-9",
+    "file": "wdentity-data-9.json.gz",
+    "domain": "data",
+    "source": "wikidataentities",
+    "prefix": "wdentity-data-9-"
+  },
+  {
+    "id": "wdentity-data-a",
+    "file": "wdentity-data-a.json.gz",
+    "domain": "data",
+    "source": "wikidataentities",
+    "prefix": "wdentity-data-a-"
+  },
+  {
+    "id": "wdentity-data-b",
+    "file": "wdentity-data-b.json.gz",
+    "domain": "data",
+    "source": "wikidataentities",
+    "prefix": "wdentity-data-b-"
+  },
+  {
+    "id": "wdentity-data-c",
+    "file": "wdentity-data-c.json.gz",
+    "domain": "data",
+    "source": "wikidataentities",
+    "prefix": "wdentity-data-c-"
+  },
+  {
+    "id": "wdentity-data-d",
+    "file": "wdentity-data-d.json.gz",
+    "domain": "data",
+    "source": "wikidataentities",
+    "prefix": "wdentity-data-d-"
+  },
+  {
+    "id": "wdentity-data-e",
+    "file": "wdentity-data-e.json.gz",
+    "domain": "data",
+    "source": "wikidataentities",
+    "prefix": "wdentity-data-e-"
+  },
+  {
+    "id": "wdentity-data-f",
+    "file": "wdentity-data-f.json.gz",
+    "domain": "data",
+    "source": "wikidataentities",
+    "prefix": "wdentity-data-f-"
+  },
+  {
+    "id": "wdentity-design-0",
+    "file": "wdentity-design-0.json.gz",
+    "domain": "design",
+    "source": "wikidataentities",
+    "prefix": "wdentity-design-0-"
+  },
+  {
+    "id": "wdentity-design-1",
+    "file": "wdentity-design-1.json.gz",
+    "domain": "design",
+    "source": "wikidataentities",
+    "prefix": "wdentity-design-1-"
+  },
+  {
+    "id": "wdentity-design-2",
+    "file": "wdentity-design-2.json.gz",
+    "domain": "design",
+    "source": "wikidataentities",
+    "prefix": "wdentity-design-2-"
+  },
+  {
+    "id": "wdentity-design-3",
+    "file": "wdentity-design-3.json.gz",
+    "domain": "design",
+    "source": "wikidataentities",
+    "prefix": "wdentity-design-3-"
+  },
+  {
+    "id": "wdentity-design-4",
+    "file": "wdentity-design-4.json.gz",
+    "domain": "design",
+    "source": "wikidataentities",
+    "prefix": "wdentity-design-4-"
+  },
+  {
+    "id": "wdentity-design-5",
+    "file": "wdentity-design-5.json.gz",
+    "domain": "design",
+    "source": "wikidataentities",
+    "prefix": "wdentity-design-5-"
+  },
+  {
+    "id": "wdentity-design-6",
+    "file": "wdentity-design-6.json.gz",
+    "domain": "design",
+    "source": "wikidataentities",
+    "prefix": "wdentity-design-6-"
+  },
+  {
+    "id": "wdentity-design-7",
+    "file": "wdentity-design-7.json.gz",
+    "domain": "design",
+    "source": "wikidataentities",
+    "prefix": "wdentity-design-7-"
+  },
+  {
+    "id": "wdentity-design-8",
+    "file": "wdentity-design-8.json.gz",
+    "domain": "design",
+    "source": "wikidataentities",
+    "prefix": "wdentity-design-8-"
+  },
+  {
+    "id": "wdentity-design-9",
+    "file": "wdentity-design-9.json.gz",
+    "domain": "design",
+    "source": "wikidataentities",
+    "prefix": "wdentity-design-9-"
+  },
+  {
+    "id": "wdentity-design-a",
+    "file": "wdentity-design-a.json.gz",
+    "domain": "design",
+    "source": "wikidataentities",
+    "prefix": "wdentity-design-a-"
+  },
+  {
+    "id": "wdentity-design-b",
+    "file": "wdentity-design-b.json.gz",
+    "domain": "design",
+    "source": "wikidataentities",
+    "prefix": "wdentity-design-b-"
+  },
+  {
+    "id": "wdentity-design-c",
+    "file": "wdentity-design-c.json.gz",
+    "domain": "design",
+    "source": "wikidataentities",
+    "prefix": "wdentity-design-c-"
+  },
+  {
+    "id": "wdentity-design-d",
+    "file": "wdentity-design-d.json.gz",
+    "domain": "design",
+    "source": "wikidataentities",
+    "prefix": "wdentity-design-d-"
+  },
+  {
+    "id": "wdentity-design-e",
+    "file": "wdentity-design-e.json.gz",
+    "domain": "design",
+    "source": "wikidataentities",
+    "prefix": "wdentity-design-e-"
+  },
+  {
+    "id": "wdentity-design-f",
+    "file": "wdentity-design-f.json.gz",
+    "domain": "design",
+    "source": "wikidataentities",
+    "prefix": "wdentity-design-f-"
+  },
+  {
+    "id": "wdentity-development-0",
+    "file": "wdentity-development-0.json.gz",
+    "domain": "development",
+    "source": "wikidataentities",
+    "prefix": "wdentity-development-0-"
+  },
+  {
+    "id": "wdentity-development-1",
+    "file": "wdentity-development-1.json.gz",
+    "domain": "development",
+    "source": "wikidataentities",
+    "prefix": "wdentity-development-1-"
+  },
+  {
+    "id": "wdentity-development-2",
+    "file": "wdentity-development-2.json.gz",
+    "domain": "development",
+    "source": "wikidataentities",
+    "prefix": "wdentity-development-2-"
+  },
+  {
+    "id": "wdentity-development-3",
+    "file": "wdentity-development-3.json.gz",
+    "domain": "development",
+    "source": "wikidataentities",
+    "prefix": "wdentity-development-3-"
+  },
+  {
+    "id": "wdentity-development-4",
+    "file": "wdentity-development-4.json.gz",
+    "domain": "development",
+    "source": "wikidataentities",
+    "prefix": "wdentity-development-4-"
+  },
+  {
+    "id": "wdentity-development-5",
+    "file": "wdentity-development-5.json.gz",
+    "domain": "development",
+    "source": "wikidataentities",
+    "prefix": "wdentity-development-5-"
+  },
+  {
+    "id": "wdentity-development-6",
+    "file": "wdentity-development-6.json.gz",
+    "domain": "development",
+    "source": "wikidataentities",
+    "prefix": "wdentity-development-6-"
+  },
+  {
+    "id": "wdentity-development-7",
+    "file": "wdentity-development-7.json.gz",
+    "domain": "development",
+    "source": "wikidataentities",
+    "prefix": "wdentity-development-7-"
+  },
+  {
+    "id": "wdentity-development-8",
+    "file": "wdentity-development-8.json.gz",
+    "domain": "development",
+    "source": "wikidataentities",
+    "prefix": "wdentity-development-8-"
+  },
+  {
+    "id": "wdentity-development-9",
+    "file": "wdentity-development-9.json.gz",
+    "domain": "development",
+    "source": "wikidataentities",
+    "prefix": "wdentity-development-9-"
+  },
+  {
+    "id": "wdentity-development-a",
+    "file": "wdentity-development-a.json.gz",
+    "domain": "development",
+    "source": "wikidataentities",
+    "prefix": "wdentity-development-a-"
+  },
+  {
+    "id": "wdentity-development-b",
+    "file": "wdentity-development-b.json.gz",
+    "domain": "development",
+    "source": "wikidataentities",
+    "prefix": "wdentity-development-b-"
+  },
+  {
+    "id": "wdentity-development-c",
+    "file": "wdentity-development-c.json.gz",
+    "domain": "development",
+    "source": "wikidataentities",
+    "prefix": "wdentity-development-c-"
+  },
+  {
+    "id": "wdentity-development-d",
+    "file": "wdentity-development-d.json.gz",
+    "domain": "development",
+    "source": "wikidataentities",
+    "prefix": "wdentity-development-d-"
+  },
+  {
+    "id": "wdentity-development-e",
+    "file": "wdentity-development-e.json.gz",
+    "domain": "development",
+    "source": "wikidataentities",
+    "prefix": "wdentity-development-e-"
+  },
+  {
+    "id": "wdentity-development-f",
+    "file": "wdentity-development-f.json.gz",
+    "domain": "development",
+    "source": "wikidataentities",
+    "prefix": "wdentity-development-f-"
+  },
+  {
+    "id": "wdentity-finance-0",
+    "file": "wdentity-finance-0.json.gz",
+    "domain": "finance",
+    "source": "wikidataentities",
+    "prefix": "wdentity-finance-0-"
+  },
+  {
+    "id": "wdentity-finance-1",
+    "file": "wdentity-finance-1.json.gz",
+    "domain": "finance",
+    "source": "wikidataentities",
+    "prefix": "wdentity-finance-1-"
+  },
+  {
+    "id": "wdentity-finance-2",
+    "file": "wdentity-finance-2.json.gz",
+    "domain": "finance",
+    "source": "wikidataentities",
+    "prefix": "wdentity-finance-2-"
+  },
+  {
+    "id": "wdentity-finance-3",
+    "file": "wdentity-finance-3.json.gz",
+    "domain": "finance",
+    "source": "wikidataentities",
+    "prefix": "wdentity-finance-3-"
+  },
+  {
+    "id": "wdentity-finance-4",
+    "file": "wdentity-finance-4.json.gz",
+    "domain": "finance",
+    "source": "wikidataentities",
+    "prefix": "wdentity-finance-4-"
+  },
+  {
+    "id": "wdentity-finance-5",
+    "file": "wdentity-finance-5.json.gz",
+    "domain": "finance",
+    "source": "wikidataentities",
+    "prefix": "wdentity-finance-5-"
+  },
+  {
+    "id": "wdentity-finance-6",
+    "file": "wdentity-finance-6.json.gz",
+    "domain": "finance",
+    "source": "wikidataentities",
+    "prefix": "wdentity-finance-6-"
+  },
+  {
+    "id": "wdentity-finance-7",
+    "file": "wdentity-finance-7.json.gz",
+    "domain": "finance",
+    "source": "wikidataentities",
+    "prefix": "wdentity-finance-7-"
+  },
+  {
+    "id": "wdentity-finance-8",
+    "file": "wdentity-finance-8.json.gz",
+    "domain": "finance",
+    "source": "wikidataentities",
+    "prefix": "wdentity-finance-8-"
+  },
+  {
+    "id": "wdentity-finance-9",
+    "file": "wdentity-finance-9.json.gz",
+    "domain": "finance",
+    "source": "wikidataentities",
+    "prefix": "wdentity-finance-9-"
+  },
+  {
+    "id": "wdentity-finance-a",
+    "file": "wdentity-finance-a.json.gz",
+    "domain": "finance",
+    "source": "wikidataentities",
+    "prefix": "wdentity-finance-a-"
+  },
+  {
+    "id": "wdentity-finance-b",
+    "file": "wdentity-finance-b.json.gz",
+    "domain": "finance",
+    "source": "wikidataentities",
+    "prefix": "wdentity-finance-b-"
+  },
+  {
+    "id": "wdentity-finance-c",
+    "file": "wdentity-finance-c.json.gz",
+    "domain": "finance",
+    "source": "wikidataentities",
+    "prefix": "wdentity-finance-c-"
+  },
+  {
+    "id": "wdentity-finance-d",
+    "file": "wdentity-finance-d.json.gz",
+    "domain": "finance",
+    "source": "wikidataentities",
+    "prefix": "wdentity-finance-d-"
+  },
+  {
+    "id": "wdentity-finance-e",
+    "file": "wdentity-finance-e.json.gz",
+    "domain": "finance",
+    "source": "wikidataentities",
+    "prefix": "wdentity-finance-e-"
+  },
+  {
+    "id": "wdentity-finance-f",
+    "file": "wdentity-finance-f.json.gz",
+    "domain": "finance",
+    "source": "wikidataentities",
+    "prefix": "wdentity-finance-f-"
+  },
+  {
+    "id": "wdentity-food-0",
+    "file": "wdentity-food-0.json.gz",
+    "domain": "food",
+    "source": "wikidataentities",
+    "prefix": "wdentity-food-0-"
+  },
+  {
+    "id": "wdentity-food-1",
+    "file": "wdentity-food-1.json.gz",
+    "domain": "food",
+    "source": "wikidataentities",
+    "prefix": "wdentity-food-1-"
+  },
+  {
+    "id": "wdentity-food-2",
+    "file": "wdentity-food-2.json.gz",
+    "domain": "food",
+    "source": "wikidataentities",
+    "prefix": "wdentity-food-2-"
+  },
+  {
+    "id": "wdentity-food-3",
+    "file": "wdentity-food-3.json.gz",
+    "domain": "food",
+    "source": "wikidataentities",
+    "prefix": "wdentity-food-3-"
+  },
+  {
+    "id": "wdentity-food-4",
+    "file": "wdentity-food-4.json.gz",
+    "domain": "food",
+    "source": "wikidataentities",
+    "prefix": "wdentity-food-4-"
+  },
+  {
+    "id": "wdentity-food-5",
+    "file": "wdentity-food-5.json.gz",
+    "domain": "food",
+    "source": "wikidataentities",
+    "prefix": "wdentity-food-5-"
+  },
+  {
+    "id": "wdentity-food-6",
+    "file": "wdentity-food-6.json.gz",
+    "domain": "food",
+    "source": "wikidataentities",
+    "prefix": "wdentity-food-6-"
+  },
+  {
+    "id": "wdentity-food-7",
+    "file": "wdentity-food-7.json.gz",
+    "domain": "food",
+    "source": "wikidataentities",
+    "prefix": "wdentity-food-7-"
+  },
+  {
+    "id": "wdentity-food-8",
+    "file": "wdentity-food-8.json.gz",
+    "domain": "food",
+    "source": "wikidataentities",
+    "prefix": "wdentity-food-8-"
+  },
+  {
+    "id": "wdentity-food-9",
+    "file": "wdentity-food-9.json.gz",
+    "domain": "food",
+    "source": "wikidataentities",
+    "prefix": "wdentity-food-9-"
+  },
+  {
+    "id": "wdentity-food-a",
+    "file": "wdentity-food-a.json.gz",
+    "domain": "food",
+    "source": "wikidataentities",
+    "prefix": "wdentity-food-a-"
+  },
+  {
+    "id": "wdentity-food-b",
+    "file": "wdentity-food-b.json.gz",
+    "domain": "food",
+    "source": "wikidataentities",
+    "prefix": "wdentity-food-b-"
+  },
+  {
+    "id": "wdentity-food-c",
+    "file": "wdentity-food-c.json.gz",
+    "domain": "food",
+    "source": "wikidataentities",
+    "prefix": "wdentity-food-c-"
+  },
+  {
+    "id": "wdentity-food-d",
+    "file": "wdentity-food-d.json.gz",
+    "domain": "food",
+    "source": "wikidataentities",
+    "prefix": "wdentity-food-d-"
+  },
+  {
+    "id": "wdentity-food-e",
+    "file": "wdentity-food-e.json.gz",
+    "domain": "food",
+    "source": "wikidataentities",
+    "prefix": "wdentity-food-e-"
+  },
+  {
+    "id": "wdentity-food-f",
+    "file": "wdentity-food-f.json.gz",
+    "domain": "food",
+    "source": "wikidataentities",
+    "prefix": "wdentity-food-f-"
+  },
+  {
+    "id": "wdentity-gaming-0",
+    "file": "wdentity-gaming-0.json.gz",
+    "domain": "gaming",
+    "source": "wikidataentities",
+    "prefix": "wdentity-gaming-0-"
+  },
+  {
+    "id": "wdentity-gaming-1",
+    "file": "wdentity-gaming-1.json.gz",
+    "domain": "gaming",
+    "source": "wikidataentities",
+    "prefix": "wdentity-gaming-1-"
+  },
+  {
+    "id": "wdentity-gaming-2",
+    "file": "wdentity-gaming-2.json.gz",
+    "domain": "gaming",
+    "source": "wikidataentities",
+    "prefix": "wdentity-gaming-2-"
+  },
+  {
+    "id": "wdentity-gaming-3",
+    "file": "wdentity-gaming-3.json.gz",
+    "domain": "gaming",
+    "source": "wikidataentities",
+    "prefix": "wdentity-gaming-3-"
+  },
+  {
+    "id": "wdentity-gaming-4",
+    "file": "wdentity-gaming-4.json.gz",
+    "domain": "gaming",
+    "source": "wikidataentities",
+    "prefix": "wdentity-gaming-4-"
+  },
+  {
+    "id": "wdentity-gaming-5",
+    "file": "wdentity-gaming-5.json.gz",
+    "domain": "gaming",
+    "source": "wikidataentities",
+    "prefix": "wdentity-gaming-5-"
+  },
+  {
+    "id": "wdentity-gaming-6",
+    "file": "wdentity-gaming-6.json.gz",
+    "domain": "gaming",
+    "source": "wikidataentities",
+    "prefix": "wdentity-gaming-6-"
+  },
+  {
+    "id": "wdentity-gaming-7",
+    "file": "wdentity-gaming-7.json.gz",
+    "domain": "gaming",
+    "source": "wikidataentities",
+    "prefix": "wdentity-gaming-7-"
+  },
+  {
+    "id": "wdentity-gaming-8",
+    "file": "wdentity-gaming-8.json.gz",
+    "domain": "gaming",
+    "source": "wikidataentities",
+    "prefix": "wdentity-gaming-8-"
+  },
+  {
+    "id": "wdentity-gaming-9",
+    "file": "wdentity-gaming-9.json.gz",
+    "domain": "gaming",
+    "source": "wikidataentities",
+    "prefix": "wdentity-gaming-9-"
+  },
+  {
+    "id": "wdentity-gaming-a",
+    "file": "wdentity-gaming-a.json.gz",
+    "domain": "gaming",
+    "source": "wikidataentities",
+    "prefix": "wdentity-gaming-a-"
+  },
+  {
+    "id": "wdentity-gaming-b",
+    "file": "wdentity-gaming-b.json.gz",
+    "domain": "gaming",
+    "source": "wikidataentities",
+    "prefix": "wdentity-gaming-b-"
+  },
+  {
+    "id": "wdentity-gaming-c",
+    "file": "wdentity-gaming-c.json.gz",
+    "domain": "gaming",
+    "source": "wikidataentities",
+    "prefix": "wdentity-gaming-c-"
+  },
+  {
+    "id": "wdentity-gaming-d",
+    "file": "wdentity-gaming-d.json.gz",
+    "domain": "gaming",
+    "source": "wikidataentities",
+    "prefix": "wdentity-gaming-d-"
+  },
+  {
+    "id": "wdentity-gaming-e",
+    "file": "wdentity-gaming-e.json.gz",
+    "domain": "gaming",
+    "source": "wikidataentities",
+    "prefix": "wdentity-gaming-e-"
+  },
+  {
+    "id": "wdentity-gaming-f",
+    "file": "wdentity-gaming-f.json.gz",
+    "domain": "gaming",
+    "source": "wikidataentities",
+    "prefix": "wdentity-gaming-f-"
+  },
+  {
+    "id": "wdentity-infrastructure-0",
+    "file": "wdentity-infrastructure-0.json.gz",
+    "domain": "infrastructure",
+    "source": "wikidataentities",
+    "prefix": "wdentity-infrastructure-0-"
+  },
+  {
+    "id": "wdentity-infrastructure-1",
+    "file": "wdentity-infrastructure-1.json.gz",
+    "domain": "infrastructure",
+    "source": "wikidataentities",
+    "prefix": "wdentity-infrastructure-1-"
+  },
+  {
+    "id": "wdentity-infrastructure-2",
+    "file": "wdentity-infrastructure-2.json.gz",
+    "domain": "infrastructure",
+    "source": "wikidataentities",
+    "prefix": "wdentity-infrastructure-2-"
+  },
+  {
+    "id": "wdentity-infrastructure-3",
+    "file": "wdentity-infrastructure-3.json.gz",
+    "domain": "infrastructure",
+    "source": "wikidataentities",
+    "prefix": "wdentity-infrastructure-3-"
+  },
+  {
+    "id": "wdentity-infrastructure-4",
+    "file": "wdentity-infrastructure-4.json.gz",
+    "domain": "infrastructure",
+    "source": "wikidataentities",
+    "prefix": "wdentity-infrastructure-4-"
+  },
+  {
+    "id": "wdentity-infrastructure-5",
+    "file": "wdentity-infrastructure-5.json.gz",
+    "domain": "infrastructure",
+    "source": "wikidataentities",
+    "prefix": "wdentity-infrastructure-5-"
+  },
+  {
+    "id": "wdentity-infrastructure-6",
+    "file": "wdentity-infrastructure-6.json.gz",
+    "domain": "infrastructure",
+    "source": "wikidataentities",
+    "prefix": "wdentity-infrastructure-6-"
+  },
+  {
+    "id": "wdentity-infrastructure-7",
+    "file": "wdentity-infrastructure-7.json.gz",
+    "domain": "infrastructure",
+    "source": "wikidataentities",
+    "prefix": "wdentity-infrastructure-7-"
+  },
+  {
+    "id": "wdentity-infrastructure-8",
+    "file": "wdentity-infrastructure-8.json.gz",
+    "domain": "infrastructure",
+    "source": "wikidataentities",
+    "prefix": "wdentity-infrastructure-8-"
+  },
+  {
+    "id": "wdentity-infrastructure-9",
+    "file": "wdentity-infrastructure-9.json.gz",
+    "domain": "infrastructure",
+    "source": "wikidataentities",
+    "prefix": "wdentity-infrastructure-9-"
+  },
+  {
+    "id": "wdentity-infrastructure-a",
+    "file": "wdentity-infrastructure-a.json.gz",
+    "domain": "infrastructure",
+    "source": "wikidataentities",
+    "prefix": "wdentity-infrastructure-a-"
+  },
+  {
+    "id": "wdentity-infrastructure-b",
+    "file": "wdentity-infrastructure-b.json.gz",
+    "domain": "infrastructure",
+    "source": "wikidataentities",
+    "prefix": "wdentity-infrastructure-b-"
+  },
+  {
+    "id": "wdentity-infrastructure-c",
+    "file": "wdentity-infrastructure-c.json.gz",
+    "domain": "infrastructure",
+    "source": "wikidataentities",
+    "prefix": "wdentity-infrastructure-c-"
+  },
+  {
+    "id": "wdentity-infrastructure-d",
+    "file": "wdentity-infrastructure-d.json.gz",
+    "domain": "infrastructure",
+    "source": "wikidataentities",
+    "prefix": "wdentity-infrastructure-d-"
+  },
+  {
+    "id": "wdentity-infrastructure-e",
+    "file": "wdentity-infrastructure-e.json.gz",
+    "domain": "infrastructure",
+    "source": "wikidataentities",
+    "prefix": "wdentity-infrastructure-e-"
+  },
+  {
+    "id": "wdentity-infrastructure-f",
+    "file": "wdentity-infrastructure-f.json.gz",
+    "domain": "infrastructure",
+    "source": "wikidataentities",
+    "prefix": "wdentity-infrastructure-f-"
+  },
+  {
+    "id": "wdentity-lifestyle-0",
+    "file": "wdentity-lifestyle-0.json.gz",
+    "domain": "lifestyle",
+    "source": "wikidataentities",
+    "prefix": "wdentity-lifestyle-0-"
+  },
+  {
+    "id": "wdentity-lifestyle-1",
+    "file": "wdentity-lifestyle-1.json.gz",
+    "domain": "lifestyle",
+    "source": "wikidataentities",
+    "prefix": "wdentity-lifestyle-1-"
+  },
+  {
+    "id": "wdentity-lifestyle-2",
+    "file": "wdentity-lifestyle-2.json.gz",
+    "domain": "lifestyle",
+    "source": "wikidataentities",
+    "prefix": "wdentity-lifestyle-2-"
+  },
+  {
+    "id": "wdentity-lifestyle-3",
+    "file": "wdentity-lifestyle-3.json.gz",
+    "domain": "lifestyle",
+    "source": "wikidataentities",
+    "prefix": "wdentity-lifestyle-3-"
+  },
+  {
+    "id": "wdentity-lifestyle-4",
+    "file": "wdentity-lifestyle-4.json.gz",
+    "domain": "lifestyle",
+    "source": "wikidataentities",
+    "prefix": "wdentity-lifestyle-4-"
+  },
+  {
+    "id": "wdentity-lifestyle-5",
+    "file": "wdentity-lifestyle-5.json.gz",
+    "domain": "lifestyle",
+    "source": "wikidataentities",
+    "prefix": "wdentity-lifestyle-5-"
+  },
+  {
+    "id": "wdentity-lifestyle-6",
+    "file": "wdentity-lifestyle-6.json.gz",
+    "domain": "lifestyle",
+    "source": "wikidataentities",
+    "prefix": "wdentity-lifestyle-6-"
+  },
+  {
+    "id": "wdentity-lifestyle-7",
+    "file": "wdentity-lifestyle-7.json.gz",
+    "domain": "lifestyle",
+    "source": "wikidataentities",
+    "prefix": "wdentity-lifestyle-7-"
+  },
+  {
+    "id": "wdentity-lifestyle-8",
+    "file": "wdentity-lifestyle-8.json.gz",
+    "domain": "lifestyle",
+    "source": "wikidataentities",
+    "prefix": "wdentity-lifestyle-8-"
+  },
+  {
+    "id": "wdentity-lifestyle-9",
+    "file": "wdentity-lifestyle-9.json.gz",
+    "domain": "lifestyle",
+    "source": "wikidataentities",
+    "prefix": "wdentity-lifestyle-9-"
+  },
+  {
+    "id": "wdentity-lifestyle-a",
+    "file": "wdentity-lifestyle-a.json.gz",
+    "domain": "lifestyle",
+    "source": "wikidataentities",
+    "prefix": "wdentity-lifestyle-a-"
+  },
+  {
+    "id": "wdentity-lifestyle-b",
+    "file": "wdentity-lifestyle-b.json.gz",
+    "domain": "lifestyle",
+    "source": "wikidataentities",
+    "prefix": "wdentity-lifestyle-b-"
+  },
+  {
+    "id": "wdentity-lifestyle-c",
+    "file": "wdentity-lifestyle-c.json.gz",
+    "domain": "lifestyle",
+    "source": "wikidataentities",
+    "prefix": "wdentity-lifestyle-c-"
+  },
+  {
+    "id": "wdentity-lifestyle-d",
+    "file": "wdentity-lifestyle-d.json.gz",
+    "domain": "lifestyle",
+    "source": "wikidataentities",
+    "prefix": "wdentity-lifestyle-d-"
+  },
+  {
+    "id": "wdentity-lifestyle-e",
+    "file": "wdentity-lifestyle-e.json.gz",
+    "domain": "lifestyle",
+    "source": "wikidataentities",
+    "prefix": "wdentity-lifestyle-e-"
+  },
+  {
+    "id": "wdentity-lifestyle-f",
+    "file": "wdentity-lifestyle-f.json.gz",
+    "domain": "lifestyle",
+    "source": "wikidataentities",
+    "prefix": "wdentity-lifestyle-f-"
+  },
+  {
+    "id": "wdentity-media-0",
+    "file": "wdentity-media-0.json.gz",
+    "domain": "media",
+    "source": "wikidataentities",
+    "prefix": "wdentity-media-0-"
+  },
+  {
+    "id": "wdentity-media-1",
+    "file": "wdentity-media-1.json.gz",
+    "domain": "media",
+    "source": "wikidataentities",
+    "prefix": "wdentity-media-1-"
+  },
+  {
+    "id": "wdentity-media-2",
+    "file": "wdentity-media-2.json.gz",
+    "domain": "media",
+    "source": "wikidataentities",
+    "prefix": "wdentity-media-2-"
+  },
+  {
+    "id": "wdentity-media-3",
+    "file": "wdentity-media-3.json.gz",
+    "domain": "media",
+    "source": "wikidataentities",
+    "prefix": "wdentity-media-3-"
+  },
+  {
+    "id": "wdentity-media-4",
+    "file": "wdentity-media-4.json.gz",
+    "domain": "media",
+    "source": "wikidataentities",
+    "prefix": "wdentity-media-4-"
+  },
+  {
+    "id": "wdentity-media-5",
+    "file": "wdentity-media-5.json.gz",
+    "domain": "media",
+    "source": "wikidataentities",
+    "prefix": "wdentity-media-5-"
+  },
+  {
+    "id": "wdentity-media-6",
+    "file": "wdentity-media-6.json.gz",
+    "domain": "media",
+    "source": "wikidataentities",
+    "prefix": "wdentity-media-6-"
+  },
+  {
+    "id": "wdentity-media-7",
+    "file": "wdentity-media-7.json.gz",
+    "domain": "media",
+    "source": "wikidataentities",
+    "prefix": "wdentity-media-7-"
+  },
+  {
+    "id": "wdentity-media-8",
+    "file": "wdentity-media-8.json.gz",
+    "domain": "media",
+    "source": "wikidataentities",
+    "prefix": "wdentity-media-8-"
+  },
+  {
+    "id": "wdentity-media-9",
+    "file": "wdentity-media-9.json.gz",
+    "domain": "media",
+    "source": "wikidataentities",
+    "prefix": "wdentity-media-9-"
+  },
+  {
+    "id": "wdentity-media-a",
+    "file": "wdentity-media-a.json.gz",
+    "domain": "media",
+    "source": "wikidataentities",
+    "prefix": "wdentity-media-a-"
+  },
+  {
+    "id": "wdentity-media-b",
+    "file": "wdentity-media-b.json.gz",
+    "domain": "media",
+    "source": "wikidataentities",
+    "prefix": "wdentity-media-b-"
+  },
+  {
+    "id": "wdentity-media-c",
+    "file": "wdentity-media-c.json.gz",
+    "domain": "media",
+    "source": "wikidataentities",
+    "prefix": "wdentity-media-c-"
+  },
+  {
+    "id": "wdentity-media-d",
+    "file": "wdentity-media-d.json.gz",
+    "domain": "media",
+    "source": "wikidataentities",
+    "prefix": "wdentity-media-d-"
+  },
+  {
+    "id": "wdentity-media-e",
+    "file": "wdentity-media-e.json.gz",
+    "domain": "media",
+    "source": "wikidataentities",
+    "prefix": "wdentity-media-e-"
+  },
+  {
+    "id": "wdentity-media-f",
+    "file": "wdentity-media-f.json.gz",
+    "domain": "media",
+    "source": "wikidataentities",
+    "prefix": "wdentity-media-f-"
+  },
+  {
+    "id": "wdentity-mobile-0",
+    "file": "wdentity-mobile-0.json.gz",
+    "domain": "mobile",
+    "source": "wikidataentities",
+    "prefix": "wdentity-mobile-0-"
+  },
+  {
+    "id": "wdentity-mobile-1",
+    "file": "wdentity-mobile-1.json.gz",
+    "domain": "mobile",
+    "source": "wikidataentities",
+    "prefix": "wdentity-mobile-1-"
+  },
+  {
+    "id": "wdentity-mobile-2",
+    "file": "wdentity-mobile-2.json.gz",
+    "domain": "mobile",
+    "source": "wikidataentities",
+    "prefix": "wdentity-mobile-2-"
+  },
+  {
+    "id": "wdentity-mobile-3",
+    "file": "wdentity-mobile-3.json.gz",
+    "domain": "mobile",
+    "source": "wikidataentities",
+    "prefix": "wdentity-mobile-3-"
+  },
+  {
+    "id": "wdentity-mobile-4",
+    "file": "wdentity-mobile-4.json.gz",
+    "domain": "mobile",
+    "source": "wikidataentities",
+    "prefix": "wdentity-mobile-4-"
+  },
+  {
+    "id": "wdentity-mobile-5",
+    "file": "wdentity-mobile-5.json.gz",
+    "domain": "mobile",
+    "source": "wikidataentities",
+    "prefix": "wdentity-mobile-5-"
+  },
+  {
+    "id": "wdentity-mobile-6",
+    "file": "wdentity-mobile-6.json.gz",
+    "domain": "mobile",
+    "source": "wikidataentities",
+    "prefix": "wdentity-mobile-6-"
+  },
+  {
+    "id": "wdentity-mobile-7",
+    "file": "wdentity-mobile-7.json.gz",
+    "domain": "mobile",
+    "source": "wikidataentities",
+    "prefix": "wdentity-mobile-7-"
+  },
+  {
+    "id": "wdentity-mobile-8",
+    "file": "wdentity-mobile-8.json.gz",
+    "domain": "mobile",
+    "source": "wikidataentities",
+    "prefix": "wdentity-mobile-8-"
+  },
+  {
+    "id": "wdentity-mobile-9",
+    "file": "wdentity-mobile-9.json.gz",
+    "domain": "mobile",
+    "source": "wikidataentities",
+    "prefix": "wdentity-mobile-9-"
+  },
+  {
+    "id": "wdentity-mobile-a",
+    "file": "wdentity-mobile-a.json.gz",
+    "domain": "mobile",
+    "source": "wikidataentities",
+    "prefix": "wdentity-mobile-a-"
+  },
+  {
+    "id": "wdentity-mobile-b",
+    "file": "wdentity-mobile-b.json.gz",
+    "domain": "mobile",
+    "source": "wikidataentities",
+    "prefix": "wdentity-mobile-b-"
+  },
+  {
+    "id": "wdentity-mobile-c",
+    "file": "wdentity-mobile-c.json.gz",
+    "domain": "mobile",
+    "source": "wikidataentities",
+    "prefix": "wdentity-mobile-c-"
+  },
+  {
+    "id": "wdentity-mobile-d",
+    "file": "wdentity-mobile-d.json.gz",
+    "domain": "mobile",
+    "source": "wikidataentities",
+    "prefix": "wdentity-mobile-d-"
+  },
+  {
+    "id": "wdentity-mobile-e",
+    "file": "wdentity-mobile-e.json.gz",
+    "domain": "mobile",
+    "source": "wikidataentities",
+    "prefix": "wdentity-mobile-e-"
+  },
+  {
+    "id": "wdentity-mobile-f",
+    "file": "wdentity-mobile-f.json.gz",
+    "domain": "mobile",
+    "source": "wikidataentities",
+    "prefix": "wdentity-mobile-f-"
+  },
+  {
+    "id": "wdentity-science-0",
+    "file": "wdentity-science-0.json.gz",
+    "domain": "science",
+    "source": "wikidataentities",
+    "prefix": "wdentity-science-0-"
+  },
+  {
+    "id": "wdentity-science-1",
+    "file": "wdentity-science-1.json.gz",
+    "domain": "science",
+    "source": "wikidataentities",
+    "prefix": "wdentity-science-1-"
+  },
+  {
+    "id": "wdentity-science-2",
+    "file": "wdentity-science-2.json.gz",
+    "domain": "science",
+    "source": "wikidataentities",
+    "prefix": "wdentity-science-2-"
+  },
+  {
+    "id": "wdentity-science-3",
+    "file": "wdentity-science-3.json.gz",
+    "domain": "science",
+    "source": "wikidataentities",
+    "prefix": "wdentity-science-3-"
+  },
+  {
+    "id": "wdentity-science-4",
+    "file": "wdentity-science-4.json.gz",
+    "domain": "science",
+    "source": "wikidataentities",
+    "prefix": "wdentity-science-4-"
+  },
+  {
+    "id": "wdentity-science-5",
+    "file": "wdentity-science-5.json.gz",
+    "domain": "science",
+    "source": "wikidataentities",
+    "prefix": "wdentity-science-5-"
+  },
+  {
+    "id": "wdentity-science-6",
+    "file": "wdentity-science-6.json.gz",
+    "domain": "science",
+    "source": "wikidataentities",
+    "prefix": "wdentity-science-6-"
+  },
+  {
+    "id": "wdentity-science-7",
+    "file": "wdentity-science-7.json.gz",
+    "domain": "science",
+    "source": "wikidataentities",
+    "prefix": "wdentity-science-7-"
+  },
+  {
+    "id": "wdentity-science-8",
+    "file": "wdentity-science-8.json.gz",
+    "domain": "science",
+    "source": "wikidataentities",
+    "prefix": "wdentity-science-8-"
+  },
+  {
+    "id": "wdentity-science-9",
+    "file": "wdentity-science-9.json.gz",
+    "domain": "science",
+    "source": "wikidataentities",
+    "prefix": "wdentity-science-9-"
+  },
+  {
+    "id": "wdentity-science-a",
+    "file": "wdentity-science-a.json.gz",
+    "domain": "science",
+    "source": "wikidataentities",
+    "prefix": "wdentity-science-a-"
+  },
+  {
+    "id": "wdentity-science-b",
+    "file": "wdentity-science-b.json.gz",
+    "domain": "science",
+    "source": "wikidataentities",
+    "prefix": "wdentity-science-b-"
+  },
+  {
+    "id": "wdentity-science-c",
+    "file": "wdentity-science-c.json.gz",
+    "domain": "science",
+    "source": "wikidataentities",
+    "prefix": "wdentity-science-c-"
+  },
+  {
+    "id": "wdentity-science-d",
+    "file": "wdentity-science-d.json.gz",
+    "domain": "science",
+    "source": "wikidataentities",
+    "prefix": "wdentity-science-d-"
+  },
+  {
+    "id": "wdentity-science-e",
+    "file": "wdentity-science-e.json.gz",
+    "domain": "science",
+    "source": "wikidataentities",
+    "prefix": "wdentity-science-e-"
+  },
+  {
+    "id": "wdentity-science-f",
+    "file": "wdentity-science-f.json.gz",
+    "domain": "science",
+    "source": "wikidataentities",
+    "prefix": "wdentity-science-f-"
+  },
+  {
+    "id": "wdentity-sports-0",
+    "file": "wdentity-sports-0.json.gz",
+    "domain": "sports",
+    "source": "wikidataentities",
+    "prefix": "wdentity-sports-0-"
+  },
+  {
+    "id": "wdentity-sports-1",
+    "file": "wdentity-sports-1.json.gz",
+    "domain": "sports",
+    "source": "wikidataentities",
+    "prefix": "wdentity-sports-1-"
+  },
+  {
+    "id": "wdentity-sports-2",
+    "file": "wdentity-sports-2.json.gz",
+    "domain": "sports",
+    "source": "wikidataentities",
+    "prefix": "wdentity-sports-2-"
+  },
+  {
+    "id": "wdentity-sports-3",
+    "file": "wdentity-sports-3.json.gz",
+    "domain": "sports",
+    "source": "wikidataentities",
+    "prefix": "wdentity-sports-3-"
+  },
+  {
+    "id": "wdentity-sports-4",
+    "file": "wdentity-sports-4.json.gz",
+    "domain": "sports",
+    "source": "wikidataentities",
+    "prefix": "wdentity-sports-4-"
+  },
+  {
+    "id": "wdentity-sports-5",
+    "file": "wdentity-sports-5.json.gz",
+    "domain": "sports",
+    "source": "wikidataentities",
+    "prefix": "wdentity-sports-5-"
+  },
+  {
+    "id": "wdentity-sports-6",
+    "file": "wdentity-sports-6.json.gz",
+    "domain": "sports",
+    "source": "wikidataentities",
+    "prefix": "wdentity-sports-6-"
+  },
+  {
+    "id": "wdentity-sports-7",
+    "file": "wdentity-sports-7.json.gz",
+    "domain": "sports",
+    "source": "wikidataentities",
+    "prefix": "wdentity-sports-7-"
+  },
+  {
+    "id": "wdentity-sports-8",
+    "file": "wdentity-sports-8.json.gz",
+    "domain": "sports",
+    "source": "wikidataentities",
+    "prefix": "wdentity-sports-8-"
+  },
+  {
+    "id": "wdentity-sports-9",
+    "file": "wdentity-sports-9.json.gz",
+    "domain": "sports",
+    "source": "wikidataentities",
+    "prefix": "wdentity-sports-9-"
+  },
+  {
+    "id": "wdentity-sports-a",
+    "file": "wdentity-sports-a.json.gz",
+    "domain": "sports",
+    "source": "wikidataentities",
+    "prefix": "wdentity-sports-a-"
+  },
+  {
+    "id": "wdentity-sports-b",
+    "file": "wdentity-sports-b.json.gz",
+    "domain": "sports",
+    "source": "wikidataentities",
+    "prefix": "wdentity-sports-b-"
+  },
+  {
+    "id": "wdentity-sports-c",
+    "file": "wdentity-sports-c.json.gz",
+    "domain": "sports",
+    "source": "wikidataentities",
+    "prefix": "wdentity-sports-c-"
+  },
+  {
+    "id": "wdentity-sports-d",
+    "file": "wdentity-sports-d.json.gz",
+    "domain": "sports",
+    "source": "wikidataentities",
+    "prefix": "wdentity-sports-d-"
+  },
+  {
+    "id": "wdentity-sports-e",
+    "file": "wdentity-sports-e.json.gz",
+    "domain": "sports",
+    "source": "wikidataentities",
+    "prefix": "wdentity-sports-e-"
+  },
+  {
+    "id": "wdentity-sports-f",
+    "file": "wdentity-sports-f.json.gz",
+    "domain": "sports",
+    "source": "wikidataentities",
+    "prefix": "wdentity-sports-f-"
+  },
+  {
+    "id": "wdentity-travel-0",
+    "file": "wdentity-travel-0.json.gz",
+    "domain": "travel",
+    "source": "wikidataentities",
+    "prefix": "wdentity-travel-0-"
+  },
+  {
+    "id": "wdentity-travel-1",
+    "file": "wdentity-travel-1.json.gz",
+    "domain": "travel",
+    "source": "wikidataentities",
+    "prefix": "wdentity-travel-1-"
+  },
+  {
+    "id": "wdentity-travel-2",
+    "file": "wdentity-travel-2.json.gz",
+    "domain": "travel",
+    "source": "wikidataentities",
+    "prefix": "wdentity-travel-2-"
+  },
+  {
+    "id": "wdentity-travel-3",
+    "file": "wdentity-travel-3.json.gz",
+    "domain": "travel",
+    "source": "wikidataentities",
+    "prefix": "wdentity-travel-3-"
+  },
+  {
+    "id": "wdentity-travel-4",
+    "file": "wdentity-travel-4.json.gz",
+    "domain": "travel",
+    "source": "wikidataentities",
+    "prefix": "wdentity-travel-4-"
+  },
+  {
+    "id": "wdentity-travel-5",
+    "file": "wdentity-travel-5.json.gz",
+    "domain": "travel",
+    "source": "wikidataentities",
+    "prefix": "wdentity-travel-5-"
+  },
+  {
+    "id": "wdentity-travel-6",
+    "file": "wdentity-travel-6.json.gz",
+    "domain": "travel",
+    "source": "wikidataentities",
+    "prefix": "wdentity-travel-6-"
+  },
+  {
+    "id": "wdentity-travel-7",
+    "file": "wdentity-travel-7.json.gz",
+    "domain": "travel",
+    "source": "wikidataentities",
+    "prefix": "wdentity-travel-7-"
+  },
+  {
+    "id": "wdentity-travel-8",
+    "file": "wdentity-travel-8.json.gz",
+    "domain": "travel",
+    "source": "wikidataentities",
+    "prefix": "wdentity-travel-8-"
+  },
+  {
+    "id": "wdentity-travel-9",
+    "file": "wdentity-travel-9.json.gz",
+    "domain": "travel",
+    "source": "wikidataentities",
+    "prefix": "wdentity-travel-9-"
+  },
+  {
+    "id": "wdentity-travel-a",
+    "file": "wdentity-travel-a.json.gz",
+    "domain": "travel",
+    "source": "wikidataentities",
+    "prefix": "wdentity-travel-a-"
+  },
+  {
+    "id": "wdentity-travel-b",
+    "file": "wdentity-travel-b.json.gz",
+    "domain": "travel",
+    "source": "wikidataentities",
+    "prefix": "wdentity-travel-b-"
+  },
+  {
+    "id": "wdentity-travel-c",
+    "file": "wdentity-travel-c.json.gz",
+    "domain": "travel",
+    "source": "wikidataentities",
+    "prefix": "wdentity-travel-c-"
+  },
+  {
+    "id": "wdentity-travel-d",
+    "file": "wdentity-travel-d.json.gz",
+    "domain": "travel",
+    "source": "wikidataentities",
+    "prefix": "wdentity-travel-d-"
+  },
+  {
+    "id": "wdentity-travel-e",
+    "file": "wdentity-travel-e.json.gz",
+    "domain": "travel",
+    "source": "wikidataentities",
+    "prefix": "wdentity-travel-e-"
+  },
+  {
+    "id": "wdentity-travel-f",
+    "file": "wdentity-travel-f.json.gz",
+    "domain": "travel",
+    "source": "wikidataentities",
+    "prefix": "wdentity-travel-f-"
+  },
+  {
     "id": "wiki-wikibooks-de-0",
     "file": "wiki-wikibooks-de-0.json.gz",
     "domain": "reading",

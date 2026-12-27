@@ -9,6 +9,7 @@ export function coverage(entries) {
     const source = sourceKind(entry);
     for (const counts of [total,domains[domainOf(entry)]]) {
       counts.resources++;
+      if (source==='wikidataentities') counts.wikidataEntities=(counts.wikidataEntities || 0)+1;
       if (source==='wikimediapages') counts.wikimediaPages=(counts.wikimediaPages || 0)+1;
       if (source==='fdroid') counts.fdroidApps=(counts.fdroidApps || 0)+1;
       if (source==='eia') counts.eiaSeries=(counts.eiaSeries || 0)+1;
