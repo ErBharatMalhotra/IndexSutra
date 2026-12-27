@@ -2546,5 +2546,89 @@
     "domain": "geology",
     "source": "usgs",
     "prefix": "usgs-earthquake-2024-"
+  },
+  {
+    "id": "wbcat-agriculture",
+    "file": "wbcat-agriculture.json.gz",
+    "domain": "agriculture",
+    "source": "worldbankcatalog",
+    "prefix": "wbcat-agriculture-"
+  },
+  {
+    "id": "wbcat-business",
+    "file": "wbcat-business.json.gz",
+    "domain": "business",
+    "source": "worldbankcatalog",
+    "prefix": "wbcat-business-"
+  },
+  {
+    "id": "wbcat-education",
+    "file": "wbcat-education.json.gz",
+    "domain": "education",
+    "source": "worldbankcatalog",
+    "prefix": "wbcat-education-"
+  },
+  {
+    "id": "wbcat-energy",
+    "file": "wbcat-energy.json.gz",
+    "domain": "energy",
+    "source": "worldbankcatalog",
+    "prefix": "wbcat-energy-"
+  },
+  {
+    "id": "wbcat-engineering",
+    "file": "wbcat-engineering.json.gz",
+    "domain": "engineering",
+    "source": "worldbankcatalog",
+    "prefix": "wbcat-engineering-"
+  },
+  {
+    "id": "wbcat-environment",
+    "file": "wbcat-environment.json.gz",
+    "domain": "environment",
+    "source": "worldbankcatalog",
+    "prefix": "wbcat-environment-"
+  },
+  {
+    "id": "wbcat-finance",
+    "file": "wbcat-finance.json.gz",
+    "domain": "finance",
+    "source": "worldbankcatalog",
+    "prefix": "wbcat-finance-"
+  },
+  {
+    "id": "wbcat-government",
+    "file": "wbcat-government.json.gz",
+    "domain": "government",
+    "source": "worldbankcatalog",
+    "prefix": "wbcat-government-"
+  },
+  {
+    "id": "wbcat-health",
+    "file": "wbcat-health.json.gz",
+    "domain": "health",
+    "source": "worldbankcatalog",
+    "prefix": "wbcat-health-"
+  },
+  {
+    "id": "wbcat-infrastructure",
+    "file": "wbcat-infrastructure.json.gz",
+    "domain": "infrastructure",
+    "source": "worldbankcatalog",
+    "prefix": "wbcat-infrastructure-"
+  },
+  {
+    "id": "wbcat-science",
+    "file": "wbcat-science.json.gz",
+    "domain": "science",
+    "source": "worldbankcatalog",
+    "prefix": "wbcat-science-"
+  },
+  {
+    "id": "wbcat-transport",
+    "file": "wbcat-transport.json.gz",
+    "domain": "transport",
+    "source": "worldbankcatalog",
+    "prefix": "wbcat-transport-"
   }
 ]

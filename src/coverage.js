@@ -24,6 +24,7 @@ export function coverage(entries) {
       if (source==='datacite') counts.dataciteDatasets++;
       if (source==='gutenberg') counts.gutenbergBooks++;
       if (source==='worldbank') counts.worldBankIndicators++;
+      if (source==='worldbankcatalog') counts.worldBankCatalogIndicators=(counts.worldBankCatalogIndicators || 0)+1;
       if (source==='census') counts.censusDatasets++;
       if (source==='openlibrary') counts.openLibraryWorks++;
       if (source==='eudata') counts.euDataDatasets++;

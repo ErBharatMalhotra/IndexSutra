@@ -170,3 +170,14 @@ Metadata has been reformatted for discovery. The manifest records the release,
 expected and processed counts and stream SHA-256. Run
 `npm run import:uniprot -- --refresh` for the weekly release check.
 
+## World Bank source-specific indicators
+
+The [World Bank Indicators API](https://datahelpdesk.worldbank.org/knowledgebase/articles/898581)
+also exposes indicators outside the World Development Indicators source.
+The catalog indexes source-specific indicator metadata, excluding codes already
+covered by the WDI importer. Records retain the source ID, name and organization.
+The indicator page includes its source ID. No observations are copied.
+The [World Bank terms](https://data.worldbank.org/summary-terms-of-use) generally
+permit CC BY 4.0 reuse with exceptions. Check indicator metadata for third-party terms.
+Run `npm run import:worldbank-catalog -- --refresh` for the weekly refresh.
+

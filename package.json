@@ -35,6 +35,7 @@
     "import:datacite": "node scripts/import-datacite.js",
     "import:gutenberg": "node scripts/import-gutenberg.js",
     "import:worldbank": "node scripts/import-worldbank.js",
+    "import:worldbank-catalog": "node scripts/import-worldbank-catalog.js",
     "import:census": "node scripts/import-census.js",
     "import:openlibrary": "node scripts/import-openlibrary.js",
     "import:eudata": "node scripts/import-eu-data.js",

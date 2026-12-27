@@ -1,4 +1,5 @@
 export const SOURCES = {
+  worldbankcatalog:'World Bank indicator catalog',
   uniprot:'UniProtKB/Swiss-Prot',
   mesh:'National Library of Medicine MeSH',
   ourairports:'OurAirports',
@@ -17,6 +18,7 @@ export const SOURCES = {
   worldbank:'World Bank', worldbankprojects:'World Bank Projects', census:'U.S. Census Bureau', openlibrary:'Open Library', eudata:'European data portal', federalregister:'Federal Register', met:'Metropolitan Museum of Art', fooddata:'USDA FoodData Central', glottolog:'Glottolog', geonames:'GeoNames', wikidata:'Wikidata', curated:'Curated lists', community:'Other submissions'
 };
 export function sourceKind(entry) {
+  if (entry.worldBankCatalogSource) return 'worldbankcatalog';
   if (entry.uniprotSource) return 'uniprot';
   if (entry.meshSource) return 'mesh';
   if (entry.airportSource) return 'ourairports';
