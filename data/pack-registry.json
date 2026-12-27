@@ -3140,21 +3140,21 @@
     "file": "unesco-heritage-environment.json.gz",
     "domain": "environment",
     "source": "unescoheritage",
-    "prefix": "unesco-heritage-"
+    "prefix": "unesco-heritage-environment-"
   },
   {
     "id": "unesco-heritage-geography",
     "file": "unesco-heritage-geography.json.gz",
     "domain": "geography",
     "source": "unescoheritage",
-    "prefix": "unesco-heritage-"
+    "prefix": "unesco-heritage-geography-"
   },
   {
     "id": "unesco-heritage-history",
     "file": "unesco-heritage-history.json.gz",
     "domain": "history",
     "source": "unescoheritage",
-    "prefix": "unesco-heritage-"
+    "prefix": "unesco-heritage-history-"
   },
   {
     "id": "uniprot-0",
