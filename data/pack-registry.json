@@ -1393,6 +1393,27 @@
     "prefix": "doajjournal-travel-"
   },
   {
+    "id": "godot-design",
+    "file": "godot-design.json.gz",
+    "domain": "design",
+    "source": "godotassets",
+    "prefix": "godot-design-"
+  },
+  {
+    "id": "godot-development",
+    "file": "godot-development.json.gz",
+    "domain": "development",
+    "source": "godotassets",
+    "prefix": "godot-development-"
+  },
+  {
+    "id": "godot-gaming",
+    "file": "godot-gaming.json.gz",
+    "domain": "gaming",
+    "source": "godotassets",
+    "prefix": "godot-gaming-"
+  },
+  {
     "id": "mesh-descriptors",
     "file": "mesh-descriptors.json.gz",
     "domain": "health",

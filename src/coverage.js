@@ -9,6 +9,7 @@ export function coverage(entries) {
     const source = sourceKind(entry);
     for (const counts of [total,domains[domainOf(entry)]]) {
       counts.resources++;
+      if (source==='godotassets') counts.godotAssets=(counts.godotAssets || 0)+1;
       if (source==='ukdata') counts.ukDatasets=(counts.ukDatasets || 0)+1;
       if (source==='nvd') counts.nvdVulnerabilities=(counts.nvdVulnerabilities || 0)+1;
       if (source==='ourairports') counts.airports=(counts.airports || 0)+1;
