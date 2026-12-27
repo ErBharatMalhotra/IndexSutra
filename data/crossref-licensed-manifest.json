@@ -1,0 +1,130 @@
+{
+  "domains": {
+    "agriculture": {
+      "checkedAt": "2026-12-27T09:19:59.944Z",
+      "indexed": 689
+    },
+    "ai": {
+      "checkedAt": "2026-12-27T09:20:05.702Z",
+      "indexed": 779
+    },
+    "arts": {
+      "checkedAt": "2026-12-27T09:20:10.808Z",
+      "indexed": 61
+    },
+    "business": {
+      "checkedAt": "2026-12-27T09:20:17.550Z",
+      "indexed": 723
+    },
+    "data": {
+      "checkedAt": "2026-12-27T09:20:26.090Z",
+      "indexed": 852
+    },
+    "design": {
+      "checkedAt": "2026-12-27T09:20:32.832Z",
+      "indexed": 798
+    },
+    "development": {
+      "checkedAt": "2026-12-27T09:20:37.347Z",
+      "indexed": 514
+    },
+    "education": {
+      "checkedAt": "2026-12-27T09:20:45.259Z",
+      "indexed": 740
+    },
+    "energy": {
+      "checkedAt": "2026-12-27T09:20:49.402Z",
+      "indexed": 857
+    },
+    "engineering": {
+      "checkedAt": "2026-12-27T09:20:55.060Z",
+      "indexed": 767
+    },
+    "environment": {
+      "checkedAt": "2026-12-27T09:21:00.876Z",
+      "indexed": 823
+    },
+    "finance": {
+      "checkedAt": "2026-12-27T09:21:05.179Z",
+      "indexed": 455
+    },
+    "food": {
+      "checkedAt": "2026-12-27T09:21:09.724Z",
+      "indexed": 798
+    },
+    "gaming": {
+      "checkedAt": "2026-12-27T09:21:15.293Z",
+      "indexed": 209
+    },
+    "general": {
+      "checkedAt": "2026-12-27T09:21:21.315Z",
+      "indexed": 768
+    },
+    "government": {
+      "checkedAt": "2026-12-27T09:21:26.893Z",
+      "indexed": 208
+    },
+    "health": {
+      "checkedAt": "2026-12-27T09:21:31.027Z",
+      "indexed": 808
+    },
+    "history": {
+      "checkedAt": "2026-12-27T09:21:35.818Z",
+      "indexed": 727
+    },
+    "infrastructure": {
+      "checkedAt": "2026-12-27T09:21:41.522Z",
+      "indexed": 631
+    },
+    "languages": {
+      "checkedAt": "2026-12-27T09:21:47.299Z",
+      "indexed": 690
+    },
+    "law": {
+      "checkedAt": "2026-12-27T09:21:52.844Z",
+      "indexed": 543
+    },
+    "lifestyle": {
+      "checkedAt": "2026-12-27T09:22:00.850Z",
+      "indexed": 821
+    },
+    "media": {
+      "checkedAt": "2026-12-27T09:22:08.172Z",
+      "indexed": 701
+    },
+    "mobile": {
+      "checkedAt": "2026-12-27T09:22:15.153Z",
+      "indexed": 296
+    },
+    "productivity": {
+      "checkedAt": "2026-12-27T09:22:21.242Z",
+      "indexed": 751
+    },
+    "reading": {
+      "checkedAt": "2026-12-27T09:22:27.783Z",
+      "indexed": 704
+    },
+    "science": {
+      "checkedAt": "2026-12-27T09:22:33.566Z",
+      "indexed": 677
+    },
+    "security": {
+      "checkedAt": "2026-12-27T09:22:40.383Z",
+      "indexed": 776
+    },
+    "sports": {
+      "checkedAt": "2026-12-27T09:22:46.231Z",
+      "indexed": 604
+    },
+    "transport": {
+      "checkedAt": "2026-12-27T09:22:51.637Z",
+      "indexed": 858
+    },
+    "travel": {
+      "checkedAt": "2026-12-27T09:22:57.473Z",
+      "indexed": 782
+    }
+  },
+  "indexed": 20410,
+  "scope": "Crossref journal articles since 2018, title-matched by topic, with a source-declared effective CC BY license for the version of record. Metadata only."
+}

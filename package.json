@@ -74,7 +74,8 @@
     "import:ourairports": "node scripts/import-ourairports.js",
     "import:mesh": "node scripts/import-mesh.js",
     "import:uniprot": "node scripts/import-uniprot.js",
-    "import:godot-assets": "node scripts/import-godot-assets.js"
+    "import:godot-assets": "node scripts/import-godot-assets.js",
+    "import:crossref-licensed": "node scripts/import-crossref-licensed.js"
   },
   "devDependencies": {
     "fflate": "^0.8.4",

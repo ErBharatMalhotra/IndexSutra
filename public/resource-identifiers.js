@@ -9,7 +9,7 @@ export function resourceIdentifiers(e) {
     e.gutenbergSource?.id != null ? 'Gutenberg '+e.gutenbergSource.id : null,
     e.openLibrarySource?.work,e.openLibraryDumpSource?.work,e.openAlexSource?.id,
     e.openAlexJournalSource?.id,e.openAlexJournalSource?.issn,e.openAlexIndexJournalSource?.id,e.openAlexIndexJournalSource?.issn,e.debianSource?.sourcePackage,
-    e.articSource?.id,e.apisGuruSource?.key,e.homebrewSource?.token,e.mozillaAddonSource?.slug,e.godotAssetSource?.id,e.openAlexWorkSource?.id,e.openAlexWorkSource?.doi,e.worldBankSource?.code,e.worldBankCatalogSource?.code,e.worldBankProjectSource?.id,
+    e.articSource?.id,e.apisGuruSource?.key,e.homebrewSource?.token,e.mozillaAddonSource?.slug,e.godotAssetSource?.id,e.openAlexWorkSource?.id,e.openAlexWorkSource?.doi,e.crossrefLicenseSource?.doi,e.worldBankSource?.code,e.worldBankCatalogSource?.code,e.worldBankProjectSource?.id,
     e.geoNamesSource?.id,e.gbifSource?.key,e.usgsSource?.id,e.glottologSource?.code
   ];
   return [...new Set(fields.filter(v => (typeof v==='string' || typeof v==='number') &&

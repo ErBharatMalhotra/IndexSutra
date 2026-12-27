@@ -462,6 +462,223 @@
     "prefix": "canada-travel-dataset-"
   },
   {
+    "id": "ccarticle-agriculture",
+    "file": "ccarticle-agriculture.json.gz",
+    "domain": "agriculture",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-agriculture-"
+  },
+  {
+    "id": "ccarticle-ai",
+    "file": "ccarticle-ai.json.gz",
+    "domain": "ai",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-ai-"
+  },
+  {
+    "id": "ccarticle-arts",
+    "file": "ccarticle-arts.json.gz",
+    "domain": "arts",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-arts-"
+  },
+  {
+    "id": "ccarticle-business",
+    "file": "ccarticle-business.json.gz",
+    "domain": "business",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-business-"
+  },
+  {
+    "id": "ccarticle-data",
+    "file": "ccarticle-data.json.gz",
+    "domain": "data",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-data-"
+  },
+  {
+    "id": "ccarticle-design",
+    "file": "ccarticle-design.json.gz",
+    "domain": "design",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-design-"
+  },
+  {
+    "id": "ccarticle-development",
+    "file": "ccarticle-development.json.gz",
+    "domain": "development",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-development-"
+  },
+  {
+    "id": "ccarticle-education",
+    "file": "ccarticle-education.json.gz",
+    "domain": "education",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-education-"
+  },
+  {
+    "id": "ccarticle-energy",
+    "file": "ccarticle-energy.json.gz",
+    "domain": "energy",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-energy-"
+  },
+  {
+    "id": "ccarticle-engineering",
+    "file": "ccarticle-engineering.json.gz",
+    "domain": "engineering",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-engineering-"
+  },
+  {
+    "id": "ccarticle-environment",
+    "file": "ccarticle-environment.json.gz",
+    "domain": "environment",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-environment-"
+  },
+  {
+    "id": "ccarticle-finance",
+    "file": "ccarticle-finance.json.gz",
+    "domain": "finance",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-finance-"
+  },
+  {
+    "id": "ccarticle-food",
+    "file": "ccarticle-food.json.gz",
+    "domain": "food",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-food-"
+  },
+  {
+    "id": "ccarticle-gaming",
+    "file": "ccarticle-gaming.json.gz",
+    "domain": "gaming",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-gaming-"
+  },
+  {
+    "id": "ccarticle-general",
+    "file": "ccarticle-general.json.gz",
+    "domain": "general",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-general-"
+  },
+  {
+    "id": "ccarticle-government",
+    "file": "ccarticle-government.json.gz",
+    "domain": "government",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-government-"
+  },
+  {
+    "id": "ccarticle-health",
+    "file": "ccarticle-health.json.gz",
+    "domain": "health",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-health-"
+  },
+  {
+    "id": "ccarticle-history",
+    "file": "ccarticle-history.json.gz",
+    "domain": "history",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-history-"
+  },
+  {
+    "id": "ccarticle-infrastructure",
+    "file": "ccarticle-infrastructure.json.gz",
+    "domain": "infrastructure",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-infrastructure-"
+  },
+  {
+    "id": "ccarticle-languages",
+    "file": "ccarticle-languages.json.gz",
+    "domain": "languages",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-languages-"
+  },
+  {
+    "id": "ccarticle-law",
+    "file": "ccarticle-law.json.gz",
+    "domain": "law",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-law-"
+  },
+  {
+    "id": "ccarticle-lifestyle",
+    "file": "ccarticle-lifestyle.json.gz",
+    "domain": "lifestyle",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-lifestyle-"
+  },
+  {
+    "id": "ccarticle-media",
+    "file": "ccarticle-media.json.gz",
+    "domain": "media",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-media-"
+  },
+  {
+    "id": "ccarticle-mobile",
+    "file": "ccarticle-mobile.json.gz",
+    "domain": "mobile",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-mobile-"
+  },
+  {
+    "id": "ccarticle-productivity",
+    "file": "ccarticle-productivity.json.gz",
+    "domain": "productivity",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-productivity-"
+  },
+  {
+    "id": "ccarticle-reading",
+    "file": "ccarticle-reading.json.gz",
+    "domain": "reading",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-reading-"
+  },
+  {
+    "id": "ccarticle-science",
+    "file": "ccarticle-science.json.gz",
+    "domain": "science",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-science-"
+  },
+  {
+    "id": "ccarticle-security",
+    "file": "ccarticle-security.json.gz",
+    "domain": "security",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-security-"
+  },
+  {
+    "id": "ccarticle-sports",
+    "file": "ccarticle-sports.json.gz",
+    "domain": "sports",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-sports-"
+  },
+  {
+    "id": "ccarticle-transport",
+    "file": "ccarticle-transport.json.gz",
+    "domain": "transport",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-transport-"
+  },
+  {
+    "id": "ccarticle-travel",
+    "file": "ccarticle-travel.json.gz",
+    "domain": "travel",
+    "source": "crossreflicensed",
+    "prefix": "ccarticle-travel-"
+  },
+  {
     "id": "ctgov-000",
     "file": "ctgov-000.json.gz",
     "domain": "health",

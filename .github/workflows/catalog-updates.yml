@@ -58,6 +58,7 @@ jobs:
           npm run import:ukdata -- --refresh
           npm run import:openalex -- --refresh
           npm run import:openalex-works -- --refresh
+          npm run import:crossref-licensed -- --refresh
           npm run import:doaj-journals -- --refresh
           npm run import:openalex-journals -- --refresh
           npm run import:debian -- --refresh
