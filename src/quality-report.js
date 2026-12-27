@@ -6,7 +6,7 @@ export function qualityReport(entries, asOf = new Date().toISOString().slice(0,1
   const cutoff=Date.parse(asOf)-30*86400000;
   const empty=() => ({listings:0,bySource:{},linkChecked:0,reachable:0,redirect:0,
     missing:0,restricted:0,otherLinkResult:0,staleLinkChecks:0,
-    publicRepositories:0,productPriceReviews:0,datedReviews:0});
+    freshLinkChecks:0,freshReachable:0,publicRepositories:0,productPriceReviews:0,datedReviews:0});
   const total=empty(), domains=Object.fromEntries(Object.keys(DOMAINS).map(d => [d,empty()]));
   for (const e of entries) {
     for (const counts of [total,domains[domainOf(e)]]) {
@@ -22,7 +22,11 @@ export function qualityReport(entries, asOf = new Date().toISOString().slice(0,1
         else if ([401,403,429].includes(status)) counts.restricted++;
         else counts.otherLinkResult++;
         const date=Date.parse(e.linkHealth.checkedAt);
-        if (!Number.isFinite(date) || date<cutoff) counts.staleLinkChecks++;
+        if (!Number.isFinite(date) || date<cutoff || date>=Date.parse(asOf)+86400000) counts.staleLinkChecks++;
+        else {
+          counts.freshLinkChecks++;
+          if (status>=200 && status<300) counts.freshReachable++;
+        }
       }
       if (e.repositoryHealth?.status === 'public') counts.publicRepositories++;
       if (e.pricingEvidence?.scope === 'product') counts.productPriceReviews++;
@@ -33,11 +37,25 @@ export function qualityReport(entries, asOf = new Date().toISOString().slice(0,1
     total,domains};
 }
 
+// Derive these after merging packed and non-packed counts.
+export function summarizeQuality(report) {
+  for (const c of [report.total,...Object.values(report.domains)]) {
+    const sources=Object.entries(c.bySource).sort((a,b)=>b[1]-a[1] || a[0].localeCompare(b[0]));
+    c.sourceDiversity={sources:sources.length,largestSource:sources[0]?.[0] || null,
+      largestSourceCount:sources[0]?.[1] || 0,
+      largestSourceShare:c.listings ? (sources[0]?.[1] || 0)/c.listings : 0};
+  }
+  return report;
+}
+
 export function qualityPage(report) {
+  summarizeQuality(report);
   const rows=Object.entries(report.domains).map(([domain,c]) =>
     '<tr><th scope="row"><a href="../#explore?domain='+html(domain)+'">'+html(DOMAINS[domain])+'</a></th>'+
     [c.listings,Object.keys(c.bySource).length,c.linkChecked,c.reachable,c.staleLinkChecks,
-      c.publicRepositories,c.productPriceReviews].map(n => '<td>'+n.toLocaleString('en-US')+'</td>').join('')+'</tr>').join('');
+      c.freshReachable,c.publicRepositories,c.productPriceReviews].map(n => '<td>'+n.toLocaleString('en-US')+'</td>').join('')+
+      '<td>'+html(c.sourceDiversity.largestSource ? (SOURCES[c.sourceDiversity.largestSource] || c.sourceDiversity.largestSource) : 'None')+
+      ' · '+(100*c.sourceDiversity.largestSourceShare).toFixed(1)+'%</td></tr>').join('');
   const sources=Object.entries(report.total.bySource).sort((a,b) => b[1]-a[1]).map(([source,count]) =>
     '<li>'+html(SOURCES[source] || source)+' · '+count.toLocaleString('en-US')+'</li>').join('');
   return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'+
@@ -45,11 +63,12 @@ export function qualityPage(report) {
     '<main class="shell"><section class="panel"><p><a href="../">← IndexSutra</a></p>'+
     '<h1>Catalog quality</h1><p>Snapshot '+html(report.asOf)+'. '+html(report.scope)+'</p>'+
     '<p>Link checks are recorded HEAD results. Reachable means a recorded 2xx response. '+
-    'Stale means older than 30 days or undated. Repository counts are listings with public repository evidence, '+
+    'Stale means older than 30 days, undated or future-dated. Fresh reachable counts only recent 2xx checks. '+
+    'Source concentration shows the largest source’s share of listings. It is not a quality score. Repository counts are listings with public repository evidence, '+
     'and pricing reviews cover the product itself. One listing can have several kinds of evidence.</p>'+
     '<p><a href="../api/v1/quality.json">Download quality report (JSON)</a></p></section>'+
     '<section class="panel"><h2>By domain</h2><div style="overflow-x:auto"><table><thead><tr>'+
-    ['Domain','Listings','Sources','Link checks','Reachable','Stale checks','Public repo listings','Price reviews']
+    ['Domain','Listings','Sources','Link checks','Reachable','Stale checks','Fresh reachable','Public repo listings','Price reviews','Largest source share']
       .map(t => '<th scope="col">'+t+'</th>').join('')+'</tr></thead><tbody>'+rows+'</tbody></table></div></section>'+
     '<section class="panel"><h2>Source distribution</h2><ul>'+sources+'</ul></section></main></body></html>';
 }

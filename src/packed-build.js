@@ -4,7 +4,7 @@ import { gunzipSync } from 'node:zlib';
 import { root, DOMAINS, domainOf, validateResource, canonicalUrl, catalogEnricher } from './catalog.js';
 import { sourceKind, SOURCES } from './provenance.js';
 import { coverage } from './coverage.js';
-import { qualityReport } from './quality-report.js';
+import { qualityReport, summarizeQuality } from './quality-report.js';
 import { bookLanguages } from './gutenberg.js';
 import { createPackFilter } from '../public/pack-filter.js';
 import { matchesPricing } from '../public/pricing-filter.js';
@@ -84,5 +84,5 @@ export async function scanPackedBuild(entries, registry, {buildFilters=true}={})
     }
   }
   const catalogCoverage=coverage(scan());
-  return {packs,filters,overlays,browseCounts,languageCounts,quality,contributions,coverage:catalogCoverage,total:order};
+  return {packs,filters,overlays,browseCounts,languageCounts,quality:summarizeQuality(quality),contributions,coverage:catalogCoverage,total:order};
 }
