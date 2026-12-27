@@ -1743,6 +1743,2582 @@
     "prefix": "doajjournal-travel-"
   },
   {
+    "id": "eia-coal-0",
+    "file": "eia-coal-0.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-coal-0-"
+  },
+  {
+    "id": "eia-coal-1",
+    "file": "eia-coal-1.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-coal-1-"
+  },
+  {
+    "id": "eia-coal-2",
+    "file": "eia-coal-2.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-coal-2-"
+  },
+  {
+    "id": "eia-coal-3",
+    "file": "eia-coal-3.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-coal-3-"
+  },
+  {
+    "id": "eia-coal-4",
+    "file": "eia-coal-4.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-coal-4-"
+  },
+  {
+    "id": "eia-coal-5",
+    "file": "eia-coal-5.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-coal-5-"
+  },
+  {
+    "id": "eia-coal-6",
+    "file": "eia-coal-6.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-coal-6-"
+  },
+  {
+    "id": "eia-coal-7",
+    "file": "eia-coal-7.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-coal-7-"
+  },
+  {
+    "id": "eia-coal-8",
+    "file": "eia-coal-8.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-coal-8-"
+  },
+  {
+    "id": "eia-coal-9",
+    "file": "eia-coal-9.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-coal-9-"
+  },
+  {
+    "id": "eia-coal-a",
+    "file": "eia-coal-a.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-coal-a-"
+  },
+  {
+    "id": "eia-coal-b",
+    "file": "eia-coal-b.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-coal-b-"
+  },
+  {
+    "id": "eia-coal-c",
+    "file": "eia-coal-c.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-coal-c-"
+  },
+  {
+    "id": "eia-coal-d",
+    "file": "eia-coal-d.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-coal-d-"
+  },
+  {
+    "id": "eia-coal-e",
+    "file": "eia-coal-e.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-coal-e-"
+  },
+  {
+    "id": "eia-coal-f",
+    "file": "eia-coal-f.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-coal-f-"
+  },
+  {
+    "id": "eia-elec-00",
+    "file": "eia-elec-00.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-00-"
+  },
+  {
+    "id": "eia-elec-01",
+    "file": "eia-elec-01.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-01-"
+  },
+  {
+    "id": "eia-elec-02",
+    "file": "eia-elec-02.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-02-"
+  },
+  {
+    "id": "eia-elec-03",
+    "file": "eia-elec-03.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-03-"
+  },
+  {
+    "id": "eia-elec-04",
+    "file": "eia-elec-04.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-04-"
+  },
+  {
+    "id": "eia-elec-05",
+    "file": "eia-elec-05.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-05-"
+  },
+  {
+    "id": "eia-elec-06",
+    "file": "eia-elec-06.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-06-"
+  },
+  {
+    "id": "eia-elec-07",
+    "file": "eia-elec-07.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-07-"
+  },
+  {
+    "id": "eia-elec-08",
+    "file": "eia-elec-08.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-08-"
+  },
+  {
+    "id": "eia-elec-09",
+    "file": "eia-elec-09.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-09-"
+  },
+  {
+    "id": "eia-elec-0a",
+    "file": "eia-elec-0a.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-0a-"
+  },
+  {
+    "id": "eia-elec-0b",
+    "file": "eia-elec-0b.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-0b-"
+  },
+  {
+    "id": "eia-elec-0c",
+    "file": "eia-elec-0c.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-0c-"
+  },
+  {
+    "id": "eia-elec-0d",
+    "file": "eia-elec-0d.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-0d-"
+  },
+  {
+    "id": "eia-elec-0e",
+    "file": "eia-elec-0e.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-0e-"
+  },
+  {
+    "id": "eia-elec-0f",
+    "file": "eia-elec-0f.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-0f-"
+  },
+  {
+    "id": "eia-elec-10",
+    "file": "eia-elec-10.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-10-"
+  },
+  {
+    "id": "eia-elec-11",
+    "file": "eia-elec-11.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-11-"
+  },
+  {
+    "id": "eia-elec-12",
+    "file": "eia-elec-12.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-12-"
+  },
+  {
+    "id": "eia-elec-13",
+    "file": "eia-elec-13.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-13-"
+  },
+  {
+    "id": "eia-elec-14",
+    "file": "eia-elec-14.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-14-"
+  },
+  {
+    "id": "eia-elec-15",
+    "file": "eia-elec-15.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-15-"
+  },
+  {
+    "id": "eia-elec-16",
+    "file": "eia-elec-16.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-16-"
+  },
+  {
+    "id": "eia-elec-17",
+    "file": "eia-elec-17.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-17-"
+  },
+  {
+    "id": "eia-elec-18",
+    "file": "eia-elec-18.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-18-"
+  },
+  {
+    "id": "eia-elec-19",
+    "file": "eia-elec-19.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-19-"
+  },
+  {
+    "id": "eia-elec-1a",
+    "file": "eia-elec-1a.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-1a-"
+  },
+  {
+    "id": "eia-elec-1b",
+    "file": "eia-elec-1b.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-1b-"
+  },
+  {
+    "id": "eia-elec-1c",
+    "file": "eia-elec-1c.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-1c-"
+  },
+  {
+    "id": "eia-elec-1d",
+    "file": "eia-elec-1d.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-1d-"
+  },
+  {
+    "id": "eia-elec-1e",
+    "file": "eia-elec-1e.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-1e-"
+  },
+  {
+    "id": "eia-elec-1f",
+    "file": "eia-elec-1f.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-1f-"
+  },
+  {
+    "id": "eia-elec-20",
+    "file": "eia-elec-20.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-20-"
+  },
+  {
+    "id": "eia-elec-21",
+    "file": "eia-elec-21.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-21-"
+  },
+  {
+    "id": "eia-elec-22",
+    "file": "eia-elec-22.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-22-"
+  },
+  {
+    "id": "eia-elec-23",
+    "file": "eia-elec-23.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-23-"
+  },
+  {
+    "id": "eia-elec-24",
+    "file": "eia-elec-24.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-24-"
+  },
+  {
+    "id": "eia-elec-25",
+    "file": "eia-elec-25.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-25-"
+  },
+  {
+    "id": "eia-elec-26",
+    "file": "eia-elec-26.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-26-"
+  },
+  {
+    "id": "eia-elec-27",
+    "file": "eia-elec-27.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-27-"
+  },
+  {
+    "id": "eia-elec-28",
+    "file": "eia-elec-28.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-28-"
+  },
+  {
+    "id": "eia-elec-29",
+    "file": "eia-elec-29.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-29-"
+  },
+  {
+    "id": "eia-elec-2a",
+    "file": "eia-elec-2a.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-2a-"
+  },
+  {
+    "id": "eia-elec-2b",
+    "file": "eia-elec-2b.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-2b-"
+  },
+  {
+    "id": "eia-elec-2c",
+    "file": "eia-elec-2c.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-2c-"
+  },
+  {
+    "id": "eia-elec-2d",
+    "file": "eia-elec-2d.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-2d-"
+  },
+  {
+    "id": "eia-elec-2e",
+    "file": "eia-elec-2e.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-2e-"
+  },
+  {
+    "id": "eia-elec-2f",
+    "file": "eia-elec-2f.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-2f-"
+  },
+  {
+    "id": "eia-elec-30",
+    "file": "eia-elec-30.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-30-"
+  },
+  {
+    "id": "eia-elec-31",
+    "file": "eia-elec-31.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-31-"
+  },
+  {
+    "id": "eia-elec-32",
+    "file": "eia-elec-32.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-32-"
+  },
+  {
+    "id": "eia-elec-33",
+    "file": "eia-elec-33.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-33-"
+  },
+  {
+    "id": "eia-elec-34",
+    "file": "eia-elec-34.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-34-"
+  },
+  {
+    "id": "eia-elec-35",
+    "file": "eia-elec-35.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-35-"
+  },
+  {
+    "id": "eia-elec-36",
+    "file": "eia-elec-36.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-36-"
+  },
+  {
+    "id": "eia-elec-37",
+    "file": "eia-elec-37.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-37-"
+  },
+  {
+    "id": "eia-elec-38",
+    "file": "eia-elec-38.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-38-"
+  },
+  {
+    "id": "eia-elec-39",
+    "file": "eia-elec-39.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-39-"
+  },
+  {
+    "id": "eia-elec-3a",
+    "file": "eia-elec-3a.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-3a-"
+  },
+  {
+    "id": "eia-elec-3b",
+    "file": "eia-elec-3b.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-3b-"
+  },
+  {
+    "id": "eia-elec-3c",
+    "file": "eia-elec-3c.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-3c-"
+  },
+  {
+    "id": "eia-elec-3d",
+    "file": "eia-elec-3d.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-3d-"
+  },
+  {
+    "id": "eia-elec-3e",
+    "file": "eia-elec-3e.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-3e-"
+  },
+  {
+    "id": "eia-elec-3f",
+    "file": "eia-elec-3f.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-3f-"
+  },
+  {
+    "id": "eia-elec-40",
+    "file": "eia-elec-40.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-40-"
+  },
+  {
+    "id": "eia-elec-41",
+    "file": "eia-elec-41.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-41-"
+  },
+  {
+    "id": "eia-elec-42",
+    "file": "eia-elec-42.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-42-"
+  },
+  {
+    "id": "eia-elec-43",
+    "file": "eia-elec-43.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-43-"
+  },
+  {
+    "id": "eia-elec-44",
+    "file": "eia-elec-44.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-44-"
+  },
+  {
+    "id": "eia-elec-45",
+    "file": "eia-elec-45.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-45-"
+  },
+  {
+    "id": "eia-elec-46",
+    "file": "eia-elec-46.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-46-"
+  },
+  {
+    "id": "eia-elec-47",
+    "file": "eia-elec-47.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-47-"
+  },
+  {
+    "id": "eia-elec-48",
+    "file": "eia-elec-48.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-48-"
+  },
+  {
+    "id": "eia-elec-49",
+    "file": "eia-elec-49.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-49-"
+  },
+  {
+    "id": "eia-elec-4a",
+    "file": "eia-elec-4a.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-4a-"
+  },
+  {
+    "id": "eia-elec-4b",
+    "file": "eia-elec-4b.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-4b-"
+  },
+  {
+    "id": "eia-elec-4c",
+    "file": "eia-elec-4c.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-4c-"
+  },
+  {
+    "id": "eia-elec-4d",
+    "file": "eia-elec-4d.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-4d-"
+  },
+  {
+    "id": "eia-elec-4e",
+    "file": "eia-elec-4e.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-4e-"
+  },
+  {
+    "id": "eia-elec-4f",
+    "file": "eia-elec-4f.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-4f-"
+  },
+  {
+    "id": "eia-elec-50",
+    "file": "eia-elec-50.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-50-"
+  },
+  {
+    "id": "eia-elec-51",
+    "file": "eia-elec-51.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-51-"
+  },
+  {
+    "id": "eia-elec-52",
+    "file": "eia-elec-52.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-52-"
+  },
+  {
+    "id": "eia-elec-53",
+    "file": "eia-elec-53.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-53-"
+  },
+  {
+    "id": "eia-elec-54",
+    "file": "eia-elec-54.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-54-"
+  },
+  {
+    "id": "eia-elec-55",
+    "file": "eia-elec-55.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-55-"
+  },
+  {
+    "id": "eia-elec-56",
+    "file": "eia-elec-56.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-56-"
+  },
+  {
+    "id": "eia-elec-57",
+    "file": "eia-elec-57.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-57-"
+  },
+  {
+    "id": "eia-elec-58",
+    "file": "eia-elec-58.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-58-"
+  },
+  {
+    "id": "eia-elec-59",
+    "file": "eia-elec-59.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-59-"
+  },
+  {
+    "id": "eia-elec-5a",
+    "file": "eia-elec-5a.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-5a-"
+  },
+  {
+    "id": "eia-elec-5b",
+    "file": "eia-elec-5b.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-5b-"
+  },
+  {
+    "id": "eia-elec-5c",
+    "file": "eia-elec-5c.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-5c-"
+  },
+  {
+    "id": "eia-elec-5d",
+    "file": "eia-elec-5d.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-5d-"
+  },
+  {
+    "id": "eia-elec-5e",
+    "file": "eia-elec-5e.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-5e-"
+  },
+  {
+    "id": "eia-elec-5f",
+    "file": "eia-elec-5f.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-5f-"
+  },
+  {
+    "id": "eia-elec-60",
+    "file": "eia-elec-60.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-60-"
+  },
+  {
+    "id": "eia-elec-61",
+    "file": "eia-elec-61.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-61-"
+  },
+  {
+    "id": "eia-elec-62",
+    "file": "eia-elec-62.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-62-"
+  },
+  {
+    "id": "eia-elec-63",
+    "file": "eia-elec-63.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-63-"
+  },
+  {
+    "id": "eia-elec-64",
+    "file": "eia-elec-64.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-64-"
+  },
+  {
+    "id": "eia-elec-65",
+    "file": "eia-elec-65.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-65-"
+  },
+  {
+    "id": "eia-elec-66",
+    "file": "eia-elec-66.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-66-"
+  },
+  {
+    "id": "eia-elec-67",
+    "file": "eia-elec-67.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-67-"
+  },
+  {
+    "id": "eia-elec-68",
+    "file": "eia-elec-68.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-68-"
+  },
+  {
+    "id": "eia-elec-69",
+    "file": "eia-elec-69.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-69-"
+  },
+  {
+    "id": "eia-elec-6a",
+    "file": "eia-elec-6a.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-6a-"
+  },
+  {
+    "id": "eia-elec-6b",
+    "file": "eia-elec-6b.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-6b-"
+  },
+  {
+    "id": "eia-elec-6c",
+    "file": "eia-elec-6c.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-6c-"
+  },
+  {
+    "id": "eia-elec-6d",
+    "file": "eia-elec-6d.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-6d-"
+  },
+  {
+    "id": "eia-elec-6e",
+    "file": "eia-elec-6e.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-6e-"
+  },
+  {
+    "id": "eia-elec-6f",
+    "file": "eia-elec-6f.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-6f-"
+  },
+  {
+    "id": "eia-elec-70",
+    "file": "eia-elec-70.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-70-"
+  },
+  {
+    "id": "eia-elec-71",
+    "file": "eia-elec-71.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-71-"
+  },
+  {
+    "id": "eia-elec-72",
+    "file": "eia-elec-72.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-72-"
+  },
+  {
+    "id": "eia-elec-73",
+    "file": "eia-elec-73.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-73-"
+  },
+  {
+    "id": "eia-elec-74",
+    "file": "eia-elec-74.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-74-"
+  },
+  {
+    "id": "eia-elec-75",
+    "file": "eia-elec-75.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-75-"
+  },
+  {
+    "id": "eia-elec-76",
+    "file": "eia-elec-76.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-76-"
+  },
+  {
+    "id": "eia-elec-77",
+    "file": "eia-elec-77.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-77-"
+  },
+  {
+    "id": "eia-elec-78",
+    "file": "eia-elec-78.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-78-"
+  },
+  {
+    "id": "eia-elec-79",
+    "file": "eia-elec-79.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-79-"
+  },
+  {
+    "id": "eia-elec-7a",
+    "file": "eia-elec-7a.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-7a-"
+  },
+  {
+    "id": "eia-elec-7b",
+    "file": "eia-elec-7b.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-7b-"
+  },
+  {
+    "id": "eia-elec-7c",
+    "file": "eia-elec-7c.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-7c-"
+  },
+  {
+    "id": "eia-elec-7d",
+    "file": "eia-elec-7d.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-7d-"
+  },
+  {
+    "id": "eia-elec-7e",
+    "file": "eia-elec-7e.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-7e-"
+  },
+  {
+    "id": "eia-elec-7f",
+    "file": "eia-elec-7f.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-7f-"
+  },
+  {
+    "id": "eia-elec-80",
+    "file": "eia-elec-80.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-80-"
+  },
+  {
+    "id": "eia-elec-81",
+    "file": "eia-elec-81.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-81-"
+  },
+  {
+    "id": "eia-elec-82",
+    "file": "eia-elec-82.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-82-"
+  },
+  {
+    "id": "eia-elec-83",
+    "file": "eia-elec-83.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-83-"
+  },
+  {
+    "id": "eia-elec-84",
+    "file": "eia-elec-84.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-84-"
+  },
+  {
+    "id": "eia-elec-85",
+    "file": "eia-elec-85.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-85-"
+  },
+  {
+    "id": "eia-elec-86",
+    "file": "eia-elec-86.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-86-"
+  },
+  {
+    "id": "eia-elec-87",
+    "file": "eia-elec-87.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-87-"
+  },
+  {
+    "id": "eia-elec-88",
+    "file": "eia-elec-88.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-88-"
+  },
+  {
+    "id": "eia-elec-89",
+    "file": "eia-elec-89.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-89-"
+  },
+  {
+    "id": "eia-elec-8a",
+    "file": "eia-elec-8a.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-8a-"
+  },
+  {
+    "id": "eia-elec-8b",
+    "file": "eia-elec-8b.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-8b-"
+  },
+  {
+    "id": "eia-elec-8c",
+    "file": "eia-elec-8c.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-8c-"
+  },
+  {
+    "id": "eia-elec-8d",
+    "file": "eia-elec-8d.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-8d-"
+  },
+  {
+    "id": "eia-elec-8e",
+    "file": "eia-elec-8e.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-8e-"
+  },
+  {
+    "id": "eia-elec-8f",
+    "file": "eia-elec-8f.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-8f-"
+  },
+  {
+    "id": "eia-elec-90",
+    "file": "eia-elec-90.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-90-"
+  },
+  {
+    "id": "eia-elec-91",
+    "file": "eia-elec-91.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-91-"
+  },
+  {
+    "id": "eia-elec-92",
+    "file": "eia-elec-92.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-92-"
+  },
+  {
+    "id": "eia-elec-93",
+    "file": "eia-elec-93.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-93-"
+  },
+  {
+    "id": "eia-elec-94",
+    "file": "eia-elec-94.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-94-"
+  },
+  {
+    "id": "eia-elec-95",
+    "file": "eia-elec-95.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-95-"
+  },
+  {
+    "id": "eia-elec-96",
+    "file": "eia-elec-96.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-96-"
+  },
+  {
+    "id": "eia-elec-97",
+    "file": "eia-elec-97.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-97-"
+  },
+  {
+    "id": "eia-elec-98",
+    "file": "eia-elec-98.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-98-"
+  },
+  {
+    "id": "eia-elec-99",
+    "file": "eia-elec-99.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-99-"
+  },
+  {
+    "id": "eia-elec-9a",
+    "file": "eia-elec-9a.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-9a-"
+  },
+  {
+    "id": "eia-elec-9b",
+    "file": "eia-elec-9b.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-9b-"
+  },
+  {
+    "id": "eia-elec-9c",
+    "file": "eia-elec-9c.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-9c-"
+  },
+  {
+    "id": "eia-elec-9d",
+    "file": "eia-elec-9d.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-9d-"
+  },
+  {
+    "id": "eia-elec-9e",
+    "file": "eia-elec-9e.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-9e-"
+  },
+  {
+    "id": "eia-elec-9f",
+    "file": "eia-elec-9f.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-9f-"
+  },
+  {
+    "id": "eia-elec-a0",
+    "file": "eia-elec-a0.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-a0-"
+  },
+  {
+    "id": "eia-elec-a1",
+    "file": "eia-elec-a1.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-a1-"
+  },
+  {
+    "id": "eia-elec-a2",
+    "file": "eia-elec-a2.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-a2-"
+  },
+  {
+    "id": "eia-elec-a3",
+    "file": "eia-elec-a3.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-a3-"
+  },
+  {
+    "id": "eia-elec-a4",
+    "file": "eia-elec-a4.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-a4-"
+  },
+  {
+    "id": "eia-elec-a5",
+    "file": "eia-elec-a5.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-a5-"
+  },
+  {
+    "id": "eia-elec-a6",
+    "file": "eia-elec-a6.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-a6-"
+  },
+  {
+    "id": "eia-elec-a7",
+    "file": "eia-elec-a7.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-a7-"
+  },
+  {
+    "id": "eia-elec-a8",
+    "file": "eia-elec-a8.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-a8-"
+  },
+  {
+    "id": "eia-elec-a9",
+    "file": "eia-elec-a9.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-a9-"
+  },
+  {
+    "id": "eia-elec-aa",
+    "file": "eia-elec-aa.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-aa-"
+  },
+  {
+    "id": "eia-elec-ab",
+    "file": "eia-elec-ab.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-ab-"
+  },
+  {
+    "id": "eia-elec-ac",
+    "file": "eia-elec-ac.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-ac-"
+  },
+  {
+    "id": "eia-elec-ad",
+    "file": "eia-elec-ad.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-ad-"
+  },
+  {
+    "id": "eia-elec-ae",
+    "file": "eia-elec-ae.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-ae-"
+  },
+  {
+    "id": "eia-elec-af",
+    "file": "eia-elec-af.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-af-"
+  },
+  {
+    "id": "eia-elec-b0",
+    "file": "eia-elec-b0.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-b0-"
+  },
+  {
+    "id": "eia-elec-b1",
+    "file": "eia-elec-b1.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-b1-"
+  },
+  {
+    "id": "eia-elec-b2",
+    "file": "eia-elec-b2.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-b2-"
+  },
+  {
+    "id": "eia-elec-b3",
+    "file": "eia-elec-b3.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-b3-"
+  },
+  {
+    "id": "eia-elec-b4",
+    "file": "eia-elec-b4.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-b4-"
+  },
+  {
+    "id": "eia-elec-b5",
+    "file": "eia-elec-b5.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-b5-"
+  },
+  {
+    "id": "eia-elec-b6",
+    "file": "eia-elec-b6.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-b6-"
+  },
+  {
+    "id": "eia-elec-b7",
+    "file": "eia-elec-b7.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-b7-"
+  },
+  {
+    "id": "eia-elec-b8",
+    "file": "eia-elec-b8.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-b8-"
+  },
+  {
+    "id": "eia-elec-b9",
+    "file": "eia-elec-b9.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-b9-"
+  },
+  {
+    "id": "eia-elec-ba",
+    "file": "eia-elec-ba.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-ba-"
+  },
+  {
+    "id": "eia-elec-bb",
+    "file": "eia-elec-bb.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-bb-"
+  },
+  {
+    "id": "eia-elec-bc",
+    "file": "eia-elec-bc.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-bc-"
+  },
+  {
+    "id": "eia-elec-bd",
+    "file": "eia-elec-bd.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-bd-"
+  },
+  {
+    "id": "eia-elec-be",
+    "file": "eia-elec-be.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-be-"
+  },
+  {
+    "id": "eia-elec-bf",
+    "file": "eia-elec-bf.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-bf-"
+  },
+  {
+    "id": "eia-elec-c0",
+    "file": "eia-elec-c0.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-c0-"
+  },
+  {
+    "id": "eia-elec-c1",
+    "file": "eia-elec-c1.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-c1-"
+  },
+  {
+    "id": "eia-elec-c2",
+    "file": "eia-elec-c2.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-c2-"
+  },
+  {
+    "id": "eia-elec-c3",
+    "file": "eia-elec-c3.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-c3-"
+  },
+  {
+    "id": "eia-elec-c4",
+    "file": "eia-elec-c4.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-c4-"
+  },
+  {
+    "id": "eia-elec-c5",
+    "file": "eia-elec-c5.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-c5-"
+  },
+  {
+    "id": "eia-elec-c6",
+    "file": "eia-elec-c6.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-c6-"
+  },
+  {
+    "id": "eia-elec-c7",
+    "file": "eia-elec-c7.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-c7-"
+  },
+  {
+    "id": "eia-elec-c8",
+    "file": "eia-elec-c8.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-c8-"
+  },
+  {
+    "id": "eia-elec-c9",
+    "file": "eia-elec-c9.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-c9-"
+  },
+  {
+    "id": "eia-elec-ca",
+    "file": "eia-elec-ca.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-ca-"
+  },
+  {
+    "id": "eia-elec-cb",
+    "file": "eia-elec-cb.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-cb-"
+  },
+  {
+    "id": "eia-elec-cc",
+    "file": "eia-elec-cc.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-cc-"
+  },
+  {
+    "id": "eia-elec-cd",
+    "file": "eia-elec-cd.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-cd-"
+  },
+  {
+    "id": "eia-elec-ce",
+    "file": "eia-elec-ce.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-ce-"
+  },
+  {
+    "id": "eia-elec-cf",
+    "file": "eia-elec-cf.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-cf-"
+  },
+  {
+    "id": "eia-elec-d0",
+    "file": "eia-elec-d0.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-d0-"
+  },
+  {
+    "id": "eia-elec-d1",
+    "file": "eia-elec-d1.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-d1-"
+  },
+  {
+    "id": "eia-elec-d2",
+    "file": "eia-elec-d2.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-d2-"
+  },
+  {
+    "id": "eia-elec-d3",
+    "file": "eia-elec-d3.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-d3-"
+  },
+  {
+    "id": "eia-elec-d4",
+    "file": "eia-elec-d4.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-d4-"
+  },
+  {
+    "id": "eia-elec-d5",
+    "file": "eia-elec-d5.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-d5-"
+  },
+  {
+    "id": "eia-elec-d6",
+    "file": "eia-elec-d6.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-d6-"
+  },
+  {
+    "id": "eia-elec-d7",
+    "file": "eia-elec-d7.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-d7-"
+  },
+  {
+    "id": "eia-elec-d8",
+    "file": "eia-elec-d8.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-d8-"
+  },
+  {
+    "id": "eia-elec-d9",
+    "file": "eia-elec-d9.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-d9-"
+  },
+  {
+    "id": "eia-elec-da",
+    "file": "eia-elec-da.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-da-"
+  },
+  {
+    "id": "eia-elec-db",
+    "file": "eia-elec-db.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-db-"
+  },
+  {
+    "id": "eia-elec-dc",
+    "file": "eia-elec-dc.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-dc-"
+  },
+  {
+    "id": "eia-elec-dd",
+    "file": "eia-elec-dd.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-dd-"
+  },
+  {
+    "id": "eia-elec-de",
+    "file": "eia-elec-de.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-de-"
+  },
+  {
+    "id": "eia-elec-df",
+    "file": "eia-elec-df.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-df-"
+  },
+  {
+    "id": "eia-elec-e0",
+    "file": "eia-elec-e0.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-e0-"
+  },
+  {
+    "id": "eia-elec-e1",
+    "file": "eia-elec-e1.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-e1-"
+  },
+  {
+    "id": "eia-elec-e2",
+    "file": "eia-elec-e2.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-e2-"
+  },
+  {
+    "id": "eia-elec-e3",
+    "file": "eia-elec-e3.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-e3-"
+  },
+  {
+    "id": "eia-elec-e4",
+    "file": "eia-elec-e4.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-e4-"
+  },
+  {
+    "id": "eia-elec-e5",
+    "file": "eia-elec-e5.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-e5-"
+  },
+  {
+    "id": "eia-elec-e6",
+    "file": "eia-elec-e6.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-e6-"
+  },
+  {
+    "id": "eia-elec-e7",
+    "file": "eia-elec-e7.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-e7-"
+  },
+  {
+    "id": "eia-elec-e8",
+    "file": "eia-elec-e8.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-e8-"
+  },
+  {
+    "id": "eia-elec-e9",
+    "file": "eia-elec-e9.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-e9-"
+  },
+  {
+    "id": "eia-elec-ea",
+    "file": "eia-elec-ea.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-ea-"
+  },
+  {
+    "id": "eia-elec-eb",
+    "file": "eia-elec-eb.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-eb-"
+  },
+  {
+    "id": "eia-elec-ec",
+    "file": "eia-elec-ec.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-ec-"
+  },
+  {
+    "id": "eia-elec-ed",
+    "file": "eia-elec-ed.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-ed-"
+  },
+  {
+    "id": "eia-elec-ee",
+    "file": "eia-elec-ee.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-ee-"
+  },
+  {
+    "id": "eia-elec-ef",
+    "file": "eia-elec-ef.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-ef-"
+  },
+  {
+    "id": "eia-elec-f0",
+    "file": "eia-elec-f0.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-f0-"
+  },
+  {
+    "id": "eia-elec-f1",
+    "file": "eia-elec-f1.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-f1-"
+  },
+  {
+    "id": "eia-elec-f2",
+    "file": "eia-elec-f2.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-f2-"
+  },
+  {
+    "id": "eia-elec-f3",
+    "file": "eia-elec-f3.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-f3-"
+  },
+  {
+    "id": "eia-elec-f4",
+    "file": "eia-elec-f4.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-f4-"
+  },
+  {
+    "id": "eia-elec-f5",
+    "file": "eia-elec-f5.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-f5-"
+  },
+  {
+    "id": "eia-elec-f6",
+    "file": "eia-elec-f6.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-f6-"
+  },
+  {
+    "id": "eia-elec-f7",
+    "file": "eia-elec-f7.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-f7-"
+  },
+  {
+    "id": "eia-elec-f8",
+    "file": "eia-elec-f8.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-f8-"
+  },
+  {
+    "id": "eia-elec-f9",
+    "file": "eia-elec-f9.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-f9-"
+  },
+  {
+    "id": "eia-elec-fa",
+    "file": "eia-elec-fa.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-fa-"
+  },
+  {
+    "id": "eia-elec-fb",
+    "file": "eia-elec-fb.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-fb-"
+  },
+  {
+    "id": "eia-elec-fc",
+    "file": "eia-elec-fc.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-fc-"
+  },
+  {
+    "id": "eia-elec-fd",
+    "file": "eia-elec-fd.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-fd-"
+  },
+  {
+    "id": "eia-elec-fe",
+    "file": "eia-elec-fe.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-fe-"
+  },
+  {
+    "id": "eia-elec-ff",
+    "file": "eia-elec-ff.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-elec-ff-"
+  },
+  {
+    "id": "eia-emiss-0",
+    "file": "eia-emiss-0.json.gz",
+    "domain": "environment",
+    "source": "eia",
+    "prefix": "eia-emiss-0-"
+  },
+  {
+    "id": "eia-emiss-1",
+    "file": "eia-emiss-1.json.gz",
+    "domain": "environment",
+    "source": "eia",
+    "prefix": "eia-emiss-1-"
+  },
+  {
+    "id": "eia-emiss-2",
+    "file": "eia-emiss-2.json.gz",
+    "domain": "environment",
+    "source": "eia",
+    "prefix": "eia-emiss-2-"
+  },
+  {
+    "id": "eia-emiss-3",
+    "file": "eia-emiss-3.json.gz",
+    "domain": "environment",
+    "source": "eia",
+    "prefix": "eia-emiss-3-"
+  },
+  {
+    "id": "eia-emiss-4",
+    "file": "eia-emiss-4.json.gz",
+    "domain": "environment",
+    "source": "eia",
+    "prefix": "eia-emiss-4-"
+  },
+  {
+    "id": "eia-emiss-5",
+    "file": "eia-emiss-5.json.gz",
+    "domain": "environment",
+    "source": "eia",
+    "prefix": "eia-emiss-5-"
+  },
+  {
+    "id": "eia-emiss-6",
+    "file": "eia-emiss-6.json.gz",
+    "domain": "environment",
+    "source": "eia",
+    "prefix": "eia-emiss-6-"
+  },
+  {
+    "id": "eia-emiss-7",
+    "file": "eia-emiss-7.json.gz",
+    "domain": "environment",
+    "source": "eia",
+    "prefix": "eia-emiss-7-"
+  },
+  {
+    "id": "eia-emiss-8",
+    "file": "eia-emiss-8.json.gz",
+    "domain": "environment",
+    "source": "eia",
+    "prefix": "eia-emiss-8-"
+  },
+  {
+    "id": "eia-emiss-9",
+    "file": "eia-emiss-9.json.gz",
+    "domain": "environment",
+    "source": "eia",
+    "prefix": "eia-emiss-9-"
+  },
+  {
+    "id": "eia-emiss-a",
+    "file": "eia-emiss-a.json.gz",
+    "domain": "environment",
+    "source": "eia",
+    "prefix": "eia-emiss-a-"
+  },
+  {
+    "id": "eia-emiss-b",
+    "file": "eia-emiss-b.json.gz",
+    "domain": "environment",
+    "source": "eia",
+    "prefix": "eia-emiss-b-"
+  },
+  {
+    "id": "eia-emiss-c",
+    "file": "eia-emiss-c.json.gz",
+    "domain": "environment",
+    "source": "eia",
+    "prefix": "eia-emiss-c-"
+  },
+  {
+    "id": "eia-emiss-d",
+    "file": "eia-emiss-d.json.gz",
+    "domain": "environment",
+    "source": "eia",
+    "prefix": "eia-emiss-d-"
+  },
+  {
+    "id": "eia-emiss-e",
+    "file": "eia-emiss-e.json.gz",
+    "domain": "environment",
+    "source": "eia",
+    "prefix": "eia-emiss-e-"
+  },
+  {
+    "id": "eia-emiss-f",
+    "file": "eia-emiss-f.json.gz",
+    "domain": "environment",
+    "source": "eia",
+    "prefix": "eia-emiss-f-"
+  },
+  {
+    "id": "eia-intl-0",
+    "file": "eia-intl-0.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-intl-0-"
+  },
+  {
+    "id": "eia-intl-1",
+    "file": "eia-intl-1.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-intl-1-"
+  },
+  {
+    "id": "eia-intl-2",
+    "file": "eia-intl-2.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-intl-2-"
+  },
+  {
+    "id": "eia-intl-3",
+    "file": "eia-intl-3.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-intl-3-"
+  },
+  {
+    "id": "eia-intl-4",
+    "file": "eia-intl-4.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-intl-4-"
+  },
+  {
+    "id": "eia-intl-5",
+    "file": "eia-intl-5.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-intl-5-"
+  },
+  {
+    "id": "eia-intl-6",
+    "file": "eia-intl-6.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-intl-6-"
+  },
+  {
+    "id": "eia-intl-7",
+    "file": "eia-intl-7.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-intl-7-"
+  },
+  {
+    "id": "eia-intl-8",
+    "file": "eia-intl-8.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-intl-8-"
+  },
+  {
+    "id": "eia-intl-9",
+    "file": "eia-intl-9.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-intl-9-"
+  },
+  {
+    "id": "eia-intl-a",
+    "file": "eia-intl-a.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-intl-a-"
+  },
+  {
+    "id": "eia-intl-b",
+    "file": "eia-intl-b.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-intl-b-"
+  },
+  {
+    "id": "eia-intl-c",
+    "file": "eia-intl-c.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-intl-c-"
+  },
+  {
+    "id": "eia-intl-d",
+    "file": "eia-intl-d.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-intl-d-"
+  },
+  {
+    "id": "eia-intl-e",
+    "file": "eia-intl-e.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-intl-e-"
+  },
+  {
+    "id": "eia-intl-f",
+    "file": "eia-intl-f.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-intl-f-"
+  },
+  {
+    "id": "eia-ng-0",
+    "file": "eia-ng-0.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-ng-0-"
+  },
+  {
+    "id": "eia-ng-1",
+    "file": "eia-ng-1.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-ng-1-"
+  },
+  {
+    "id": "eia-ng-2",
+    "file": "eia-ng-2.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-ng-2-"
+  },
+  {
+    "id": "eia-ng-3",
+    "file": "eia-ng-3.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-ng-3-"
+  },
+  {
+    "id": "eia-ng-4",
+    "file": "eia-ng-4.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-ng-4-"
+  },
+  {
+    "id": "eia-ng-5",
+    "file": "eia-ng-5.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-ng-5-"
+  },
+  {
+    "id": "eia-ng-6",
+    "file": "eia-ng-6.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-ng-6-"
+  },
+  {
+    "id": "eia-ng-7",
+    "file": "eia-ng-7.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-ng-7-"
+  },
+  {
+    "id": "eia-ng-8",
+    "file": "eia-ng-8.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-ng-8-"
+  },
+  {
+    "id": "eia-ng-9",
+    "file": "eia-ng-9.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-ng-9-"
+  },
+  {
+    "id": "eia-ng-a",
+    "file": "eia-ng-a.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-ng-a-"
+  },
+  {
+    "id": "eia-ng-b",
+    "file": "eia-ng-b.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-ng-b-"
+  },
+  {
+    "id": "eia-ng-c",
+    "file": "eia-ng-c.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-ng-c-"
+  },
+  {
+    "id": "eia-ng-d",
+    "file": "eia-ng-d.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-ng-d-"
+  },
+  {
+    "id": "eia-ng-e",
+    "file": "eia-ng-e.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-ng-e-"
+  },
+  {
+    "id": "eia-ng-f",
+    "file": "eia-ng-f.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-ng-f-"
+  },
+  {
+    "id": "eia-pet-0",
+    "file": "eia-pet-0.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-pet-0-"
+  },
+  {
+    "id": "eia-pet-1",
+    "file": "eia-pet-1.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-pet-1-"
+  },
+  {
+    "id": "eia-pet-2",
+    "file": "eia-pet-2.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-pet-2-"
+  },
+  {
+    "id": "eia-pet-3",
+    "file": "eia-pet-3.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-pet-3-"
+  },
+  {
+    "id": "eia-pet-4",
+    "file": "eia-pet-4.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-pet-4-"
+  },
+  {
+    "id": "eia-pet-5",
+    "file": "eia-pet-5.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-pet-5-"
+  },
+  {
+    "id": "eia-pet-6",
+    "file": "eia-pet-6.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-pet-6-"
+  },
+  {
+    "id": "eia-pet-7",
+    "file": "eia-pet-7.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-pet-7-"
+  },
+  {
+    "id": "eia-pet-8",
+    "file": "eia-pet-8.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-pet-8-"
+  },
+  {
+    "id": "eia-pet-9",
+    "file": "eia-pet-9.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-pet-9-"
+  },
+  {
+    "id": "eia-pet-a",
+    "file": "eia-pet-a.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-pet-a-"
+  },
+  {
+    "id": "eia-pet-b",
+    "file": "eia-pet-b.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-pet-b-"
+  },
+  {
+    "id": "eia-pet-c",
+    "file": "eia-pet-c.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-pet-c-"
+  },
+  {
+    "id": "eia-pet-d",
+    "file": "eia-pet-d.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-pet-d-"
+  },
+  {
+    "id": "eia-pet-e",
+    "file": "eia-pet-e.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-pet-e-"
+  },
+  {
+    "id": "eia-pet-f",
+    "file": "eia-pet-f.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-pet-f-"
+  },
+  {
+    "id": "eia-seds-0",
+    "file": "eia-seds-0.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-seds-0-"
+  },
+  {
+    "id": "eia-seds-1",
+    "file": "eia-seds-1.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-seds-1-"
+  },
+  {
+    "id": "eia-seds-2",
+    "file": "eia-seds-2.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-seds-2-"
+  },
+  {
+    "id": "eia-seds-3",
+    "file": "eia-seds-3.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-seds-3-"
+  },
+  {
+    "id": "eia-seds-4",
+    "file": "eia-seds-4.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-seds-4-"
+  },
+  {
+    "id": "eia-seds-5",
+    "file": "eia-seds-5.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-seds-5-"
+  },
+  {
+    "id": "eia-seds-6",
+    "file": "eia-seds-6.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-seds-6-"
+  },
+  {
+    "id": "eia-seds-7",
+    "file": "eia-seds-7.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-seds-7-"
+  },
+  {
+    "id": "eia-seds-8",
+    "file": "eia-seds-8.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-seds-8-"
+  },
+  {
+    "id": "eia-seds-9",
+    "file": "eia-seds-9.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-seds-9-"
+  },
+  {
+    "id": "eia-seds-a",
+    "file": "eia-seds-a.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-seds-a-"
+  },
+  {
+    "id": "eia-seds-b",
+    "file": "eia-seds-b.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-seds-b-"
+  },
+  {
+    "id": "eia-seds-c",
+    "file": "eia-seds-c.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-seds-c-"
+  },
+  {
+    "id": "eia-seds-d",
+    "file": "eia-seds-d.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-seds-d-"
+  },
+  {
+    "id": "eia-seds-e",
+    "file": "eia-seds-e.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-seds-e-"
+  },
+  {
+    "id": "eia-seds-f",
+    "file": "eia-seds-f.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-seds-f-"
+  },
+  {
+    "id": "eia-steo-0",
+    "file": "eia-steo-0.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-steo-0-"
+  },
+  {
+    "id": "eia-steo-1",
+    "file": "eia-steo-1.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-steo-1-"
+  },
+  {
+    "id": "eia-steo-2",
+    "file": "eia-steo-2.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-steo-2-"
+  },
+  {
+    "id": "eia-steo-3",
+    "file": "eia-steo-3.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-steo-3-"
+  },
+  {
+    "id": "eia-steo-4",
+    "file": "eia-steo-4.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-steo-4-"
+  },
+  {
+    "id": "eia-steo-5",
+    "file": "eia-steo-5.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-steo-5-"
+  },
+  {
+    "id": "eia-steo-6",
+    "file": "eia-steo-6.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-steo-6-"
+  },
+  {
+    "id": "eia-steo-7",
+    "file": "eia-steo-7.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-steo-7-"
+  },
+  {
+    "id": "eia-steo-8",
+    "file": "eia-steo-8.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-steo-8-"
+  },
+  {
+    "id": "eia-steo-9",
+    "file": "eia-steo-9.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-steo-9-"
+  },
+  {
+    "id": "eia-steo-a",
+    "file": "eia-steo-a.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-steo-a-"
+  },
+  {
+    "id": "eia-steo-b",
+    "file": "eia-steo-b.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-steo-b-"
+  },
+  {
+    "id": "eia-steo-c",
+    "file": "eia-steo-c.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-steo-c-"
+  },
+  {
+    "id": "eia-steo-d",
+    "file": "eia-steo-d.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-steo-d-"
+  },
+  {
+    "id": "eia-steo-e",
+    "file": "eia-steo-e.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-steo-e-"
+  },
+  {
+    "id": "eia-steo-f",
+    "file": "eia-steo-f.json.gz",
+    "domain": "energy",
+    "source": "eia",
+    "prefix": "eia-steo-f-"
+  },
+  {
     "id": "godot-design",
     "file": "godot-design.json.gz",
     "domain": "design",

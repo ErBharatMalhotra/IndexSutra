@@ -1,0 +1,64 @@
+{
+  "checkedAt": "2026-12-27T12:01:43.857Z",
+  "indexed": 1311228,
+  "shards": 368,
+  "archives": {
+    "SEDS": {
+      "url": "https://www.eia.gov/opendata/bulk/SEDS.zip",
+      "length": 9467055,
+      "etag": "\"0a8ff57a85dd1:0\"",
+      "modified": "Fri, 26 Jun 2026 20:14:08 GMT",
+      "sha256": "1220d231163b020becf764ce6b87e78a6aa04a3f78b325bf261555b5a2f857c4"
+    },
+    "INTL": {
+      "url": "https://www.eia.gov/opendata/bulk/INTL.zip",
+      "length": 16709498,
+      "etag": "\"0979483288fdd1:0\"",
+      "modified": "Fri, 18 Dec 2026 19:46:46 GMT",
+      "sha256": "cad34382f994e332b1d9ee49c0a64c014ddf794ed43b9ff78260e7267095595a"
+    },
+    "COAL": {
+      "url": "https://www.eia.gov/opendata/bulk/COAL.zip",
+      "length": 14530181,
+      "etag": "\"04b73648686dd1:0\"",
+      "modified": "Mon, 07 Dec 2026 20:06:06 GMT",
+      "sha256": "3c45d5a69e97585fdfbabf101313557ca440d8f87d1c1d5190adcf86316e87b5"
+    },
+    "NG": {
+      "url": "https://www.eia.gov/opendata/bulk/NG.zip",
+      "length": 4584573,
+      "etag": "\"012dcf29293dd1:0\"",
+      "modified": "Thu, 24 Dec 2026 10:38:44 GMT",
+      "sha256": "77b2ed26a8cd7548bfa26c1a142684bd425634da9a45c82d5b73048d57af6e5c"
+    },
+    "PET": {
+      "url": "https://www.eia.gov/opendata/bulk/PET.zip",
+      "length": 55456752,
+      "etag": "\"0272d969393dd1:0\"",
+      "modified": "Thu, 24 Dec 2026 10:43:18 GMT",
+      "sha256": "89acfddd728e0cf31409f22bd678b46ca47008bd44503d861530ee8fec3bc6bf"
+    },
+    "EMISS": {
+      "url": "https://www.eia.gov/opendata/bulk/EMISS.zip",
+      "length": 1084625,
+      "etag": "\"09f71a829e5db1:0\"",
+      "modified": "Tue, 24 Jun 2025 17:01:42 GMT",
+      "sha256": "869c4281031e58ea353b573396b61e3ba10b123b7c07fc74ba2a8d06aa1e9eeb"
+    },
+    "STEO": {
+      "url": "https://www.eia.gov/opendata/bulk/STEO.zip",
+      "length": 5441172,
+      "etag": "\"80abfdc5487dd1:0\"",
+      "modified": "Tue, 08 Dec 2026 20:44:03 GMT",
+      "sha256": "9b21f3be294e08ad78980880b26230f40315261208f8aee21efa819a64cf65ed"
+    },
+    "ELEC": {
+      "url": "https://www.eia.gov/opendata/bulk/ELEC.zip",
+      "length": 302430847,
+      "etag": "\"8023bd33cc92dd1:0\"",
+      "modified": "Wed, 23 Dec 2026 10:56:03 GMT",
+      "sha256": "f71f995e64e85788b10399a37ea059e623b1e550a241fd291ec187c19b65d9d3"
+    }
+  },
+  "scope": "EIA bulk time-series metadata with copyright explicitly marked None. No observations are copied. Series API access requires an EIA key."
+}

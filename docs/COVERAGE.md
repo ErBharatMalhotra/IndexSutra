@@ -243,3 +243,7 @@ The [MusicBrainz core database](https://musicbrainz.org/doc/MusicBrainz_Database
 ## United States Code
 
 The [Office of the Law Revision Counsel release](https://uscode.house.gov/download.html) supplies USLM section identifiers and headings. The importer excludes reserved, repealed, transferred and omitted headings, records the release point and locally computed archive SHA-256, and links each section to the official site. Statutory text is not copied. Section links point to the indexed release point. Consult the official text, notes and currency information for legal research. Run `npm run import:uscode -- --refresh` for the weekly check. Python 3 standard-library ZIP and XML support is required.
+
+## U.S. Energy Information Administration
+
+The [EIA bulk downloads](https://www.eia.gov/opendata/bulk-downloads.php) provide time-series metadata. The importer selects records explicitly marked with copyright `None` from SEDS, INTL, COAL, NG, PET, EMISS, STEO and ELEC. It stores identifiers, names, units, frequency and date ranges, excluding observations. The linked series API requires a free EIA API key. Bulk ZIPs can be downloaded without a key. Archive hashes are computed locally. Run `npm run import:eia -- --refresh` for the weekly check. Python 3 handles ZIP extraction.

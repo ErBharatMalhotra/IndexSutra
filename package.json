@@ -79,7 +79,8 @@
     "import:unesco-heritage": "node scripts/import-unesco-heritage.js",
     "import:cran": "node scripts/import-cran.js",
     "import:musicbrainz": "node scripts/import-musicbrainz.js",
-    "import:uscode": "node scripts/import-uscode.js"
+    "import:uscode": "node scripts/import-uscode.js",
+    "import:eia": "node scripts/import-eia.js"
   },
   "devDependencies": {
     "fflate": "^0.8.4",
