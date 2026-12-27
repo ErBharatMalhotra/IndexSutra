@@ -1,7 +1,7 @@
 [
   {
     "repository": "ErBharatMalhotra/IndexSutra-Tech",
-    "revision": "a3f4006c7eda7222f94d8777ad570cf593723f45",
+    "revision": "2f50420e550b98b49cb5b0dfaa2a288b60c59ec5",
     "domains": [
       "ai",
       "development",
@@ -18,7 +18,7 @@
   },
   {
     "repository": "ErBharatMalhotra/IndexSutra-Science",
-    "revision": "0bf7e323d7e6d25790399168dc5c3b4469815a79",
+    "revision": "5def7b8123a129eb73cddca372dd5513e3cb2f07",
     "domains": [
       "science",
       "health",
@@ -34,7 +34,7 @@
   },
   {
     "repository": "ErBharatMalhotra/IndexSutra-World",
-    "revision": "1492157ef97cef20aeddd5a52238c5ccb8bb00a3",
+    "revision": "8639a5a3e7c12b79c5e992f3e5187313f71656b7",
     "domains": [
       "education",
       "media",

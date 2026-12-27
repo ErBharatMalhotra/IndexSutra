@@ -76,7 +76,8 @@
     "import:uniprot": "node scripts/import-uniprot.js",
     "import:godot-assets": "node scripts/import-godot-assets.js",
     "import:crossref-licensed": "node scripts/import-crossref-licensed.js",
-    "import:unesco-heritage": "node scripts/import-unesco-heritage.js"
+    "import:unesco-heritage": "node scripts/import-unesco-heritage.js",
+    "import:cran": "node scripts/import-cran.js"
   },
   "devDependencies": {
     "fflate": "^0.8.4",

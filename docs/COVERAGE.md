@@ -231,3 +231,7 @@ are copied. Run npm run import:mozilla-addons -- --refresh weekly.
 ## UNESCO World Heritage List
 
 The UNESCO DataHub [World Heritage List](https://data.unesco.org/explore/dataset/whc001/) provides site names, inscription years, countries, categories and coordinates under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). IndexSutra selects and reformats these fields, credits UNESCO on each record, and excludes images and descriptive essays. The adapted UNESCO metadata remains available under CC BY-SA 4.0. The importer checks the source license before refreshing. Run `npm run import:unesco-heritage -- --refresh` for the weekly snapshot.
+
+## CRAN R packages
+
+The [CRAN package index](https://cran.r-project.org/src/contrib/PACKAGES.gz) and [available package titles](https://cran.r-project.org/web/packages/available_packages_by_name.html) supply package names, versions, declared licenses and publication dates. References in [CRAN Task Views](https://cran.r-project.org/web/views/) determine primary topic placement where available. Unmatched packages are placed in science. Titles and factual metadata are indexed without package code. Package licenses vary and should be checked individually. Refresh with `npm run import:cran -- --refresh`.

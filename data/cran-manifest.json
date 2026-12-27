@@ -1,0 +1,28 @@
+{
+  "checkedAt": "2026-12-27T10:16:24.929Z",
+  "indexed": 26204,
+  "reported": 26204,
+  "domains": {
+    "science": 23014,
+    "education": 246,
+    "ai": 109,
+    "data": 176,
+    "transport": 23,
+    "sports": 92,
+    "health": 520,
+    "agriculture": 179,
+    "biology": 322,
+    "finance": 197,
+    "development": 296,
+    "environment": 213,
+    "geography": 262,
+    "infrastructure": 161,
+    "geology": 39,
+    "business": 121,
+    "government": 127,
+    "design": 50,
+    "languages": 57
+  },
+  "source": "https://cran.r-project.org/src/contrib/PACKAGES.gz",
+  "scope": "Current CRAN packages with titles and declared package licenses. Primary domains follow referenced CRAN Task Views; unmatched packages are classified as science."
+}

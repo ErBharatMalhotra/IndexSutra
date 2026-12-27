@@ -679,6 +679,139 @@
     "prefix": "ccarticle-travel-"
   },
   {
+    "id": "cran-agriculture",
+    "file": "cran-agriculture.json.gz",
+    "domain": "agriculture",
+    "source": "cran",
+    "prefix": "cran-agriculture-"
+  },
+  {
+    "id": "cran-ai",
+    "file": "cran-ai.json.gz",
+    "domain": "ai",
+    "source": "cran",
+    "prefix": "cran-ai-"
+  },
+  {
+    "id": "cran-biology",
+    "file": "cran-biology.json.gz",
+    "domain": "biology",
+    "source": "cran",
+    "prefix": "cran-biology-"
+  },
+  {
+    "id": "cran-business",
+    "file": "cran-business.json.gz",
+    "domain": "business",
+    "source": "cran",
+    "prefix": "cran-business-"
+  },
+  {
+    "id": "cran-data",
+    "file": "cran-data.json.gz",
+    "domain": "data",
+    "source": "cran",
+    "prefix": "cran-data-"
+  },
+  {
+    "id": "cran-design",
+    "file": "cran-design.json.gz",
+    "domain": "design",
+    "source": "cran",
+    "prefix": "cran-design-"
+  },
+  {
+    "id": "cran-development",
+    "file": "cran-development.json.gz",
+    "domain": "development",
+    "source": "cran",
+    "prefix": "cran-development-"
+  },
+  {
+    "id": "cran-education",
+    "file": "cran-education.json.gz",
+    "domain": "education",
+    "source": "cran",
+    "prefix": "cran-education-"
+  },
+  {
+    "id": "cran-environment",
+    "file": "cran-environment.json.gz",
+    "domain": "environment",
+    "source": "cran",
+    "prefix": "cran-environment-"
+  },
+  {
+    "id": "cran-finance",
+    "file": "cran-finance.json.gz",
+    "domain": "finance",
+    "source": "cran",
+    "prefix": "cran-finance-"
+  },
+  {
+    "id": "cran-geography",
+    "file": "cran-geography.json.gz",
+    "domain": "geography",
+    "source": "cran",
+    "prefix": "cran-geography-"
+  },
+  {
+    "id": "cran-geology",
+    "file": "cran-geology.json.gz",
+    "domain": "geology",
+    "source": "cran",
+    "prefix": "cran-geology-"
+  },
+  {
+    "id": "cran-government",
+    "file": "cran-government.json.gz",
+    "domain": "government",
+    "source": "cran",
+    "prefix": "cran-government-"
+  },
+  {
+    "id": "cran-health",
+    "file": "cran-health.json.gz",
+    "domain": "health",
+    "source": "cran",
+    "prefix": "cran-health-"
+  },
+  {
+    "id": "cran-infrastructure",
+    "file": "cran-infrastructure.json.gz",
+    "domain": "infrastructure",
+    "source": "cran",
+    "prefix": "cran-infrastructure-"
+  },
+  {
+    "id": "cran-languages",
+    "file": "cran-languages.json.gz",
+    "domain": "languages",
+    "source": "cran",
+    "prefix": "cran-languages-"
+  },
+  {
+    "id": "cran-science",
+    "file": "cran-science.json.gz",
+    "domain": "science",
+    "source": "cran",
+    "prefix": "cran-science-"
+  },
+  {
+    "id": "cran-sports",
+    "file": "cran-sports.json.gz",
+    "domain": "sports",
+    "source": "cran",
+    "prefix": "cran-sports-"
+  },
+  {
+    "id": "cran-transport",
+    "file": "cran-transport.json.gz",
+    "domain": "transport",
+    "source": "cran",
+    "prefix": "cran-transport-"
+  },
+  {
     "id": "ctgov-000",
     "file": "ctgov-000.json.gz",
     "domain": "health",
