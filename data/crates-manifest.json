@@ -1,0 +1,33 @@
+{
+  "checkedAt": "2026-12-27T15:32:18.647Z",
+  "indexed": 417061,
+  "domains": {
+    "development": 308881,
+    "gaming": 8820,
+    "data": 10473,
+    "engineering": 9642,
+    "science": 18271,
+    "infrastructure": 19299,
+    "security": 16024,
+    "productivity": 1594,
+    "ai": 1365,
+    "finance": 2022,
+    "languages": 1248,
+    "design": 13209,
+    "media": 6213
+  },
+  "snapshot": {
+    "timestamp": "2026-12-27T02:00:31.262347934Z",
+    "crates_io_commit": "71b54c207f4895063d8dd03655b336cf37768f53",
+    "etag": "\"87f95ed70baf754d6f0e0a21c8177554-269\"",
+    "indexedCandidates": 417062,
+    "members": [
+      "data/crates.csv",
+      "data/versions.csv",
+      "data/default_versions.csv",
+      "data/categories.csv",
+      "data/crates_categories.csv"
+    ]
+  },
+  "scope": "Public crates.io dump, default non-yanked versions. License is the registry-declared value, not independently verified. Categories determine the primary domain."
+}

@@ -812,6 +812,1462 @@
     "prefix": "cran-transport-"
   },
   {
+    "id": "crate-ai-0",
+    "file": "crate-ai-0.json.gz",
+    "domain": "ai",
+    "source": "crates",
+    "prefix": "crate-ai-0-"
+  },
+  {
+    "id": "crate-ai-1",
+    "file": "crate-ai-1.json.gz",
+    "domain": "ai",
+    "source": "crates",
+    "prefix": "crate-ai-1-"
+  },
+  {
+    "id": "crate-ai-2",
+    "file": "crate-ai-2.json.gz",
+    "domain": "ai",
+    "source": "crates",
+    "prefix": "crate-ai-2-"
+  },
+  {
+    "id": "crate-ai-3",
+    "file": "crate-ai-3.json.gz",
+    "domain": "ai",
+    "source": "crates",
+    "prefix": "crate-ai-3-"
+  },
+  {
+    "id": "crate-ai-4",
+    "file": "crate-ai-4.json.gz",
+    "domain": "ai",
+    "source": "crates",
+    "prefix": "crate-ai-4-"
+  },
+  {
+    "id": "crate-ai-5",
+    "file": "crate-ai-5.json.gz",
+    "domain": "ai",
+    "source": "crates",
+    "prefix": "crate-ai-5-"
+  },
+  {
+    "id": "crate-ai-6",
+    "file": "crate-ai-6.json.gz",
+    "domain": "ai",
+    "source": "crates",
+    "prefix": "crate-ai-6-"
+  },
+  {
+    "id": "crate-ai-7",
+    "file": "crate-ai-7.json.gz",
+    "domain": "ai",
+    "source": "crates",
+    "prefix": "crate-ai-7-"
+  },
+  {
+    "id": "crate-ai-8",
+    "file": "crate-ai-8.json.gz",
+    "domain": "ai",
+    "source": "crates",
+    "prefix": "crate-ai-8-"
+  },
+  {
+    "id": "crate-ai-9",
+    "file": "crate-ai-9.json.gz",
+    "domain": "ai",
+    "source": "crates",
+    "prefix": "crate-ai-9-"
+  },
+  {
+    "id": "crate-ai-a",
+    "file": "crate-ai-a.json.gz",
+    "domain": "ai",
+    "source": "crates",
+    "prefix": "crate-ai-a-"
+  },
+  {
+    "id": "crate-ai-b",
+    "file": "crate-ai-b.json.gz",
+    "domain": "ai",
+    "source": "crates",
+    "prefix": "crate-ai-b-"
+  },
+  {
+    "id": "crate-ai-c",
+    "file": "crate-ai-c.json.gz",
+    "domain": "ai",
+    "source": "crates",
+    "prefix": "crate-ai-c-"
+  },
+  {
+    "id": "crate-ai-d",
+    "file": "crate-ai-d.json.gz",
+    "domain": "ai",
+    "source": "crates",
+    "prefix": "crate-ai-d-"
+  },
+  {
+    "id": "crate-ai-e",
+    "file": "crate-ai-e.json.gz",
+    "domain": "ai",
+    "source": "crates",
+    "prefix": "crate-ai-e-"
+  },
+  {
+    "id": "crate-ai-f",
+    "file": "crate-ai-f.json.gz",
+    "domain": "ai",
+    "source": "crates",
+    "prefix": "crate-ai-f-"
+  },
+  {
+    "id": "crate-data-0",
+    "file": "crate-data-0.json.gz",
+    "domain": "data",
+    "source": "crates",
+    "prefix": "crate-data-0-"
+  },
+  {
+    "id": "crate-data-1",
+    "file": "crate-data-1.json.gz",
+    "domain": "data",
+    "source": "crates",
+    "prefix": "crate-data-1-"
+  },
+  {
+    "id": "crate-data-2",
+    "file": "crate-data-2.json.gz",
+    "domain": "data",
+    "source": "crates",
+    "prefix": "crate-data-2-"
+  },
+  {
+    "id": "crate-data-3",
+    "file": "crate-data-3.json.gz",
+    "domain": "data",
+    "source": "crates",
+    "prefix": "crate-data-3-"
+  },
+  {
+    "id": "crate-data-4",
+    "file": "crate-data-4.json.gz",
+    "domain": "data",
+    "source": "crates",
+    "prefix": "crate-data-4-"
+  },
+  {
+    "id": "crate-data-5",
+    "file": "crate-data-5.json.gz",
+    "domain": "data",
+    "source": "crates",
+    "prefix": "crate-data-5-"
+  },
+  {
+    "id": "crate-data-6",
+    "file": "crate-data-6.json.gz",
+    "domain": "data",
+    "source": "crates",
+    "prefix": "crate-data-6-"
+  },
+  {
+    "id": "crate-data-7",
+    "file": "crate-data-7.json.gz",
+    "domain": "data",
+    "source": "crates",
+    "prefix": "crate-data-7-"
+  },
+  {
+    "id": "crate-data-8",
+    "file": "crate-data-8.json.gz",
+    "domain": "data",
+    "source": "crates",
+    "prefix": "crate-data-8-"
+  },
+  {
+    "id": "crate-data-9",
+    "file": "crate-data-9.json.gz",
+    "domain": "data",
+    "source": "crates",
+    "prefix": "crate-data-9-"
+  },
+  {
+    "id": "crate-data-a",
+    "file": "crate-data-a.json.gz",
+    "domain": "data",
+    "source": "crates",
+    "prefix": "crate-data-a-"
+  },
+  {
+    "id": "crate-data-b",
+    "file": "crate-data-b.json.gz",
+    "domain": "data",
+    "source": "crates",
+    "prefix": "crate-data-b-"
+  },
+  {
+    "id": "crate-data-c",
+    "file": "crate-data-c.json.gz",
+    "domain": "data",
+    "source": "crates",
+    "prefix": "crate-data-c-"
+  },
+  {
+    "id": "crate-data-d",
+    "file": "crate-data-d.json.gz",
+    "domain": "data",
+    "source": "crates",
+    "prefix": "crate-data-d-"
+  },
+  {
+    "id": "crate-data-e",
+    "file": "crate-data-e.json.gz",
+    "domain": "data",
+    "source": "crates",
+    "prefix": "crate-data-e-"
+  },
+  {
+    "id": "crate-data-f",
+    "file": "crate-data-f.json.gz",
+    "domain": "data",
+    "source": "crates",
+    "prefix": "crate-data-f-"
+  },
+  {
+    "id": "crate-design-0",
+    "file": "crate-design-0.json.gz",
+    "domain": "design",
+    "source": "crates",
+    "prefix": "crate-design-0-"
+  },
+  {
+    "id": "crate-design-1",
+    "file": "crate-design-1.json.gz",
+    "domain": "design",
+    "source": "crates",
+    "prefix": "crate-design-1-"
+  },
+  {
+    "id": "crate-design-2",
+    "file": "crate-design-2.json.gz",
+    "domain": "design",
+    "source": "crates",
+    "prefix": "crate-design-2-"
+  },
+  {
+    "id": "crate-design-3",
+    "file": "crate-design-3.json.gz",
+    "domain": "design",
+    "source": "crates",
+    "prefix": "crate-design-3-"
+  },
+  {
+    "id": "crate-design-4",
+    "file": "crate-design-4.json.gz",
+    "domain": "design",
+    "source": "crates",
+    "prefix": "crate-design-4-"
+  },
+  {
+    "id": "crate-design-5",
+    "file": "crate-design-5.json.gz",
+    "domain": "design",
+    "source": "crates",
+    "prefix": "crate-design-5-"
+  },
+  {
+    "id": "crate-design-6",
+    "file": "crate-design-6.json.gz",
+    "domain": "design",
+    "source": "crates",
+    "prefix": "crate-design-6-"
+  },
+  {
+    "id": "crate-design-7",
+    "file": "crate-design-7.json.gz",
+    "domain": "design",
+    "source": "crates",
+    "prefix": "crate-design-7-"
+  },
+  {
+    "id": "crate-design-8",
+    "file": "crate-design-8.json.gz",
+    "domain": "design",
+    "source": "crates",
+    "prefix": "crate-design-8-"
+  },
+  {
+    "id": "crate-design-9",
+    "file": "crate-design-9.json.gz",
+    "domain": "design",
+    "source": "crates",
+    "prefix": "crate-design-9-"
+  },
+  {
+    "id": "crate-design-a",
+    "file": "crate-design-a.json.gz",
+    "domain": "design",
+    "source": "crates",
+    "prefix": "crate-design-a-"
+  },
+  {
+    "id": "crate-design-b",
+    "file": "crate-design-b.json.gz",
+    "domain": "design",
+    "source": "crates",
+    "prefix": "crate-design-b-"
+  },
+  {
+    "id": "crate-design-c",
+    "file": "crate-design-c.json.gz",
+    "domain": "design",
+    "source": "crates",
+    "prefix": "crate-design-c-"
+  },
+  {
+    "id": "crate-design-d",
+    "file": "crate-design-d.json.gz",
+    "domain": "design",
+    "source": "crates",
+    "prefix": "crate-design-d-"
+  },
+  {
+    "id": "crate-design-e",
+    "file": "crate-design-e.json.gz",
+    "domain": "design",
+    "source": "crates",
+    "prefix": "crate-design-e-"
+  },
+  {
+    "id": "crate-design-f",
+    "file": "crate-design-f.json.gz",
+    "domain": "design",
+    "source": "crates",
+    "prefix": "crate-design-f-"
+  },
+  {
+    "id": "crate-development-0",
+    "file": "crate-development-0.json.gz",
+    "domain": "development",
+    "source": "crates",
+    "prefix": "crate-development-0-"
+  },
+  {
+    "id": "crate-development-1",
+    "file": "crate-development-1.json.gz",
+    "domain": "development",
+    "source": "crates",
+    "prefix": "crate-development-1-"
+  },
+  {
+    "id": "crate-development-2",
+    "file": "crate-development-2.json.gz",
+    "domain": "development",
+    "source": "crates",
+    "prefix": "crate-development-2-"
+  },
+  {
+    "id": "crate-development-3",
+    "file": "crate-development-3.json.gz",
+    "domain": "development",
+    "source": "crates",
+    "prefix": "crate-development-3-"
+  },
+  {
+    "id": "crate-development-4",
+    "file": "crate-development-4.json.gz",
+    "domain": "development",
+    "source": "crates",
+    "prefix": "crate-development-4-"
+  },
+  {
+    "id": "crate-development-5",
+    "file": "crate-development-5.json.gz",
+    "domain": "development",
+    "source": "crates",
+    "prefix": "crate-development-5-"
+  },
+  {
+    "id": "crate-development-6",
+    "file": "crate-development-6.json.gz",
+    "domain": "development",
+    "source": "crates",
+    "prefix": "crate-development-6-"
+  },
+  {
+    "id": "crate-development-7",
+    "file": "crate-development-7.json.gz",
+    "domain": "development",
+    "source": "crates",
+    "prefix": "crate-development-7-"
+  },
+  {
+    "id": "crate-development-8",
+    "file": "crate-development-8.json.gz",
+    "domain": "development",
+    "source": "crates",
+    "prefix": "crate-development-8-"
+  },
+  {
+    "id": "crate-development-9",
+    "file": "crate-development-9.json.gz",
+    "domain": "development",
+    "source": "crates",
+    "prefix": "crate-development-9-"
+  },
+  {
+    "id": "crate-development-a",
+    "file": "crate-development-a.json.gz",
+    "domain": "development",
+    "source": "crates",
+    "prefix": "crate-development-a-"
+  },
+  {
+    "id": "crate-development-b",
+    "file": "crate-development-b.json.gz",
+    "domain": "development",
+    "source": "crates",
+    "prefix": "crate-development-b-"
+  },
+  {
+    "id": "crate-development-c",
+    "file": "crate-development-c.json.gz",
+    "domain": "development",
+    "source": "crates",
+    "prefix": "crate-development-c-"
+  },
+  {
+    "id": "crate-development-d",
+    "file": "crate-development-d.json.gz",
+    "domain": "development",
+    "source": "crates",
+    "prefix": "crate-development-d-"
+  },
+  {
+    "id": "crate-development-e",
+    "file": "crate-development-e.json.gz",
+    "domain": "development",
+    "source": "crates",
+    "prefix": "crate-development-e-"
+  },
+  {
+    "id": "crate-development-f",
+    "file": "crate-development-f.json.gz",
+    "domain": "development",
+    "source": "crates",
+    "prefix": "crate-development-f-"
+  },
+  {
+    "id": "crate-engineering-0",
+    "file": "crate-engineering-0.json.gz",
+    "domain": "engineering",
+    "source": "crates",
+    "prefix": "crate-engineering-0-"
+  },
+  {
+    "id": "crate-engineering-1",
+    "file": "crate-engineering-1.json.gz",
+    "domain": "engineering",
+    "source": "crates",
+    "prefix": "crate-engineering-1-"
+  },
+  {
+    "id": "crate-engineering-2",
+    "file": "crate-engineering-2.json.gz",
+    "domain": "engineering",
+    "source": "crates",
+    "prefix": "crate-engineering-2-"
+  },
+  {
+    "id": "crate-engineering-3",
+    "file": "crate-engineering-3.json.gz",
+    "domain": "engineering",
+    "source": "crates",
+    "prefix": "crate-engineering-3-"
+  },
+  {
+    "id": "crate-engineering-4",
+    "file": "crate-engineering-4.json.gz",
+    "domain": "engineering",
+    "source": "crates",
+    "prefix": "crate-engineering-4-"
+  },
+  {
+    "id": "crate-engineering-5",
+    "file": "crate-engineering-5.json.gz",
+    "domain": "engineering",
+    "source": "crates",
+    "prefix": "crate-engineering-5-"
+  },
+  {
+    "id": "crate-engineering-6",
+    "file": "crate-engineering-6.json.gz",
+    "domain": "engineering",
+    "source": "crates",
+    "prefix": "crate-engineering-6-"
+  },
+  {
+    "id": "crate-engineering-7",
+    "file": "crate-engineering-7.json.gz",
+    "domain": "engineering",
+    "source": "crates",
+    "prefix": "crate-engineering-7-"
+  },
+  {
+    "id": "crate-engineering-8",
+    "file": "crate-engineering-8.json.gz",
+    "domain": "engineering",
+    "source": "crates",
+    "prefix": "crate-engineering-8-"
+  },
+  {
+    "id": "crate-engineering-9",
+    "file": "crate-engineering-9.json.gz",
+    "domain": "engineering",
+    "source": "crates",
+    "prefix": "crate-engineering-9-"
+  },
+  {
+    "id": "crate-engineering-a",
+    "file": "crate-engineering-a.json.gz",
+    "domain": "engineering",
+    "source": "crates",
+    "prefix": "crate-engineering-a-"
+  },
+  {
+    "id": "crate-engineering-b",
+    "file": "crate-engineering-b.json.gz",
+    "domain": "engineering",
+    "source": "crates",
+    "prefix": "crate-engineering-b-"
+  },
+  {
+    "id": "crate-engineering-c",
+    "file": "crate-engineering-c.json.gz",
+    "domain": "engineering",
+    "source": "crates",
+    "prefix": "crate-engineering-c-"
+  },
+  {
+    "id": "crate-engineering-d",
+    "file": "crate-engineering-d.json.gz",
+    "domain": "engineering",
+    "source": "crates",
+    "prefix": "crate-engineering-d-"
+  },
+  {
+    "id": "crate-engineering-e",
+    "file": "crate-engineering-e.json.gz",
+    "domain": "engineering",
+    "source": "crates",
+    "prefix": "crate-engineering-e-"
+  },
+  {
+    "id": "crate-engineering-f",
+    "file": "crate-engineering-f.json.gz",
+    "domain": "engineering",
+    "source": "crates",
+    "prefix": "crate-engineering-f-"
+  },
+  {
+    "id": "crate-finance-0",
+    "file": "crate-finance-0.json.gz",
+    "domain": "finance",
+    "source": "crates",
+    "prefix": "crate-finance-0-"
+  },
+  {
+    "id": "crate-finance-1",
+    "file": "crate-finance-1.json.gz",
+    "domain": "finance",
+    "source": "crates",
+    "prefix": "crate-finance-1-"
+  },
+  {
+    "id": "crate-finance-2",
+    "file": "crate-finance-2.json.gz",
+    "domain": "finance",
+    "source": "crates",
+    "prefix": "crate-finance-2-"
+  },
+  {
+    "id": "crate-finance-3",
+    "file": "crate-finance-3.json.gz",
+    "domain": "finance",
+    "source": "crates",
+    "prefix": "crate-finance-3-"
+  },
+  {
+    "id": "crate-finance-4",
+    "file": "crate-finance-4.json.gz",
+    "domain": "finance",
+    "source": "crates",
+    "prefix": "crate-finance-4-"
+  },
+  {
+    "id": "crate-finance-5",
+    "file": "crate-finance-5.json.gz",
+    "domain": "finance",
+    "source": "crates",
+    "prefix": "crate-finance-5-"
+  },
+  {
+    "id": "crate-finance-6",
+    "file": "crate-finance-6.json.gz",
+    "domain": "finance",
+    "source": "crates",
+    "prefix": "crate-finance-6-"
+  },
+  {
+    "id": "crate-finance-7",
+    "file": "crate-finance-7.json.gz",
+    "domain": "finance",
+    "source": "crates",
+    "prefix": "crate-finance-7-"
+  },
+  {
+    "id": "crate-finance-8",
+    "file": "crate-finance-8.json.gz",
+    "domain": "finance",
+    "source": "crates",
+    "prefix": "crate-finance-8-"
+  },
+  {
+    "id": "crate-finance-9",
+    "file": "crate-finance-9.json.gz",
+    "domain": "finance",
+    "source": "crates",
+    "prefix": "crate-finance-9-"
+  },
+  {
+    "id": "crate-finance-a",
+    "file": "crate-finance-a.json.gz",
+    "domain": "finance",
+    "source": "crates",
+    "prefix": "crate-finance-a-"
+  },
+  {
+    "id": "crate-finance-b",
+    "file": "crate-finance-b.json.gz",
+    "domain": "finance",
+    "source": "crates",
+    "prefix": "crate-finance-b-"
+  },
+  {
+    "id": "crate-finance-c",
+    "file": "crate-finance-c.json.gz",
+    "domain": "finance",
+    "source": "crates",
+    "prefix": "crate-finance-c-"
+  },
+  {
+    "id": "crate-finance-d",
+    "file": "crate-finance-d.json.gz",
+    "domain": "finance",
+    "source": "crates",
+    "prefix": "crate-finance-d-"
+  },
+  {
+    "id": "crate-finance-e",
+    "file": "crate-finance-e.json.gz",
+    "domain": "finance",
+    "source": "crates",
+    "prefix": "crate-finance-e-"
+  },
+  {
+    "id": "crate-finance-f",
+    "file": "crate-finance-f.json.gz",
+    "domain": "finance",
+    "source": "crates",
+    "prefix": "crate-finance-f-"
+  },
+  {
+    "id": "crate-gaming-0",
+    "file": "crate-gaming-0.json.gz",
+    "domain": "gaming",
+    "source": "crates",
+    "prefix": "crate-gaming-0-"
+  },
+  {
+    "id": "crate-gaming-1",
+    "file": "crate-gaming-1.json.gz",
+    "domain": "gaming",
+    "source": "crates",
+    "prefix": "crate-gaming-1-"
+  },
+  {
+    "id": "crate-gaming-2",
+    "file": "crate-gaming-2.json.gz",
+    "domain": "gaming",
+    "source": "crates",
+    "prefix": "crate-gaming-2-"
+  },
+  {
+    "id": "crate-gaming-3",
+    "file": "crate-gaming-3.json.gz",
+    "domain": "gaming",
+    "source": "crates",
+    "prefix": "crate-gaming-3-"
+  },
+  {
+    "id": "crate-gaming-4",
+    "file": "crate-gaming-4.json.gz",
+    "domain": "gaming",
+    "source": "crates",
+    "prefix": "crate-gaming-4-"
+  },
+  {
+    "id": "crate-gaming-5",
+    "file": "crate-gaming-5.json.gz",
+    "domain": "gaming",
+    "source": "crates",
+    "prefix": "crate-gaming-5-"
+  },
+  {
+    "id": "crate-gaming-6",
+    "file": "crate-gaming-6.json.gz",
+    "domain": "gaming",
+    "source": "crates",
+    "prefix": "crate-gaming-6-"
+  },
+  {
+    "id": "crate-gaming-7",
+    "file": "crate-gaming-7.json.gz",
+    "domain": "gaming",
+    "source": "crates",
+    "prefix": "crate-gaming-7-"
+  },
+  {
+    "id": "crate-gaming-8",
+    "file": "crate-gaming-8.json.gz",
+    "domain": "gaming",
+    "source": "crates",
+    "prefix": "crate-gaming-8-"
+  },
+  {
+    "id": "crate-gaming-9",
+    "file": "crate-gaming-9.json.gz",
+    "domain": "gaming",
+    "source": "crates",
+    "prefix": "crate-gaming-9-"
+  },
+  {
+    "id": "crate-gaming-a",
+    "file": "crate-gaming-a.json.gz",
+    "domain": "gaming",
+    "source": "crates",
+    "prefix": "crate-gaming-a-"
+  },
+  {
+    "id": "crate-gaming-b",
+    "file": "crate-gaming-b.json.gz",
+    "domain": "gaming",
+    "source": "crates",
+    "prefix": "crate-gaming-b-"
+  },
+  {
+    "id": "crate-gaming-c",
+    "file": "crate-gaming-c.json.gz",
+    "domain": "gaming",
+    "source": "crates",
+    "prefix": "crate-gaming-c-"
+  },
+  {
+    "id": "crate-gaming-d",
+    "file": "crate-gaming-d.json.gz",
+    "domain": "gaming",
+    "source": "crates",
+    "prefix": "crate-gaming-d-"
+  },
+  {
+    "id": "crate-gaming-e",
+    "file": "crate-gaming-e.json.gz",
+    "domain": "gaming",
+    "source": "crates",
+    "prefix": "crate-gaming-e-"
+  },
+  {
+    "id": "crate-gaming-f",
+    "file": "crate-gaming-f.json.gz",
+    "domain": "gaming",
+    "source": "crates",
+    "prefix": "crate-gaming-f-"
+  },
+  {
+    "id": "crate-infrastructure-0",
+    "file": "crate-infrastructure-0.json.gz",
+    "domain": "infrastructure",
+    "source": "crates",
+    "prefix": "crate-infrastructure-0-"
+  },
+  {
+    "id": "crate-infrastructure-1",
+    "file": "crate-infrastructure-1.json.gz",
+    "domain": "infrastructure",
+    "source": "crates",
+    "prefix": "crate-infrastructure-1-"
+  },
+  {
+    "id": "crate-infrastructure-2",
+    "file": "crate-infrastructure-2.json.gz",
+    "domain": "infrastructure",
+    "source": "crates",
+    "prefix": "crate-infrastructure-2-"
+  },
+  {
+    "id": "crate-infrastructure-3",
+    "file": "crate-infrastructure-3.json.gz",
+    "domain": "infrastructure",
+    "source": "crates",
+    "prefix": "crate-infrastructure-3-"
+  },
+  {
+    "id": "crate-infrastructure-4",
+    "file": "crate-infrastructure-4.json.gz",
+    "domain": "infrastructure",
+    "source": "crates",
+    "prefix": "crate-infrastructure-4-"
+  },
+  {
+    "id": "crate-infrastructure-5",
+    "file": "crate-infrastructure-5.json.gz",
+    "domain": "infrastructure",
+    "source": "crates",
+    "prefix": "crate-infrastructure-5-"
+  },
+  {
+    "id": "crate-infrastructure-6",
+    "file": "crate-infrastructure-6.json.gz",
+    "domain": "infrastructure",
+    "source": "crates",
+    "prefix": "crate-infrastructure-6-"
+  },
+  {
+    "id": "crate-infrastructure-7",
+    "file": "crate-infrastructure-7.json.gz",
+    "domain": "infrastructure",
+    "source": "crates",
+    "prefix": "crate-infrastructure-7-"
+  },
+  {
+    "id": "crate-infrastructure-8",
+    "file": "crate-infrastructure-8.json.gz",
+    "domain": "infrastructure",
+    "source": "crates",
+    "prefix": "crate-infrastructure-8-"
+  },
+  {
+    "id": "crate-infrastructure-9",
+    "file": "crate-infrastructure-9.json.gz",
+    "domain": "infrastructure",
+    "source": "crates",
+    "prefix": "crate-infrastructure-9-"
+  },
+  {
+    "id": "crate-infrastructure-a",
+    "file": "crate-infrastructure-a.json.gz",
+    "domain": "infrastructure",
+    "source": "crates",
+    "prefix": "crate-infrastructure-a-"
+  },
+  {
+    "id": "crate-infrastructure-b",
+    "file": "crate-infrastructure-b.json.gz",
+    "domain": "infrastructure",
+    "source": "crates",
+    "prefix": "crate-infrastructure-b-"
+  },
+  {
+    "id": "crate-infrastructure-c",
+    "file": "crate-infrastructure-c.json.gz",
+    "domain": "infrastructure",
+    "source": "crates",
+    "prefix": "crate-infrastructure-c-"
+  },
+  {
+    "id": "crate-infrastructure-d",
+    "file": "crate-infrastructure-d.json.gz",
+    "domain": "infrastructure",
+    "source": "crates",
+    "prefix": "crate-infrastructure-d-"
+  },
+  {
+    "id": "crate-infrastructure-e",
+    "file": "crate-infrastructure-e.json.gz",
+    "domain": "infrastructure",
+    "source": "crates",
+    "prefix": "crate-infrastructure-e-"
+  },
+  {
+    "id": "crate-infrastructure-f",
+    "file": "crate-infrastructure-f.json.gz",
+    "domain": "infrastructure",
+    "source": "crates",
+    "prefix": "crate-infrastructure-f-"
+  },
+  {
+    "id": "crate-languages-0",
+    "file": "crate-languages-0.json.gz",
+    "domain": "languages",
+    "source": "crates",
+    "prefix": "crate-languages-0-"
+  },
+  {
+    "id": "crate-languages-1",
+    "file": "crate-languages-1.json.gz",
+    "domain": "languages",
+    "source": "crates",
+    "prefix": "crate-languages-1-"
+  },
+  {
+    "id": "crate-languages-2",
+    "file": "crate-languages-2.json.gz",
+    "domain": "languages",
+    "source": "crates",
+    "prefix": "crate-languages-2-"
+  },
+  {
+    "id": "crate-languages-3",
+    "file": "crate-languages-3.json.gz",
+    "domain": "languages",
+    "source": "crates",
+    "prefix": "crate-languages-3-"
+  },
+  {
+    "id": "crate-languages-4",
+    "file": "crate-languages-4.json.gz",
+    "domain": "languages",
+    "source": "crates",
+    "prefix": "crate-languages-4-"
+  },
+  {
+    "id": "crate-languages-5",
+    "file": "crate-languages-5.json.gz",
+    "domain": "languages",
+    "source": "crates",
+    "prefix": "crate-languages-5-"
+  },
+  {
+    "id": "crate-languages-6",
+    "file": "crate-languages-6.json.gz",
+    "domain": "languages",
+    "source": "crates",
+    "prefix": "crate-languages-6-"
+  },
+  {
+    "id": "crate-languages-7",
+    "file": "crate-languages-7.json.gz",
+    "domain": "languages",
+    "source": "crates",
+    "prefix": "crate-languages-7-"
+  },
+  {
+    "id": "crate-languages-8",
+    "file": "crate-languages-8.json.gz",
+    "domain": "languages",
+    "source": "crates",
+    "prefix": "crate-languages-8-"
+  },
+  {
+    "id": "crate-languages-9",
+    "file": "crate-languages-9.json.gz",
+    "domain": "languages",
+    "source": "crates",
+    "prefix": "crate-languages-9-"
+  },
+  {
+    "id": "crate-languages-a",
+    "file": "crate-languages-a.json.gz",
+    "domain": "languages",
+    "source": "crates",
+    "prefix": "crate-languages-a-"
+  },
+  {
+    "id": "crate-languages-b",
+    "file": "crate-languages-b.json.gz",
+    "domain": "languages",
+    "source": "crates",
+    "prefix": "crate-languages-b-"
+  },
+  {
+    "id": "crate-languages-c",
+    "file": "crate-languages-c.json.gz",
+    "domain": "languages",
+    "source": "crates",
+    "prefix": "crate-languages-c-"
+  },
+  {
+    "id": "crate-languages-d",
+    "file": "crate-languages-d.json.gz",
+    "domain": "languages",
+    "source": "crates",
+    "prefix": "crate-languages-d-"
+  },
+  {
+    "id": "crate-languages-e",
+    "file": "crate-languages-e.json.gz",
+    "domain": "languages",
+    "source": "crates",
+    "prefix": "crate-languages-e-"
+  },
+  {
+    "id": "crate-languages-f",
+    "file": "crate-languages-f.json.gz",
+    "domain": "languages",
+    "source": "crates",
+    "prefix": "crate-languages-f-"
+  },
+  {
+    "id": "crate-media-0",
+    "file": "crate-media-0.json.gz",
+    "domain": "media",
+    "source": "crates",
+    "prefix": "crate-media-0-"
+  },
+  {
+    "id": "crate-media-1",
+    "file": "crate-media-1.json.gz",
+    "domain": "media",
+    "source": "crates",
+    "prefix": "crate-media-1-"
+  },
+  {
+    "id": "crate-media-2",
+    "file": "crate-media-2.json.gz",
+    "domain": "media",
+    "source": "crates",
+    "prefix": "crate-media-2-"
+  },
+  {
+    "id": "crate-media-3",
+    "file": "crate-media-3.json.gz",
+    "domain": "media",
+    "source": "crates",
+    "prefix": "crate-media-3-"
+  },
+  {
+    "id": "crate-media-4",
+    "file": "crate-media-4.json.gz",
+    "domain": "media",
+    "source": "crates",
+    "prefix": "crate-media-4-"
+  },
+  {
+    "id": "crate-media-5",
+    "file": "crate-media-5.json.gz",
+    "domain": "media",
+    "source": "crates",
+    "prefix": "crate-media-5-"
+  },
+  {
+    "id": "crate-media-6",
+    "file": "crate-media-6.json.gz",
+    "domain": "media",
+    "source": "crates",
+    "prefix": "crate-media-6-"
+  },
+  {
+    "id": "crate-media-7",
+    "file": "crate-media-7.json.gz",
+    "domain": "media",
+    "source": "crates",
+    "prefix": "crate-media-7-"
+  },
+  {
+    "id": "crate-media-8",
+    "file": "crate-media-8.json.gz",
+    "domain": "media",
+    "source": "crates",
+    "prefix": "crate-media-8-"
+  },
+  {
+    "id": "crate-media-9",
+    "file": "crate-media-9.json.gz",
+    "domain": "media",
+    "source": "crates",
+    "prefix": "crate-media-9-"
+  },
+  {
+    "id": "crate-media-a",
+    "file": "crate-media-a.json.gz",
+    "domain": "media",
+    "source": "crates",
+    "prefix": "crate-media-a-"
+  },
+  {
+    "id": "crate-media-b",
+    "file": "crate-media-b.json.gz",
+    "domain": "media",
+    "source": "crates",
+    "prefix": "crate-media-b-"
+  },
+  {
+    "id": "crate-media-c",
+    "file": "crate-media-c.json.gz",
+    "domain": "media",
+    "source": "crates",
+    "prefix": "crate-media-c-"
+  },
+  {
+    "id": "crate-media-d",
+    "file": "crate-media-d.json.gz",
+    "domain": "media",
+    "source": "crates",
+    "prefix": "crate-media-d-"
+  },
+  {
+    "id": "crate-media-e",
+    "file": "crate-media-e.json.gz",
+    "domain": "media",
+    "source": "crates",
+    "prefix": "crate-media-e-"
+  },
+  {
+    "id": "crate-media-f",
+    "file": "crate-media-f.json.gz",
+    "domain": "media",
+    "source": "crates",
+    "prefix": "crate-media-f-"
+  },
+  {
+    "id": "crate-productivity-0",
+    "file": "crate-productivity-0.json.gz",
+    "domain": "productivity",
+    "source": "crates",
+    "prefix": "crate-productivity-0-"
+  },
+  {
+    "id": "crate-productivity-1",
+    "file": "crate-productivity-1.json.gz",
+    "domain": "productivity",
+    "source": "crates",
+    "prefix": "crate-productivity-1-"
+  },
+  {
+    "id": "crate-productivity-2",
+    "file": "crate-productivity-2.json.gz",
+    "domain": "productivity",
+    "source": "crates",
+    "prefix": "crate-productivity-2-"
+  },
+  {
+    "id": "crate-productivity-3",
+    "file": "crate-productivity-3.json.gz",
+    "domain": "productivity",
+    "source": "crates",
+    "prefix": "crate-productivity-3-"
+  },
+  {
+    "id": "crate-productivity-4",
+    "file": "crate-productivity-4.json.gz",
+    "domain": "productivity",
+    "source": "crates",
+    "prefix": "crate-productivity-4-"
+  },
+  {
+    "id": "crate-productivity-5",
+    "file": "crate-productivity-5.json.gz",
+    "domain": "productivity",
+    "source": "crates",
+    "prefix": "crate-productivity-5-"
+  },
+  {
+    "id": "crate-productivity-6",
+    "file": "crate-productivity-6.json.gz",
+    "domain": "productivity",
+    "source": "crates",
+    "prefix": "crate-productivity-6-"
+  },
+  {
+    "id": "crate-productivity-7",
+    "file": "crate-productivity-7.json.gz",
+    "domain": "productivity",
+    "source": "crates",
+    "prefix": "crate-productivity-7-"
+  },
+  {
+    "id": "crate-productivity-8",
+    "file": "crate-productivity-8.json.gz",
+    "domain": "productivity",
+    "source": "crates",
+    "prefix": "crate-productivity-8-"
+  },
+  {
+    "id": "crate-productivity-9",
+    "file": "crate-productivity-9.json.gz",
+    "domain": "productivity",
+    "source": "crates",
+    "prefix": "crate-productivity-9-"
+  },
+  {
+    "id": "crate-productivity-a",
+    "file": "crate-productivity-a.json.gz",
+    "domain": "productivity",
+    "source": "crates",
+    "prefix": "crate-productivity-a-"
+  },
+  {
+    "id": "crate-productivity-b",
+    "file": "crate-productivity-b.json.gz",
+    "domain": "productivity",
+    "source": "crates",
+    "prefix": "crate-productivity-b-"
+  },
+  {
+    "id": "crate-productivity-c",
+    "file": "crate-productivity-c.json.gz",
+    "domain": "productivity",
+    "source": "crates",
+    "prefix": "crate-productivity-c-"
+  },
+  {
+    "id": "crate-productivity-d",
+    "file": "crate-productivity-d.json.gz",
+    "domain": "productivity",
+    "source": "crates",
+    "prefix": "crate-productivity-d-"
+  },
+  {
+    "id": "crate-productivity-e",
+    "file": "crate-productivity-e.json.gz",
+    "domain": "productivity",
+    "source": "crates",
+    "prefix": "crate-productivity-e-"
+  },
+  {
+    "id": "crate-productivity-f",
+    "file": "crate-productivity-f.json.gz",
+    "domain": "productivity",
+    "source": "crates",
+    "prefix": "crate-productivity-f-"
+  },
+  {
+    "id": "crate-science-0",
+    "file": "crate-science-0.json.gz",
+    "domain": "science",
+    "source": "crates",
+    "prefix": "crate-science-0-"
+  },
+  {
+    "id": "crate-science-1",
+    "file": "crate-science-1.json.gz",
+    "domain": "science",
+    "source": "crates",
+    "prefix": "crate-science-1-"
+  },
+  {
+    "id": "crate-science-2",
+    "file": "crate-science-2.json.gz",
+    "domain": "science",
+    "source": "crates",
+    "prefix": "crate-science-2-"
+  },
+  {
+    "id": "crate-science-3",
+    "file": "crate-science-3.json.gz",
+    "domain": "science",
+    "source": "crates",
+    "prefix": "crate-science-3-"
+  },
+  {
+    "id": "crate-science-4",
+    "file": "crate-science-4.json.gz",
+    "domain": "science",
+    "source": "crates",
+    "prefix": "crate-science-4-"
+  },
+  {
+    "id": "crate-science-5",
+    "file": "crate-science-5.json.gz",
+    "domain": "science",
+    "source": "crates",
+    "prefix": "crate-science-5-"
+  },
+  {
+    "id": "crate-science-6",
+    "file": "crate-science-6.json.gz",
+    "domain": "science",
+    "source": "crates",
+    "prefix": "crate-science-6-"
+  },
+  {
+    "id": "crate-science-7",
+    "file": "crate-science-7.json.gz",
+    "domain": "science",
+    "source": "crates",
+    "prefix": "crate-science-7-"
+  },
+  {
+    "id": "crate-science-8",
+    "file": "crate-science-8.json.gz",
+    "domain": "science",
+    "source": "crates",
+    "prefix": "crate-science-8-"
+  },
+  {
+    "id": "crate-science-9",
+    "file": "crate-science-9.json.gz",
+    "domain": "science",
+    "source": "crates",
+    "prefix": "crate-science-9-"
+  },
+  {
+    "id": "crate-science-a",
+    "file": "crate-science-a.json.gz",
+    "domain": "science",
+    "source": "crates",
+    "prefix": "crate-science-a-"
+  },
+  {
+    "id": "crate-science-b",
+    "file": "crate-science-b.json.gz",
+    "domain": "science",
+    "source": "crates",
+    "prefix": "crate-science-b-"
+  },
+  {
+    "id": "crate-science-c",
+    "file": "crate-science-c.json.gz",
+    "domain": "science",
+    "source": "crates",
+    "prefix": "crate-science-c-"
+  },
+  {
+    "id": "crate-science-d",
+    "file": "crate-science-d.json.gz",
+    "domain": "science",
+    "source": "crates",
+    "prefix": "crate-science-d-"
+  },
+  {
+    "id": "crate-science-e",
+    "file": "crate-science-e.json.gz",
+    "domain": "science",
+    "source": "crates",
+    "prefix": "crate-science-e-"
+  },
+  {
+    "id": "crate-science-f",
+    "file": "crate-science-f.json.gz",
+    "domain": "science",
+    "source": "crates",
+    "prefix": "crate-science-f-"
+  },
+  {
+    "id": "crate-security-0",
+    "file": "crate-security-0.json.gz",
+    "domain": "security",
+    "source": "crates",
+    "prefix": "crate-security-0-"
+  },
+  {
+    "id": "crate-security-1",
+    "file": "crate-security-1.json.gz",
+    "domain": "security",
+    "source": "crates",
+    "prefix": "crate-security-1-"
+  },
+  {
+    "id": "crate-security-2",
+    "file": "crate-security-2.json.gz",
+    "domain": "security",
+    "source": "crates",
+    "prefix": "crate-security-2-"
+  },
+  {
+    "id": "crate-security-3",
+    "file": "crate-security-3.json.gz",
+    "domain": "security",
+    "source": "crates",
+    "prefix": "crate-security-3-"
+  },
+  {
+    "id": "crate-security-4",
+    "file": "crate-security-4.json.gz",
+    "domain": "security",
+    "source": "crates",
+    "prefix": "crate-security-4-"
+  },
+  {
+    "id": "crate-security-5",
+    "file": "crate-security-5.json.gz",
+    "domain": "security",
+    "source": "crates",
+    "prefix": "crate-security-5-"
+  },
+  {
+    "id": "crate-security-6",
+    "file": "crate-security-6.json.gz",
+    "domain": "security",
+    "source": "crates",
+    "prefix": "crate-security-6-"
+  },
+  {
+    "id": "crate-security-7",
+    "file": "crate-security-7.json.gz",
+    "domain": "security",
+    "source": "crates",
+    "prefix": "crate-security-7-"
+  },
+  {
+    "id": "crate-security-8",
+    "file": "crate-security-8.json.gz",
+    "domain": "security",
+    "source": "crates",
+    "prefix": "crate-security-8-"
+  },
+  {
+    "id": "crate-security-9",
+    "file": "crate-security-9.json.gz",
+    "domain": "security",
+    "source": "crates",
+    "prefix": "crate-security-9-"
+  },
+  {
+    "id": "crate-security-a",
+    "file": "crate-security-a.json.gz",
+    "domain": "security",
+    "source": "crates",
+    "prefix": "crate-security-a-"
+  },
+  {
+    "id": "crate-security-b",
+    "file": "crate-security-b.json.gz",
+    "domain": "security",
+    "source": "crates",
+    "prefix": "crate-security-b-"
+  },
+  {
+    "id": "crate-security-c",
+    "file": "crate-security-c.json.gz",
+    "domain": "security",
+    "source": "crates",
+    "prefix": "crate-security-c-"
+  },
+  {
+    "id": "crate-security-d",
+    "file": "crate-security-d.json.gz",
+    "domain": "security",
+    "source": "crates",
+    "prefix": "crate-security-d-"
+  },
+  {
+    "id": "crate-security-e",
+    "file": "crate-security-e.json.gz",
+    "domain": "security",
+    "source": "crates",
+    "prefix": "crate-security-e-"
+  },
+  {
+    "id": "crate-security-f",
+    "file": "crate-security-f.json.gz",
+    "domain": "security",
+    "source": "crates",
+    "prefix": "crate-security-f-"
+  },
+  {
     "id": "ctgov-000",
     "file": "ctgov-000.json.gz",
     "domain": "health",
