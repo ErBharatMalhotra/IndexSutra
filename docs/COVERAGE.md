@@ -235,3 +235,7 @@ The UNESCO DataHub [World Heritage List](https://data.unesco.org/explore/dataset
 ## CRAN R packages
 
 The [CRAN package index](https://cran.r-project.org/src/contrib/PACKAGES.gz) and [available package titles](https://cran.r-project.org/web/packages/available_packages_by_name.html) supply package names, versions, declared licenses and publication dates. References in [CRAN Task Views](https://cran.r-project.org/web/views/) determine primary topic placement where available. Unmatched packages are placed in science. Titles and factual metadata are indexed without package code. Package licenses vary and should be checked individually. Refresh with `npm run import:cran -- --refresh`.
+
+## MusicBrainz core artists
+
+The [MusicBrainz core database](https://musicbrainz.org/doc/MusicBrainz_Database/Download) is available under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The importer streams the artist table of the latest official full export using Python 3 standard-library bzip2 and tar support. It indexes typed artist records, excludes the special Various Artists and Deleted Artist placeholders, and shards by the first two MBID characters. It records the snapshot and a locally computed artist-table SHA-256. The full archive signature is not verified. No recordings, images, biographies or supplementary data are imported. Run `npm run import:musicbrainz -- --refresh` for the weekly snapshot.

@@ -1,5 +1,5 @@
 import { packMayMatch } from './pack-filter.js';
-import { packSearchRow } from './pack-search.js';
+import { packSearchRow, wholePackMatches } from './pack-search.js';
 import { matchesFilters } from './search-filter.js';
 import { rankResults } from './search-ranking.js';
 
@@ -44,9 +44,11 @@ async function search(filters, limit, signal, progress) {
   }
   for (let i=0;i<matching.length;i+=2) {
     const batch=matching.slice(i,i+2);
-    const shards=await Promise.all(batch.map(p=>json(p.url,signal,true)));
+    const shards=await Promise.all(batch.map(p=>best.length>=cap && wholePackMatches(p,filters)
+      ? null : json(p.url,signal,true)));
     for (let j=0;j<batch.length;j++) {
       const pack=batch[j], rows=shards[j];
+      if (rows===null) { total+=pack.count; continue; }
       if (!Array.isArray(rows) || rows.length!==pack.count) throw Error('Invalid catalog pack '+pack.id);
       consume(rows.map((row,index)=>packSearchRow({...row,...overlays[row.id]},pack,index)));
     }

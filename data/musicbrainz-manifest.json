@@ -1,0 +1,12 @@
+{
+  "snapshot": "20261226-002605",
+  "source": "https://data.metabrainz.org/pub/musicbrainz/data/fullexport/20261226-002605/mbdump.tar.bz2",
+  "scanned": 3081895,
+  "eligible": 2380751,
+  "artistTableSha256": "56e6f25a6b636e6d6ec470f8725ce7dd868cf0821333647c3e55d5509cb92ef4",
+  "checkedAt": "2026-12-27T10:47:12.447Z",
+  "indexed": 2380751,
+  "shards": 256,
+  "license": "CC0-1.0",
+  "scope": "MusicBrainz core artist table, excluding special placeholders and records without an artist type. Streamed through the artist table; table SHA-256 is locally computed, not an archive signature verification."
+}

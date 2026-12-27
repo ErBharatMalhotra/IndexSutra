@@ -50,6 +50,7 @@ export async function scanPackedBuild(entries, registry, {buildFilters=true}={})
       const rows=JSON.parse(gunzipSync(readFileSync(join(root,'data/indexes',spec.file))).toString('utf8'));
       if (!Array.isArray(rows) || !rows.length) throw Error('Empty pack '+spec.id);
       const facet={types:new Set(),pricing:new Set(),quality:new Set(),languages:new Set(),tags:new Set()};
+      let commonTags=new Set(rows[0].tags);
       for (const row of rows) {
         const errors=validateResource(row);
         if (errors.length || !row.virtual || row.pack!==spec.id || domainOf(row)!==spec.domain ||
@@ -73,10 +74,11 @@ export async function scanPackedBuild(entries, registry, {buildFilters=true}={})
         }
         for (const language of bookLanguages(row.gutenbergSource?.language)) facet.languages.add(language);
         for (const tag of row.tags) facet.tags.add(tag);
+        for (const tag of commonTags) if (!row.tags.includes(tag)) commonTags.delete(tag);
       }
       if (buildFilters) filters[spec.id]=createPackFilter(rows);
       packs.push({...spec,count:rows.length,orderBase:order,
-        facets:Object.fromEntries(Object.entries(facet).map(([k,v])=>[k,[...v]]))}); order+=rows.length;
+        commonTags:[...commonTags],facets:Object.fromEntries(Object.entries(facet).map(([k,v])=>[k,[...v]]))}); order+=rows.length;
       const report=qualityReport(rows);
       addCounts(quality.total,report.total);
       for (const domain of Object.keys(DOMAINS)) addCounts(quality.domains[domain],report.domains[domain]);

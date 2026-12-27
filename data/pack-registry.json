@@ -1764,6 +1764,1798 @@
     "prefix": "godot-gaming-"
   },
   {
+    "id": "mbartist-00",
+    "file": "mbartist-00.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-00-"
+  },
+  {
+    "id": "mbartist-01",
+    "file": "mbartist-01.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-01-"
+  },
+  {
+    "id": "mbartist-02",
+    "file": "mbartist-02.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-02-"
+  },
+  {
+    "id": "mbartist-03",
+    "file": "mbartist-03.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-03-"
+  },
+  {
+    "id": "mbartist-04",
+    "file": "mbartist-04.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-04-"
+  },
+  {
+    "id": "mbartist-05",
+    "file": "mbartist-05.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-05-"
+  },
+  {
+    "id": "mbartist-06",
+    "file": "mbartist-06.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-06-"
+  },
+  {
+    "id": "mbartist-07",
+    "file": "mbartist-07.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-07-"
+  },
+  {
+    "id": "mbartist-08",
+    "file": "mbartist-08.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-08-"
+  },
+  {
+    "id": "mbartist-09",
+    "file": "mbartist-09.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-09-"
+  },
+  {
+    "id": "mbartist-0a",
+    "file": "mbartist-0a.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-0a-"
+  },
+  {
+    "id": "mbartist-0b",
+    "file": "mbartist-0b.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-0b-"
+  },
+  {
+    "id": "mbartist-0c",
+    "file": "mbartist-0c.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-0c-"
+  },
+  {
+    "id": "mbartist-0d",
+    "file": "mbartist-0d.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-0d-"
+  },
+  {
+    "id": "mbartist-0e",
+    "file": "mbartist-0e.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-0e-"
+  },
+  {
+    "id": "mbartist-0f",
+    "file": "mbartist-0f.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-0f-"
+  },
+  {
+    "id": "mbartist-10",
+    "file": "mbartist-10.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-10-"
+  },
+  {
+    "id": "mbartist-11",
+    "file": "mbartist-11.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-11-"
+  },
+  {
+    "id": "mbartist-12",
+    "file": "mbartist-12.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-12-"
+  },
+  {
+    "id": "mbartist-13",
+    "file": "mbartist-13.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-13-"
+  },
+  {
+    "id": "mbartist-14",
+    "file": "mbartist-14.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-14-"
+  },
+  {
+    "id": "mbartist-15",
+    "file": "mbartist-15.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-15-"
+  },
+  {
+    "id": "mbartist-16",
+    "file": "mbartist-16.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-16-"
+  },
+  {
+    "id": "mbartist-17",
+    "file": "mbartist-17.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-17-"
+  },
+  {
+    "id": "mbartist-18",
+    "file": "mbartist-18.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-18-"
+  },
+  {
+    "id": "mbartist-19",
+    "file": "mbartist-19.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-19-"
+  },
+  {
+    "id": "mbartist-1a",
+    "file": "mbartist-1a.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-1a-"
+  },
+  {
+    "id": "mbartist-1b",
+    "file": "mbartist-1b.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-1b-"
+  },
+  {
+    "id": "mbartist-1c",
+    "file": "mbartist-1c.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-1c-"
+  },
+  {
+    "id": "mbartist-1d",
+    "file": "mbartist-1d.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-1d-"
+  },
+  {
+    "id": "mbartist-1e",
+    "file": "mbartist-1e.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-1e-"
+  },
+  {
+    "id": "mbartist-1f",
+    "file": "mbartist-1f.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-1f-"
+  },
+  {
+    "id": "mbartist-20",
+    "file": "mbartist-20.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-20-"
+  },
+  {
+    "id": "mbartist-21",
+    "file": "mbartist-21.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-21-"
+  },
+  {
+    "id": "mbartist-22",
+    "file": "mbartist-22.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-22-"
+  },
+  {
+    "id": "mbartist-23",
+    "file": "mbartist-23.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-23-"
+  },
+  {
+    "id": "mbartist-24",
+    "file": "mbartist-24.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-24-"
+  },
+  {
+    "id": "mbartist-25",
+    "file": "mbartist-25.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-25-"
+  },
+  {
+    "id": "mbartist-26",
+    "file": "mbartist-26.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-26-"
+  },
+  {
+    "id": "mbartist-27",
+    "file": "mbartist-27.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-27-"
+  },
+  {
+    "id": "mbartist-28",
+    "file": "mbartist-28.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-28-"
+  },
+  {
+    "id": "mbartist-29",
+    "file": "mbartist-29.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-29-"
+  },
+  {
+    "id": "mbartist-2a",
+    "file": "mbartist-2a.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-2a-"
+  },
+  {
+    "id": "mbartist-2b",
+    "file": "mbartist-2b.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-2b-"
+  },
+  {
+    "id": "mbartist-2c",
+    "file": "mbartist-2c.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-2c-"
+  },
+  {
+    "id": "mbartist-2d",
+    "file": "mbartist-2d.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-2d-"
+  },
+  {
+    "id": "mbartist-2e",
+    "file": "mbartist-2e.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-2e-"
+  },
+  {
+    "id": "mbartist-2f",
+    "file": "mbartist-2f.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-2f-"
+  },
+  {
+    "id": "mbartist-30",
+    "file": "mbartist-30.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-30-"
+  },
+  {
+    "id": "mbartist-31",
+    "file": "mbartist-31.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-31-"
+  },
+  {
+    "id": "mbartist-32",
+    "file": "mbartist-32.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-32-"
+  },
+  {
+    "id": "mbartist-33",
+    "file": "mbartist-33.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-33-"
+  },
+  {
+    "id": "mbartist-34",
+    "file": "mbartist-34.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-34-"
+  },
+  {
+    "id": "mbartist-35",
+    "file": "mbartist-35.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-35-"
+  },
+  {
+    "id": "mbartist-36",
+    "file": "mbartist-36.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-36-"
+  },
+  {
+    "id": "mbartist-37",
+    "file": "mbartist-37.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-37-"
+  },
+  {
+    "id": "mbartist-38",
+    "file": "mbartist-38.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-38-"
+  },
+  {
+    "id": "mbartist-39",
+    "file": "mbartist-39.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-39-"
+  },
+  {
+    "id": "mbartist-3a",
+    "file": "mbartist-3a.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-3a-"
+  },
+  {
+    "id": "mbartist-3b",
+    "file": "mbartist-3b.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-3b-"
+  },
+  {
+    "id": "mbartist-3c",
+    "file": "mbartist-3c.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-3c-"
+  },
+  {
+    "id": "mbartist-3d",
+    "file": "mbartist-3d.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-3d-"
+  },
+  {
+    "id": "mbartist-3e",
+    "file": "mbartist-3e.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-3e-"
+  },
+  {
+    "id": "mbartist-3f",
+    "file": "mbartist-3f.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-3f-"
+  },
+  {
+    "id": "mbartist-40",
+    "file": "mbartist-40.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-40-"
+  },
+  {
+    "id": "mbartist-41",
+    "file": "mbartist-41.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-41-"
+  },
+  {
+    "id": "mbartist-42",
+    "file": "mbartist-42.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-42-"
+  },
+  {
+    "id": "mbartist-43",
+    "file": "mbartist-43.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-43-"
+  },
+  {
+    "id": "mbartist-44",
+    "file": "mbartist-44.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-44-"
+  },
+  {
+    "id": "mbartist-45",
+    "file": "mbartist-45.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-45-"
+  },
+  {
+    "id": "mbartist-46",
+    "file": "mbartist-46.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-46-"
+  },
+  {
+    "id": "mbartist-47",
+    "file": "mbartist-47.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-47-"
+  },
+  {
+    "id": "mbartist-48",
+    "file": "mbartist-48.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-48-"
+  },
+  {
+    "id": "mbartist-49",
+    "file": "mbartist-49.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-49-"
+  },
+  {
+    "id": "mbartist-4a",
+    "file": "mbartist-4a.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-4a-"
+  },
+  {
+    "id": "mbartist-4b",
+    "file": "mbartist-4b.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-4b-"
+  },
+  {
+    "id": "mbartist-4c",
+    "file": "mbartist-4c.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-4c-"
+  },
+  {
+    "id": "mbartist-4d",
+    "file": "mbartist-4d.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-4d-"
+  },
+  {
+    "id": "mbartist-4e",
+    "file": "mbartist-4e.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-4e-"
+  },
+  {
+    "id": "mbartist-4f",
+    "file": "mbartist-4f.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-4f-"
+  },
+  {
+    "id": "mbartist-50",
+    "file": "mbartist-50.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-50-"
+  },
+  {
+    "id": "mbartist-51",
+    "file": "mbartist-51.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-51-"
+  },
+  {
+    "id": "mbartist-52",
+    "file": "mbartist-52.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-52-"
+  },
+  {
+    "id": "mbartist-53",
+    "file": "mbartist-53.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-53-"
+  },
+  {
+    "id": "mbartist-54",
+    "file": "mbartist-54.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-54-"
+  },
+  {
+    "id": "mbartist-55",
+    "file": "mbartist-55.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-55-"
+  },
+  {
+    "id": "mbartist-56",
+    "file": "mbartist-56.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-56-"
+  },
+  {
+    "id": "mbartist-57",
+    "file": "mbartist-57.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-57-"
+  },
+  {
+    "id": "mbartist-58",
+    "file": "mbartist-58.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-58-"
+  },
+  {
+    "id": "mbartist-59",
+    "file": "mbartist-59.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-59-"
+  },
+  {
+    "id": "mbartist-5a",
+    "file": "mbartist-5a.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-5a-"
+  },
+  {
+    "id": "mbartist-5b",
+    "file": "mbartist-5b.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-5b-"
+  },
+  {
+    "id": "mbartist-5c",
+    "file": "mbartist-5c.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-5c-"
+  },
+  {
+    "id": "mbartist-5d",
+    "file": "mbartist-5d.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-5d-"
+  },
+  {
+    "id": "mbartist-5e",
+    "file": "mbartist-5e.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-5e-"
+  },
+  {
+    "id": "mbartist-5f",
+    "file": "mbartist-5f.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-5f-"
+  },
+  {
+    "id": "mbartist-60",
+    "file": "mbartist-60.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-60-"
+  },
+  {
+    "id": "mbartist-61",
+    "file": "mbartist-61.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-61-"
+  },
+  {
+    "id": "mbartist-62",
+    "file": "mbartist-62.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-62-"
+  },
+  {
+    "id": "mbartist-63",
+    "file": "mbartist-63.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-63-"
+  },
+  {
+    "id": "mbartist-64",
+    "file": "mbartist-64.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-64-"
+  },
+  {
+    "id": "mbartist-65",
+    "file": "mbartist-65.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-65-"
+  },
+  {
+    "id": "mbartist-66",
+    "file": "mbartist-66.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-66-"
+  },
+  {
+    "id": "mbartist-67",
+    "file": "mbartist-67.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-67-"
+  },
+  {
+    "id": "mbartist-68",
+    "file": "mbartist-68.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-68-"
+  },
+  {
+    "id": "mbartist-69",
+    "file": "mbartist-69.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-69-"
+  },
+  {
+    "id": "mbartist-6a",
+    "file": "mbartist-6a.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-6a-"
+  },
+  {
+    "id": "mbartist-6b",
+    "file": "mbartist-6b.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-6b-"
+  },
+  {
+    "id": "mbartist-6c",
+    "file": "mbartist-6c.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-6c-"
+  },
+  {
+    "id": "mbartist-6d",
+    "file": "mbartist-6d.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-6d-"
+  },
+  {
+    "id": "mbartist-6e",
+    "file": "mbartist-6e.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-6e-"
+  },
+  {
+    "id": "mbartist-6f",
+    "file": "mbartist-6f.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-6f-"
+  },
+  {
+    "id": "mbartist-70",
+    "file": "mbartist-70.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-70-"
+  },
+  {
+    "id": "mbartist-71",
+    "file": "mbartist-71.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-71-"
+  },
+  {
+    "id": "mbartist-72",
+    "file": "mbartist-72.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-72-"
+  },
+  {
+    "id": "mbartist-73",
+    "file": "mbartist-73.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-73-"
+  },
+  {
+    "id": "mbartist-74",
+    "file": "mbartist-74.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-74-"
+  },
+  {
+    "id": "mbartist-75",
+    "file": "mbartist-75.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-75-"
+  },
+  {
+    "id": "mbartist-76",
+    "file": "mbartist-76.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-76-"
+  },
+  {
+    "id": "mbartist-77",
+    "file": "mbartist-77.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-77-"
+  },
+  {
+    "id": "mbartist-78",
+    "file": "mbartist-78.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-78-"
+  },
+  {
+    "id": "mbartist-79",
+    "file": "mbartist-79.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-79-"
+  },
+  {
+    "id": "mbartist-7a",
+    "file": "mbartist-7a.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-7a-"
+  },
+  {
+    "id": "mbartist-7b",
+    "file": "mbartist-7b.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-7b-"
+  },
+  {
+    "id": "mbartist-7c",
+    "file": "mbartist-7c.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-7c-"
+  },
+  {
+    "id": "mbartist-7d",
+    "file": "mbartist-7d.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-7d-"
+  },
+  {
+    "id": "mbartist-7e",
+    "file": "mbartist-7e.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-7e-"
+  },
+  {
+    "id": "mbartist-7f",
+    "file": "mbartist-7f.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-7f-"
+  },
+  {
+    "id": "mbartist-80",
+    "file": "mbartist-80.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-80-"
+  },
+  {
+    "id": "mbartist-81",
+    "file": "mbartist-81.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-81-"
+  },
+  {
+    "id": "mbartist-82",
+    "file": "mbartist-82.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-82-"
+  },
+  {
+    "id": "mbartist-83",
+    "file": "mbartist-83.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-83-"
+  },
+  {
+    "id": "mbartist-84",
+    "file": "mbartist-84.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-84-"
+  },
+  {
+    "id": "mbartist-85",
+    "file": "mbartist-85.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-85-"
+  },
+  {
+    "id": "mbartist-86",
+    "file": "mbartist-86.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-86-"
+  },
+  {
+    "id": "mbartist-87",
+    "file": "mbartist-87.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-87-"
+  },
+  {
+    "id": "mbartist-88",
+    "file": "mbartist-88.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-88-"
+  },
+  {
+    "id": "mbartist-89",
+    "file": "mbartist-89.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-89-"
+  },
+  {
+    "id": "mbartist-8a",
+    "file": "mbartist-8a.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-8a-"
+  },
+  {
+    "id": "mbartist-8b",
+    "file": "mbartist-8b.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-8b-"
+  },
+  {
+    "id": "mbartist-8c",
+    "file": "mbartist-8c.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-8c-"
+  },
+  {
+    "id": "mbartist-8d",
+    "file": "mbartist-8d.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-8d-"
+  },
+  {
+    "id": "mbartist-8e",
+    "file": "mbartist-8e.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-8e-"
+  },
+  {
+    "id": "mbartist-8f",
+    "file": "mbartist-8f.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-8f-"
+  },
+  {
+    "id": "mbartist-90",
+    "file": "mbartist-90.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-90-"
+  },
+  {
+    "id": "mbartist-91",
+    "file": "mbartist-91.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-91-"
+  },
+  {
+    "id": "mbartist-92",
+    "file": "mbartist-92.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-92-"
+  },
+  {
+    "id": "mbartist-93",
+    "file": "mbartist-93.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-93-"
+  },
+  {
+    "id": "mbartist-94",
+    "file": "mbartist-94.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-94-"
+  },
+  {
+    "id": "mbartist-95",
+    "file": "mbartist-95.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-95-"
+  },
+  {
+    "id": "mbartist-96",
+    "file": "mbartist-96.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-96-"
+  },
+  {
+    "id": "mbartist-97",
+    "file": "mbartist-97.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-97-"
+  },
+  {
+    "id": "mbartist-98",
+    "file": "mbartist-98.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-98-"
+  },
+  {
+    "id": "mbartist-99",
+    "file": "mbartist-99.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-99-"
+  },
+  {
+    "id": "mbartist-9a",
+    "file": "mbartist-9a.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-9a-"
+  },
+  {
+    "id": "mbartist-9b",
+    "file": "mbartist-9b.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-9b-"
+  },
+  {
+    "id": "mbartist-9c",
+    "file": "mbartist-9c.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-9c-"
+  },
+  {
+    "id": "mbartist-9d",
+    "file": "mbartist-9d.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-9d-"
+  },
+  {
+    "id": "mbartist-9e",
+    "file": "mbartist-9e.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-9e-"
+  },
+  {
+    "id": "mbartist-9f",
+    "file": "mbartist-9f.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-9f-"
+  },
+  {
+    "id": "mbartist-a0",
+    "file": "mbartist-a0.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-a0-"
+  },
+  {
+    "id": "mbartist-a1",
+    "file": "mbartist-a1.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-a1-"
+  },
+  {
+    "id": "mbartist-a2",
+    "file": "mbartist-a2.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-a2-"
+  },
+  {
+    "id": "mbartist-a3",
+    "file": "mbartist-a3.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-a3-"
+  },
+  {
+    "id": "mbartist-a4",
+    "file": "mbartist-a4.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-a4-"
+  },
+  {
+    "id": "mbartist-a5",
+    "file": "mbartist-a5.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-a5-"
+  },
+  {
+    "id": "mbartist-a6",
+    "file": "mbartist-a6.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-a6-"
+  },
+  {
+    "id": "mbartist-a7",
+    "file": "mbartist-a7.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-a7-"
+  },
+  {
+    "id": "mbartist-a8",
+    "file": "mbartist-a8.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-a8-"
+  },
+  {
+    "id": "mbartist-a9",
+    "file": "mbartist-a9.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-a9-"
+  },
+  {
+    "id": "mbartist-aa",
+    "file": "mbartist-aa.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-aa-"
+  },
+  {
+    "id": "mbartist-ab",
+    "file": "mbartist-ab.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-ab-"
+  },
+  {
+    "id": "mbartist-ac",
+    "file": "mbartist-ac.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-ac-"
+  },
+  {
+    "id": "mbartist-ad",
+    "file": "mbartist-ad.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-ad-"
+  },
+  {
+    "id": "mbartist-ae",
+    "file": "mbartist-ae.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-ae-"
+  },
+  {
+    "id": "mbartist-af",
+    "file": "mbartist-af.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-af-"
+  },
+  {
+    "id": "mbartist-b0",
+    "file": "mbartist-b0.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-b0-"
+  },
+  {
+    "id": "mbartist-b1",
+    "file": "mbartist-b1.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-b1-"
+  },
+  {
+    "id": "mbartist-b2",
+    "file": "mbartist-b2.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-b2-"
+  },
+  {
+    "id": "mbartist-b3",
+    "file": "mbartist-b3.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-b3-"
+  },
+  {
+    "id": "mbartist-b4",
+    "file": "mbartist-b4.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-b4-"
+  },
+  {
+    "id": "mbartist-b5",
+    "file": "mbartist-b5.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-b5-"
+  },
+  {
+    "id": "mbartist-b6",
+    "file": "mbartist-b6.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-b6-"
+  },
+  {
+    "id": "mbartist-b7",
+    "file": "mbartist-b7.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-b7-"
+  },
+  {
+    "id": "mbartist-b8",
+    "file": "mbartist-b8.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-b8-"
+  },
+  {
+    "id": "mbartist-b9",
+    "file": "mbartist-b9.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-b9-"
+  },
+  {
+    "id": "mbartist-ba",
+    "file": "mbartist-ba.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-ba-"
+  },
+  {
+    "id": "mbartist-bb",
+    "file": "mbartist-bb.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-bb-"
+  },
+  {
+    "id": "mbartist-bc",
+    "file": "mbartist-bc.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-bc-"
+  },
+  {
+    "id": "mbartist-bd",
+    "file": "mbartist-bd.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-bd-"
+  },
+  {
+    "id": "mbartist-be",
+    "file": "mbartist-be.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-be-"
+  },
+  {
+    "id": "mbartist-bf",
+    "file": "mbartist-bf.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-bf-"
+  },
+  {
+    "id": "mbartist-c0",
+    "file": "mbartist-c0.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-c0-"
+  },
+  {
+    "id": "mbartist-c1",
+    "file": "mbartist-c1.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-c1-"
+  },
+  {
+    "id": "mbartist-c2",
+    "file": "mbartist-c2.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-c2-"
+  },
+  {
+    "id": "mbartist-c3",
+    "file": "mbartist-c3.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-c3-"
+  },
+  {
+    "id": "mbartist-c4",
+    "file": "mbartist-c4.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-c4-"
+  },
+  {
+    "id": "mbartist-c5",
+    "file": "mbartist-c5.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-c5-"
+  },
+  {
+    "id": "mbartist-c6",
+    "file": "mbartist-c6.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-c6-"
+  },
+  {
+    "id": "mbartist-c7",
+    "file": "mbartist-c7.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-c7-"
+  },
+  {
+    "id": "mbartist-c8",
+    "file": "mbartist-c8.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-c8-"
+  },
+  {
+    "id": "mbartist-c9",
+    "file": "mbartist-c9.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-c9-"
+  },
+  {
+    "id": "mbartist-ca",
+    "file": "mbartist-ca.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-ca-"
+  },
+  {
+    "id": "mbartist-cb",
+    "file": "mbartist-cb.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-cb-"
+  },
+  {
+    "id": "mbartist-cc",
+    "file": "mbartist-cc.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-cc-"
+  },
+  {
+    "id": "mbartist-cd",
+    "file": "mbartist-cd.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-cd-"
+  },
+  {
+    "id": "mbartist-ce",
+    "file": "mbartist-ce.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-ce-"
+  },
+  {
+    "id": "mbartist-cf",
+    "file": "mbartist-cf.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-cf-"
+  },
+  {
+    "id": "mbartist-d0",
+    "file": "mbartist-d0.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-d0-"
+  },
+  {
+    "id": "mbartist-d1",
+    "file": "mbartist-d1.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-d1-"
+  },
+  {
+    "id": "mbartist-d2",
+    "file": "mbartist-d2.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-d2-"
+  },
+  {
+    "id": "mbartist-d3",
+    "file": "mbartist-d3.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-d3-"
+  },
+  {
+    "id": "mbartist-d4",
+    "file": "mbartist-d4.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-d4-"
+  },
+  {
+    "id": "mbartist-d5",
+    "file": "mbartist-d5.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-d5-"
+  },
+  {
+    "id": "mbartist-d6",
+    "file": "mbartist-d6.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-d6-"
+  },
+  {
+    "id": "mbartist-d7",
+    "file": "mbartist-d7.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-d7-"
+  },
+  {
+    "id": "mbartist-d8",
+    "file": "mbartist-d8.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-d8-"
+  },
+  {
+    "id": "mbartist-d9",
+    "file": "mbartist-d9.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-d9-"
+  },
+  {
+    "id": "mbartist-da",
+    "file": "mbartist-da.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-da-"
+  },
+  {
+    "id": "mbartist-db",
+    "file": "mbartist-db.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-db-"
+  },
+  {
+    "id": "mbartist-dc",
+    "file": "mbartist-dc.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-dc-"
+  },
+  {
+    "id": "mbartist-dd",
+    "file": "mbartist-dd.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-dd-"
+  },
+  {
+    "id": "mbartist-de",
+    "file": "mbartist-de.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-de-"
+  },
+  {
+    "id": "mbartist-df",
+    "file": "mbartist-df.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-df-"
+  },
+  {
+    "id": "mbartist-e0",
+    "file": "mbartist-e0.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-e0-"
+  },
+  {
+    "id": "mbartist-e1",
+    "file": "mbartist-e1.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-e1-"
+  },
+  {
+    "id": "mbartist-e2",
+    "file": "mbartist-e2.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-e2-"
+  },
+  {
+    "id": "mbartist-e3",
+    "file": "mbartist-e3.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-e3-"
+  },
+  {
+    "id": "mbartist-e4",
+    "file": "mbartist-e4.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-e4-"
+  },
+  {
+    "id": "mbartist-e5",
+    "file": "mbartist-e5.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-e5-"
+  },
+  {
+    "id": "mbartist-e6",
+    "file": "mbartist-e6.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-e6-"
+  },
+  {
+    "id": "mbartist-e7",
+    "file": "mbartist-e7.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-e7-"
+  },
+  {
+    "id": "mbartist-e8",
+    "file": "mbartist-e8.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-e8-"
+  },
+  {
+    "id": "mbartist-e9",
+    "file": "mbartist-e9.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-e9-"
+  },
+  {
+    "id": "mbartist-ea",
+    "file": "mbartist-ea.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-ea-"
+  },
+  {
+    "id": "mbartist-eb",
+    "file": "mbartist-eb.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-eb-"
+  },
+  {
+    "id": "mbartist-ec",
+    "file": "mbartist-ec.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-ec-"
+  },
+  {
+    "id": "mbartist-ed",
+    "file": "mbartist-ed.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-ed-"
+  },
+  {
+    "id": "mbartist-ee",
+    "file": "mbartist-ee.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-ee-"
+  },
+  {
+    "id": "mbartist-ef",
+    "file": "mbartist-ef.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-ef-"
+  },
+  {
+    "id": "mbartist-f0",
+    "file": "mbartist-f0.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-f0-"
+  },
+  {
+    "id": "mbartist-f1",
+    "file": "mbartist-f1.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-f1-"
+  },
+  {
+    "id": "mbartist-f2",
+    "file": "mbartist-f2.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-f2-"
+  },
+  {
+    "id": "mbartist-f3",
+    "file": "mbartist-f3.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-f3-"
+  },
+  {
+    "id": "mbartist-f4",
+    "file": "mbartist-f4.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-f4-"
+  },
+  {
+    "id": "mbartist-f5",
+    "file": "mbartist-f5.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-f5-"
+  },
+  {
+    "id": "mbartist-f6",
+    "file": "mbartist-f6.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-f6-"
+  },
+  {
+    "id": "mbartist-f7",
+    "file": "mbartist-f7.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-f7-"
+  },
+  {
+    "id": "mbartist-f8",
+    "file": "mbartist-f8.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-f8-"
+  },
+  {
+    "id": "mbartist-f9",
+    "file": "mbartist-f9.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-f9-"
+  },
+  {
+    "id": "mbartist-fa",
+    "file": "mbartist-fa.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-fa-"
+  },
+  {
+    "id": "mbartist-fb",
+    "file": "mbartist-fb.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-fb-"
+  },
+  {
+    "id": "mbartist-fc",
+    "file": "mbartist-fc.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-fc-"
+  },
+  {
+    "id": "mbartist-fd",
+    "file": "mbartist-fd.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-fd-"
+  },
+  {
+    "id": "mbartist-fe",
+    "file": "mbartist-fe.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-fe-"
+  },
+  {
+    "id": "mbartist-ff",
+    "file": "mbartist-ff.json.gz",
+    "domain": "media",
+    "source": "musicbrainz",
+    "prefix": "mbartist-ff-"
+  },
+  {
     "id": "mesh-descriptors",
     "file": "mesh-descriptors.json.gz",
     "domain": "health",

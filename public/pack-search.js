@@ -11,3 +11,13 @@ export function packSearchRow(entry, pack, index) {
     repositoryHealth:entry.repositoryHealth ? {status:entry.repositoryHealth.status,archived:entry.repositoryHealth.archived} : undefined,
     linkHealth:entry.linkHealth ? {status:entry.linkHealth.status} : undefined};
 }
+
+// A whole pack can be counted without downloading it only when every row matches.
+export function wholePackMatches(pack,filters={}) {
+  const f=filters,facets=pack.facets;
+  if (!facets || String(f.q || '').trim() || f.quality || f.language || f.pricing) return false;
+  if (f.domain && f.domain!==pack.domain || f.source && f.source!==pack.source) return false;
+  if (f.type && (facets.types.length!==1 || facets.types[0]!==f.type)) return false;
+  if (f.tag && !pack.commonTags?.includes(f.tag)) return false;
+  return true;
+}
