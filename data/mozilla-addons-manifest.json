@@ -1,0 +1,64 @@
+{
+  "checkedAt": "2026-12-27T07:42:22.897Z",
+  "indexed": 4058,
+  "domains": {
+    "development": 406,
+    "security": 364,
+    "design": 331,
+    "gaming": 341,
+    "languages": 337,
+    "media": 552,
+    "business": 304,
+    "productivity": 1268,
+    "general": 155
+  },
+  "categories": {
+    "web-development": {
+      "reported": 18117
+    },
+    "privacy-security": {
+      "reported": 16034
+    },
+    "appearance": {
+      "reported": 21492
+    },
+    "games-entertainment": {
+      "reported": 11751
+    },
+    "language-support": {
+      "reported": 6113
+    },
+    "photos-music-videos": {
+      "reported": 15154
+    },
+    "feeds-news-blogging": {
+      "reported": 8328
+    },
+    "shopping": {
+      "reported": 6259
+    },
+    "search-tools": {
+      "reported": 19134
+    },
+    "download-management": {
+      "reported": 6872
+    },
+    "bookmarks": {
+      "reported": 7829
+    },
+    "tabs": {
+      "reported": 15142
+    },
+    "social-communication": {
+      "reported": 16562
+    },
+    "alerts-updates": {
+      "reported": 8310
+    },
+    "other": {
+      "reported": 30986
+    }
+  },
+  "source": "https://mozilla.github.io/addons-server/topics/api/addons/",
+  "scope": "Public Firefox extensions, up to 500 per category sorted by users. Excludes experimental and disabled listings. Metadata only; licenses vary."
+}

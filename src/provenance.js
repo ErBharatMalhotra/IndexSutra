@@ -1,4 +1,5 @@
 export const SOURCES = {
+  mozillaaddons:'Mozilla Add-ons',
   openalexworks:'OpenAlex scholarly works',
   homebrew:'Homebrew formulae and casks',
   worldbankcatalog:'World Bank indicator catalog',
@@ -20,6 +21,7 @@ export const SOURCES = {
   worldbank:'World Bank', worldbankprojects:'World Bank Projects', census:'U.S. Census Bureau', openlibrary:'Open Library', eudata:'European data portal', federalregister:'Federal Register', met:'Metropolitan Museum of Art', fooddata:'USDA FoodData Central', glottolog:'Glottolog', geonames:'GeoNames', wikidata:'Wikidata', curated:'Curated lists', community:'Other submissions'
 };
 export function sourceKind(entry) {
+  if (entry.mozillaAddonSource) return 'mozillaaddons';
   if (entry.openAlexWorkSource) return 'openalexworks';
   if (entry.homebrewSource) return 'homebrew';
   if (entry.worldBankCatalogSource) return 'worldbankcatalog';

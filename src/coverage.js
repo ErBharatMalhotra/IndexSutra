@@ -26,6 +26,7 @@ export function coverage(entries) {
       if (source==='worldbank') counts.worldBankIndicators++;
       if (source==='worldbankcatalog') counts.worldBankCatalogIndicators=(counts.worldBankCatalogIndicators || 0)+1;
       if (source==='homebrew') counts.homebrewPackages=(counts.homebrewPackages || 0)+1;
+      if (source==='mozillaaddons') counts.mozillaExtensions=(counts.mozillaExtensions || 0)+1;
       if (source==='openalexworks') counts.openAlexArticles=(counts.openAlexArticles || 0)+1;
       if (source==='census') counts.censusDatasets++;
       if (source==='openlibrary') counts.openLibraryWorks++;

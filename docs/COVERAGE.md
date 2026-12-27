@@ -205,3 +205,13 @@ Run npm run import:openalex-works -- --refresh to refresh a rotating subset
 of domains. An optional OPENALEX_API_KEY provides a dedicated API budget.
 See https://help.openalex.org/access/pricing/ for terms.
 
+## Mozilla Firefox extensions
+
+The public [Mozilla Add-ons API](https://mozilla.github.io/addons-server/topics/api/addons)
+supplies extension names, IDs, versions and stated licenses. The importer samples
+up to 500 public extensions per category, ordered by users, and excludes
+disabled and experimental entries. Counts are a sample, not the full catalog.
+Popularity does not establish safety. Permissions, licensing and pricing
+must be checked on the listing. No extension code, images or descriptions
+are copied. Run npm run import:mozilla-addons -- --refresh weekly.
+

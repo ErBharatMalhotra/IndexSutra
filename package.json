@@ -66,6 +66,7 @@
     "import:openlibrary-dump": "node scripts/import-openlibrary-dump.js",
     "import:debian": "node scripts/import-debian.js",
     "import:homebrew": "node scripts/import-homebrew.js",
+    "import:mozilla-addons": "node scripts/import-mozilla-addons.js",
     "import:artic": "node scripts/import-artic.js",
     "import:apis-guru": "node scripts/import-apis-guru.js",
     "import:nvd": "node scripts/import-nvd.js",

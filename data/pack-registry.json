@@ -7,6 +7,69 @@
     "prefix": "aic-artwork-"
   },
   {
+    "id": "amo-business",
+    "file": "amo-business.json.gz",
+    "domain": "business",
+    "source": "mozillaaddons",
+    "prefix": "amo-business-"
+  },
+  {
+    "id": "amo-design",
+    "file": "amo-design.json.gz",
+    "domain": "design",
+    "source": "mozillaaddons",
+    "prefix": "amo-design-"
+  },
+  {
+    "id": "amo-development",
+    "file": "amo-development.json.gz",
+    "domain": "development",
+    "source": "mozillaaddons",
+    "prefix": "amo-development-"
+  },
+  {
+    "id": "amo-gaming",
+    "file": "amo-gaming.json.gz",
+    "domain": "gaming",
+    "source": "mozillaaddons",
+    "prefix": "amo-gaming-"
+  },
+  {
+    "id": "amo-general",
+    "file": "amo-general.json.gz",
+    "domain": "general",
+    "source": "mozillaaddons",
+    "prefix": "amo-general-"
+  },
+  {
+    "id": "amo-languages",
+    "file": "amo-languages.json.gz",
+    "domain": "languages",
+    "source": "mozillaaddons",
+    "prefix": "amo-languages-"
+  },
+  {
+    "id": "amo-media",
+    "file": "amo-media.json.gz",
+    "domain": "media",
+    "source": "mozillaaddons",
+    "prefix": "amo-media-"
+  },
+  {
+    "id": "amo-productivity",
+    "file": "amo-productivity.json.gz",
+    "domain": "productivity",
+    "source": "mozillaaddons",
+    "prefix": "amo-productivity-"
+  },
+  {
+    "id": "amo-security",
+    "file": "amo-security.json.gz",
+    "domain": "security",
+    "source": "mozillaaddons",
+    "prefix": "amo-security-"
+  },
+  {
     "id": "apisguru-ai",
     "file": "apisguru-ai.json.gz",
     "domain": "ai",
