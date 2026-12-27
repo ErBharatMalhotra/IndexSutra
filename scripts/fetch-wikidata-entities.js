@@ -26,6 +26,7 @@ async function query(classId,prefix='',exact=false){
    await sleep(Math.max(1500,(Date.now()-start)*1.2));
    return rows;
   }
+  if([500,502,504].includes(response.status) && !exact){await sleep(15000);return null;}
   if(![429,500,502,503,504].includes(response.status))throw Error('Wikidata HTTP '+response.status);
   await sleep(Math.max(Number(response.headers.get('retry-after'))*1000 || 0,15000*(attempt+1)));
  }
@@ -33,7 +34,7 @@ async function query(classId,prefix='',exact=false){
 }
 async function collect(id,prefix='',exact=false){
  const rows=await query(id,prefix,exact);
- if(rows.length<100001)return rows.map(r=>[r.item.value.split('/').at(-1),r.label.value]);
+ if(rows && rows.length<100001)return rows.map(r=>[r.item.value.split('/').at(-1),r.label.value]);
  if(exact || prefix.length>12)throw Error('Unbounded Wikidata partition');
  const all=[];
  if(prefix)for(const row of await collect(id,prefix,true))all.push(row);

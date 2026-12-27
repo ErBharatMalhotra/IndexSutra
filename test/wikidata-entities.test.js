@@ -25,4 +25,6 @@ test('Wikidata entity packs match the snapshot and deduplicate item IDs',async()
  }
  const m=read('data/wikidata-entities-manifest.json');
  assert.equal(ids.size,m.indexed);assert.deepEqual(domains,m.domains);
+ const {DOMAINS}=await import('../src/catalog.js');
+ for(const domain of Object.keys(DOMAINS))assert.ok(domains[domain]>0,domain);
 });

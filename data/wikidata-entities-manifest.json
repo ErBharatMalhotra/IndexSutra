@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-27T14:17:58.378Z",
-  "indexed": 271949,
+  "checkedAt": "2026-12-27T14:51:51.936Z",
+  "indexed": 630151,
   "domains": {
     "gaming": 178640,
     "development": 723,
@@ -19,7 +19,24 @@
     "data": 121,
     "infrastructure": 152,
     "science": 111,
-    "media": 658
+    "media": 658,
+    "history": 17101,
+    "government": 19159,
+    "law": 16601,
+    "health": 26856,
+    "environment": 4206,
+    "engineering": 93,
+    "transport": 90784,
+    "energy": 954,
+    "languages": 393,
+    "reading": 50478,
+    "education": 13540,
+    "productivity": 93,
+    "general": 56921,
+    "security": 139,
+    "geography": 8349,
+    "biology": 42558,
+    "geology": 9977
   },
   "counts": {
     "Q7889": 174482,
@@ -53,7 +70,53 @@
     "Q671224": 152,
     "Q33506": 33140,
     "Q3099911": 111,
-    "Q201658": 658
+    "Q201658": 658,
+    "Q166118": 12117,
+    "Q16735822": 1421,
+    "Q5774403": 3328,
+    "Q327333": 17648,
+    "Q192350": 1511,
+    "Q1321960": 859,
+    "Q41487": 759,
+    "Q66737615": 45,
+    "Q16917": 26212,
+    "Q46169": 2076,
+    "Q167346": 2040,
+    "Q106760956": 93,
+    "Q7834360": 3,
+    "Q1341230": 1,
+    "Q2093358": 87,
+    "Q22806": 211,
+    "Q28564": 45879,
+    "Q3918": 13540,
+    "Q4959031": 152,
+    "Q190752": 175,
+    "Q32766": 46,
+    "Q1865205": 13,
+    "Q6503186": 6,
+    "Q27031009": 24,
+    "Q856234": 4388,
+    "Q167035": 46,
+    "Q5155929": 21,
+    "Q2933820": 7,
+    "Q1568118": 10,
+    "Q84177695": 1,
+    "Q7805487": 6,
+    "Q1427675": 2,
+    "Q163740": 56921,
+    "Q93249": 90,
+    "Q1281199": 49,
+    "Q12136": 599,
+    "Q2334719": 14591,
+    "Q13418847": 211,
+    "Q8192": 306,
+    "Q159719": 953,
+    "Q55488": 90781,
+    "Q515": 8349,
+    "Q2996394": 42558,
+    "Q7946": 1,
+    "Q736917": 9976,
+    "Q1785733": 90
   },
   "snapshots": {
     "Q7889": {
@@ -215,6 +278,236 @@
       "label": "film genre",
       "count": 660,
       "checkedAt": "2026-12-27T14:16:59.976Z"
+    },
+    "Q166118": {
+      "label": "archive",
+      "count": 12816,
+      "checkedAt": "2026-12-27T14:48:05.893Z"
+    },
+    "Q16735822": {
+      "label": "history museum",
+      "count": 2153,
+      "checkedAt": "2026-12-27T14:48:09.456Z"
+    },
+    "Q5774403": {
+      "label": "historical society",
+      "count": 3941,
+      "checkedAt": "2026-12-27T14:48:14.161Z"
+    },
+    "Q327333": {
+      "label": "government agency",
+      "count": 18213,
+      "checkedAt": "2026-12-27T14:48:19.757Z"
+    },
+    "Q192350": {
+      "label": "ministry",
+      "count": 2054,
+      "checkedAt": "2026-12-27T14:48:22.679Z"
+    },
+    "Q1321960": {
+      "label": "law school",
+      "count": 1030,
+      "checkedAt": "2026-12-27T14:48:25.311Z"
+    },
+    "Q41487": {
+      "label": "court",
+      "count": 856,
+      "checkedAt": "2026-12-27T14:48:27.910Z"
+    },
+    "Q66737615": {
+      "label": "institute for medical research",
+      "count": 80,
+      "checkedAt": "2026-12-27T14:48:29.911Z"
+    },
+    "Q16917": {
+      "label": "hospital",
+      "count": 26728,
+      "checkedAt": "2026-12-27T14:48:34.773Z"
+    },
+    "Q46169": {
+      "label": "national park",
+      "count": 2461,
+      "checkedAt": "2026-12-27T14:48:37.881Z"
+    },
+    "Q167346": {
+      "label": "botanical garden",
+      "count": 2533,
+      "checkedAt": "2026-12-27T14:48:41.380Z"
+    },
+    "Q106760956": {
+      "label": "engineering society",
+      "count": 133,
+      "checkedAt": "2026-12-27T14:48:43.400Z"
+    },
+    "Q7834360": {
+      "label": "transportation authority",
+      "count": 26,
+      "checkedAt": "2026-12-27T14:48:45.323Z"
+    },
+    "Q1341230": {
+      "label": "energy agency",
+      "count": 3,
+      "checkedAt": "2026-12-27T14:48:47.130Z"
+    },
+    "Q2093358": {
+      "label": "language regulator",
+      "count": 160,
+      "checkedAt": "2026-12-27T14:48:49.178Z"
+    },
+    "Q22806": {
+      "label": "national library",
+      "count": 333,
+      "checkedAt": "2026-12-27T14:48:52.127Z"
+    },
+    "Q28564": {
+      "label": "public library",
+      "count": 46478,
+      "checkedAt": "2026-12-27T14:48:57.639Z"
+    },
+    "Q3918": {
+      "label": "university",
+      "count": 14044,
+      "checkedAt": "2026-12-27T14:49:02.063Z"
+    },
+    "Q4959031": {
+      "label": "appellate court",
+      "count": 209,
+      "checkedAt": "2026-12-27T14:49:04.791Z"
+    },
+    "Q190752": {
+      "label": "supreme court",
+      "count": 259,
+      "checkedAt": "2026-12-27T14:49:10.365Z"
+    },
+    "Q32766": {
+      "label": "constitutional court",
+      "count": 108,
+      "checkedAt": "2026-12-27T14:49:12.842Z"
+    },
+    "Q1865205": {
+      "label": "bar association",
+      "count": 45,
+      "checkedAt": "2026-12-27T14:49:15.575Z"
+    },
+    "Q6503186": {
+      "label": "law commission",
+      "count": 19,
+      "checkedAt": "2026-12-27T14:49:17.817Z"
+    },
+    "Q27031009": {
+      "label": "public archive",
+      "count": 88,
+      "checkedAt": "2026-12-27T14:49:19.850Z"
+    },
+    "Q856234": {
+      "label": "academic library",
+      "count": 4895,
+      "checkedAt": "2026-12-27T14:49:23.708Z"
+    },
+    "Q167035": {
+      "label": "project management software",
+      "count": 86,
+      "checkedAt": "2026-12-27T14:49:25.757Z"
+    },
+    "Q5155929": {
+      "label": "note-taking software",
+      "count": 45,
+      "checkedAt": "2026-12-27T14:49:27.569Z"
+    },
+    "Q2933820": {
+      "label": "digital calendar",
+      "count": 11,
+      "checkedAt": "2026-12-27T14:49:29.613Z"
+    },
+    "Q1568118": {
+      "label": "personal information manager",
+      "count": 20,
+      "checkedAt": "2026-12-27T14:49:31.484Z"
+    },
+    "Q84177695": {
+      "label": "to-do list manager",
+      "count": 21,
+      "checkedAt": "2026-12-27T14:49:33.407Z"
+    },
+    "Q7805487": {
+      "label": "time tracking software",
+      "count": 29,
+      "checkedAt": "2026-12-27T14:49:35.204Z"
+    },
+    "Q1427675": {
+      "label": "knowledge management software",
+      "count": 13,
+      "checkedAt": "2026-12-27T14:49:37.175Z"
+    },
+    "Q163740": {
+      "label": "nonprofit organization",
+      "count": 60435,
+      "checkedAt": "2026-12-27T14:49:58.466Z"
+    },
+    "Q93249": {
+      "label": "antivirus software",
+      "count": 90,
+      "checkedAt": "2026-12-27T14:50:00.795Z"
+    },
+    "Q1281199": {
+      "label": "password manager",
+      "count": 49,
+      "checkedAt": "2026-12-27T14:50:02.626Z"
+    },
+    "Q12136": {
+      "label": "disease",
+      "count": 599,
+      "checkedAt": "2026-12-27T14:50:05.505Z"
+    },
+    "Q2334719": {
+      "label": "legal case",
+      "count": 14594,
+      "checkedAt": "2026-12-27T14:50:09.745Z"
+    },
+    "Q13418847": {
+      "label": "historical event",
+      "count": 211,
+      "checkedAt": "2026-12-27T14:50:13.501Z"
+    },
+    "Q8192": {
+      "label": "writing system",
+      "count": 306,
+      "checkedAt": "2026-12-27T14:50:15.751Z"
+    },
+    "Q159719": {
+      "label": "power station",
+      "count": 955,
+      "checkedAt": "2026-12-27T14:50:20.156Z"
+    },
+    "Q55488": {
+      "label": "railway station",
+      "count": 90817,
+      "checkedAt": "2026-12-27T14:50:37.255Z"
+    },
+    "Q515": {
+      "label": "city",
+      "count": 8379,
+      "checkedAt": "2026-12-27T14:50:47.612Z"
+    },
+    "Q2996394": {
+      "label": "biological process",
+      "count": 42561,
+      "checkedAt": "2026-12-27T14:50:54.124Z"
+    },
+    "Q7946": {
+      "label": "mineral",
+      "count": 1,
+      "checkedAt": "2026-12-27T14:50:56.009Z"
+    },
+    "Q736917": {
+      "label": "geological formation",
+      "count": 9976,
+      "checkedAt": "2026-12-27T14:51:00.129Z"
+    },
+    "Q1785733": {
+      "label": "environmental organization",
+      "count": 729,
+      "checkedAt": "2026-12-27T14:51:02.795Z"
     }
   },
   "scope": "English labels for items directly declaring the selected P31 classes. One listing per item; existing Wikidata website entries are excluded. No subclass inference."
