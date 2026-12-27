@@ -9,6 +9,7 @@ export function coverage(entries) {
     const source = sourceKind(entry);
     for (const counts of [total,domains[domainOf(entry)]]) {
       counts.resources++;
+      if (source==='uscode') counts.usCodeSections=(counts.usCodeSections || 0)+1;
       if (source==='musicbrainz') counts.musicBrainzArtists=(counts.musicBrainzArtists || 0)+1;
       if (source==='cran') counts.cranPackages=(counts.cranPackages || 0)+1;
       if (source==='unescoheritage') counts.unescoHeritageSites=(counts.unescoHeritageSites || 0)+1;

@@ -239,3 +239,7 @@ The [CRAN package index](https://cran.r-project.org/src/contrib/PACKAGES.gz) and
 ## MusicBrainz core artists
 
 The [MusicBrainz core database](https://musicbrainz.org/doc/MusicBrainz_Database/Download) is available under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The importer streams the artist table of the latest official full export using Python 3 standard-library bzip2 and tar support. It indexes typed artist records, excludes the special Various Artists and Deleted Artist placeholders, and shards by the first two MBID characters. It records the snapshot and a locally computed artist-table SHA-256. The full archive signature is not verified. No recordings, images, biographies or supplementary data are imported. Run `npm run import:musicbrainz -- --refresh` for the weekly snapshot.
+
+## United States Code
+
+The [Office of the Law Revision Counsel release](https://uscode.house.gov/download.html) supplies USLM section identifiers and headings. The importer excludes reserved, repealed, transferred and omitted headings, records the release point and locally computed archive SHA-256, and links each section to the official site. Statutory text is not copied. Section links point to the indexed release point. Consult the official text, notes and currency information for legal research. Run `npm run import:uscode -- --refresh` for the weekly check. Python 3 standard-library ZIP and XML support is required.

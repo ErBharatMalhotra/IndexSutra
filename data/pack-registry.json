@@ -5194,6 +5194,377 @@
     "prefix": "uniprot-"
   },
   {
+    "id": "uscode-t1",
+    "file": "uscode-t1.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t1-"
+  },
+  {
+    "id": "uscode-t10",
+    "file": "uscode-t10.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t10-"
+  },
+  {
+    "id": "uscode-t11",
+    "file": "uscode-t11.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t11-"
+  },
+  {
+    "id": "uscode-t12",
+    "file": "uscode-t12.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t12-"
+  },
+  {
+    "id": "uscode-t13",
+    "file": "uscode-t13.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t13-"
+  },
+  {
+    "id": "uscode-t14",
+    "file": "uscode-t14.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t14-"
+  },
+  {
+    "id": "uscode-t15",
+    "file": "uscode-t15.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t15-"
+  },
+  {
+    "id": "uscode-t16",
+    "file": "uscode-t16.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t16-"
+  },
+  {
+    "id": "uscode-t17",
+    "file": "uscode-t17.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t17-"
+  },
+  {
+    "id": "uscode-t18",
+    "file": "uscode-t18.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t18-"
+  },
+  {
+    "id": "uscode-t19",
+    "file": "uscode-t19.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t19-"
+  },
+  {
+    "id": "uscode-t2",
+    "file": "uscode-t2.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t2-"
+  },
+  {
+    "id": "uscode-t20",
+    "file": "uscode-t20.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t20-"
+  },
+  {
+    "id": "uscode-t21",
+    "file": "uscode-t21.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t21-"
+  },
+  {
+    "id": "uscode-t22",
+    "file": "uscode-t22.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t22-"
+  },
+  {
+    "id": "uscode-t23",
+    "file": "uscode-t23.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t23-"
+  },
+  {
+    "id": "uscode-t24",
+    "file": "uscode-t24.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t24-"
+  },
+  {
+    "id": "uscode-t25",
+    "file": "uscode-t25.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t25-"
+  },
+  {
+    "id": "uscode-t26",
+    "file": "uscode-t26.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t26-"
+  },
+  {
+    "id": "uscode-t27",
+    "file": "uscode-t27.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t27-"
+  },
+  {
+    "id": "uscode-t28",
+    "file": "uscode-t28.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t28-"
+  },
+  {
+    "id": "uscode-t29",
+    "file": "uscode-t29.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t29-"
+  },
+  {
+    "id": "uscode-t3",
+    "file": "uscode-t3.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t3-"
+  },
+  {
+    "id": "uscode-t30",
+    "file": "uscode-t30.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t30-"
+  },
+  {
+    "id": "uscode-t31",
+    "file": "uscode-t31.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t31-"
+  },
+  {
+    "id": "uscode-t32",
+    "file": "uscode-t32.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t32-"
+  },
+  {
+    "id": "uscode-t33",
+    "file": "uscode-t33.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t33-"
+  },
+  {
+    "id": "uscode-t34",
+    "file": "uscode-t34.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t34-"
+  },
+  {
+    "id": "uscode-t35",
+    "file": "uscode-t35.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t35-"
+  },
+  {
+    "id": "uscode-t36",
+    "file": "uscode-t36.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t36-"
+  },
+  {
+    "id": "uscode-t37",
+    "file": "uscode-t37.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t37-"
+  },
+  {
+    "id": "uscode-t38",
+    "file": "uscode-t38.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t38-"
+  },
+  {
+    "id": "uscode-t39",
+    "file": "uscode-t39.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t39-"
+  },
+  {
+    "id": "uscode-t4",
+    "file": "uscode-t4.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t4-"
+  },
+  {
+    "id": "uscode-t40",
+    "file": "uscode-t40.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t40-"
+  },
+  {
+    "id": "uscode-t41",
+    "file": "uscode-t41.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t41-"
+  },
+  {
+    "id": "uscode-t42",
+    "file": "uscode-t42.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t42-"
+  },
+  {
+    "id": "uscode-t43",
+    "file": "uscode-t43.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t43-"
+  },
+  {
+    "id": "uscode-t44",
+    "file": "uscode-t44.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t44-"
+  },
+  {
+    "id": "uscode-t45",
+    "file": "uscode-t45.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t45-"
+  },
+  {
+    "id": "uscode-t46",
+    "file": "uscode-t46.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t46-"
+  },
+  {
+    "id": "uscode-t47",
+    "file": "uscode-t47.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t47-"
+  },
+  {
+    "id": "uscode-t48",
+    "file": "uscode-t48.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t48-"
+  },
+  {
+    "id": "uscode-t49",
+    "file": "uscode-t49.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t49-"
+  },
+  {
+    "id": "uscode-t5",
+    "file": "uscode-t5.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t5-"
+  },
+  {
+    "id": "uscode-t50",
+    "file": "uscode-t50.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t50-"
+  },
+  {
+    "id": "uscode-t51",
+    "file": "uscode-t51.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t51-"
+  },
+  {
+    "id": "uscode-t52",
+    "file": "uscode-t52.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t52-"
+  },
+  {
+    "id": "uscode-t54",
+    "file": "uscode-t54.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t54-"
+  },
+  {
+    "id": "uscode-t6",
+    "file": "uscode-t6.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t6-"
+  },
+  {
+    "id": "uscode-t7",
+    "file": "uscode-t7.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t7-"
+  },
+  {
+    "id": "uscode-t8",
+    "file": "uscode-t8.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t8-"
+  },
+  {
+    "id": "uscode-t9",
+    "file": "uscode-t9.json.gz",
+    "domain": "law",
+    "source": "uscode",
+    "prefix": "uscode-t9-"
+  },
+  {
     "id": "usgs-2000",
     "file": "usgs-2000.json.gz",
     "domain": "geology",

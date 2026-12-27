@@ -78,7 +78,8 @@
     "import:crossref-licensed": "node scripts/import-crossref-licensed.js",
     "import:unesco-heritage": "node scripts/import-unesco-heritage.js",
     "import:cran": "node scripts/import-cran.js",
-    "import:musicbrainz": "node scripts/import-musicbrainz.js"
+    "import:musicbrainz": "node scripts/import-musicbrainz.js",
+    "import:uscode": "node scripts/import-uscode.js"
   },
   "devDependencies": {
     "fflate": "^0.8.4",

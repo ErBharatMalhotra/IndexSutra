@@ -1,4 +1,5 @@
 export const SOURCES = {
+  uscode:'United States Code',
   musicbrainz:'MusicBrainz core artist data',
   cran:'CRAN R packages',
   unescoheritage:'UNESCO World Heritage List',
@@ -27,6 +28,7 @@ export const SOURCES = {
   worldbank:'World Bank', worldbankprojects:'World Bank Projects', census:'U.S. Census Bureau', openlibrary:'Open Library', eudata:'European data portal', federalregister:'Federal Register', met:'Metropolitan Museum of Art', fooddata:'USDA FoodData Central', glottolog:'Glottolog', geonames:'GeoNames', wikidata:'Wikidata', curated:'Curated lists', community:'Other submissions'
 };
 export function sourceKind(entry) {
+  if (entry.usCodeSource) return 'uscode';
   if (entry.musicbrainzSource) return 'musicbrainz';
   if (entry.cranSource) return 'cran';
   if (entry.unescoHeritageSource) return 'unescoheritage';
