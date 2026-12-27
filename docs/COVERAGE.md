@@ -227,3 +227,7 @@ Popularity does not establish safety. Permissions, licensing and pricing
 must be checked on the listing. No extension code, images or descriptions
 are copied. Run npm run import:mozilla-addons -- --refresh weekly.
 
+
+## UNESCO World Heritage List
+
+The UNESCO DataHub [World Heritage List](https://data.unesco.org/explore/dataset/whc001/) provides site names, inscription years, countries, categories and coordinates under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). IndexSutra selects and reformats these fields, credits UNESCO on each record, and excludes images and descriptive essays. The adapted UNESCO metadata remains available under CC BY-SA 4.0. The importer checks the source license before refreshing. Run `npm run import:unesco-heritage -- --refresh` for the weekly snapshot.

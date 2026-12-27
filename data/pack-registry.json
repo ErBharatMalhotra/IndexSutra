@@ -3136,6 +3136,27 @@
     "prefix": "ukdata-travel-dataset-"
   },
   {
+    "id": "unesco-heritage-environment",
+    "file": "unesco-heritage-environment.json.gz",
+    "domain": "environment",
+    "source": "unescoheritage",
+    "prefix": "unesco-heritage-"
+  },
+  {
+    "id": "unesco-heritage-geography",
+    "file": "unesco-heritage-geography.json.gz",
+    "domain": "geography",
+    "source": "unescoheritage",
+    "prefix": "unesco-heritage-"
+  },
+  {
+    "id": "unesco-heritage-history",
+    "file": "unesco-heritage-history.json.gz",
+    "domain": "history",
+    "source": "unescoheritage",
+    "prefix": "unesco-heritage-"
+  },
+  {
     "id": "uniprot-0",
     "file": "uniprot-0.json.gz",
     "domain": "biology",
