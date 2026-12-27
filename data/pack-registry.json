@@ -1596,6 +1596,237 @@
     "prefix": "nvd-cve-2026-"
   },
   {
+    "id": "oawork-agriculture",
+    "file": "oawork-agriculture.json.gz",
+    "domain": "agriculture",
+    "source": "openalexworks",
+    "prefix": "oawork-agriculture-"
+  },
+  {
+    "id": "oawork-ai",
+    "file": "oawork-ai.json.gz",
+    "domain": "ai",
+    "source": "openalexworks",
+    "prefix": "oawork-ai-"
+  },
+  {
+    "id": "oawork-arts",
+    "file": "oawork-arts.json.gz",
+    "domain": "arts",
+    "source": "openalexworks",
+    "prefix": "oawork-arts-"
+  },
+  {
+    "id": "oawork-astronomy",
+    "file": "oawork-astronomy.json.gz",
+    "domain": "astronomy",
+    "source": "openalexworks",
+    "prefix": "oawork-astronomy-"
+  },
+  {
+    "id": "oawork-biology",
+    "file": "oawork-biology.json.gz",
+    "domain": "biology",
+    "source": "openalexworks",
+    "prefix": "oawork-biology-"
+  },
+  {
+    "id": "oawork-business",
+    "file": "oawork-business.json.gz",
+    "domain": "business",
+    "source": "openalexworks",
+    "prefix": "oawork-business-"
+  },
+  {
+    "id": "oawork-data",
+    "file": "oawork-data.json.gz",
+    "domain": "data",
+    "source": "openalexworks",
+    "prefix": "oawork-data-"
+  },
+  {
+    "id": "oawork-design",
+    "file": "oawork-design.json.gz",
+    "domain": "design",
+    "source": "openalexworks",
+    "prefix": "oawork-design-"
+  },
+  {
+    "id": "oawork-development",
+    "file": "oawork-development.json.gz",
+    "domain": "development",
+    "source": "openalexworks",
+    "prefix": "oawork-development-"
+  },
+  {
+    "id": "oawork-education",
+    "file": "oawork-education.json.gz",
+    "domain": "education",
+    "source": "openalexworks",
+    "prefix": "oawork-education-"
+  },
+  {
+    "id": "oawork-energy",
+    "file": "oawork-energy.json.gz",
+    "domain": "energy",
+    "source": "openalexworks",
+    "prefix": "oawork-energy-"
+  },
+  {
+    "id": "oawork-engineering",
+    "file": "oawork-engineering.json.gz",
+    "domain": "engineering",
+    "source": "openalexworks",
+    "prefix": "oawork-engineering-"
+  },
+  {
+    "id": "oawork-environment",
+    "file": "oawork-environment.json.gz",
+    "domain": "environment",
+    "source": "openalexworks",
+    "prefix": "oawork-environment-"
+  },
+  {
+    "id": "oawork-finance",
+    "file": "oawork-finance.json.gz",
+    "domain": "finance",
+    "source": "openalexworks",
+    "prefix": "oawork-finance-"
+  },
+  {
+    "id": "oawork-food",
+    "file": "oawork-food.json.gz",
+    "domain": "food",
+    "source": "openalexworks",
+    "prefix": "oawork-food-"
+  },
+  {
+    "id": "oawork-general",
+    "file": "oawork-general.json.gz",
+    "domain": "general",
+    "source": "openalexworks",
+    "prefix": "oawork-general-"
+  },
+  {
+    "id": "oawork-geography",
+    "file": "oawork-geography.json.gz",
+    "domain": "geography",
+    "source": "openalexworks",
+    "prefix": "oawork-geography-"
+  },
+  {
+    "id": "oawork-geology",
+    "file": "oawork-geology.json.gz",
+    "domain": "geology",
+    "source": "openalexworks",
+    "prefix": "oawork-geology-"
+  },
+  {
+    "id": "oawork-government",
+    "file": "oawork-government.json.gz",
+    "domain": "government",
+    "source": "openalexworks",
+    "prefix": "oawork-government-"
+  },
+  {
+    "id": "oawork-health",
+    "file": "oawork-health.json.gz",
+    "domain": "health",
+    "source": "openalexworks",
+    "prefix": "oawork-health-"
+  },
+  {
+    "id": "oawork-history",
+    "file": "oawork-history.json.gz",
+    "domain": "history",
+    "source": "openalexworks",
+    "prefix": "oawork-history-"
+  },
+  {
+    "id": "oawork-infrastructure",
+    "file": "oawork-infrastructure.json.gz",
+    "domain": "infrastructure",
+    "source": "openalexworks",
+    "prefix": "oawork-infrastructure-"
+  },
+  {
+    "id": "oawork-languages",
+    "file": "oawork-languages.json.gz",
+    "domain": "languages",
+    "source": "openalexworks",
+    "prefix": "oawork-languages-"
+  },
+  {
+    "id": "oawork-law",
+    "file": "oawork-law.json.gz",
+    "domain": "law",
+    "source": "openalexworks",
+    "prefix": "oawork-law-"
+  },
+  {
+    "id": "oawork-media",
+    "file": "oawork-media.json.gz",
+    "domain": "media",
+    "source": "openalexworks",
+    "prefix": "oawork-media-"
+  },
+  {
+    "id": "oawork-mobile",
+    "file": "oawork-mobile.json.gz",
+    "domain": "mobile",
+    "source": "openalexworks",
+    "prefix": "oawork-mobile-"
+  },
+  {
+    "id": "oawork-productivity",
+    "file": "oawork-productivity.json.gz",
+    "domain": "productivity",
+    "source": "openalexworks",
+    "prefix": "oawork-productivity-"
+  },
+  {
+    "id": "oawork-reading",
+    "file": "oawork-reading.json.gz",
+    "domain": "reading",
+    "source": "openalexworks",
+    "prefix": "oawork-reading-"
+  },
+  {
+    "id": "oawork-science",
+    "file": "oawork-science.json.gz",
+    "domain": "science",
+    "source": "openalexworks",
+    "prefix": "oawork-science-"
+  },
+  {
+    "id": "oawork-security",
+    "file": "oawork-security.json.gz",
+    "domain": "security",
+    "source": "openalexworks",
+    "prefix": "oawork-security-"
+  },
+  {
+    "id": "oawork-sports",
+    "file": "oawork-sports.json.gz",
+    "domain": "sports",
+    "source": "openalexworks",
+    "prefix": "oawork-sports-"
+  },
+  {
+    "id": "oawork-transport",
+    "file": "oawork-transport.json.gz",
+    "domain": "transport",
+    "source": "openalexworks",
+    "prefix": "oawork-transport-"
+  },
+  {
+    "id": "oawork-travel",
+    "file": "oawork-travel.json.gz",
+    "domain": "travel",
+    "source": "openalexworks",
+    "prefix": "oawork-travel-"
+  },
+  {
     "id": "olwork-agriculture",
     "file": "olwork-agriculture.json.gz",
     "domain": "agriculture",

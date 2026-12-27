@@ -191,3 +191,17 @@ Some casks are proprietary or paid. Package availability does not establish
 pricing or software safety. No binaries or installation scripts are copied.
 Run `npm run import:homebrew -- --refresh` for the weekly refresh.
 
+## OpenAlex article metadata
+
+OpenAlex releases its metadata under CC0. IndexSutra samples DOI-bearing
+articles across domains represented in the OpenAlex topic catalog. Topic
+filters span subfields and results are ordered by citation count, which favors
+established literature. Retracted records and correction notices are excluded
+when importing. Open access is reported by OpenAlex and does not establish
+article reuse rights or validity. Existing Crossref and DataCite DOI listings
+are excluded. No abstracts or article text are copied.
+
+Run npm run import:openalex-works -- --refresh to refresh a rotating subset
+of domains. An optional OPENALEX_API_KEY provides a dedicated API budget.
+See https://help.openalex.org/access/pricing/ for terms.
+

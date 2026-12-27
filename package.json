@@ -60,6 +60,7 @@
     "import:canada": "node scripts/import-canada-data.js",
     "import:ukdata": "node scripts/import-uk-data.js",
     "import:openalex": "node scripts/import-openalex.js",
+    "import:openalex-works": "node scripts/import-openalex-works.js",
     "import:doaj-journals": "node scripts/import-doaj-journals.js",
     "download:openlibrary-dump": "node scripts/download-openlibrary-dump.js",
     "import:openlibrary-dump": "node scripts/import-openlibrary-dump.js",
