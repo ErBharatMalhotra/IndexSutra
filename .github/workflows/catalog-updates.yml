@@ -65,6 +65,7 @@ jobs:
           npm run import:homebrew -- --refresh
           npm run import:mozilla-addons -- --refresh
           npm run import:godot-assets -- --refresh
+          npm run import:fdroid -- --refresh
           npm run import:eia -- --refresh
           npm run import:uscode -- --refresh
           npm run import:musicbrainz -- --refresh

@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-12-27T12:33:10.585Z",
+  "indexed": 5181,
+  "domains": {
+    "media": 479,
+    "mobile": 3581,
+    "development": 140,
+    "security": 268,
+    "design": 107,
+    "health": 243,
+    "education": 363
+  },
+  "indexSha256": "3e3a9cade2fbf1b9d3e99a8137dad5627220bdd4f09918d9bbd321ca7e57e8ff",
+  "repositoryTimestamp": 1798305018932,
+  "signingKeyFingerprint": "43238D512C1E5EB2D6569F4A3AFBF5523418B82E0A3ED1552770ABB9A9C9CCAB",
+  "scope": "Official F-Droid repository application metadata only; app licenses vary. Pricing is not inferred."
+}

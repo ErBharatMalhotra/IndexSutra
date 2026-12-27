@@ -4319,6 +4319,55 @@
     "prefix": "eia-steo-f-"
   },
   {
+    "id": "fdroid-design",
+    "file": "fdroid-design.json.gz",
+    "domain": "design",
+    "source": "fdroid",
+    "prefix": "fdroid-design-"
+  },
+  {
+    "id": "fdroid-development",
+    "file": "fdroid-development.json.gz",
+    "domain": "development",
+    "source": "fdroid",
+    "prefix": "fdroid-development-"
+  },
+  {
+    "id": "fdroid-education",
+    "file": "fdroid-education.json.gz",
+    "domain": "education",
+    "source": "fdroid",
+    "prefix": "fdroid-education-"
+  },
+  {
+    "id": "fdroid-health",
+    "file": "fdroid-health.json.gz",
+    "domain": "health",
+    "source": "fdroid",
+    "prefix": "fdroid-health-"
+  },
+  {
+    "id": "fdroid-media",
+    "file": "fdroid-media.json.gz",
+    "domain": "media",
+    "source": "fdroid",
+    "prefix": "fdroid-media-"
+  },
+  {
+    "id": "fdroid-mobile",
+    "file": "fdroid-mobile.json.gz",
+    "domain": "mobile",
+    "source": "fdroid",
+    "prefix": "fdroid-mobile-"
+  },
+  {
+    "id": "fdroid-security",
+    "file": "fdroid-security.json.gz",
+    "domain": "security",
+    "source": "fdroid",
+    "prefix": "fdroid-security-"
+  },
+  {
     "id": "godot-design",
     "file": "godot-design.json.gz",
     "domain": "design",
