@@ -42,7 +42,7 @@ for(const [domain,rows] of groups){
  rows.sort((a,b)=>a.id.localeCompare(b.id));
  const id='unesco-heritage-'+domain,file=id+'.json.gz';
  await writeFile(join(root,'data/indexes',file),gzipSync(JSON.stringify(rows)));
- specs.push({id,file,domain,source:'unescoheritage',prefix:'unesco-heritage-'});
+ specs.push({id,file,domain,source:'unescoheritage',prefix:id+'-'});
 }
 await replaceSourcePacks('unescoheritage',specs);
 for(const p of old)if(!specs.some(s=>s.file===p.file) && /^unesco-heritage-[a-z0-9-]+\.json\.gz$/.test(p.file))

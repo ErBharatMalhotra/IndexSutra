@@ -13,8 +13,8 @@ export function heritageRecord(item){
   const point=item.geo_point_2d;
   const coordinates=Number.isFinite(point?.lat) && Number.isFinite(point?.lon) &&
     Math.abs(point.lat)<=90 && Math.abs(point.lon)<=180 ? {lat:point.lat,lon:point.lon}:null;
-  return {id:'unesco-heritage-'+id,name:name.slice(0,500),type:'reference',domain,virtual:true,
-    pack:'unesco-heritage-'+domain,summary:('UNESCO World Heritage Site Â· '+category+' Â· '+countries.join(', ')+' Â· Inscribed '+year).slice(0,240),
+  return {id:'unesco-heritage-'+domain+'-'+id,name:name.slice(0,500),type:'reference',domain,virtual:true,
+    pack:'unesco-heritage-'+domain,summary:('UNESCO World Heritage Site · '+category+' · '+countries.join(', ')+' · Inscribed '+year).slice(0,240),
     url:'https://whc.unesco.org/en/list/'+id+'/',source:'https://data.unesco.org/explore/dataset/whc001/?refine=id_no%3A'+id,
     tags:[domain,'unesco','heritage',category.toLowerCase()],pricing:'unknown',reviewedAt:null,
     unescoHeritageSource:{id,category,year,countries,codes,coordinates,region:String(item.region || '').slice(0,100),
