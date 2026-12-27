@@ -8,6 +8,9 @@
     "node": ">=20"
   },
   "scripts": {
+    "hydrate": "node scripts/hydrate-packs.js",
+    "pretest": "npm run hydrate",
+    "prevalidate": "npm run hydrate",
     "dev": "node scripts/dev.js",
     "build": "node scripts/build.js",
     "start": "node scripts/serve.js",

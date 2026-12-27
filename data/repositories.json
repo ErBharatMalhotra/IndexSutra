@@ -1,0 +1,17 @@
+[
+  {
+    "repository": "ErBharatMalhotra/IndexSutra-Tech",
+    "revision": "3f23ba15e9e132695471c9e6378e48f168b4161e",
+    "domains": ["ai","development","security","design","gaming","productivity","data","infrastructure","mobile","business","finance"]
+  },
+  {
+    "repository": "ErBharatMalhotra/IndexSutra-Science",
+    "revision": "72128b16c656b2d8477c79edaf406f84f35cc239",
+    "domains": ["science","health","biology","geology","astronomy","environment","agriculture","engineering","energy","food"]
+  },
+  {
+    "repository": "ErBharatMalhotra/IndexSutra-World",
+    "revision": "4fe3500b7aebe9f9d2a6bd17cd4a996a77832c53",
+    "domains": ["education","media","reading","lifestyle","general","law","travel","sports","arts","history","government","languages","transport","geography"]
+  }
+]

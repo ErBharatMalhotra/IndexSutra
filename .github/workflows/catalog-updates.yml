@@ -15,6 +15,7 @@ jobs:
         with:
           node-version: 22
       - run: npm ci
+      - run: npm run hydrate
       - name: Check for an existing proposal
         id: pending
         env:
@@ -72,8 +73,22 @@ jobs:
           npm run review -- propose 32
           npm run validate
           npm test
-      - name: Open draft pull request
+      - name: Prepare versioned data repository proposals
         if: steps.pending.outputs.count == '0'
+        id: data_proposal
+        env:
+          INDEXSUTRA_DATA_TOKEN: ${{ secrets.INDEXSUTRA_DATA_TOKEN }}
+        run: node scripts/propose-data-repos.js
+      - name: Upload pending data changes for review
+        if: steps.data_proposal.outputs.ready == 'false'
+        uses: actions/upload-artifact@v4
+        with:
+          name: catalog-data-proposal
+          path: .cache/data-proposal
+          include-hidden-files: true
+          retention-days: 14
+      - name: Open draft pull request
+        if: steps.pending.outputs.count == '0' && steps.data_proposal.outputs.ready == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           COMMIT_NAME: ${{ vars.CATALOG_COMMIT_NAME }}

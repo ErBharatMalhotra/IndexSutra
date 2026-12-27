@@ -10,6 +10,10 @@ An optional external search sends the entered query to Crossref, DataCite and Op
 
 ## Run locally
 
+Catalog packs are stored in three versioned data repositories. Run
+`npm run hydrate` after cloning to fetch and verify the pinned packs.
+See [Data repositories](docs/DATA-REPOSITORIES.md) for the layout and update process.
+
 Requirements are Node.js 20+, Git and npm. The site itself needs no paid service.
 
 ```sh

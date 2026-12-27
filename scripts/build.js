@@ -10,7 +10,11 @@ import { createBuildStats, recordCopiedFiles } from '../src/build-stats.js';
 import { scanPackedBuild } from '../src/packed-build.js';
 import { resourceIdentifiers } from '../public/resource-identifiers.js';
 import { qualityPage } from '../src/quality-report.js';
+import { hydratePacks } from './hydrate-packs.js';
+import { repositoryForDomain, packUrl } from '../src/data-repositories.js';
 const { readFile } = await import('node:fs/promises');
+await hydratePacks();
+const dataRepositories = JSON.parse(await readFile(join(root,'data','repositories.json'),'utf8'));
 const packRegistry = JSON.parse(await readFile(join(root,'data','pack-registry.json'),'utf8'));
 const entries = await loadCatalog({excludeIndexes:packRegistry.map(p=>p.file)});
 if (entries.some(e=>e.pack)) throw Error('Unregistered catalog pack');
@@ -19,9 +23,6 @@ const legacyEntries = entries.filter(e => !isVirtualResource(e));
 const virtualEntries = entries.filter(e => isVirtualResource(e) && !e.pack);
 const contributors = JSON.parse(await readFile(join(root,'data','contributors.json'),'utf8'));
 const remotePacks = process.env.INDEXSUTRA_PACK_REMOTE === '1';
-const repo = process.env.GITHUB_REPOSITORY, sha = process.env.GITHUB_SHA;
-if (remotePacks && (!/^[\w.-]+\/[\w.-]+$/.test(repo || '') || !/^[a-f0-9]{40}$/.test(sha || '')))
-  throw Error('Remote packs require a GitHub repository and full commit SHA');
 for (const c of contributors) if (!/^[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,37}[a-zA-Z0-9])?$/.test(c.handle)) throw Error('Invalid contributor handle');
 const dist = join(root, 'dist');
 await rm(dist, { recursive: true, force: true });
@@ -42,7 +43,7 @@ for (const spec of packRegistry) {
   if (!/^[a-z0-9-]+$/.test(spec.id) || !/^[a-z0-9-]+\.json\.gz$/.test(spec.file) ||
       !Object.hasOwn(DOMAINS,spec.domain) || !Object.hasOwn(SOURCES,spec.source)) throw Error('Invalid pack registry');
   const url = remotePacks
-    ? 'https://raw.githubusercontent.com/' + repo + '/' + sha + '/data/indexes/' + spec.file
+    ? packUrl(repositoryForDomain(dataRepositories,spec.domain),spec.file)
     : './packs/' + spec.file;
   packs.find(p=>p.id===spec.id).url=url;
   if (!remotePacks) await write('packs/' + spec.file,await readFile(join(root,'data/indexes',spec.file)));
