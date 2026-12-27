@@ -112,6 +112,118 @@
     "prefix": "apisguru-transport-"
   },
   {
+    "id": "brew-ai",
+    "file": "brew-ai.json.gz",
+    "domain": "ai",
+    "source": "homebrew",
+    "prefix": "brew-ai-"
+  },
+  {
+    "id": "brew-data",
+    "file": "brew-data.json.gz",
+    "domain": "data",
+    "source": "homebrew",
+    "prefix": "brew-data-"
+  },
+  {
+    "id": "brew-design",
+    "file": "brew-design.json.gz",
+    "domain": "design",
+    "source": "homebrew",
+    "prefix": "brew-design-"
+  },
+  {
+    "id": "brew-development",
+    "file": "brew-development.json.gz",
+    "domain": "development",
+    "source": "homebrew",
+    "prefix": "brew-development-"
+  },
+  {
+    "id": "brew-education",
+    "file": "brew-education.json.gz",
+    "domain": "education",
+    "source": "homebrew",
+    "prefix": "brew-education-"
+  },
+  {
+    "id": "brew-engineering",
+    "file": "brew-engineering.json.gz",
+    "domain": "engineering",
+    "source": "homebrew",
+    "prefix": "brew-engineering-"
+  },
+  {
+    "id": "brew-finance",
+    "file": "brew-finance.json.gz",
+    "domain": "finance",
+    "source": "homebrew",
+    "prefix": "brew-finance-"
+  },
+  {
+    "id": "brew-gaming",
+    "file": "brew-gaming.json.gz",
+    "domain": "gaming",
+    "source": "homebrew",
+    "prefix": "brew-gaming-"
+  },
+  {
+    "id": "brew-geography",
+    "file": "brew-geography.json.gz",
+    "domain": "geography",
+    "source": "homebrew",
+    "prefix": "brew-geography-"
+  },
+  {
+    "id": "brew-health",
+    "file": "brew-health.json.gz",
+    "domain": "health",
+    "source": "homebrew",
+    "prefix": "brew-health-"
+  },
+  {
+    "id": "brew-infrastructure",
+    "file": "brew-infrastructure.json.gz",
+    "domain": "infrastructure",
+    "source": "homebrew",
+    "prefix": "brew-infrastructure-"
+  },
+  {
+    "id": "brew-media",
+    "file": "brew-media.json.gz",
+    "domain": "media",
+    "source": "homebrew",
+    "prefix": "brew-media-"
+  },
+  {
+    "id": "brew-mobile",
+    "file": "brew-mobile.json.gz",
+    "domain": "mobile",
+    "source": "homebrew",
+    "prefix": "brew-mobile-"
+  },
+  {
+    "id": "brew-productivity",
+    "file": "brew-productivity.json.gz",
+    "domain": "productivity",
+    "source": "homebrew",
+    "prefix": "brew-productivity-"
+  },
+  {
+    "id": "brew-science",
+    "file": "brew-science.json.gz",
+    "domain": "science",
+    "source": "homebrew",
+    "prefix": "brew-science-"
+  },
+  {
+    "id": "brew-security",
+    "file": "brew-security.json.gz",
+    "domain": "security",
+    "source": "homebrew",
+    "prefix": "brew-security-"
+  },
+  {
     "id": "canada-agriculture",
     "file": "canada-agriculture.json.gz",
     "domain": "agriculture",

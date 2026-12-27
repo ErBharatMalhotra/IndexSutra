@@ -181,3 +181,13 @@ The [World Bank terms](https://data.worldbank.org/summary-terms-of-use) generall
 permit CC BY 4.0 reuse with exceptions. Check indicator metadata for third-party terms.
 Run `npm run import:worldbank-catalog -- --refresh` for the weekly refresh.
 
+## Homebrew formulae and casks
+
+The [Homebrew JSON APIs](https://formulae.brew.sh/docs/api/) supply package
+identifiers and versions for macOS and Linux formulae and macOS casks.
+Listings refer to Homebrew distribution entries, which may also have packages
+in other distribution catalogs. Disabled and deprecated entries are excluded.
+Some casks are proprietary or paid. Package availability does not establish
+pricing or software safety. No binaries or installation scripts are copied.
+Run `npm run import:homebrew -- --refresh` for the weekly refresh.
+

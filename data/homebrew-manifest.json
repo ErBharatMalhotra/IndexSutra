@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-12-27T06:37:03.482Z",
+  "indexed": 15351,
+  "domains": {
+    "development": 6758,
+    "design": 347,
+    "media": 682,
+    "infrastructure": 767,
+    "mobile": 141,
+    "security": 232,
+    "ai": 40,
+    "gaming": 234,
+    "science": 69,
+    "geography": 24,
+    "data": 250,
+    "finance": 16,
+    "engineering": 26,
+    "health": 11,
+    "education": 15,
+    "productivity": 5739
+  },
+  "sha256": {
+    "formula": "c8d9e00956fde272956926184a32bcd75f368fc8b7b674202ac5af9ece4a76d0",
+    "cask": "5ce2cd267e9b2a82151a7387345bd25c98200f1c8bcad3a7ab635636de8c7d16"
+  },
+  "sources": [
+    "https://formulae.brew.sh/api/formula.json",
+    "https://formulae.brew.sh/api/cask.json"
+  ],
+  "scope": "Homebrew distribution entries, including proprietary casks. Package versions and identifiers only; no binaries."
+}
