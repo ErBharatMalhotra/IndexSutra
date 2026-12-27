@@ -1,0 +1,89 @@
+{
+  "checkedAt": "2026-12-27T13:27:45.364Z",
+  "indexed": 574744,
+  "counts": {
+    "enwikivoyage": 34980,
+    "enwikibooks": 90970,
+    "enwikiversity": 54501,
+    "hiwikivoyage": 248,
+    "hiwikibooks": 2788,
+    "hiwikiversity": 530,
+    "eswikivoyage": 3980,
+    "eswikibooks": 15197,
+    "eswikiversity": 3765,
+    "frwikivoyage": 10268,
+    "frwikibooks": 24826,
+    "frwikiversity": 20148,
+    "dewikivoyage": 21089,
+    "dewikibooks": 40578,
+    "dewikiversity": 53547,
+    "hiwiktionary": 197329
+  },
+  "checksums": {
+    "enwikivoyage": {
+      "date": "20261201",
+      "sha1": "095570bc8ddb9ee1f582625b76b4e1a69d37e577"
+    },
+    "enwikibooks": {
+      "date": "20261201",
+      "sha1": "aa3625325a1fc49ea7ddfb0ec2df8e2f7e032d58"
+    },
+    "enwikiversity": {
+      "date": "20261201",
+      "sha1": "d0161c2089675e9bd5f068e0d19d0834737d6410"
+    },
+    "hiwikivoyage": {
+      "date": "20261201",
+      "sha1": "a5a08a4ce7c091c294cb087a5531f6089235cc6b"
+    },
+    "hiwikibooks": {
+      "date": "20261201",
+      "sha1": "2132f65df98a69a6ff489d70262029c9b799779c"
+    },
+    "hiwikiversity": {
+      "date": "20261201",
+      "sha1": "5de2329c7c6415f07a1c8fc8751d01e7bb4f7129"
+    },
+    "eswikivoyage": {
+      "date": "20261201",
+      "sha1": "835fc74dd40fb8c16797809c3eb3474c694d58ac"
+    },
+    "eswikibooks": {
+      "date": "20261201",
+      "sha1": "fcd33385a91354904c028c3c6948d4eff8d68d7d"
+    },
+    "eswikiversity": {
+      "date": "20261201",
+      "sha1": "bd430e54213a2b7997496818fb926eb059094f8f"
+    },
+    "frwikivoyage": {
+      "date": "20261201",
+      "sha1": "b1a5dc3f0c5859c2fbd52bc55778893a009defeb"
+    },
+    "frwikibooks": {
+      "date": "20261201",
+      "sha1": "82b56f9e98cadfdf28c58b6c2f504580e4a316c3"
+    },
+    "frwikiversity": {
+      "date": "20261201",
+      "sha1": "00f45d4fca37ede2fdd0fa79bec71109b53d9bb4"
+    },
+    "dewikivoyage": {
+      "date": "20261201",
+      "sha1": "20e400a877d10d6e811b1927b25edc471bbc90a1"
+    },
+    "dewikibooks": {
+      "date": "20261201",
+      "sha1": "10ee72ee6b2c754476c07b01597a62bcb255260a"
+    },
+    "dewikiversity": {
+      "date": "20261201",
+      "sha1": "34f7ff992fc2547581edf1f6d1524656c1bd0e99"
+    },
+    "hiwiktionary": {
+      "date": "20261201",
+      "sha1": "5f90a002b2783cf8f19f64525074509a89a5bd4d"
+    }
+  },
+  "scope": "Non-redirect main-namespace page titles from the selected Wikimedia editions. No page content copied; pages include subpages and dictionary entries."
+}

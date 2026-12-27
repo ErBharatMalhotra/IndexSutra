@@ -8447,5 +8447,1797 @@
     "domain": "transport",
     "source": "worldbankcatalog",
     "prefix": "wbcat-transport-"
+  },
+  {
+    "id": "wiki-wikibooks-de-0",
+    "file": "wiki-wikibooks-de-0.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-de-0-"
+  },
+  {
+    "id": "wiki-wikibooks-de-1",
+    "file": "wiki-wikibooks-de-1.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-de-1-"
+  },
+  {
+    "id": "wiki-wikibooks-de-2",
+    "file": "wiki-wikibooks-de-2.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-de-2-"
+  },
+  {
+    "id": "wiki-wikibooks-de-3",
+    "file": "wiki-wikibooks-de-3.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-de-3-"
+  },
+  {
+    "id": "wiki-wikibooks-de-4",
+    "file": "wiki-wikibooks-de-4.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-de-4-"
+  },
+  {
+    "id": "wiki-wikibooks-de-5",
+    "file": "wiki-wikibooks-de-5.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-de-5-"
+  },
+  {
+    "id": "wiki-wikibooks-de-6",
+    "file": "wiki-wikibooks-de-6.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-de-6-"
+  },
+  {
+    "id": "wiki-wikibooks-de-7",
+    "file": "wiki-wikibooks-de-7.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-de-7-"
+  },
+  {
+    "id": "wiki-wikibooks-de-8",
+    "file": "wiki-wikibooks-de-8.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-de-8-"
+  },
+  {
+    "id": "wiki-wikibooks-de-9",
+    "file": "wiki-wikibooks-de-9.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-de-9-"
+  },
+  {
+    "id": "wiki-wikibooks-de-a",
+    "file": "wiki-wikibooks-de-a.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-de-a-"
+  },
+  {
+    "id": "wiki-wikibooks-de-b",
+    "file": "wiki-wikibooks-de-b.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-de-b-"
+  },
+  {
+    "id": "wiki-wikibooks-de-c",
+    "file": "wiki-wikibooks-de-c.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-de-c-"
+  },
+  {
+    "id": "wiki-wikibooks-de-d",
+    "file": "wiki-wikibooks-de-d.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-de-d-"
+  },
+  {
+    "id": "wiki-wikibooks-de-e",
+    "file": "wiki-wikibooks-de-e.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-de-e-"
+  },
+  {
+    "id": "wiki-wikibooks-de-f",
+    "file": "wiki-wikibooks-de-f.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-de-f-"
+  },
+  {
+    "id": "wiki-wikibooks-en-0",
+    "file": "wiki-wikibooks-en-0.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-en-0-"
+  },
+  {
+    "id": "wiki-wikibooks-en-1",
+    "file": "wiki-wikibooks-en-1.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-en-1-"
+  },
+  {
+    "id": "wiki-wikibooks-en-2",
+    "file": "wiki-wikibooks-en-2.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-en-2-"
+  },
+  {
+    "id": "wiki-wikibooks-en-3",
+    "file": "wiki-wikibooks-en-3.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-en-3-"
+  },
+  {
+    "id": "wiki-wikibooks-en-4",
+    "file": "wiki-wikibooks-en-4.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-en-4-"
+  },
+  {
+    "id": "wiki-wikibooks-en-5",
+    "file": "wiki-wikibooks-en-5.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-en-5-"
+  },
+  {
+    "id": "wiki-wikibooks-en-6",
+    "file": "wiki-wikibooks-en-6.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-en-6-"
+  },
+  {
+    "id": "wiki-wikibooks-en-7",
+    "file": "wiki-wikibooks-en-7.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-en-7-"
+  },
+  {
+    "id": "wiki-wikibooks-en-8",
+    "file": "wiki-wikibooks-en-8.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-en-8-"
+  },
+  {
+    "id": "wiki-wikibooks-en-9",
+    "file": "wiki-wikibooks-en-9.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-en-9-"
+  },
+  {
+    "id": "wiki-wikibooks-en-a",
+    "file": "wiki-wikibooks-en-a.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-en-a-"
+  },
+  {
+    "id": "wiki-wikibooks-en-b",
+    "file": "wiki-wikibooks-en-b.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-en-b-"
+  },
+  {
+    "id": "wiki-wikibooks-en-c",
+    "file": "wiki-wikibooks-en-c.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-en-c-"
+  },
+  {
+    "id": "wiki-wikibooks-en-d",
+    "file": "wiki-wikibooks-en-d.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-en-d-"
+  },
+  {
+    "id": "wiki-wikibooks-en-e",
+    "file": "wiki-wikibooks-en-e.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-en-e-"
+  },
+  {
+    "id": "wiki-wikibooks-en-f",
+    "file": "wiki-wikibooks-en-f.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-en-f-"
+  },
+  {
+    "id": "wiki-wikibooks-es-0",
+    "file": "wiki-wikibooks-es-0.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-es-0-"
+  },
+  {
+    "id": "wiki-wikibooks-es-1",
+    "file": "wiki-wikibooks-es-1.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-es-1-"
+  },
+  {
+    "id": "wiki-wikibooks-es-2",
+    "file": "wiki-wikibooks-es-2.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-es-2-"
+  },
+  {
+    "id": "wiki-wikibooks-es-3",
+    "file": "wiki-wikibooks-es-3.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-es-3-"
+  },
+  {
+    "id": "wiki-wikibooks-es-4",
+    "file": "wiki-wikibooks-es-4.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-es-4-"
+  },
+  {
+    "id": "wiki-wikibooks-es-5",
+    "file": "wiki-wikibooks-es-5.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-es-5-"
+  },
+  {
+    "id": "wiki-wikibooks-es-6",
+    "file": "wiki-wikibooks-es-6.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-es-6-"
+  },
+  {
+    "id": "wiki-wikibooks-es-7",
+    "file": "wiki-wikibooks-es-7.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-es-7-"
+  },
+  {
+    "id": "wiki-wikibooks-es-8",
+    "file": "wiki-wikibooks-es-8.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-es-8-"
+  },
+  {
+    "id": "wiki-wikibooks-es-9",
+    "file": "wiki-wikibooks-es-9.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-es-9-"
+  },
+  {
+    "id": "wiki-wikibooks-es-a",
+    "file": "wiki-wikibooks-es-a.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-es-a-"
+  },
+  {
+    "id": "wiki-wikibooks-es-b",
+    "file": "wiki-wikibooks-es-b.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-es-b-"
+  },
+  {
+    "id": "wiki-wikibooks-es-c",
+    "file": "wiki-wikibooks-es-c.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-es-c-"
+  },
+  {
+    "id": "wiki-wikibooks-es-d",
+    "file": "wiki-wikibooks-es-d.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-es-d-"
+  },
+  {
+    "id": "wiki-wikibooks-es-e",
+    "file": "wiki-wikibooks-es-e.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-es-e-"
+  },
+  {
+    "id": "wiki-wikibooks-es-f",
+    "file": "wiki-wikibooks-es-f.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-es-f-"
+  },
+  {
+    "id": "wiki-wikibooks-fr-0",
+    "file": "wiki-wikibooks-fr-0.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-fr-0-"
+  },
+  {
+    "id": "wiki-wikibooks-fr-1",
+    "file": "wiki-wikibooks-fr-1.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-fr-1-"
+  },
+  {
+    "id": "wiki-wikibooks-fr-2",
+    "file": "wiki-wikibooks-fr-2.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-fr-2-"
+  },
+  {
+    "id": "wiki-wikibooks-fr-3",
+    "file": "wiki-wikibooks-fr-3.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-fr-3-"
+  },
+  {
+    "id": "wiki-wikibooks-fr-4",
+    "file": "wiki-wikibooks-fr-4.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-fr-4-"
+  },
+  {
+    "id": "wiki-wikibooks-fr-5",
+    "file": "wiki-wikibooks-fr-5.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-fr-5-"
+  },
+  {
+    "id": "wiki-wikibooks-fr-6",
+    "file": "wiki-wikibooks-fr-6.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-fr-6-"
+  },
+  {
+    "id": "wiki-wikibooks-fr-7",
+    "file": "wiki-wikibooks-fr-7.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-fr-7-"
+  },
+  {
+    "id": "wiki-wikibooks-fr-8",
+    "file": "wiki-wikibooks-fr-8.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-fr-8-"
+  },
+  {
+    "id": "wiki-wikibooks-fr-9",
+    "file": "wiki-wikibooks-fr-9.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-fr-9-"
+  },
+  {
+    "id": "wiki-wikibooks-fr-a",
+    "file": "wiki-wikibooks-fr-a.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-fr-a-"
+  },
+  {
+    "id": "wiki-wikibooks-fr-b",
+    "file": "wiki-wikibooks-fr-b.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-fr-b-"
+  },
+  {
+    "id": "wiki-wikibooks-fr-c",
+    "file": "wiki-wikibooks-fr-c.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-fr-c-"
+  },
+  {
+    "id": "wiki-wikibooks-fr-d",
+    "file": "wiki-wikibooks-fr-d.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-fr-d-"
+  },
+  {
+    "id": "wiki-wikibooks-fr-e",
+    "file": "wiki-wikibooks-fr-e.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-fr-e-"
+  },
+  {
+    "id": "wiki-wikibooks-fr-f",
+    "file": "wiki-wikibooks-fr-f.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-fr-f-"
+  },
+  {
+    "id": "wiki-wikibooks-hi-0",
+    "file": "wiki-wikibooks-hi-0.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-hi-0-"
+  },
+  {
+    "id": "wiki-wikibooks-hi-1",
+    "file": "wiki-wikibooks-hi-1.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-hi-1-"
+  },
+  {
+    "id": "wiki-wikibooks-hi-2",
+    "file": "wiki-wikibooks-hi-2.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-hi-2-"
+  },
+  {
+    "id": "wiki-wikibooks-hi-3",
+    "file": "wiki-wikibooks-hi-3.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-hi-3-"
+  },
+  {
+    "id": "wiki-wikibooks-hi-4",
+    "file": "wiki-wikibooks-hi-4.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-hi-4-"
+  },
+  {
+    "id": "wiki-wikibooks-hi-5",
+    "file": "wiki-wikibooks-hi-5.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-hi-5-"
+  },
+  {
+    "id": "wiki-wikibooks-hi-6",
+    "file": "wiki-wikibooks-hi-6.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-hi-6-"
+  },
+  {
+    "id": "wiki-wikibooks-hi-7",
+    "file": "wiki-wikibooks-hi-7.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-hi-7-"
+  },
+  {
+    "id": "wiki-wikibooks-hi-8",
+    "file": "wiki-wikibooks-hi-8.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-hi-8-"
+  },
+  {
+    "id": "wiki-wikibooks-hi-9",
+    "file": "wiki-wikibooks-hi-9.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-hi-9-"
+  },
+  {
+    "id": "wiki-wikibooks-hi-a",
+    "file": "wiki-wikibooks-hi-a.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-hi-a-"
+  },
+  {
+    "id": "wiki-wikibooks-hi-b",
+    "file": "wiki-wikibooks-hi-b.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-hi-b-"
+  },
+  {
+    "id": "wiki-wikibooks-hi-c",
+    "file": "wiki-wikibooks-hi-c.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-hi-c-"
+  },
+  {
+    "id": "wiki-wikibooks-hi-d",
+    "file": "wiki-wikibooks-hi-d.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-hi-d-"
+  },
+  {
+    "id": "wiki-wikibooks-hi-e",
+    "file": "wiki-wikibooks-hi-e.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-hi-e-"
+  },
+  {
+    "id": "wiki-wikibooks-hi-f",
+    "file": "wiki-wikibooks-hi-f.json.gz",
+    "domain": "reading",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikibooks-hi-f-"
+  },
+  {
+    "id": "wiki-wikiversity-de-0",
+    "file": "wiki-wikiversity-de-0.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-de-0-"
+  },
+  {
+    "id": "wiki-wikiversity-de-1",
+    "file": "wiki-wikiversity-de-1.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-de-1-"
+  },
+  {
+    "id": "wiki-wikiversity-de-2",
+    "file": "wiki-wikiversity-de-2.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-de-2-"
+  },
+  {
+    "id": "wiki-wikiversity-de-3",
+    "file": "wiki-wikiversity-de-3.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-de-3-"
+  },
+  {
+    "id": "wiki-wikiversity-de-4",
+    "file": "wiki-wikiversity-de-4.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-de-4-"
+  },
+  {
+    "id": "wiki-wikiversity-de-5",
+    "file": "wiki-wikiversity-de-5.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-de-5-"
+  },
+  {
+    "id": "wiki-wikiversity-de-6",
+    "file": "wiki-wikiversity-de-6.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-de-6-"
+  },
+  {
+    "id": "wiki-wikiversity-de-7",
+    "file": "wiki-wikiversity-de-7.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-de-7-"
+  },
+  {
+    "id": "wiki-wikiversity-de-8",
+    "file": "wiki-wikiversity-de-8.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-de-8-"
+  },
+  {
+    "id": "wiki-wikiversity-de-9",
+    "file": "wiki-wikiversity-de-9.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-de-9-"
+  },
+  {
+    "id": "wiki-wikiversity-de-a",
+    "file": "wiki-wikiversity-de-a.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-de-a-"
+  },
+  {
+    "id": "wiki-wikiversity-de-b",
+    "file": "wiki-wikiversity-de-b.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-de-b-"
+  },
+  {
+    "id": "wiki-wikiversity-de-c",
+    "file": "wiki-wikiversity-de-c.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-de-c-"
+  },
+  {
+    "id": "wiki-wikiversity-de-d",
+    "file": "wiki-wikiversity-de-d.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-de-d-"
+  },
+  {
+    "id": "wiki-wikiversity-de-e",
+    "file": "wiki-wikiversity-de-e.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-de-e-"
+  },
+  {
+    "id": "wiki-wikiversity-de-f",
+    "file": "wiki-wikiversity-de-f.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-de-f-"
+  },
+  {
+    "id": "wiki-wikiversity-en-0",
+    "file": "wiki-wikiversity-en-0.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-en-0-"
+  },
+  {
+    "id": "wiki-wikiversity-en-1",
+    "file": "wiki-wikiversity-en-1.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-en-1-"
+  },
+  {
+    "id": "wiki-wikiversity-en-2",
+    "file": "wiki-wikiversity-en-2.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-en-2-"
+  },
+  {
+    "id": "wiki-wikiversity-en-3",
+    "file": "wiki-wikiversity-en-3.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-en-3-"
+  },
+  {
+    "id": "wiki-wikiversity-en-4",
+    "file": "wiki-wikiversity-en-4.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-en-4-"
+  },
+  {
+    "id": "wiki-wikiversity-en-5",
+    "file": "wiki-wikiversity-en-5.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-en-5-"
+  },
+  {
+    "id": "wiki-wikiversity-en-6",
+    "file": "wiki-wikiversity-en-6.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-en-6-"
+  },
+  {
+    "id": "wiki-wikiversity-en-7",
+    "file": "wiki-wikiversity-en-7.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-en-7-"
+  },
+  {
+    "id": "wiki-wikiversity-en-8",
+    "file": "wiki-wikiversity-en-8.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-en-8-"
+  },
+  {
+    "id": "wiki-wikiversity-en-9",
+    "file": "wiki-wikiversity-en-9.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-en-9-"
+  },
+  {
+    "id": "wiki-wikiversity-en-a",
+    "file": "wiki-wikiversity-en-a.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-en-a-"
+  },
+  {
+    "id": "wiki-wikiversity-en-b",
+    "file": "wiki-wikiversity-en-b.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-en-b-"
+  },
+  {
+    "id": "wiki-wikiversity-en-c",
+    "file": "wiki-wikiversity-en-c.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-en-c-"
+  },
+  {
+    "id": "wiki-wikiversity-en-d",
+    "file": "wiki-wikiversity-en-d.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-en-d-"
+  },
+  {
+    "id": "wiki-wikiversity-en-e",
+    "file": "wiki-wikiversity-en-e.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-en-e-"
+  },
+  {
+    "id": "wiki-wikiversity-en-f",
+    "file": "wiki-wikiversity-en-f.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-en-f-"
+  },
+  {
+    "id": "wiki-wikiversity-es-0",
+    "file": "wiki-wikiversity-es-0.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-es-0-"
+  },
+  {
+    "id": "wiki-wikiversity-es-1",
+    "file": "wiki-wikiversity-es-1.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-es-1-"
+  },
+  {
+    "id": "wiki-wikiversity-es-2",
+    "file": "wiki-wikiversity-es-2.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-es-2-"
+  },
+  {
+    "id": "wiki-wikiversity-es-3",
+    "file": "wiki-wikiversity-es-3.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-es-3-"
+  },
+  {
+    "id": "wiki-wikiversity-es-4",
+    "file": "wiki-wikiversity-es-4.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-es-4-"
+  },
+  {
+    "id": "wiki-wikiversity-es-5",
+    "file": "wiki-wikiversity-es-5.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-es-5-"
+  },
+  {
+    "id": "wiki-wikiversity-es-6",
+    "file": "wiki-wikiversity-es-6.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-es-6-"
+  },
+  {
+    "id": "wiki-wikiversity-es-7",
+    "file": "wiki-wikiversity-es-7.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-es-7-"
+  },
+  {
+    "id": "wiki-wikiversity-es-8",
+    "file": "wiki-wikiversity-es-8.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-es-8-"
+  },
+  {
+    "id": "wiki-wikiversity-es-9",
+    "file": "wiki-wikiversity-es-9.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-es-9-"
+  },
+  {
+    "id": "wiki-wikiversity-es-a",
+    "file": "wiki-wikiversity-es-a.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-es-a-"
+  },
+  {
+    "id": "wiki-wikiversity-es-b",
+    "file": "wiki-wikiversity-es-b.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-es-b-"
+  },
+  {
+    "id": "wiki-wikiversity-es-c",
+    "file": "wiki-wikiversity-es-c.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-es-c-"
+  },
+  {
+    "id": "wiki-wikiversity-es-d",
+    "file": "wiki-wikiversity-es-d.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-es-d-"
+  },
+  {
+    "id": "wiki-wikiversity-es-e",
+    "file": "wiki-wikiversity-es-e.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-es-e-"
+  },
+  {
+    "id": "wiki-wikiversity-es-f",
+    "file": "wiki-wikiversity-es-f.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-es-f-"
+  },
+  {
+    "id": "wiki-wikiversity-fr-0",
+    "file": "wiki-wikiversity-fr-0.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-fr-0-"
+  },
+  {
+    "id": "wiki-wikiversity-fr-1",
+    "file": "wiki-wikiversity-fr-1.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-fr-1-"
+  },
+  {
+    "id": "wiki-wikiversity-fr-2",
+    "file": "wiki-wikiversity-fr-2.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-fr-2-"
+  },
+  {
+    "id": "wiki-wikiversity-fr-3",
+    "file": "wiki-wikiversity-fr-3.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-fr-3-"
+  },
+  {
+    "id": "wiki-wikiversity-fr-4",
+    "file": "wiki-wikiversity-fr-4.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-fr-4-"
+  },
+  {
+    "id": "wiki-wikiversity-fr-5",
+    "file": "wiki-wikiversity-fr-5.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-fr-5-"
+  },
+  {
+    "id": "wiki-wikiversity-fr-6",
+    "file": "wiki-wikiversity-fr-6.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-fr-6-"
+  },
+  {
+    "id": "wiki-wikiversity-fr-7",
+    "file": "wiki-wikiversity-fr-7.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-fr-7-"
+  },
+  {
+    "id": "wiki-wikiversity-fr-8",
+    "file": "wiki-wikiversity-fr-8.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-fr-8-"
+  },
+  {
+    "id": "wiki-wikiversity-fr-9",
+    "file": "wiki-wikiversity-fr-9.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-fr-9-"
+  },
+  {
+    "id": "wiki-wikiversity-fr-a",
+    "file": "wiki-wikiversity-fr-a.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-fr-a-"
+  },
+  {
+    "id": "wiki-wikiversity-fr-b",
+    "file": "wiki-wikiversity-fr-b.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-fr-b-"
+  },
+  {
+    "id": "wiki-wikiversity-fr-c",
+    "file": "wiki-wikiversity-fr-c.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-fr-c-"
+  },
+  {
+    "id": "wiki-wikiversity-fr-d",
+    "file": "wiki-wikiversity-fr-d.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-fr-d-"
+  },
+  {
+    "id": "wiki-wikiversity-fr-e",
+    "file": "wiki-wikiversity-fr-e.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-fr-e-"
+  },
+  {
+    "id": "wiki-wikiversity-fr-f",
+    "file": "wiki-wikiversity-fr-f.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-fr-f-"
+  },
+  {
+    "id": "wiki-wikiversity-hi-0",
+    "file": "wiki-wikiversity-hi-0.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-hi-0-"
+  },
+  {
+    "id": "wiki-wikiversity-hi-1",
+    "file": "wiki-wikiversity-hi-1.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-hi-1-"
+  },
+  {
+    "id": "wiki-wikiversity-hi-2",
+    "file": "wiki-wikiversity-hi-2.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-hi-2-"
+  },
+  {
+    "id": "wiki-wikiversity-hi-3",
+    "file": "wiki-wikiversity-hi-3.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-hi-3-"
+  },
+  {
+    "id": "wiki-wikiversity-hi-4",
+    "file": "wiki-wikiversity-hi-4.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-hi-4-"
+  },
+  {
+    "id": "wiki-wikiversity-hi-5",
+    "file": "wiki-wikiversity-hi-5.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-hi-5-"
+  },
+  {
+    "id": "wiki-wikiversity-hi-6",
+    "file": "wiki-wikiversity-hi-6.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-hi-6-"
+  },
+  {
+    "id": "wiki-wikiversity-hi-7",
+    "file": "wiki-wikiversity-hi-7.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-hi-7-"
+  },
+  {
+    "id": "wiki-wikiversity-hi-8",
+    "file": "wiki-wikiversity-hi-8.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-hi-8-"
+  },
+  {
+    "id": "wiki-wikiversity-hi-9",
+    "file": "wiki-wikiversity-hi-9.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-hi-9-"
+  },
+  {
+    "id": "wiki-wikiversity-hi-a",
+    "file": "wiki-wikiversity-hi-a.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-hi-a-"
+  },
+  {
+    "id": "wiki-wikiversity-hi-b",
+    "file": "wiki-wikiversity-hi-b.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-hi-b-"
+  },
+  {
+    "id": "wiki-wikiversity-hi-c",
+    "file": "wiki-wikiversity-hi-c.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-hi-c-"
+  },
+  {
+    "id": "wiki-wikiversity-hi-d",
+    "file": "wiki-wikiversity-hi-d.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-hi-d-"
+  },
+  {
+    "id": "wiki-wikiversity-hi-e",
+    "file": "wiki-wikiversity-hi-e.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-hi-e-"
+  },
+  {
+    "id": "wiki-wikiversity-hi-f",
+    "file": "wiki-wikiversity-hi-f.json.gz",
+    "domain": "education",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikiversity-hi-f-"
+  },
+  {
+    "id": "wiki-wikivoyage-de-0",
+    "file": "wiki-wikivoyage-de-0.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-de-0-"
+  },
+  {
+    "id": "wiki-wikivoyage-de-1",
+    "file": "wiki-wikivoyage-de-1.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-de-1-"
+  },
+  {
+    "id": "wiki-wikivoyage-de-2",
+    "file": "wiki-wikivoyage-de-2.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-de-2-"
+  },
+  {
+    "id": "wiki-wikivoyage-de-3",
+    "file": "wiki-wikivoyage-de-3.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-de-3-"
+  },
+  {
+    "id": "wiki-wikivoyage-de-4",
+    "file": "wiki-wikivoyage-de-4.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-de-4-"
+  },
+  {
+    "id": "wiki-wikivoyage-de-5",
+    "file": "wiki-wikivoyage-de-5.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-de-5-"
+  },
+  {
+    "id": "wiki-wikivoyage-de-6",
+    "file": "wiki-wikivoyage-de-6.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-de-6-"
+  },
+  {
+    "id": "wiki-wikivoyage-de-7",
+    "file": "wiki-wikivoyage-de-7.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-de-7-"
+  },
+  {
+    "id": "wiki-wikivoyage-de-8",
+    "file": "wiki-wikivoyage-de-8.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-de-8-"
+  },
+  {
+    "id": "wiki-wikivoyage-de-9",
+    "file": "wiki-wikivoyage-de-9.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-de-9-"
+  },
+  {
+    "id": "wiki-wikivoyage-de-a",
+    "file": "wiki-wikivoyage-de-a.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-de-a-"
+  },
+  {
+    "id": "wiki-wikivoyage-de-b",
+    "file": "wiki-wikivoyage-de-b.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-de-b-"
+  },
+  {
+    "id": "wiki-wikivoyage-de-c",
+    "file": "wiki-wikivoyage-de-c.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-de-c-"
+  },
+  {
+    "id": "wiki-wikivoyage-de-d",
+    "file": "wiki-wikivoyage-de-d.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-de-d-"
+  },
+  {
+    "id": "wiki-wikivoyage-de-e",
+    "file": "wiki-wikivoyage-de-e.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-de-e-"
+  },
+  {
+    "id": "wiki-wikivoyage-de-f",
+    "file": "wiki-wikivoyage-de-f.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-de-f-"
+  },
+  {
+    "id": "wiki-wikivoyage-en-0",
+    "file": "wiki-wikivoyage-en-0.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-en-0-"
+  },
+  {
+    "id": "wiki-wikivoyage-en-1",
+    "file": "wiki-wikivoyage-en-1.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-en-1-"
+  },
+  {
+    "id": "wiki-wikivoyage-en-2",
+    "file": "wiki-wikivoyage-en-2.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-en-2-"
+  },
+  {
+    "id": "wiki-wikivoyage-en-3",
+    "file": "wiki-wikivoyage-en-3.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-en-3-"
+  },
+  {
+    "id": "wiki-wikivoyage-en-4",
+    "file": "wiki-wikivoyage-en-4.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-en-4-"
+  },
+  {
+    "id": "wiki-wikivoyage-en-5",
+    "file": "wiki-wikivoyage-en-5.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-en-5-"
+  },
+  {
+    "id": "wiki-wikivoyage-en-6",
+    "file": "wiki-wikivoyage-en-6.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-en-6-"
+  },
+  {
+    "id": "wiki-wikivoyage-en-7",
+    "file": "wiki-wikivoyage-en-7.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-en-7-"
+  },
+  {
+    "id": "wiki-wikivoyage-en-8",
+    "file": "wiki-wikivoyage-en-8.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-en-8-"
+  },
+  {
+    "id": "wiki-wikivoyage-en-9",
+    "file": "wiki-wikivoyage-en-9.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-en-9-"
+  },
+  {
+    "id": "wiki-wikivoyage-en-a",
+    "file": "wiki-wikivoyage-en-a.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-en-a-"
+  },
+  {
+    "id": "wiki-wikivoyage-en-b",
+    "file": "wiki-wikivoyage-en-b.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-en-b-"
+  },
+  {
+    "id": "wiki-wikivoyage-en-c",
+    "file": "wiki-wikivoyage-en-c.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-en-c-"
+  },
+  {
+    "id": "wiki-wikivoyage-en-d",
+    "file": "wiki-wikivoyage-en-d.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-en-d-"
+  },
+  {
+    "id": "wiki-wikivoyage-en-e",
+    "file": "wiki-wikivoyage-en-e.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-en-e-"
+  },
+  {
+    "id": "wiki-wikivoyage-en-f",
+    "file": "wiki-wikivoyage-en-f.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-en-f-"
+  },
+  {
+    "id": "wiki-wikivoyage-es-0",
+    "file": "wiki-wikivoyage-es-0.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-es-0-"
+  },
+  {
+    "id": "wiki-wikivoyage-es-1",
+    "file": "wiki-wikivoyage-es-1.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-es-1-"
+  },
+  {
+    "id": "wiki-wikivoyage-es-2",
+    "file": "wiki-wikivoyage-es-2.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-es-2-"
+  },
+  {
+    "id": "wiki-wikivoyage-es-3",
+    "file": "wiki-wikivoyage-es-3.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-es-3-"
+  },
+  {
+    "id": "wiki-wikivoyage-es-4",
+    "file": "wiki-wikivoyage-es-4.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-es-4-"
+  },
+  {
+    "id": "wiki-wikivoyage-es-5",
+    "file": "wiki-wikivoyage-es-5.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-es-5-"
+  },
+  {
+    "id": "wiki-wikivoyage-es-6",
+    "file": "wiki-wikivoyage-es-6.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-es-6-"
+  },
+  {
+    "id": "wiki-wikivoyage-es-7",
+    "file": "wiki-wikivoyage-es-7.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-es-7-"
+  },
+  {
+    "id": "wiki-wikivoyage-es-8",
+    "file": "wiki-wikivoyage-es-8.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-es-8-"
+  },
+  {
+    "id": "wiki-wikivoyage-es-9",
+    "file": "wiki-wikivoyage-es-9.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-es-9-"
+  },
+  {
+    "id": "wiki-wikivoyage-es-a",
+    "file": "wiki-wikivoyage-es-a.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-es-a-"
+  },
+  {
+    "id": "wiki-wikivoyage-es-b",
+    "file": "wiki-wikivoyage-es-b.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-es-b-"
+  },
+  {
+    "id": "wiki-wikivoyage-es-c",
+    "file": "wiki-wikivoyage-es-c.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-es-c-"
+  },
+  {
+    "id": "wiki-wikivoyage-es-d",
+    "file": "wiki-wikivoyage-es-d.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-es-d-"
+  },
+  {
+    "id": "wiki-wikivoyage-es-e",
+    "file": "wiki-wikivoyage-es-e.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-es-e-"
+  },
+  {
+    "id": "wiki-wikivoyage-es-f",
+    "file": "wiki-wikivoyage-es-f.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-es-f-"
+  },
+  {
+    "id": "wiki-wikivoyage-fr-0",
+    "file": "wiki-wikivoyage-fr-0.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-fr-0-"
+  },
+  {
+    "id": "wiki-wikivoyage-fr-1",
+    "file": "wiki-wikivoyage-fr-1.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-fr-1-"
+  },
+  {
+    "id": "wiki-wikivoyage-fr-2",
+    "file": "wiki-wikivoyage-fr-2.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-fr-2-"
+  },
+  {
+    "id": "wiki-wikivoyage-fr-3",
+    "file": "wiki-wikivoyage-fr-3.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-fr-3-"
+  },
+  {
+    "id": "wiki-wikivoyage-fr-4",
+    "file": "wiki-wikivoyage-fr-4.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-fr-4-"
+  },
+  {
+    "id": "wiki-wikivoyage-fr-5",
+    "file": "wiki-wikivoyage-fr-5.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-fr-5-"
+  },
+  {
+    "id": "wiki-wikivoyage-fr-6",
+    "file": "wiki-wikivoyage-fr-6.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-fr-6-"
+  },
+  {
+    "id": "wiki-wikivoyage-fr-7",
+    "file": "wiki-wikivoyage-fr-7.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-fr-7-"
+  },
+  {
+    "id": "wiki-wikivoyage-fr-8",
+    "file": "wiki-wikivoyage-fr-8.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-fr-8-"
+  },
+  {
+    "id": "wiki-wikivoyage-fr-9",
+    "file": "wiki-wikivoyage-fr-9.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-fr-9-"
+  },
+  {
+    "id": "wiki-wikivoyage-fr-a",
+    "file": "wiki-wikivoyage-fr-a.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-fr-a-"
+  },
+  {
+    "id": "wiki-wikivoyage-fr-b",
+    "file": "wiki-wikivoyage-fr-b.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-fr-b-"
+  },
+  {
+    "id": "wiki-wikivoyage-fr-c",
+    "file": "wiki-wikivoyage-fr-c.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-fr-c-"
+  },
+  {
+    "id": "wiki-wikivoyage-fr-d",
+    "file": "wiki-wikivoyage-fr-d.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-fr-d-"
+  },
+  {
+    "id": "wiki-wikivoyage-fr-e",
+    "file": "wiki-wikivoyage-fr-e.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-fr-e-"
+  },
+  {
+    "id": "wiki-wikivoyage-fr-f",
+    "file": "wiki-wikivoyage-fr-f.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-fr-f-"
+  },
+  {
+    "id": "wiki-wikivoyage-hi-0",
+    "file": "wiki-wikivoyage-hi-0.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-hi-0-"
+  },
+  {
+    "id": "wiki-wikivoyage-hi-1",
+    "file": "wiki-wikivoyage-hi-1.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-hi-1-"
+  },
+  {
+    "id": "wiki-wikivoyage-hi-2",
+    "file": "wiki-wikivoyage-hi-2.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-hi-2-"
+  },
+  {
+    "id": "wiki-wikivoyage-hi-3",
+    "file": "wiki-wikivoyage-hi-3.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-hi-3-"
+  },
+  {
+    "id": "wiki-wikivoyage-hi-4",
+    "file": "wiki-wikivoyage-hi-4.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-hi-4-"
+  },
+  {
+    "id": "wiki-wikivoyage-hi-5",
+    "file": "wiki-wikivoyage-hi-5.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-hi-5-"
+  },
+  {
+    "id": "wiki-wikivoyage-hi-6",
+    "file": "wiki-wikivoyage-hi-6.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-hi-6-"
+  },
+  {
+    "id": "wiki-wikivoyage-hi-7",
+    "file": "wiki-wikivoyage-hi-7.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-hi-7-"
+  },
+  {
+    "id": "wiki-wikivoyage-hi-8",
+    "file": "wiki-wikivoyage-hi-8.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-hi-8-"
+  },
+  {
+    "id": "wiki-wikivoyage-hi-9",
+    "file": "wiki-wikivoyage-hi-9.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-hi-9-"
+  },
+  {
+    "id": "wiki-wikivoyage-hi-a",
+    "file": "wiki-wikivoyage-hi-a.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-hi-a-"
+  },
+  {
+    "id": "wiki-wikivoyage-hi-b",
+    "file": "wiki-wikivoyage-hi-b.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-hi-b-"
+  },
+  {
+    "id": "wiki-wikivoyage-hi-c",
+    "file": "wiki-wikivoyage-hi-c.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-hi-c-"
+  },
+  {
+    "id": "wiki-wikivoyage-hi-d",
+    "file": "wiki-wikivoyage-hi-d.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-hi-d-"
+  },
+  {
+    "id": "wiki-wikivoyage-hi-e",
+    "file": "wiki-wikivoyage-hi-e.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-hi-e-"
+  },
+  {
+    "id": "wiki-wikivoyage-hi-f",
+    "file": "wiki-wikivoyage-hi-f.json.gz",
+    "domain": "travel",
+    "source": "wikimediapages",
+    "prefix": "wiki-wikivoyage-hi-f-"
+  },
+  {
+    "id": "wiki-wiktionary-hi-0",
+    "file": "wiki-wiktionary-hi-0.json.gz",
+    "domain": "languages",
+    "source": "wikimediapages",
+    "prefix": "wiki-wiktionary-hi-0-"
+  },
+  {
+    "id": "wiki-wiktionary-hi-1",
+    "file": "wiki-wiktionary-hi-1.json.gz",
+    "domain": "languages",
+    "source": "wikimediapages",
+    "prefix": "wiki-wiktionary-hi-1-"
+  },
+  {
+    "id": "wiki-wiktionary-hi-2",
+    "file": "wiki-wiktionary-hi-2.json.gz",
+    "domain": "languages",
+    "source": "wikimediapages",
+    "prefix": "wiki-wiktionary-hi-2-"
+  },
+  {
+    "id": "wiki-wiktionary-hi-3",
+    "file": "wiki-wiktionary-hi-3.json.gz",
+    "domain": "languages",
+    "source": "wikimediapages",
+    "prefix": "wiki-wiktionary-hi-3-"
+  },
+  {
+    "id": "wiki-wiktionary-hi-4",
+    "file": "wiki-wiktionary-hi-4.json.gz",
+    "domain": "languages",
+    "source": "wikimediapages",
+    "prefix": "wiki-wiktionary-hi-4-"
+  },
+  {
+    "id": "wiki-wiktionary-hi-5",
+    "file": "wiki-wiktionary-hi-5.json.gz",
+    "domain": "languages",
+    "source": "wikimediapages",
+    "prefix": "wiki-wiktionary-hi-5-"
+  },
+  {
+    "id": "wiki-wiktionary-hi-6",
+    "file": "wiki-wiktionary-hi-6.json.gz",
+    "domain": "languages",
+    "source": "wikimediapages",
+    "prefix": "wiki-wiktionary-hi-6-"
+  },
+  {
+    "id": "wiki-wiktionary-hi-7",
+    "file": "wiki-wiktionary-hi-7.json.gz",
+    "domain": "languages",
+    "source": "wikimediapages",
+    "prefix": "wiki-wiktionary-hi-7-"
+  },
+  {
+    "id": "wiki-wiktionary-hi-8",
+    "file": "wiki-wiktionary-hi-8.json.gz",
+    "domain": "languages",
+    "source": "wikimediapages",
+    "prefix": "wiki-wiktionary-hi-8-"
+  },
+  {
+    "id": "wiki-wiktionary-hi-9",
+    "file": "wiki-wiktionary-hi-9.json.gz",
+    "domain": "languages",
+    "source": "wikimediapages",
+    "prefix": "wiki-wiktionary-hi-9-"
+  },
+  {
+    "id": "wiki-wiktionary-hi-a",
+    "file": "wiki-wiktionary-hi-a.json.gz",
+    "domain": "languages",
+    "source": "wikimediapages",
+    "prefix": "wiki-wiktionary-hi-a-"
+  },
+  {
+    "id": "wiki-wiktionary-hi-b",
+    "file": "wiki-wiktionary-hi-b.json.gz",
+    "domain": "languages",
+    "source": "wikimediapages",
+    "prefix": "wiki-wiktionary-hi-b-"
+  },
+  {
+    "id": "wiki-wiktionary-hi-c",
+    "file": "wiki-wiktionary-hi-c.json.gz",
+    "domain": "languages",
+    "source": "wikimediapages",
+    "prefix": "wiki-wiktionary-hi-c-"
+  },
+  {
+    "id": "wiki-wiktionary-hi-d",
+    "file": "wiki-wiktionary-hi-d.json.gz",
+    "domain": "languages",
+    "source": "wikimediapages",
+    "prefix": "wiki-wiktionary-hi-d-"
+  },
+  {
+    "id": "wiki-wiktionary-hi-e",
+    "file": "wiki-wiktionary-hi-e.json.gz",
+    "domain": "languages",
+    "source": "wikimediapages",
+    "prefix": "wiki-wiktionary-hi-e-"
+  },
+  {
+    "id": "wiki-wiktionary-hi-f",
+    "file": "wiki-wiktionary-hi-f.json.gz",
+    "domain": "languages",
+    "source": "wikimediapages",
+    "prefix": "wiki-wiktionary-hi-f-"
   }
 ]

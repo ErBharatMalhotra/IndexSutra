@@ -80,6 +80,7 @@
     "import:cran": "node scripts/import-cran.js",
     "import:musicbrainz": "node scripts/import-musicbrainz.js",
     "import:uscode": "node scripts/import-uscode.js",
+    "import:wikimedia-pages": "node scripts/import-wikimedia-pages.js",
     "import:fdroid": "node scripts/import-fdroid.js",
     "import:eia": "node scripts/import-eia.js"
   },
