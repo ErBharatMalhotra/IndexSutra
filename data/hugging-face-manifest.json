@@ -1,0 +1,9 @@
+{
+  "checkedAt": "2026-12-28T09:08:17.079Z",
+  "indexed": 9984,
+  "observed": {
+    "models": 4993,
+    "datasets": 4991
+  },
+  "scope": "Up to 5,000 public models and 5,000 datasets sorted by downloads per refresh. Accumulated listings; gated access and licenses vary. No model weights or dataset rows copied."
+}

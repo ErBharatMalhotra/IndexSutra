@@ -258,3 +258,13 @@ license link and source URL. Metadata is reformatted and no dataset rows are
 copied. Results are capped at 1,000 per search term, and some domains have no
 eligible matches. Other terms and licenses are excluded. Run
 `npm run import:socrata -- --refresh` to check the weekly snapshot.
+
+## Hugging Face Hub
+
+The [Hub API](https://huggingface.co/docs/hub/api) supplies public model and
+dataset metadata. The weekly importer samples up to 5,000 of each by downloads
+and retains previously discovered entries. Public visibility does not establish
+free access or reuse rights. Gating and declared license tags are shown when
+available. No weights, model cards or dataset rows are copied. Popularity is a
+sampling bias, and counts are a snapshot. Run
+`npm run import:hugging-face -- --refresh` to check the snapshot.

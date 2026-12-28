@@ -6069,6 +6069,230 @@
     "prefix": "gomod-development-f-"
   },
   {
+    "id": "hf-datasets-0",
+    "file": "hf-datasets-0.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-datasets-0-"
+  },
+  {
+    "id": "hf-datasets-1",
+    "file": "hf-datasets-1.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-datasets-1-"
+  },
+  {
+    "id": "hf-datasets-2",
+    "file": "hf-datasets-2.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-datasets-2-"
+  },
+  {
+    "id": "hf-datasets-3",
+    "file": "hf-datasets-3.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-datasets-3-"
+  },
+  {
+    "id": "hf-datasets-4",
+    "file": "hf-datasets-4.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-datasets-4-"
+  },
+  {
+    "id": "hf-datasets-5",
+    "file": "hf-datasets-5.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-datasets-5-"
+  },
+  {
+    "id": "hf-datasets-6",
+    "file": "hf-datasets-6.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-datasets-6-"
+  },
+  {
+    "id": "hf-datasets-7",
+    "file": "hf-datasets-7.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-datasets-7-"
+  },
+  {
+    "id": "hf-datasets-8",
+    "file": "hf-datasets-8.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-datasets-8-"
+  },
+  {
+    "id": "hf-datasets-9",
+    "file": "hf-datasets-9.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-datasets-9-"
+  },
+  {
+    "id": "hf-datasets-a",
+    "file": "hf-datasets-a.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-datasets-a-"
+  },
+  {
+    "id": "hf-datasets-b",
+    "file": "hf-datasets-b.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-datasets-b-"
+  },
+  {
+    "id": "hf-datasets-c",
+    "file": "hf-datasets-c.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-datasets-c-"
+  },
+  {
+    "id": "hf-datasets-d",
+    "file": "hf-datasets-d.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-datasets-d-"
+  },
+  {
+    "id": "hf-datasets-e",
+    "file": "hf-datasets-e.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-datasets-e-"
+  },
+  {
+    "id": "hf-datasets-f",
+    "file": "hf-datasets-f.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-datasets-f-"
+  },
+  {
+    "id": "hf-models-0",
+    "file": "hf-models-0.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-models-0-"
+  },
+  {
+    "id": "hf-models-1",
+    "file": "hf-models-1.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-models-1-"
+  },
+  {
+    "id": "hf-models-2",
+    "file": "hf-models-2.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-models-2-"
+  },
+  {
+    "id": "hf-models-3",
+    "file": "hf-models-3.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-models-3-"
+  },
+  {
+    "id": "hf-models-4",
+    "file": "hf-models-4.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-models-4-"
+  },
+  {
+    "id": "hf-models-5",
+    "file": "hf-models-5.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-models-5-"
+  },
+  {
+    "id": "hf-models-6",
+    "file": "hf-models-6.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-models-6-"
+  },
+  {
+    "id": "hf-models-7",
+    "file": "hf-models-7.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-models-7-"
+  },
+  {
+    "id": "hf-models-8",
+    "file": "hf-models-8.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-models-8-"
+  },
+  {
+    "id": "hf-models-9",
+    "file": "hf-models-9.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-models-9-"
+  },
+  {
+    "id": "hf-models-a",
+    "file": "hf-models-a.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-models-a-"
+  },
+  {
+    "id": "hf-models-b",
+    "file": "hf-models-b.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-models-b-"
+  },
+  {
+    "id": "hf-models-c",
+    "file": "hf-models-c.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-models-c-"
+  },
+  {
+    "id": "hf-models-d",
+    "file": "hf-models-d.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-models-d-"
+  },
+  {
+    "id": "hf-models-e",
+    "file": "hf-models-e.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-models-e-"
+  },
+  {
+    "id": "hf-models-f",
+    "file": "hf-models-f.json.gz",
+    "domain": "ai",
+    "source": "huggingface",
+    "prefix": "hf-models-f-"
+  },
+  {
     "id": "mbartist-00",
     "file": "mbartist-00.json.gz",
     "domain": "media",

@@ -1,4 +1,5 @@
 export const SOURCES = {
+  huggingface:'Hugging Face Hub metadata',
   socrata:'Socrata public-domain government datasets',
   gomodules:'Go module proxy index',
   members:'Crossref members',
@@ -37,6 +38,7 @@ export const SOURCES = {
   worldbank:'World Bank', worldbankprojects:'World Bank Projects', census:'U.S. Census Bureau', openlibrary:'Open Library', eudata:'European data portal', federalregister:'Federal Register', met:'Metropolitan Museum of Art', fooddata:'USDA FoodData Central', glottolog:'Glottolog', geonames:'GeoNames', wikidata:'Wikidata', curated:'Curated lists', community:'Other submissions'
 };
 export function sourceKind(entry) {
+  if (entry.huggingFaceSource) return 'huggingface';
   if (entry.socrataSource) return 'socrata';
   if (entry.goModuleSource) return 'gomodules';
   if (entry.memberSource) return 'members';
