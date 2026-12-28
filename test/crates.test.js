@@ -27,3 +27,11 @@ test('crate search includes all declared categories and license',async()=>{
  assert.ok(text.includes('localization'));
  assert.ok(text.includes('apache-2.0'));
 });
+
+test('registry license evidence counts declarations without certifying them',async()=>{
+ const {qualityReport}=await import('../src/quality-report.js');
+ const report=qualityReport([{domain:'development',crateSource:{license:'MIT'}},
+  {domain:'development',crateSource:{license:''}},{domain:'mobile',fdroidSource:{license:'GPL-3.0'}}]);
+ assert.equal(report.total.registryDeclaredLicenses,2);
+ assert.equal(report.domains.development.registryDeclaredLicenses,1);
+});

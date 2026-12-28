@@ -6,6 +6,7 @@ export function qualityReport(entries, asOf = new Date().toISOString().slice(0,1
   const cutoff=Date.parse(asOf)-30*86400000;
   const empty=() => ({listings:0,bySource:{},linkChecked:0,reachable:0,redirect:0,
     missing:0,restricted:0,otherLinkResult:0,staleLinkChecks:0,
+    registryDeclaredLicenses:0,
     freshLinkChecks:0,freshReachable:0,publicRepositories:0,productPriceReviews:0,datedReviews:0});
   const total=empty(), domains=Object.fromEntries(Object.keys(DOMAINS).map(d => [d,empty()]));
   for (const e of entries) {
@@ -13,6 +14,7 @@ export function qualityReport(entries, asOf = new Date().toISOString().slice(0,1
       counts.listings++;
       const source=sourceKind(e);
       counts.bySource[source]=(counts.bySource[source] || 0)+1;
+      if (e.crateSource?.license || e.fdroidSource?.license || e.mozillaAddonSource?.license) counts.registryDeclaredLicenses++;
       if (e.linkHealth) {
         counts.linkChecked++;
         const status=e.linkHealth.status;
