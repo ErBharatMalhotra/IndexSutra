@@ -88,9 +88,16 @@ jobs:
           npm run audit:links -- --limit=1000 --concurrency=32
           npm run confirm:missing
           npm run discover
-          npm run review -- propose 32
           npm run validate
           npm test
+      - name: Save discovered candidates for community review
+        if: steps.pending.outputs.count == '0'
+        uses: actions/upload-artifact@v4
+        with:
+          name: discovery-candidates
+          path: .cache/candidates.json
+          include-hidden-files: true
+          retention-days: 14
       - name: Prepare versioned data repository proposals
         if: steps.pending.outputs.count == '0'
         id: data_proposal
