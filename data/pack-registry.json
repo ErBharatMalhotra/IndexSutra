@@ -9324,6 +9324,209 @@
     "prefix": "ror-science-org-"
   },
   {
+    "id": "socrata-agriculture",
+    "file": "socrata-agriculture.json.gz",
+    "domain": "agriculture",
+    "source": "socrata",
+    "prefix": "socrata-agriculture-"
+  },
+  {
+    "id": "socrata-ai",
+    "file": "socrata-ai.json.gz",
+    "domain": "ai",
+    "source": "socrata",
+    "prefix": "socrata-ai-"
+  },
+  {
+    "id": "socrata-arts",
+    "file": "socrata-arts.json.gz",
+    "domain": "arts",
+    "source": "socrata",
+    "prefix": "socrata-arts-"
+  },
+  {
+    "id": "socrata-biology",
+    "file": "socrata-biology.json.gz",
+    "domain": "biology",
+    "source": "socrata",
+    "prefix": "socrata-biology-"
+  },
+  {
+    "id": "socrata-business",
+    "file": "socrata-business.json.gz",
+    "domain": "business",
+    "source": "socrata",
+    "prefix": "socrata-business-"
+  },
+  {
+    "id": "socrata-data",
+    "file": "socrata-data.json.gz",
+    "domain": "data",
+    "source": "socrata",
+    "prefix": "socrata-data-"
+  },
+  {
+    "id": "socrata-design",
+    "file": "socrata-design.json.gz",
+    "domain": "design",
+    "source": "socrata",
+    "prefix": "socrata-design-"
+  },
+  {
+    "id": "socrata-development",
+    "file": "socrata-development.json.gz",
+    "domain": "development",
+    "source": "socrata",
+    "prefix": "socrata-development-"
+  },
+  {
+    "id": "socrata-education",
+    "file": "socrata-education.json.gz",
+    "domain": "education",
+    "source": "socrata",
+    "prefix": "socrata-education-"
+  },
+  {
+    "id": "socrata-energy",
+    "file": "socrata-energy.json.gz",
+    "domain": "energy",
+    "source": "socrata",
+    "prefix": "socrata-energy-"
+  },
+  {
+    "id": "socrata-engineering",
+    "file": "socrata-engineering.json.gz",
+    "domain": "engineering",
+    "source": "socrata",
+    "prefix": "socrata-engineering-"
+  },
+  {
+    "id": "socrata-environment",
+    "file": "socrata-environment.json.gz",
+    "domain": "environment",
+    "source": "socrata",
+    "prefix": "socrata-environment-"
+  },
+  {
+    "id": "socrata-finance",
+    "file": "socrata-finance.json.gz",
+    "domain": "finance",
+    "source": "socrata",
+    "prefix": "socrata-finance-"
+  },
+  {
+    "id": "socrata-food",
+    "file": "socrata-food.json.gz",
+    "domain": "food",
+    "source": "socrata",
+    "prefix": "socrata-food-"
+  },
+  {
+    "id": "socrata-geography",
+    "file": "socrata-geography.json.gz",
+    "domain": "geography",
+    "source": "socrata",
+    "prefix": "socrata-geography-"
+  },
+  {
+    "id": "socrata-government",
+    "file": "socrata-government.json.gz",
+    "domain": "government",
+    "source": "socrata",
+    "prefix": "socrata-government-"
+  },
+  {
+    "id": "socrata-health",
+    "file": "socrata-health.json.gz",
+    "domain": "health",
+    "source": "socrata",
+    "prefix": "socrata-health-"
+  },
+  {
+    "id": "socrata-history",
+    "file": "socrata-history.json.gz",
+    "domain": "history",
+    "source": "socrata",
+    "prefix": "socrata-history-"
+  },
+  {
+    "id": "socrata-infrastructure",
+    "file": "socrata-infrastructure.json.gz",
+    "domain": "infrastructure",
+    "source": "socrata",
+    "prefix": "socrata-infrastructure-"
+  },
+  {
+    "id": "socrata-languages",
+    "file": "socrata-languages.json.gz",
+    "domain": "languages",
+    "source": "socrata",
+    "prefix": "socrata-languages-"
+  },
+  {
+    "id": "socrata-law",
+    "file": "socrata-law.json.gz",
+    "domain": "law",
+    "source": "socrata",
+    "prefix": "socrata-law-"
+  },
+  {
+    "id": "socrata-lifestyle",
+    "file": "socrata-lifestyle.json.gz",
+    "domain": "lifestyle",
+    "source": "socrata",
+    "prefix": "socrata-lifestyle-"
+  },
+  {
+    "id": "socrata-media",
+    "file": "socrata-media.json.gz",
+    "domain": "media",
+    "source": "socrata",
+    "prefix": "socrata-media-"
+  },
+  {
+    "id": "socrata-productivity",
+    "file": "socrata-productivity.json.gz",
+    "domain": "productivity",
+    "source": "socrata",
+    "prefix": "socrata-productivity-"
+  },
+  {
+    "id": "socrata-reading",
+    "file": "socrata-reading.json.gz",
+    "domain": "reading",
+    "source": "socrata",
+    "prefix": "socrata-reading-"
+  },
+  {
+    "id": "socrata-science",
+    "file": "socrata-science.json.gz",
+    "domain": "science",
+    "source": "socrata",
+    "prefix": "socrata-science-"
+  },
+  {
+    "id": "socrata-sports",
+    "file": "socrata-sports.json.gz",
+    "domain": "sports",
+    "source": "socrata",
+    "prefix": "socrata-sports-"
+  },
+  {
+    "id": "socrata-transport",
+    "file": "socrata-transport.json.gz",
+    "domain": "transport",
+    "source": "socrata",
+    "prefix": "socrata-transport-"
+  },
+  {
+    "id": "socrata-travel",
+    "file": "socrata-travel.json.gz",
+    "domain": "travel",
+    "source": "socrata",
+    "prefix": "socrata-travel-"
+  },
+  {
     "id": "ukdata-agriculture",
     "file": "ukdata-agriculture.json.gz",
     "domain": "agriculture",

@@ -247,3 +247,14 @@ The [Office of the Law Revision Counsel release](https://uscode.house.gov/downlo
 ## U.S. Energy Information Administration
 
 The [EIA bulk downloads](https://www.eia.gov/opendata/bulk-downloads.php) provide time-series metadata. The importer selects records explicitly marked with copyright `None` from SEDS, INTL, COAL, NG, PET, EMISS, STEO and ELEC. It stores identifiers, names, units, frequency and date ranges, excluding observations. The linked series API requires a free EIA API key. Bulk ZIPs can be downloaded without a key. Archive hashes are computed locally. Run `npm run import:eia -- --refresh` for the weekly check. Python 3 handles ZIP extraction.
+
+## Socrata government datasets
+
+The [Socrata discovery catalog](https://dev.socrata.com/consumers/getting-started)
+provides dataset metadata from participating portals. The weekly importer searches
+all 35 domains and accepts official .gov entries with explicit public-domain,
+CC0 or CC BY 3.0/4.0 metadata and a matching title. It retains the publisher,
+license link and source URL. Metadata is reformatted and no dataset rows are
+copied. Results are capped at 1,000 per search term, and some domains have no
+eligible matches. Other terms and licenses are excluded. Run
+`npm run import:socrata -- --refresh` to check the weekly snapshot.

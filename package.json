@@ -87,6 +87,7 @@
     "import:wikidata-entities": "node scripts/import-wikidata-entities.js",
     "import:wikimedia-pages": "node scripts/import-wikimedia-pages.js",
     "import:fdroid": "node scripts/import-fdroid.js",
+    "import:socrata": "node scripts/import-socrata.js",
     "import:eia": "node scripts/import-eia.js"
   },
   "devDependencies": {

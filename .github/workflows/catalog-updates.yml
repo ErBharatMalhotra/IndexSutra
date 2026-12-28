@@ -73,6 +73,7 @@ jobs:
           npm run import:wikidata-entities -- --refresh
           npm run import:wikimedia-pages -- --refresh
           npm run import:fdroid -- --refresh
+          npm run import:socrata -- --refresh
           npm run import:eia -- --refresh
           npm run import:uscode -- --refresh
           npm run import:musicbrainz -- --refresh
