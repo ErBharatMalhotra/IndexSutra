@@ -55,7 +55,7 @@ export function qualityPage(report) {
   const rows=Object.entries(report.domains).map(([domain,c]) =>
     '<tr><th scope="row"><a href="../#explore?domain='+html(domain)+'">'+html(DOMAINS[domain])+'</a></th>'+
     [c.listings,Object.keys(c.bySource).length,c.linkChecked,c.reachable,c.staleLinkChecks,
-      c.freshReachable,c.publicRepositories,c.productPriceReviews].map(n => '<td>'+n.toLocaleString('en-US')+'</td>').join('')+
+      c.freshReachable,c.publicRepositories,c.productPriceReviews,c.registryDeclaredLicenses].map(n => '<td>'+n.toLocaleString('en-US')+'</td>').join('')+
       '<td>'+html(c.sourceDiversity.largestSource ? (SOURCES[c.sourceDiversity.largestSource] || c.sourceDiversity.largestSource) : 'None')+
       ' · '+(100*c.sourceDiversity.largestSourceShare).toFixed(1)+'%</td></tr>').join('');
   const sources=Object.entries(report.total.bySource).sort((a,b) => b[1]-a[1]).map(([source,count]) =>
@@ -67,10 +67,10 @@ export function qualityPage(report) {
     '<p>Link checks are recorded HEAD results. Reachable means a recorded 2xx response. '+
     'Stale means older than 30 days, undated or future-dated. Fresh reachable counts only recent 2xx checks. '+
     'Source concentration shows the largest source’s share of listings. It is not a quality score. Repository counts are listings with public repository evidence, '+
-    'and pricing reviews cover the product itself. One listing can have several kinds of evidence.</p>'+
+    'and pricing reviews cover the product itself. Declared licenses are registry metadata and are not independently verified. One listing can have several kinds of evidence.</p>'+
     '<p><a href="../api/v1/quality.json">Download quality report (JSON)</a></p></section>'+
     '<section class="panel"><h2>By domain</h2><div style="overflow-x:auto"><table><thead><tr>'+
-    ['Domain','Listings','Sources','Link checks','Reachable','Stale checks','Fresh reachable','Public repo listings','Price reviews','Largest source share']
+    ['Domain','Listings','Sources','Link checks','Reachable','Stale checks','Fresh reachable','Public repo listings','Price reviews','Declared licenses','Largest source share']
       .map(t => '<th scope="col">'+t+'</th>').join('')+'</tr></thead><tbody>'+rows+'</tbody></table></div></section>'+
     '<section class="panel"><h2>Source distribution</h2><ul>'+sources+'</ul></section></main></body></html>';
 }
