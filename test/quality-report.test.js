@@ -37,3 +37,14 @@ test('fresh evidence and source concentration remain scoped to each domain', () 
   assert.equal(report.domains.security.sourceDiversity.largestSourceShare,0);
   assert.match(qualityPage(report),/Largest source share/);
 });
+
+test('declared terms and fresh reachability are independent evidence',()=>{
+ const r=summarizeQuality(qualityReport([
+  {domain:'ai',huggingFaceSource:{license:'apache-2.0'}},
+  {domain:'ai',linkHealth:{status:200,checkedAt:'2026-11-23'}},
+  {domain:'ai'}
+ ],'2026-11-24'));
+ assert.equal(r.domains.ai.sourceDeclaredTerms,1);
+ assert.equal(r.domains.ai.evidenceCoverage.declaredTerms,1/3);
+ assert.equal(r.domains.ai.evidenceCoverage.freshReachable,1/3);
+});
