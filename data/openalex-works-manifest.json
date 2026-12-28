@@ -129,7 +129,7 @@
       ]
     },
     "biology": {
-      "checkedAt": "2026-12-27T07:11:46.575Z",
+      "checkedAt": "2026-12-28T07:45:40.044Z",
       "indexed": 1000,
       "topics": [
         "T12618",
@@ -365,7 +365,7 @@
       ]
     },
     "engineering": {
-      "checkedAt": "2026-12-27T07:12:58.896Z",
+      "checkedAt": "2026-12-28T07:46:06.963Z",
       "indexed": 1000,
       "topics": [
         "T12188",
@@ -617,7 +617,7 @@
       ]
     },
     "government": {
-      "checkedAt": "2026-12-27T07:14:14.898Z",
+      "checkedAt": "2026-12-28T07:46:18.793Z",
       "indexed": 1000,
       "topics": [
         "T11971",
@@ -867,7 +867,7 @@
       ]
     },
     "mobile": {
-      "checkedAt": "2026-12-27T07:15:31.727Z",
+      "checkedAt": "2026-12-28T07:46:24.551Z",
       "indexed": 1000,
       "topics": [
         "T10054",
@@ -1044,7 +1044,7 @@
       ]
     },
     "travel": {
-      "checkedAt": "2026-12-27T07:16:45.603Z",
+      "checkedAt": "2026-12-28T07:46:29.742Z",
       "indexed": 1000,
       "topics": [
         "T10055",

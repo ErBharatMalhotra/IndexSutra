@@ -12020,7 +12020,7 @@
     ]
   },
   "Q166118": {
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-28",
     "rows": [
       {
         "id": "Q100138686",
@@ -12789,6 +12789,12 @@
         "label": "Ciamis Regency Library and Archives Service",
         "description": "library and archives in West Java",
         "website": "https://dispusip.ciamiskab.go.id/"
+      },
+      {
+        "id": "Q109668916",
+        "label": "Dinas Perpustakaan dan Kearsipan Kabupaten Demak",
+        "description": "regency library and archives office in Indonesia",
+        "website": "https://demakkab.sikn.go.id/"
       },
       {
         "id": "Q109683370",
@@ -15015,12 +15021,6 @@
         "label": "Casa Pueblo Historic Archive",
         "description": "community archive in Adjuntas, Puerto Rico",
         "website": "https://dloc.com/collections/ahcp"
-      },
-      {
-        "id": "Q126500139",
-        "label": "Archivo Provincial de la Memoria de Santa Fe",
-        "description": "public archive in Argentina",
-        "website": "https://www.santafe.gov.ar/index.php/web/content/view/full/121979/(subtema)/93806"
       }
     ]
   },
@@ -28711,7 +28711,7 @@
     ]
   },
   "Q66737615": {
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-28",
     "rows": [
       {
         "id": "Q104692464",
@@ -38118,7 +38118,7 @@
     ]
   },
   "Q2485448": {
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-28",
     "rows": [
       {
         "id": "Q1005052",
@@ -45875,7 +45875,7 @@
     ]
   },
   "Q3918": {
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-28",
     "rows": [
       {
         "id": "Q100257877",
@@ -46194,6 +46194,12 @@
         "label": "Tobruk University",
         "description": "university in Libya",
         "website": "https://tu.edu.ly/"
+      },
+      {
+        "id": "Q102347732",
+        "label": "Zintan University",
+        "description": "university in Libya",
+        "website": "https://uoz.edu.ly"
       },
       {
         "id": "Q102347732",
@@ -48870,12 +48876,6 @@
         "label": "Hangzhou Dianzi University",
         "description": "university in China",
         "website": "https://www.hdu.edu.cn/"
-      },
-      {
-        "id": "Q111076576",
-        "label": "Technological University of Chile",
-        "description": "Chilean university",
-        "website": "https://portales.inacap.cl"
       }
     ]
   },
@@ -65182,7 +65182,7 @@
     ]
   },
   "Q1194951": {
-    "checkedAt": "2026-12-25",
+    "checkedAt": "2026-12-28",
     "rows": [
       {
         "id": "Q104902674",
@@ -69374,7 +69374,7 @@
     ]
   },
   "Q190752": {
-    "checkedAt": "2026-12-25",
+    "checkedAt": "2026-12-28",
     "rows": [
       {
         "id": "Q109616614",
@@ -76927,7 +76927,7 @@
     ]
   },
   "Q167035": {
-    "checkedAt": "2026-12-25",
+    "checkedAt": "2026-12-28",
     "rows": [
       {
         "id": "Q104521934",
@@ -77982,7 +77982,7 @@
     ]
   },
   "Q570116": {
-    "checkedAt": "2026-12-25",
+    "checkedAt": "2026-12-28",
     "rows": [
       {
         "id": "Q10546852",
@@ -78017,7 +78017,7 @@
       {
         "id": "Q108893439",
         "label": "Vilma House",
-        "description": "\"open-air folk museum and heritage house in Somogyszob, Hungary\"",
+        "description": "open-air folk museum and heritage house in Somogyszob, Hungary",
         "website": "https://vilmahaz.hu/"
       },
       {

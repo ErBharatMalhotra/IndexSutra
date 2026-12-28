@@ -17,8 +17,8 @@
       "indexed": 723
     },
     "data": {
-      "checkedAt": "2026-12-27T09:20:26.090Z",
-      "indexed": 852
+      "checkedAt": "2026-12-28T07:47:25.593Z",
+      "indexed": 849
     },
     "design": {
       "checkedAt": "2026-12-27T09:20:32.832Z",
@@ -45,8 +45,8 @@
       "indexed": 823
     },
     "finance": {
-      "checkedAt": "2026-12-27T09:21:05.179Z",
-      "indexed": 455
+      "checkedAt": "2026-12-28T07:47:37.528Z",
+      "indexed": 451
     },
     "food": {
       "checkedAt": "2026-12-27T09:21:09.724Z",
@@ -73,7 +73,7 @@
       "indexed": 727
     },
     "infrastructure": {
-      "checkedAt": "2026-12-27T09:21:41.522Z",
+      "checkedAt": "2026-12-28T07:47:51.154Z",
       "indexed": 631
     },
     "languages": {
@@ -101,7 +101,7 @@
       "indexed": 751
     },
     "reading": {
-      "checkedAt": "2026-12-27T09:22:27.783Z",
+      "checkedAt": "2026-12-28T07:48:02.518Z",
       "indexed": 704
     },
     "science": {
@@ -125,6 +125,6 @@
       "indexed": 782
     }
   },
-  "indexed": 20410,
+  "indexed": 20403,
   "scope": "Crossref journal articles since 2018, title-matched by topic, with a source-declared effective CC BY license for the version of record. Metadata only."
 }

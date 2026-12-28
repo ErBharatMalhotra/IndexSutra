@@ -2,11 +2,11 @@
   {
     "repo": "kyrolabs/awesome-langchain",
     "domain": "ai",
-    "revision": "227b5a27abe1e49ebfa75d5488c16dadb573fe2a",
+    "revision": "18d5507ecda5b1b49032155f34394ca154cba159",
     "license": "CC0-1.0",
     "notice": "third-party/curated/kyrolabs--awesome-langchain-LICENSE.txt",
-    "found": 223,
-    "added": 219,
+    "found": 224,
+    "added": 220,
     "status": "indexed"
   },
   {
@@ -42,11 +42,11 @@
   {
     "repo": "avelino/awesome-go",
     "domain": "development",
-    "revision": "43f444e6a213ac17939f951b60c028715ca13a42",
+    "revision": "bd2b7ef63ef4dcdf4f7cab71d7d18866e8991838",
     "license": "MIT",
     "notice": "third-party/curated/avelino--awesome-go-LICENSE.txt",
-    "found": 3238,
-    "added": 3221,
+    "found": 3246,
+    "added": 3229,
     "status": "indexed"
   },
   {
@@ -62,13 +62,13 @@
   {
     "repo": "awesomedata/awesome-public-datasets",
     "domain": "data",
-    "revision": "184f0acb98183567de6aacb094a04a917fb1c608",
+    "revision": "8413ca4859ee2b40d0138b16c94924c84133d720",
     "license": "MIT",
     "notice": "third-party/curated/awesomedata--awesome-public-datasets-LICENSE.txt",
-    "found": 1003,
-    "added": 983,
+    "found": 989,
+    "added": 971,
     "status": "indexed",
-    "retained": 4
+    "retained": 16
   },
   {
     "repo": "bradtraversy/design-resources-for-developers",
@@ -243,12 +243,13 @@
   {
     "repo": "krzemienski/awesome-video",
     "domain": "media",
-    "revision": "392e8fefaea9badf60bb5c7e29b878d673248552",
+    "revision": "eb1d3c6f268f650711046b2c60aa2770f53c9181",
     "license": "CC0-1.0",
     "notice": "third-party/curated/krzemienski--awesome-video-LICENSE.txt",
-    "found": 2247,
-    "added": 2210,
-    "status": "indexed"
+    "found": 4056,
+    "added": 4002,
+    "status": "indexed",
+    "retained": 250
   },
   {
     "repo": "zoejane/awesome-music-programming",
@@ -283,13 +284,12 @@
   {
     "repo": "academic/awesome-datascience",
     "domain": "data",
-    "revision": "58017159ce7cae69a84b5d84b85387ab0269df4e",
+    "revision": "b5aa62b5a8d6891a430ba6db7253240d9b74e949",
     "license": "MIT",
     "notice": "third-party/curated/academic--awesome-datascience-LICENSE.txt",
-    "found": 688,
-    "added": 645,
-    "status": "indexed",
-    "retained": 1
+    "found": 689,
+    "added": 646,
+    "status": "indexed"
   },
   {
     "repo": "pangeo-data/awesome-open-climate-science",
@@ -318,7 +318,7 @@
     "license": "CC0-1.0",
     "notice": "third-party/curated/pluja--awesome-privacy-LICENSE.txt",
     "found": 586,
-    "added": 540,
+    "added": 539,
     "status": "indexed"
   },
   {
@@ -344,22 +344,24 @@
   {
     "repo": "tonyzedginidze/awesome-opensource-ai",
     "domain": "ai",
-    "revision": "57624a74ac3278e5b7315fb50ea398884f087b32",
+    "revision": "15ea794bc50ba8ae993c0585a5bad34bb3f0f2d5",
     "license": "CC0-1.0",
     "notice": "third-party/curated/tonyzedginidze--awesome-opensource-ai-LICENSE.txt",
-    "found": 1255,
-    "added": 1122,
-    "status": "indexed"
+    "found": 1277,
+    "added": 1137,
+    "status": "indexed",
+    "retained": 1
   },
   {
     "repo": "manekinekko/awesome-devcontainers",
     "domain": "infrastructure",
-    "revision": "d447c88cfa87d1b00910603b6be7c0cce827a8ec",
+    "revision": "71874917586e351201e96d4bfd77a4e7a68a996d",
     "license": "CC0-1.0",
     "notice": "third-party/curated/manekinekko--awesome-devcontainers-LICENSE.txt",
-    "found": 72,
-    "added": 71,
-    "status": "indexed"
+    "found": 79,
+    "added": 78,
+    "status": "indexed",
+    "retained": 1
   },
   {
     "repo": "cooklang/awesome-cooklang-recipes",
@@ -394,7 +396,7 @@
   {
     "repo": "mthcht/awesome-lists",
     "domain": "general",
-    "revision": "740971bc530e1cff41ef708f4030a2310b375307",
+    "revision": "8717cf931cf5283394fc510ed003e73ac72dc5b0",
     "license": "MIT",
     "notice": "third-party/curated/mthcht--awesome-lists-LICENSE.txt",
     "found": 660,
@@ -404,7 +406,7 @@
   {
     "repo": "YSGStudyHards/Awesome-Tools",
     "domain": "general",
-    "revision": "70aa1e70ea066da2fd107e88b230148b92ed6300",
+    "revision": "a4aa5f22a3c7c726f1b9a5742290691916446502",
     "license": "MIT",
     "notice": "third-party/curated/YSGStudyHards--Awesome-Tools-LICENSE.txt",
     "found": 1,
@@ -494,7 +496,7 @@
   {
     "repo": "gmh5225/awesome-game-security",
     "domain": "security",
-    "revision": "953a087e34ddc31fdc70b1fdca1a7acce4063ff6",
+    "revision": "3b08eb726ed6cdf17e8ad6e0c3a00783334ef731",
     "license": "MIT",
     "notice": "third-party/curated/gmh5225--awesome-game-security-LICENSE.txt",
     "found": 85,
@@ -538,7 +540,7 @@
     "license": "MIT",
     "notice": "third-party/curated/ExMapo--awesome-productivity-mcp-servers-LICENSE.txt",
     "found": 139,
-    "added": 94,
+    "added": 93,
     "status": "indexed"
   },
   {
@@ -568,7 +570,7 @@
     "license": "MIT",
     "notice": "third-party/curated/greatfrontend--awesome-front-end-system-design-LICENSE.txt",
     "found": 269,
-    "added": 261,
+    "added": 260,
     "status": "indexed"
   },
   {
@@ -644,12 +646,13 @@
   {
     "repo": "AI4Finance-Foundation/Awesome_AI4Finance",
     "domain": "finance",
-    "revision": "f45825ff1f00b2deb2397ca139d91cd6c472ac83",
+    "revision": "30333208ff74284687486387d020e1bf99f80cd6",
     "license": "MIT",
     "notice": "third-party/curated/AI4Finance-Foundation--Awesome_AI4Finance-LICENSE.txt",
-    "found": 21,
-    "added": 18,
-    "status": "indexed"
+    "found": 18,
+    "added": 16,
+    "status": "indexed",
+    "retained": 2
   },
   {
     "repo": "rahul-ai-studio/awesome-finance-apis",

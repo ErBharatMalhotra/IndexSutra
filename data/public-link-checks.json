@@ -17244,11 +17244,6 @@
     "status": 302,
     "checkedAt": "2026-12-24"
   },
-  "selfhosted-8fcdb1701a885af75d22": {
-    "url": "https://docs.endurain.com/",
-    "status": 200,
-    "checkedAt": "2026-12-24"
-  },
   "curated-99e892b3bbf6950a0390": {
     "url": "https://justicemoroccoprototype.hiil.org/",
     "status": "network-error",
@@ -59205,9 +59200,9 @@
     "checkedAt": "2026-12-24"
   },
   "wikidata-q102347732": {
-    "url": "https://uoz.edu.ly/en",
-    "status": 200,
-    "checkedAt": "2026-12-24"
+    "url": "https://uoz.edu.ly/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
   },
   "wikidata-q1204961": {
     "url": "https://www.djjv.de/",
@@ -59297,11 +59292,6 @@
   "wikidata-q107639516": {
     "url": "https://www.senate.go.th/",
     "status": 302,
-    "checkedAt": "2026-12-24"
-  },
-  "wikidata-q111076576": {
-    "url": "https://portales.inacap.cl/",
-    "status": "dns-error",
     "checkedAt": "2026-12-24"
   },
   "curated-99e6140261b001436d83": {
@@ -81121,11 +81111,6 @@
   },
   "wikidata-q11476530": {
     "url": "https://www.grandtoit.jp/",
-    "status": "network-error",
-    "checkedAt": "2026-12-24"
-  },
-  "wikidata-q126500139": {
-    "url": "https://www.santafe.gov.ar/index.php/web/content/view/full/121979/(subtema)/93806",
     "status": "network-error",
     "checkedAt": "2026-12-24"
   },
@@ -127673,5 +127658,5000 @@
     "url": "https://openlibrary.org/works/OL3522169W",
     "status": "network-error",
     "checkedAt": "2026-12-25"
+  },
+  "curated-0a075408546a03e32c6b": {
+    "url": "https://community.hds.com/docs/DOC-1009857",
+    "status": "dns-error",
+    "checkedAt": "2026-12-28"
+  },
+  "api-presagiora-6f0890adaf": {
+    "url": "https://www.presagiora.com/en/developers",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-19d86882ddb29d2de3eb": {
+    "url": "https://apps.apple.com/app/dingtalk/id930368978",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "api-agnost-ai-5499f843e9": {
+    "url": "https://docs.agnost.ai/developer-resources",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "api-koubo-radar-dbbb1026ff": {
+    "url": "https://koubo-radar-ivory.vercel.app/agents",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-bd8b239b96c50b0c5c00": {
+    "url": "https://snyk.io/blog/exploring-android-intent-based-security-vulnerabilities-google-play",
+    "status": 308,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q17418565": {
+    "url": "https://polskie.rugby/kategoria/18/i-liga",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q109668916": {
+    "url": "https://demakkab.sikn.go.id/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-96e5349058d476ef": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-520%20c",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p179323": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P179323",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-523194adff6a8cffba9b": {
+    "url": "https://partnerhelp.netflixstudios.com/hc/en-us/sections/22463232153235-Timed-Text-Style-Guides",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "api-slotaudit-c2bf3f057b": {
+    "url": "https://slotaudit.com/data",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q4781000": {
+    "url": "https://nycourts.gov/courts/AD1",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "api-uaid-bd6d217822": {
+    "url": "https://ua.tn3w.dev/docs",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-28dae6c9bd5ff83b1db0": {
+    "url": "https://engineering.fb.com/2021/01/26/ml-applications/news-feed-ranking",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-715804": {
+    "url": "https://www.metmuseum.org/art/collection/search/715804",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-5707425": {
+    "url": "https://www.gbif.org/species/5707425",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-69ea5519fdad1318866d": {
+    "url": "https://depot.dev/docs/container-builds/how-to-guides/devcontainers",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "api-k7labs-date-maths-6a8c445189": {
+    "url": "https://k7labs.dev/dates",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-172126": {
+    "url": "https://fdc.nal.usda.gov/food-details/172126/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "api-verifieddose-9737de03ab": {
+    "url": "https://verifieddose.com/data",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "api-fine-print-nba-5bfeefbc73": {
+    "url": "https://fineprintanalytics.com/api",
+    "status": 405,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-e2c8556e0dbd65a9491a": {
+    "url": "https://www.travelchinaguide.com/essential",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "glottolog-moch1255": {
+    "url": "https://glottolog.org/resource/languoid/id/moch1255",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2016-31010": {
+    "url": "https://www.federalregister.gov/documents/2016/12/28/2016-31010/office-of-government-information-services",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-121993": {
+    "url": "https://www.geonames.org/121993/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "api-gainflow-46ae156983": {
+    "url": "https://docs.gainflow.ai/guides/company-logo-api",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-f12395a3934cd8aca3a9": {
+    "url": "https://www.unknowncheats.me/forum/anti-cheat-bypass/500156-hook-kdtrap-windows-global-exception-hander.html",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "api-moderator-labs-ff99ab63a8": {
+    "url": "https://moderatorlabs.com/docs",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p151946": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P151946",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-7327f9b01591436c24b3df22": {
+    "url": "https://data.europa.eu/88u/dataset/52n7luyns2ldvs0c7u3dnq",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q111524511": {
+    "url": "https://sport.caithness.org/group.php?id=109",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-11845c718e37640f": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-659%20b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-17320d28a2139ee31d0e": {
+    "url": "https://arxiv.org/abs/2210.07544",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-5b3a6d47c8357d2f1611": {
+    "url": "https://engineering.fb.com/2020/05/08/web/facebook-redesign",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "api-harvard-dataverse-fd8d61f01a": {
+    "url": "https://guides.dataverse.org/en/latest/api/search.html",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-4922417": {
+    "url": "https://www.gbif.org/species/4922417",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "api-opentopography-catalog-3ae9a60dad": {
+    "url": "https://portal.opentopography.org/apidocs",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-8cd0ec4326265a20346b42d0": {
+    "url": "https://data.europa.eu/88u/dataset/restored_rasff",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-55c1fb7905b41e5fba66": {
+    "url": "https://medium.com/booking-com-development/progressive-web-apps-with-service-workers-887e80abf9ef",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-ba4400281d3994ce4cd8": {
+    "url": "https://centricular.com/devlog/2026-02/python-wheels",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-d17c6e3b6ed69c74ce7d": {
+    "url": "https://www.reddit.com/r/ChineseLanguage",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p511652": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P511652",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q111735512": {
+    "url": "https://opac.lib.miyazaki-u.ac.jp/",
+    "status": 405,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q111396309": {
+    "url": "https://library.uab.edu/locations/reynolds",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-170848": {
+    "url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-03159": {
+    "url": "https://www.federalregister.gov/documents/2026/02/18/2026-03159/general-policy-for-pricing-and-charging-for-materials-and-services-sold-by-the-department-of-energy",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "api-studid-e49833f0a2": {
+    "url": "https://studid.io/docs",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "api-hebrew-calendar-70a7d54314": {
+    "url": "https://www.hebcal.com/home/developer-apis",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "api-bitpont-public-market-data-514cd742e3": {
+    "url": "https://www.bitpont.com/developers/free-access",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-20cf11237c765632": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-1685%20b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-2987256": {
+    "url": "https://www.geonames.org/2987256/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "api-label-clerk-7c9769e560": {
+    "url": "https://labelclerk.com/docs",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-43cb3855e5c3a5c6c640": {
+    "url": "https://www.researchgate.net/publication/221636662_DRM_protected_dynamic_adaptive_HTTP_streaming",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q816516": {
+    "url": "https://floridagators.com/sports/2020/4/4/ben-hill-griffin-stadium.aspx",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "api-divr-151b212999": {
+    "url": "https://api.divr.es/docs",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-e5a70fe943a41a26eee9": {
+    "url": "https://blog.flipkart.tech/memory-tuning-a-high-throughput-microservice-ed57b3e60997",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-25640": {
+    "url": "https://www.metmuseum.org/art/collection/search/25640",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "api-fileion-2f841f8f20": {
+    "url": "https://developers.fileion.com/api",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-1c6a2a3d7a40a89323e8": {
+    "url": "https://innovation.ebayinc.com/stories/how-we-export-billion-scale-graphs-on-transactional-graph-databases",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "api-cannonball-b2f7c9ff30": {
+    "url": "https://cannonballdata.com/docs",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-1422883": {
+    "url": "https://www.gbif.org/species/1422883",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-ed0387f477b94f17f5794b9c": {
+    "url": "https://data.europa.eu/88u/dataset/nodeid2164",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "api-wuqiongzhiwai-llms-txt-validator-fae0d92749": {
+    "url": "https://gate.wuqiongzhiwai.com/llms-check",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "api-feutex-8355acab2a": {
+    "url": "https://feutex.com/developers/api-reference",
+    "status": 308,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol17317773w": {
+    "url": "https://openlibrary.org/works/OL17317773W",
+    "status": 303,
+    "checkedAt": "2026-12-28"
+  },
+  "glottolog-deny1238": {
+    "url": "https://glottolog.org/resource/languoid/id/deny1238",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "api-oddsgrid-e91ab02ce7": {
+    "url": "https://oddsgrid.dev/docs",
+    "status": 308,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q16838531": {
+    "url": "https://evergreenpremierleaguewa.com/",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q55575395": {
+    "url": "https://cna.court.gov.ua/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p050662": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P050662",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-5d47e81ecc26760b2d0f": {
+    "url": "https://www.youtube.com/watch?v=eADBCKKf8PA",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-169587": {
+    "url": "https://fdc.nal.usda.gov/food-details/169587/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "api-psx-lens-f105eec256": {
+    "url": "https://api.psxlens.com/docs",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-2219994": {
+    "url": "https://www.geonames.org/2219994/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-9e9f82a4afb1f9036ac8": {
+    "url": "https://www.arcgis.com/home/item.html?id=95cc05871d6e4a49a98bac75820a763d",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol10327036w": {
+    "url": "https://openlibrary.org/works/OL10327036W",
+    "status": 303,
+    "checkedAt": "2026-12-28"
+  },
+  "api-north-korea-hub-302e28e5a4": {
+    "url": "https://northkoreahub.com/data/api",
+    "status": 308,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-10930": {
+    "url": "https://www.federalregister.gov/documents/2026/06/01/2026-10930/assistance-for-specialty-crop-farmers-ascf-program",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-435eb586f93d55c4bda5": {
+    "url": "https://edgecdn-x.github.io/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "selfhosted-63b4ce1cca03371b2ae2": {
+    "url": "https://endurain.com/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-ca4988973b02f9f0": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-306%20b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol3895374w": {
+    "url": "https://openlibrary.org/works/OL3895374W",
+    "status": 303,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-f6af8315081965fb03da": {
+    "url": "https://earthly.dev/blog/platform-engineering-tools",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "api-auroraoval-da7613c620": {
+    "url": "https://auroraoval.com/docs",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-a2a30de3b3db73716f55ba3d": {
+    "url": "https://data.europa.eu/88u/dataset/2qm2s1xvyws74ccbdaggfa",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q109467079": {
+    "url": "https://fptb.edu.ng/school-library",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-6caf46e7f3615ede497d": {
+    "url": "https://medium.com/bugbountywriteup/android-pentesting-lab-4a6fe1a1d2e0",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-1033233": {
+    "url": "https://www.gbif.org/species/1033233",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "api-chartsly-fda17b16b7": {
+    "url": "https://chartsly.com/docs",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p000635": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P000635",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "selfhosted-30a01b91523f02832143": {
+    "url": "https://www.znuny.org/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "api-emailit-ed5ae51f36": {
+    "url": "https://emailit.com/docs/api-reference",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-10615": {
+    "url": "https://www.federalregister.gov/documents/2026/05/28/2026-10615/food-additive-petition-from-environmental-defense-fund-et-al-request-to-amend-the-food-additive",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q1142255": {
+    "url": "https://www.courts.go.jp/index.html",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-172910": {
+    "url": "https://fdc.nal.usda.gov/food-details/172910/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-c8a8314a680727fe0222": {
+    "url": "https://web.dev/learn/forms/autofill",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-2746371": {
+    "url": "https://www.geonames.org/2746371/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q104481007": {
+    "url": "https://www.humanvaccinesproject.org/",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q124693251": {
+    "url": "https://ispl-t10.com/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-b4c4e5e888db507e95e2": {
+    "url": "https://www.youtube.com/c/Gweilo60",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q111735433": {
+    "url": "https://www.library.osaka-u.ac.jp/en/sougou",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-32b103bfe346e4561953b924": {
+    "url": "https://data.europa.eu/88u/dataset/https-data-gov-lt-datasets-1253-",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "api-iplore-092172aba9": {
+    "url": "https://ip.tn3w.dev/docs",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-433869ea691a74d8395d": {
+    "url": "https://blog.oversecured.com/Why-dynamic-code-loading-could-be-dangerous-for-your-apps-a-Google-example",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-f31a82b0ad060739": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/WASP-131%20b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-25134": {
+    "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25134/airworthiness-directives-the-boeing-company-airplanes",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p128888": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P128888",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "api-barowatch-fda2147706": {
+    "url": "https://barowatch.com/docs",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-71b0e49e5445485b11cf96cf": {
+    "url": "https://data.europa.eu/88u/dataset/urbanisme-planols-generals-balaguer",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "glottolog-masa1300": {
+    "url": "https://glottolog.org/resource/languoid/id/masa1300",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-18748": {
+    "url": "https://www.federalregister.gov/documents/2026/09/14/2026-18748/approval-and-promulgation-of-implementation-plans-california-san-joaquin-valley-revisions-to-motor",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-ca7c0412bd67dc2bfdf7": {
+    "url": "https://records.sigmm.org/2025/11/20/overview-of-open-dataset-sessions-and-benchmarking-competitions-in-2023-2025-part-4-acm-mmsys-2023-2024-2025",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-3c93adc4e946ae5deb92": {
+    "url": "https://engineering.salesforce.com/agentforce-scaling-agentic-ai-for-enterprise-automation-observability-powering-2-billion-predictions-monthly",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-98f12e6d3901432abd7263b4": {
+    "url": "https://data.europa.eu/88u/dataset/air-quality-management-areas13",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-450099": {
+    "url": "https://www.metmuseum.org/art/collection/search/450099",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-24738": {
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24738/establishment-of-the-conneaut-creek-viticultural-area",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p068171": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P068171",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "api-somenano-4044f5d07c": {
+    "url": "https://node.somenano.com/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-3364059": {
+    "url": "https://www.gbif.org/species/3364059",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-a8d48b4358541c249120": {
+    "url": "https://www.atlassian.com/engineering/sync-failure-handling",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q109616614": {
+    "url": "https://cour-constitutionnelle.dz/",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "noaa-ghcn-can08300080": {
+    "url": "https://www.ncei.noaa.gov/cdo-web/datasets/GHCND/stations/GHCND:CAN08300080/detail",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-33d08e55edbdbe1e33f936b5": {
+    "url": "https://data.europa.eu/88u/dataset/https-data-gov-lt-datasets-1507-",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-174577": {
+    "url": "https://fdc.nal.usda.gov/food-details/174577/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "api-emaildomaincheck-c20bad9f39": {
+    "url": "https://emaildomaincheck.com/email-api",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-1860748": {
+    "url": "https://www.geonames.org/1860748/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2018-05088": {
+    "url": "https://www.federalregister.gov/documents/2018/03/14/2018-05088/fees",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q107959282": {
+    "url": "https://threeriversarchivists.wordpress.com/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol16132669w": {
+    "url": "https://openlibrary.org/works/OL16132669W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q113159480": {
+    "url": "https://library.n-fukushi.ac.jp/library",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "api-filmstills-ea22b8d516": {
+    "url": "https://filmstills.io/docs/api",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-61c9e308da5022d1b853": {
+    "url": "https://services3.arcgis.com/nNrgvysckvWGLAkA/arcgis/rest/services/Electricity_network_map_Q2_FY25_26_WFL1/FeatureServer/6",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "api-cellect-data-e5ac2a8da2": {
+    "url": "https://www.cellect.ai/data/api",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q120311920": {
+    "url": "https://www.le-corbier.com/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-fb3644ab4526b5c4db1e1a7e": {
+    "url": "https://data.europa.eu/88u/dataset/greening-the-creative-europe-programme",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-c68f8868867f0a36": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-1155%20b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p036968": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P036968",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2025-11117": {
+    "url": "https://www.federalregister.gov/documents/2025/06/17/2025-11117/final-priorities-and-requirements-rehabilitation-long-term-training-program",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol2722481w": {
+    "url": "https://openlibrary.org/works/OL2722481W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "curated-413027edbd95a0fc77a8": {
+    "url": "https://www.youtube.com/watch?v=1XavjjmfZAY",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-5e1b1d149339c115a7e6": {
+    "url": "https://opensource.googleblog.com/2025/06/introducing-open-source-daw-plugin-for-eclipsa-audio.html",
+    "status": 204,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-9801621b193f861a4190e112": {
+    "url": "https://data.europa.eu/88u/dataset/https-dane-gov-pl-pl-dataset-2987-czujniki-sezo",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "api-petlium-3b15b8333b": {
+    "url": "https://petlium.dev/docs/api",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2023-24025": {
+    "url": "https://www.federalregister.gov/documents/2023/11/01/2023-24025/federal-acquisition-regulation-cyber-threat-and-incident-reporting-and-information-sharing-extension",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p001185": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P001185",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol69146w": {
+    "url": "https://openlibrary.org/works/OL69146W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "curated-6693fc429f708f19d593": {
+    "url": "https://spacelift.io/blog/what-is-platform-engineering",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-66fbca33df3aa19a515c": {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "api-tradermarketcap-68a46aac47": {
+    "url": "https://tradermarketcap.com/api",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-3883189": {
+    "url": "https://www.gbif.org/species/3883189",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-5a7448143b92a88d00556427": {
+    "url": "https://data.europa.eu/88u/dataset/de-pangaea-dataset930398",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p005299": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P005299",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2010-15443": {
+    "url": "https://www.federalregister.gov/documents/2010/06/28/2010-15443/classified-national-security-information",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol15100470w": {
+    "url": "https://openlibrary.org/works/OL15100470W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-172108": {
+    "url": "https://fdc.nal.usda.gov/food-details/172108/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-3176203": {
+    "url": "https://www.geonames.org/3176203/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q109450646": {
+    "url": "https://library.tcu.edu/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-c9488742abbf198719fe": {
+    "url": "https://apps.apple.com/app/wechat/id414478124",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-4daa62fc792aed138dbc4609": {
+    "url": "https://data.europa.eu/88u/dataset/0ewg1cviihhjzbzpxbq9a",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q101221546": {
+    "url": "https://www.tzevet.co.il/",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q136441033": {
+    "url": "https://www.canyon.com/en-de/athletes-teams",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p008586": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P008586",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol25325348w": {
+    "url": "https://openlibrary.org/works/OL25325348W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-20890": {
+    "url": "https://www.federalregister.gov/documents/2026/10/13/2026-20890/project-level-predecisional-administrative-review-process",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-9061d6a60f567bd93d69": {
+    "url": "https://www.manning.com/books/spring-boot-in-practice",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-805f22f9899df175": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-265%20c",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-e9b631e960d60d9f6680bf3f": {
+    "url": "https://data.europa.eu/88u/dataset/dogs-perowner-identitas",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "api-parcelpermit-bf843dc8f5": {
+    "url": "https://parcelpermit.com/docs",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p061580": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P061580",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p178210": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178210",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol15352050w": {
+    "url": "https://openlibrary.org/works/OL15352050W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "curated-2df1caacba7a6e605a46": {
+    "url": "https://displaydaily.com/hlg-vs-pq-systems-for-hdr-television",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-26287": {
+    "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26287/airworthiness-directives-the-boeing-company-airplanes",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "glottolog-bila1257": {
+    "url": "https://glottolog.org/resource/languoid/id/bila1257",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q124349874": {
+    "url": "https://syja.org/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-9fab245148cc3fc4f132": {
+    "url": "https://www.coinbase.com/blog/building-a-notification-platform-at-coinbase",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-570424": {
+    "url": "https://www.metmuseum.org/art/collection/search/570424",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "api-web-checks-0dc500c1e4": {
+    "url": "https://webchecks.app/integrations/api",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-62c2a7d34b722571d8dd3164": {
+    "url": "https://data.europa.eu/88u/dataset/6onk2ndnq7brcrujdmhnq",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "api-bitview-7a725221b7": {
+    "url": "https://bitview.space/api",
+    "status": 308,
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-2258311": {
+    "url": "https://www.gbif.org/species/2258311",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-ecebe6c182669c5f79f3": {
+    "url": "https://www.figma.com/blog/keeping-figma-fast",
+    "status": 308,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p010002": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P010002",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol19354213w": {
+    "url": "https://openlibrary.org/works/OL19354213W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-21923": {
+    "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21923/implementation-of-havana-act-of-2021",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-171809": {
+    "url": "https://fdc.nal.usda.gov/food-details/171809/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q101426278": {
+    "url": "https://www.langston.edu/library",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-9e83aba8045c3244091b": {
+    "url": "https://www.reddit.com/r/travelchina",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-13157031": {
+    "url": "https://www.geonames.org/13157031/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q100534318": {
+    "url": "https://kingabdullahfoundation.org/",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-d3e3e21faca9e9ad323538ed": {
+    "url": "https://data.europa.eu/88u/dataset/https-data-gov-lt-datasets-1171-",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q2625958": {
+    "url": "https://baltiliiga.ee/",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q12323669": {
+    "url": "https://www.lfs.dk/",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p035710": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P035710",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol21471431w": {
+    "url": "https://openlibrary.org/works/OL21471431W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-19421": {
+    "url": "https://www.federalregister.gov/documents/2026/09/23/2026-19421/publication-of-international-criminal-court-related-sanctions-regulations-web-general-license-12",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "api-la-grande-carte-014fd068d7": {
+    "url": "https://lagrandecarte.fr/api-doc",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-e34f97d160e25316": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K2-14%20b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-9e8a4e4389a578f209fec4c8": {
+    "url": "https://data.europa.eu/88u/dataset/pla-ordenacio-urbanistica-municipal-mediona-febrer-2012",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p121883": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P121883",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p072089": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P072089",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol3013355w": {
+    "url": "https://openlibrary.org/works/OL3013355W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2010-8567": {
+    "url": "https://www.federalregister.gov/documents/2010/04/15/2010-8567/nara-facility-locations-and-hours",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-82f3e19ee53ec7456630": {
+    "url": "https://libplacebo.org/options",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "api-paleobiology-database-67a072e286": {
+    "url": "https://paleobiodb.org/data1.2",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-d0f0a3957ef0727087c6": {
+    "url": "https://eng.lyft.com/elasticsearch-optimizations-at-lyft-b555dc020932",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-4489fde88a6b4eeb27cb33af": {
+    "url": "https://data.europa.eu/88u/dataset/urn-ine-es-tabla-px-t20-e244-viviendas-p04-mun21_08",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p110535": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P110535",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol20145w": {
+    "url": "https://openlibrary.org/works/OL20145W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-19350": {
+    "url": "https://www.federalregister.gov/documents/2026/09/22/2026-19350/nonclinical-testing-terminology",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "api-zecblock-ba8e55c824": {
+    "url": "https://zecblock.com/docs",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-2447505": {
+    "url": "https://www.gbif.org/species/2447505",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-f65c39992f54a39fbb3b": {
+    "url": "https://www.greatfrontend.com/questions/system-design/image-carousel",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-0efad79105db94482450203e": {
+    "url": "https://data.europa.eu/88u/dataset/4iakuagpa5yfonewjp1sya",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-3e3ec4be7d47bef729da": {
+    "url": "https://pentestwiki.org/dynamic-analysis-for-android-and-ios",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-171355": {
+    "url": "https://fdc.nal.usda.gov/food-details/171355/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p165815": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P165815",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-847633": {
+    "url": "https://www.geonames.org/847633/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol16343421w": {
+    "url": "https://openlibrary.org/works/OL16343421W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-17006": {
+    "url": "https://www.federalregister.gov/documents/2026/08/20/2026-17006/final-waiver-and-extension-of-the-project-period-with-funding-for-arts-in-education-national-program",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q100965444": {
+    "url": "https://richmondartcenter.org/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q114799307": {
+    "url": "https://aliceuzo.cz/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-a3d54eb8d189acb9cbc302dc": {
+    "url": "https://data.europa.eu/88u/dataset/eu-regional-policy-country-factsheets",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q109277853": {
+    "url": "https://www.slu.edu.ng/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q120361814": {
+    "url": "https://scc.pj.gob.pe/wps/wcm/connect/CorteSuperiorIcaPJ/s_csj_ica_nuevo/as_inicio",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p041419": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P041419",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol18208315w": {
+    "url": "https://openlibrary.org/works/OL18208315W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-80f72c0648003bf2": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD%20112640%20b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-22788": {
+    "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22788/national-emission-standards-for-hazardous-air-pollutants-polyvinyl-chloride-and-copolymer-production",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-089a2b83de2b7c765bbe429e": {
+    "url": "https://data.europa.eu/88u/dataset/vm-uvek-shapefile-2020-bundesamt-fur-raumentwicklung-are",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q104849847": {
+    "url": "https://www.tusraubling-fussball.de/",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p006733": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006733",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol2025233w": {
+    "url": "https://openlibrary.org/works/OL2025233W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2025-09438": {
+    "url": "https://www.federalregister.gov/documents/2025/05/27/2025-09438/clean-energy-for-new-federal-buildings-and-major-renovations-of-federal-buildings-stay-correction",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "glottolog-oldp1253": {
+    "url": "https://glottolog.org/resource/languoid/id/oldp1253",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-12a5b13fded43915823e": {
+    "url": "https://ffmpeglab.com/articles/ffmpeg-dynamic-runtime-commands.html",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-47ae0d65b6b7e53e627b": {
+    "url": "https://aclanthology.org/2020.lrec-1.155",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-472285": {
+    "url": "https://www.metmuseum.org/art/collection/search/472285",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-51c3c4e3c761a6498a7f": {
+    "url": "https://www.microfocus.com/en-us/products/unified-functional-automated-testing/overview",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-d9eff12f7b97762cc44ecc57": {
+    "url": "https://data.europa.eu/88u/dataset/okogt71lfjnhqtx5nyospw",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "api-sleuthxbt-06f29b4912": {
+    "url": "https://sleuthxbt.com/docs",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-3882302": {
+    "url": "https://www.gbif.org/species/3882302",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p110536": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P110536",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol42478566w": {
+    "url": "https://openlibrary.org/works/OL42478566W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2018-07532": {
+    "url": "https://www.federalregister.gov/documents/2018/04/13/2018-07532/rights-to-federally-funded-inventions-and-licensing-of-government-owned-inventions",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-168208": {
+    "url": "https://fdc.nal.usda.gov/food-details/168208/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-2650228": {
+    "url": "https://www.geonames.org/2650228/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-4eb925ed8b1f9b13d5084bf8": {
+    "url": "https://data.europa.eu/88u/dataset/org-gruan-rs92-gdp-v001-cab-2011",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol15419642w": {
+    "url": "https://openlibrary.org/works/OL15419642W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2023-21319": {
+    "url": "https://www.federalregister.gov/documents/2023/10/05/2023-21319/federal-acquisition-regulation-federal-acquisition-circular-2023-06-introduction",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p078058": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P078058",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q1376887": {
+    "url": "https://www.epta-europe.org/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-5f662f55414a7636a5fdb254": {
+    "url": "https://data.europa.eu/88u/dataset/https-analisi-transparenciacatalunya-cat-api-views-ss92-5k8g",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-b24fd8307ff6efda03a7": {
+    "url": "https://www.arcgis.com/home/item.html?id=6024bc492fc6421699f60fed42a8a04c",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol2960016w": {
+    "url": "https://openlibrary.org/works/OL2960016W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2020-09353": {
+    "url": "https://www.federalregister.gov/documents/2020/05/28/2020-09353/administrative-guidance-procedures",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q108922066": {
+    "url": "https://wdu.edu.ng/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-6927e8026274fbe4": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-1139%20b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-c86920fd8a9b61f7c2ce": {
+    "url": "https://books2read.com/u/bWzdBx",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q107724768": {
+    "url": "https://srbrasov.ro/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-3a8d7775a81196d4b75bc833": {
+    "url": "https://data.europa.eu/88u/dataset/https-dane-gov-pl-pl-dataset-4222-7d5a52594d25a4f3d7e20680e198d222e3a40fcd9605863fc7331987ef178018",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p117434": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P117434",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-aff337eb47d6538b95a0": {
+    "url": "https://www.foms-workshop.org/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol19761906w": {
+    "url": "https://openlibrary.org/works/OL19761906W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p005658": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P005658",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-69de24a4b0bcf2d11c12": {
+    "url": "https://stripe.com/blog/payment-api-design",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-b3149ee195b0e6e4ab20": {
+    "url": "https://huggingface.co/datasets/ecthr_cases",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-19389f83ae7ee69aa5dedbad": {
+    "url": "https://data.europa.eu/88u/dataset/https-data-gov-lt-datasets-1673-",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "api-btcmox-854ebb6089": {
+    "url": "https://www.btcmox.com/api-documentation",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol15733518w": {
+    "url": "https://openlibrary.org/works/OL15733518W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p513645": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P513645",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-04e6c7a410c13261420d": {
+    "url": "https://netflixtechblog.com/html5-video-at-netflix-721d1f143979",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-2693172": {
+    "url": "https://www.gbif.org/species/2693172",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "noaa-ghcn-usc00454971": {
+    "url": "https://www.ncei.noaa.gov/cdo-web/datasets/GHCND/stations/GHCND:USC00454971/detail",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-2cb9835b689f5459daa72739": {
+    "url": "https://data.europa.eu/88u/dataset/nodeid547",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-2842331": {
+    "url": "https://www.geonames.org/2842331/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-172607": {
+    "url": "https://fdc.nal.usda.gov/food-details/172607/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q108934305": {
+    "url": "https://rhemauniversity.edu.ng/index.php/university-library",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p174101": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P174101",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-acc2d873c25f11d92be5": {
+    "url": "https://apps.apple.com/app/id507161324",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol2768729w": {
+    "url": "https://openlibrary.org/works/OL2768729W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q100956058": {
+    "url": "https://thunken.com/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q1008893": {
+    "url": "https://www.nsberatung.de/",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q19378121": {
+    "url": "https://kol.no/",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-8d840792212b60029166b5e8": {
+    "url": "https://data.europa.eu/88u/dataset/cambridgeshire-hgv-environmental-weight-limits",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-22296": {
+    "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22296/administrative-site-leases",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-524f716169e17f6822b8": {
+    "url": "https://www.amazon.com/Hacking-Android-TERRY-D-CLARK-ebook/dp/B08MD2D1SJ",
+    "status": 405,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p153277": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P153277",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-c137cebab21b42e1": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD%2035843%20c",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol67547w": {
+    "url": "https://openlibrary.org/works/OL67547W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q107860598": {
+    "url": "https://sg-sandbach.de/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-e4ad04fce163c020614ce5c1": {
+    "url": "https://data.europa.eu/88u/dataset/urn-x-wmo-md-int-wmo-wis-hpxi89edzw",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-25025": {
+    "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25025/amendment-of-class-e-airspace-over-pittsfield-me",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-9ff36000cf113a1e5637": {
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352711023001231",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "glottolog-kaim1235": {
+    "url": "https://glottolog.org/resource/languoid/id/kaim1235",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-322d314481009e44d7c4": {
+    "url": "https://docs.github.com/en/actions",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p039021": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P039021",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-432299ee64c906fb9503": {
+    "url": "https://www.kaggle.com/datasets/amohankumar/legal-text-classification-dataset",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol15403036w": {
+    "url": "https://openlibrary.org/works/OL15403036W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-453475": {
+    "url": "https://www.metmuseum.org/art/collection/search/453475",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-ca0400a2f98bda03c83a": {
+    "url": "https://slack.engineering/evolving-api-pagination-at-slack",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-2256556": {
+    "url": "https://www.gbif.org/species/2256556",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "api-capticker-8fb774c44a": {
+    "url": "https://capticker.com/developers",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-db0db26488b7486b68b92aab": {
+    "url": "https://data.europa.eu/88u/dataset/https-dane-gov-pl-pl-dataset-896-wieloletni-plan-finansowy-panstwa",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2023-26046": {
+    "url": "https://www.federalregister.gov/documents/2023/11/28/2023-26046/federal-acquisition-regulation-implementation-of-federal-acquisition-supply-chain-security-act",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-173879": {
+    "url": "https://fdc.nal.usda.gov/food-details/173879/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-1851604": {
+    "url": "https://www.geonames.org/1851604/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol4113194w": {
+    "url": "https://openlibrary.org/works/OL4113194W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p060941": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P060941",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-c8f1adf8f9d612a037722ec6": {
+    "url": "https://data.europa.eu/88u/dataset/https-data-gov-lt-datasets-1800-",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q109457934": {
+    "url": "https://library.kangwon.ac.kr/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-18766": {
+    "url": "https://www.federalregister.gov/documents/2026/09/14/2026-18766/expanded-examination-cycle-for-certain-small-insured-depository-institutions-and-us-branches-and",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q123006689": {
+    "url": "https://aialb-sb.org/",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q104535590": {
+    "url": "https://www.gfbs-home.de/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q3418115": {
+    "url": "https://www.sutterhealthpark.com/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-5945007547aae2f036b5": {
+    "url": "https://services3.arcgis.com/nNrgvysckvWGLAkA/arcgis/rest/services/Electricity_network_map_Q3_FY25_26_WFL1/FeatureServer/5",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol20252381w": {
+    "url": "https://openlibrary.org/works/OL20252381W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-b211a0d03726d955": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K2-61%20b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p069937": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P069937",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-aeb0c9c2a57a629abf5371a2": {
+    "url": "https://data.europa.eu/88u/dataset/fifth-european-working-conditions-survey-2010",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2016-05149": {
+    "url": "https://www.federalregister.gov/documents/2016/03/08/2016-05149/nixon-administration-presidential-historical-materials",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol24949983w": {
+    "url": "https://openlibrary.org/works/OL24949983W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "curated-19f37cb52d22bb7440e1": {
+    "url": "https://opencolorio.readthedocs.io/en/latest/configurations/aces_studio.html",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-c1f52c89985843715d7b6bd9": {
+    "url": "https://data.europa.eu/88u/dataset/2020-study-on-child-participation-on-eu-political-and-democratic-life",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-13047": {
+    "url": "https://www.federalregister.gov/documents/2026/06/29/2026-13047/establishment-registration-and-product-listing-for-tobacco-products",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-859d7971b340271837b7": {
+    "url": "https://www.getport.io/blog",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol1739731w": {
+    "url": "https://openlibrary.org/works/OL1739731W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-ce8f5cd7774c28bb5a31343d": {
+    "url": "https://data.europa.eu/88u/dataset/thurrock-potential-open-space",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2023-10542": {
+    "url": "https://www.federalregister.gov/documents/2023/05/18/2023-10542/assistance-to-states-for-the-education-of-children-with-disabilities",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "api-bitcoin-holding-difficulty-29f1d0fb5d": {
+    "url": "https://hollandparkcap.com/holding-difficulty-index",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol20990981w": {
+    "url": "https://openlibrary.org/works/OL20990981W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-1731340": {
+    "url": "https://www.gbif.org/species/1731340",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-cbd3a5bec03beae7e63a593d": {
+    "url": "https://data.europa.eu/88u/dataset/de-dwd-mosmix-h432",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol20538816w": {
+    "url": "https://openlibrary.org/works/OL20538816W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "curated-a13dc75daf3aa456474f": {
+    "url": "https://getdesign.md/anthropic/design-md",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-11611646": {
+    "url": "https://www.geonames.org/11611646/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-174399": {
+    "url": "https://fdc.nal.usda.gov/food-details/174399/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-bddc9d9217cdfe78b879886d": {
+    "url": "https://data.europa.eu/88u/dataset/26ca873a-227b-43f5-a137-7a0e230a9655",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q113160427": {
+    "url": "https://www.i-u.ac.jp/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol20039875w": {
+    "url": "https://openlibrary.org/works/OL20039875W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q105080776": {
+    "url": "https://pelastuskoiraliitto.fi/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q113650062": {
+    "url": "https://www.bg-derm.org/",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol80609w": {
+    "url": "https://openlibrary.org/works/OL80609W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p059816": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P059816",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q173559": {
+    "url": "https://capetownstadium.co.za/",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-82f302a043719c7b2ce1": {
+    "url": "https://hub.docker.com/r/kalilinux/kali-linux-docker",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-27704b300e0a02b9": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/gam%20Lib%20b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-a5ccacda14b8f850a3e8fe77": {
+    "url": "https://data.europa.eu/88u/dataset/urn-ine-es-tabla-t3-349-61563",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol76474w": {
+    "url": "https://openlibrary.org/works/OL76474W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p068386": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P068386",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol20323609w": {
+    "url": "https://openlibrary.org/works/OL20323609W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p007525": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P007525",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "glottolog-tomo1244": {
+    "url": "https://glottolog.org/resource/languoid/id/tomo1244",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-1817ec97d22573c0ea69": {
+    "url": "https://developer.apple.com/streaming/hls-authoring-specification-for-apple-devices.html",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-12561": {
+    "url": "https://www.federalregister.gov/documents/2026/06/23/2026-12561/federal-acquisition-regulation-revolutionary-federal-acquisition-regulation-overhaul-parts-5-24-and",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-c0418d741ac5d6b42c61": {
+    "url": "https://research.google/blog/world-scale-inverse-reinforcement-learning-in-google-maps",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol546925w": {
+    "url": "https://openlibrary.org/works/OL546925W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-392574": {
+    "url": "https://www.metmuseum.org/art/collection/search/392574",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q7101154": {
+    "url": "https://www.courts.oregon.gov/courts/appellate/Pages/default.aspx",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "api-crypto-papi-0991c98efe": {
+    "url": "https://cryptopapi.dev/en/docs",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p006167": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006167",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-2473655": {
+    "url": "https://www.gbif.org/species/2473655",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-25189": {
+    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25189/air-plan-approval-or-klamath-falls-pm25-redesignation-to-attainment-and-maintenance-plan",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-b39b8f34350a35bdcba1": {
+    "url": "https://drive.googleblog.com/2011/09/improved-accessibility-in-google-docs.html",
+    "status": 204,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol114676w": {
+    "url": "https://openlibrary.org/works/OL114676W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-167679": {
+    "url": "https://fdc.nal.usda.gov/food-details/167679/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-3173945": {
+    "url": "https://www.geonames.org/3173945/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q101426269": {
+    "url": "https://www.lanecollege.edu/lane-life/campus/library",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-2b995dafc9371d3be6dc": {
+    "url": "https://apps.apple.com/app/id554499054",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p009166": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P009166",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q104845894": {
+    "url": "https://www.votecommongood.com/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q5002575": {
+    "url": "https://butlersports.com/facilities/bud-and-jackie-sellick-bowl/2",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol2969856w": {
+    "url": "https://openlibrary.org/works/OL2969856W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2013-16581": {
+    "url": "https://www.federalregister.gov/documents/2013/07/10/2013-16581/use-of-meeting-rooms-and-public-spaces",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-61e621fbe67ce5d1d00dea39": {
+    "url": "https://data.europa.eu/88u/dataset/2011-europeans-and-energy-i",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q106310807": {
+    "url": "https://ostalb.igmetall.de/",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-e7ee3c16da95cd2e9be8": {
+    "url": "https://www.owasp.org/index.php/OWASP_Mobile_Security_Testing_Guide",
+    "status": 308,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-0588fd9c30699617": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-1820%20b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p009765": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P009765",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol19846082w": {
+    "url": "https://openlibrary.org/works/OL19846082W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-616fc95b44a830cd22be5bcd": {
+    "url": "https://data.europa.eu/88u/dataset/https-data-gov-lt-datasets-1336-",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p105555": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P105555",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol5917038w": {
+    "url": "https://openlibrary.org/works/OL5917038W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-894624cb7a333c726ee5df03": {
+    "url": "https://data.europa.eu/88u/dataset/https-kod-brno-cz-nkod-dataset-c1706957c4874512922e0c22a53bdd3f_0-ttl",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-b03e8faeb7ea7bc81000": {
+    "url": "https://bunny.net/docs/api-reference/stream",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-7c1d7f1b965d59cd6017": {
+    "url": "https://www.canva.dev/blog/engineering/simple-fast-and-scalable-reverse-image-search-using-perceptual-hashes-and-dynamodb",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q5547431": {
+    "url": "https://www.gaappeals.us/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol15910004w": {
+    "url": "https://openlibrary.org/works/OL15910004W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-82f7a493cebb441090378511": {
+    "url": "https://data.europa.eu/88u/dataset/urn-x-wmo-md-int-wmo-wis-huxc85edzw",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-aa549421608d76fa1cd8": {
+    "url": "https://engineering.fb.com/2020/07/30/web/facebook-com-accessibility",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-cd5ce35a7e5a698b1d49": {
+    "url": "https://norynta.com/try",
+    "status": 308,
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-4267223": {
+    "url": "https://www.gbif.org/species/4267223",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol27064817w": {
+    "url": "https://openlibrary.org/works/OL27064817W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-968afa92e8cf8ef229b09759": {
+    "url": "https://data.europa.eu/88u/dataset/https-dane-gov-pl-pl-dataset-3355-baltyk-atlas-litologiczny-osadow-powierzchniowych-500k",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-1254345": {
+    "url": "https://www.geonames.org/1254345/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-175101": {
+    "url": "https://fdc.nal.usda.gov/food-details/175101/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol16971422w": {
+    "url": "https://openlibrary.org/works/OL16971422W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-e3d396dd6876527c0b63c50b": {
+    "url": "https://data.europa.eu/88u/dataset/21224897-bundesamt-fur-statistik-bfs",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q111735669": {
+    "url": "https://hokuyo.ac.jp/publics/index/35",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q104641201": {
+    "url": "https://www.centerformindfullearning.org/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol8206804w": {
+    "url": "https://openlibrary.org/works/OL8206804W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-c8cf862d215ac10eabd9ed9f": {
+    "url": "https://data.europa.eu/88u/dataset/https-data-gov-lt-datasets-1639-",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q1052807": {
+    "url": "https://www.wrigleyfield.com/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2025-22325": {
+    "url": "https://www.federalregister.gov/documents/2025/12/09/2025-22325/rescinding-new-construction-requirements-related-to-nondiscrimination-in-federally-assisted-programs",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q12311944": {
+    "url": "https://www.radiograf.dk/",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-e90c52dbc82128c8dcd3": {
+    "url": "https://www.oreilly.com/library/view/android-malware-and/9781482252200",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-f264bfa6586bb4b7": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-5630%20b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p145171": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P145171",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol10241w": {
+    "url": "https://openlibrary.org/works/OL10241W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-3a405e2e33e206b556a548a7": {
+    "url": "https://data.europa.eu/88u/dataset/kzp19-bundesamt-fur-gesundheit-bag",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-22038": {
+    "url": "https://www.federalregister.gov/documents/2026/10/29/2026-22038/single-family-housing-guaranteed-loan-program-income-producing-accessory-dwelling-unit-adu",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "glottolog-nade1244": {
+    "url": "https://glottolog.org/resource/languoid/id/nade1244",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-e7a943ea11f0288dcb81": {
+    "url": "https://engineering.fb.com/2025/09/24/video-engineering/video-streaming-with-av1-video-codec-mobile-devices-meta-white-paper",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol45643122w": {
+    "url": "https://openlibrary.org/works/OL45643122W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-612c4ce874d4c8c5777f1bbc": {
+    "url": "https://data.europa.eu/88u/dataset/ethz-e-rara-eth-bibliothek",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-e192405a2ab5d2997ad6": {
+    "url": "https://careersatdoordash.com/blog/doordash-llm-transcribe-menu",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-26026": {
+    "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26026/amendments-to-safety-glazing-standards-incorporating-a-longstanding-waiver-for-rail-equipment-movers",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-67680": {
+    "url": "https://www.metmuseum.org/art/collection/search/67680",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "selfhosted-1c100b8acb1b593c2d16": {
+    "url": "https://sable.moe/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-b17af5fa5a1f18ecfe84": {
+    "url": "https://medium.com/expedia-group-tech/optimize-a-page-resource-hint-critical-css-webpack-c8cc7319fb87",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol8721462w": {
+    "url": "https://openlibrary.org/works/OL8721462W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-2522026": {
+    "url": "https://www.gbif.org/species/2522026",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "noaa-ghcn-can04023060": {
+    "url": "https://www.ncei.noaa.gov/cdo-web/datasets/GHCND/stations/GHCND:CAN04023060/detail",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2024-07421": {
+    "url": "https://www.federalregister.gov/documents/2024/04/16/2024-07421/delegations-and-designations",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-2797761": {
+    "url": "https://www.geonames.org/2797761/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-169714": {
+    "url": "https://fdc.nal.usda.gov/food-details/169714/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol2919780w": {
+    "url": "https://openlibrary.org/works/OL2919780W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q101426000": {
+    "url": "https://www.sheltonstate.edu/instruction-workforce-development/library-services",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-25927": {
+    "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25927/trump-accounts",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q104540669": {
+    "url": "https://www.flatbushcats.org/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q1355832": {
+    "url": "https://www.courtsofnz.govt.nz/the-courts/supreme-court",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol107969w": {
+    "url": "https://openlibrary.org/works/OL107969W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q111906271": {
+    "url": "https://valbec.org.au/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-50c34e0d75b10fc388e1": {
+    "url": "https://www.arcgis.com/home/item.html?id=6e9d02224619469397c1b87624bc4d91",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2016-21665": {
+    "url": "https://www.federalregister.gov/documents/2016/09/14/2016-21665/controlled-unclassified-information",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q104218881": {
+    "url": "https://www.obsm.fr/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-06df1b8c02ecd4b58cc8": {
+    "url": "https://www.unknowncheats.me/forum/anti-cheat-bypass/504191-undetected-cheat-engine-driver-2022-bypass-anticheats-eac.html",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-b1c835050b4fff40d560e3d3": {
+    "url": "https://data.europa.eu/88u/dataset/urn-ine-es-tabla-px-t20-e244-viviendas-p04-mun46_09",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol804638w": {
+    "url": "https://openlibrary.org/works/OL804638W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-19656": {
+    "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19656/food-additives-permitted-for-direct-addition-to-food-for-human-consumption-vitamin-d2-inactive",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol2150990w": {
+    "url": "https://openlibrary.org/works/OL2150990W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2024-07131": {
+    "url": "https://www.federalregister.gov/documents/2024/04/04/2024-07131/augustus-f-hawkins-centers-of-excellence-program",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol25741567w": {
+    "url": "https://openlibrary.org/works/OL25741567W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "curated-0bc1017b4da8ddcc7377": {
+    "url": "https://einbliq.io/quality-aware-multi-cdn-pilot-based-on-cmcd-and-content-steering",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-b16323b39bd79a963a2dbbb2": {
+    "url": "https://data.europa.eu/88u/dataset/https-datos-gob-es-catalogo-pudat0001-seguridad-iot-trafico-de-red-en-condiciones-comprometidas-google-nest-hub",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol15740510w": {
+    "url": "https://openlibrary.org/works/OL15740510W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol151996w": {
+    "url": "https://openlibrary.org/works/OL151996W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-263222": {
+    "url": "https://www.metmuseum.org/art/collection/search/263222",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p162304": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P162304",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-f5d54b65292623ff": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2015-BLG-0966L%20b",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q7645005": {
+    "url": "https://www.nsoud.cz/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-2672136": {
+    "url": "https://www.gbif.org/species/2672136",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-6af51ce8234c430fff43": {
+    "url": "https://www.youtube.com/watch?v=y92NFsEKc_M",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol1112987w": {
+    "url": "https://openlibrary.org/works/OL1112987W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p178045": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178045",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-167867": {
+    "url": "https://fdc.nal.usda.gov/food-details/167867/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-3447927": {
+    "url": "https://www.geonames.org/3447927/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol32337130w": {
+    "url": "https://openlibrary.org/works/OL32337130W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q110221413": {
+    "url": "https://lib.hku.hk/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-e68070018755ea93c876": {
+    "url": "https://apps.apple.com/app/amap/id461703208",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p066531": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P066531",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q106026473": {
+    "url": "https://caasports.com/sports/wvball",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q104481049": {
+    "url": "https://fundea.org/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol8477968w": {
+    "url": "https://openlibrary.org/works/OL8477968W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q10689372": {
+    "url": "https://www.tullkust.se/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-8c2dff92d7132fdebf86": {
+    "url": "https://azure.microsoft.com/en-in/services/container-registry",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-e15359a37fc804ee": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-1476%20b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p074413": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P074413",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-19b680a6ecaf6735da2c": {
+    "url": "https://medium.com/bugbountywriteup/hacker101-ctf-android-challenge-writeups-f830a382c3ce",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol18356226w": {
+    "url": "https://openlibrary.org/works/OL18356226W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p002437": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P002437",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "glottolog-sout2723": {
+    "url": "https://glottolog.org/resource/languoid/id/sout2723",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-1da923e5d85c76b4f7f1": {
+    "url": "https://www.webosose.org/docs/reference/umediaclient-api/umediaclient-api-reference",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol25091953w": {
+    "url": "https://openlibrary.org/works/OL25091953W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2024-30504": {
+    "url": "https://www.federalregister.gov/documents/2025/01/03/2024-30504/federal-acquisition-regulation-strengthening-americas-cybersecurity-workforce",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol20847310w": {
+    "url": "https://openlibrary.org/works/OL20847310W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q7015466": {
+    "url": "https://www.lawcom.govt.nz/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-683688": {
+    "url": "https://www.metmuseum.org/art/collection/search/683688",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p171197": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P171197",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol60359w": {
+    "url": "https://openlibrary.org/works/OL60359W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-b862482ceab47330b55a4cae": {
+    "url": "https://data.europa.eu/88u/dataset/limits-administratius-rubi",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-1249192": {
+    "url": "https://www.gbif.org/species/1249192",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-33201749d4124247fe79": {
+    "url": "https://web.dev/case-studies/better-youtube-web-part1",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-7f2d74dc9ab1a52c02c4": {
+    "url": "https://cloud.google.com/blog/products/application-development/common-myths-about-platform-engineering",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol14869242w": {
+    "url": "https://openlibrary.org/works/OL14869242W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-171063": {
+    "url": "https://fdc.nal.usda.gov/food-details/171063/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-a615705634d129c7a70ef67a": {
+    "url": "https://data.europa.eu/88u/dataset/urn-sdn-cdi-local-si2919840902700880_353_h09",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-1263259": {
+    "url": "https://www.geonames.org/1263259/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p158654": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P158654",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q101069123": {
+    "url": "https://viswasanthifoundation.com/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol1088894w": {
+    "url": "https://openlibrary.org/works/OL1088894W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-1df36e5cb0683f550e2e23a6": {
+    "url": "https://data.europa.eu/88u/dataset/05216096-7514-4084-a361-49a2cee1f44c-bundesamt-fur-landwirtschaft-blw",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q113159514": {
+    "url": "https://www.sus.ac.jp/library/about",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2011-26167": {
+    "url": "https://www.federalregister.gov/documents/2011/10/11/2011-26167/nara-records-reproduction-fees",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-f09900717582e56c9ffd": {
+    "url": "https://services3.arcgis.com/nNrgvysckvWGLAkA/arcgis/rest/services/Electricity_network_map_Q2_FY25_26_WFL1/FeatureServer/1",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q133827958": {
+    "url": "https://enablingeducators.org/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-6a4fe60b0c0f81515f8b": {
+    "url": "https://blog.oversecured.com/Android-arbitrary-code-execution-via-third-party-package-contexts",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-4132737c0c4dbe51": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-233%20c",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p517369": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P517369",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol106084w": {
+    "url": "https://openlibrary.org/works/OL106084W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q3126269": {
+    "url": "https://haltonstadium.co.uk/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-7437607ec545dcca011defdf": {
+    "url": "https://data.europa.eu/88u/dataset/073f572d-9aec-4765-a2a2-874298a950bb-canton-du-jura",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-21069b13ffbb38e819db": {
+    "url": "https://community.wowza.com/t/the-wowza-livestreaming-slack-group/95725",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p045687": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P045687",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol4425269w": {
+    "url": "https://openlibrary.org/works/OL4425269W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-252e64f876f07836bf55592f": {
+    "url": "https://data.europa.eu/88u/dataset/36tkbamkjqpys3i0mwypzw",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p507745": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P507745",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-773747": {
+    "url": "https://www.metmuseum.org/art/collection/search/773747",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-f57bbd89e274e818d5c8": {
+    "url": "https://medium.com/paypal-tech/graphql-at-paypal-an-adoption-story-b7e01175f2b7",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol257263w": {
+    "url": "https://openlibrary.org/works/OL257263W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "curated-988b4f04d89c61e06bee": {
+    "url": "https://www.atlassian.com/engineering/sync-offline-attachments",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-5219436": {
+    "url": "https://www.gbif.org/species/5219436",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-6bb64907d33415a5aa02b017": {
+    "url": "https://data.europa.eu/88u/dataset/urn-x-wmo-md-int-wmo-wis-hhxh60edzw",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-20096": {
+    "url": "https://www.federalregister.gov/documents/2026/10/01/2026-20096/air-plan-approval-missouri-control-of-nox-emissions-from-large-stationary-internal-combustion",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q18215794": {
+    "url": "https://www.curteadeapelcluj.ro/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-171846": {
+    "url": "https://fdc.nal.usda.gov/food-details/171846/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q101426272": {
+    "url": "https://clintoncollege.libguides.com/homepage",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-490391": {
+    "url": "https://www.geonames.org/490391/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p119878": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P119878",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol1202066w": {
+    "url": "https://openlibrary.org/works/OL1202066W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-47d45f0a568be60ef523b634": {
+    "url": "https://data.europa.eu/88u/dataset/-91ff7a79-ceb3-45a7-9686-c992634343ce-_100332_es",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q10402208": {
+    "url": "https://www.afrikagrupperna.se/",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q12257451": {
+    "url": "https://euskalaktoreak.eus/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q207109": {
+    "url": "https://www.johancruijffarena.nl/",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-03716": {
+    "url": "https://www.federalregister.gov/documents/2026/02/25/2026-03716/rescinding-30-day-notification-requirements-related-to-eviction-based-on-nonpayment-of-rent-in",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p163958": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P163958",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-9040145b48c02a58": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD%205319%20c",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol15413331w": {
+    "url": "https://openlibrary.org/works/OL15413331W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "curated-fdfde6803f03f336637a": {
+    "url": "https://www.youtube.com/watch?v=TDk2RId8LFo",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-3a730044dc67126a426f7fa9": {
+    "url": "https://data.europa.eu/88u/dataset/urn-ine-es-tabla-t3-580-59057",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-23073": {
+    "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23073/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol21007988w": {
+    "url": "https://openlibrary.org/works/OL21007988W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "curated-0caf933e5ad7d18f0dfa": {
+    "url": "https://www.scenedetect.com/similar",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-1c5b1a5c71facfc3a5f2c122": {
+    "url": "https://data.europa.eu/88u/dataset/2xmnucvuq0yarofk6jofsg",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "glottolog-eteb1238": {
+    "url": "https://glottolog.org/resource/languoid/id/eteb1238",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2024-06411": {
+    "url": "https://www.federalregister.gov/documents/2024/04/01/2024-06411/federal-acquisition-regulation-establishing-federal-acquisition-regulation-part-40",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-ea9413c43afc8a003a0f": {
+    "url": "https://aws.amazon.com/cloudwatch",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-814767": {
+    "url": "https://www.metmuseum.org/art/collection/search/814767",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p144111": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P144111",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-2bd6f06197754ba079c1": {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol19809222w": {
+    "url": "https://openlibrary.org/works/OL19809222W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-3220802": {
+    "url": "https://www.gbif.org/species/3220802",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q687323": {
+    "url": "https://www.bundesgerichtshof.de/",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-90eec6e1e5ad34a9f9d7bae0": {
+    "url": "https://data.europa.eu/88u/dataset/dsm-consumer-survey-2015",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-1689448": {
+    "url": "https://www.geonames.org/1689448/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-172840": {
+    "url": "https://fdc.nal.usda.gov/food-details/172840/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol88638w": {
+    "url": "https://openlibrary.org/works/OL88638W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p171819": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P171819",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-17426": {
+    "url": "https://www.federalregister.gov/documents/2026/08/26/2026-17426/iranian-transactions-and-sanctions-regulations",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q102071853": {
+    "url": "https://www.mondragon.edu/es/web/biblioteka",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-5274fab6f566d2dd1d64": {
+    "url": "https://apps.apple.com/app/google-translate/id414706506",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q2990924": {
+    "url": "https://usahockeyarena.com/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol21662752w": {
+    "url": "https://openlibrary.org/works/OL21662752W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2024-04939": {
+    "url": "https://www.federalregister.gov/documents/2024/03/08/2024-04939/making-a-privacy-act-request",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-989df2a5c7fee059c65411a8": {
+    "url": "https://data.europa.eu/88u/dataset/2iwp5pduknqkqqllbdtl1a",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-995ce44a345820825d6a": {
+    "url": "https://www.manning.com/books/real-world-cryptography",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q106298374": {
+    "url": "https://slnma.org/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol269403w": {
+    "url": "https://openlibrary.org/works/OL269403W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-e5cb61533b667dc7": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD%201605%20b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-14986": {
+    "url": "https://www.federalregister.gov/documents/2026/07/24/2026-14986/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-diabetes-digital",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol362690w": {
+    "url": "https://openlibrary.org/works/OL362690W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2025-11807": {
+    "url": "https://www.federalregister.gov/documents/2025/06/26/2025-11807/innovative-rehabilitation-training-program",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q104535265": {
+    "url": "https://www.ibbyitalia.it/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-31e37d19e070fe606f82": {
+    "url": "https://www.telestream.com/vantage",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-fb940f4adc5bd8c97b25869d": {
+    "url": "https://data.europa.eu/88u/dataset/de-dwd-mosmix-a411",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-4f6d041e8ef36d55c9ad": {
+    "url": "https://engineering.atspotify.com/2023/11/how-we-automated-content-marketing-to-acquire-users-at-scale",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol26757671w": {
+    "url": "https://openlibrary.org/works/OL26757671W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q11201": {
+    "url": "https://www.supremecourt.gov/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-465312": {
+    "url": "https://www.metmuseum.org/art/collection/search/465312",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p010079": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P010079",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-845a03ac91fc47e1ed13": {
+    "url": "https://www.figma.com/blog/making-multiplayer-more-reliable",
+    "status": 308,
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-1249799": {
+    "url": "https://www.gbif.org/species/1249799",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-fb4f9cb33bcd49663a6e0577": {
+    "url": "https://data.europa.eu/88u/dataset/02eqweayhhuizm4cmpf5pg",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "noaa-ghcn-us1madk0014": {
+    "url": "https://www.ncei.noaa.gov/cdo-web/datasets/GHCND/stations/GHCND:US1MADK0014/detail",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-2868807": {
+    "url": "https://www.geonames.org/2868807/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol12417120w": {
+    "url": "https://openlibrary.org/works/OL12417120W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-174139": {
+    "url": "https://fdc.nal.usda.gov/food-details/174139/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q111736025": {
+    "url": "https://liblend.shoyaku.ac.jp/library",
+    "status": "dns-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-9c29bd6d8359f4dc0b3a6dd2": {
+    "url": "https://data.europa.eu/88u/dataset/7fdbb172-13e6-4fe8-afc7-bcf957f90ff7-canton-du-jura",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q104056672": {
+    "url": "https://www.theseacleaners.org/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol14861771w": {
+    "url": "https://openlibrary.org/works/OL14861771W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q7535101": {
+    "url": "https://www.skienfritidspark.no/",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol16694816w": {
+    "url": "https://openlibrary.org/works/OL16694816W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2025-09030": {
+    "url": "https://www.federalregister.gov/documents/2025/05/20/2025-09030/energy-conservation-program-energy-conservation-standards-for-consumer-gas-fired-instantaneous-water",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p505948": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P505948",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol10733915w": {
+    "url": "https://openlibrary.org/works/OL10733915W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2023-20471": {
+    "url": "https://www.federalregister.gov/documents/2023/09/25/2023-20471/preventing-the-improper-use-of-chips-act-funding",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-08abd7d2562a2d0f": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-1695%20b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p120596": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P120596",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q1294083": {
+    "url": "https://szef.hu/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol25221686w": {
+    "url": "https://openlibrary.org/works/OL25221686W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p113028": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P113028",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-98e89d124d50fe92f01e": {
+    "url": "https://openmetal.io/resources/blog/building-a-petabyte-scale-video-archive-with-fixed-cost-ceph",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2023-21317": {
+    "url": "https://www.federalregister.gov/documents/2023/10/03/2023-21317/federal-acquisition-regulation-protests-of-orders-set-aside-for-small-business",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "glottolog-suku1272": {
+    "url": "https://glottolog.org/resource/languoid/id/suku1272",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-386e6783ee404d806ddf": {
+    "url": "https://www.syntasso.io/post/the-12-platform-challenges-of-christmas",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol21277129w": {
+    "url": "https://openlibrary.org/works/OL21277129W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-709525": {
+    "url": "https://www.metmuseum.org/art/collection/search/709525",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p102529": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P102529",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-56f7e28919a936801dad": {
+    "url": "https://www.greatfrontend.com/questions/system-design/pinterest",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol69453w": {
+    "url": "https://openlibrary.org/works/OL69453W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-3606004": {
+    "url": "https://www.gbif.org/species/3606004",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p067328": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P067328",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol1821297w": {
+    "url": "https://openlibrary.org/works/OL1821297W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-2981716": {
+    "url": "https://www.geonames.org/2981716/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-169548": {
+    "url": "https://fdc.nal.usda.gov/food-details/169548/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q113159747": {
+    "url": "https://www.jrchcn.ac.jp/site/books",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol565221w": {
+    "url": "https://openlibrary.org/works/OL565221W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p007068": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P007068",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol4289172w": {
+    "url": "https://openlibrary.org/works/OL4289172W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q2156821": {
+    "url": "https://www.sccourt.gov.eg/",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q104864117": {
+    "url": "https://nfcc.org.uk/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q1005025": {
+    "url": "https://www.bdk.de/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-f812928f75bc3187a5c1": {
+    "url": "https://www.arcgis.com/home/item.html?id=bb7002ce20ba4ad5959ffdb38014c436",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-9e8c6b434bc1c6140ec5cb4f": {
+    "url": "https://data.europa.eu/88u/dataset/https-data-gov-lt-datasets-149-",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-da5e767808d3182cbbcb": {
+    "url": "https://www.amazon.com/Android-Hackers-Handbook-Joshua-Drake/dp/111860864X",
+    "status": 405,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol499105w": {
+    "url": "https://openlibrary.org/works/OL499105W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-c5dbd7075190c833": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD%2015906%20b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p166165": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P166165",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q128802079": {
+    "url": "https://unisport.uoc.gr/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-0dc4d51e9dc1d1191dbbc248": {
+    "url": "https://data.europa.eu/88u/dataset/vialer-mont-roig-camp",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol15413762w": {
+    "url": "https://openlibrary.org/works/OL15413762W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "curated-32cb86240061c35d301f": {
+    "url": "https://nossdav.org/2026",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p005992": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P005992",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-c5e0bfeb74d4329ea5c853a7": {
+    "url": "https://data.europa.eu/88u/dataset/-91ff7a79-ceb3-45a7-9686-c992634343ce-_100355_es",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-364fe03e70b64293660e": {
+    "url": "https://www.reddit.com/r/RedditEng/comments/1c4pkql/building_an_experimentbased_routing_service",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol15704999w": {
+    "url": "https://openlibrary.org/works/OL15704999W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-187847": {
+    "url": "https://www.metmuseum.org/art/collection/search/187847",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p166615": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P166615",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-484d5935cdccaa19e6f6dfc6": {
+    "url": "https://data.europa.eu/88u/dataset/de-dwd-mosmix-06798",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol88547w": {
+    "url": "https://openlibrary.org/works/OL88547W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-2513614": {
+    "url": "https://www.gbif.org/species/2513614",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p006677": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006677",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-191513b844fe101d16b269c0": {
+    "url": "https://data.europa.eu/88u/dataset/0b903e1a-aebf-4f68-9d56-38ee009777fc",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol20977204w": {
+    "url": "https://openlibrary.org/works/OL20977204W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-167874": {
+    "url": "https://fdc.nal.usda.gov/food-details/167874/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-1630238": {
+    "url": "https://www.geonames.org/1630238/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q113159910": {
+    "url": "https://www.shudo-u.ac.jp/information/campusmap/index.html",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-37179de4db9ca798b9b28eb4": {
+    "url": "https://data.europa.eu/88u/dataset/topografia-1000-v2r2-montmell-20210501",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-47910f34d76afd9e9fdb": {
+    "url": "https://apps.apple.com/app/alipay/id333206289",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol5840253w": {
+    "url": "https://openlibrary.org/works/OL5840253W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q351946": {
+    "url": "https://www.wycombewanderers.co.uk/adamspark",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q19387475": {
+    "url": "https://samfunnsviterne.no/",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q1005236": {
+    "url": "https://www.bds-bayern.de/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-23033": {
+    "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23033/rangeland-management",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol777917w": {
+    "url": "https://openlibrary.org/works/OL777917W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-65e668bb16c7d767": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2017-BLG-0165L%20b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q1636999": {
+    "url": "https://trybunal.gov.pl/",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-5e6019eb5b5ce36a609dcf25": {
+    "url": "https://data.europa.eu/88u/dataset/0bwwdm4bkqjg6wbbdfvaea",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-23691": {
+    "url": "https://www.federalregister.gov/documents/2026/11/20/2026-23691/airworthiness-directives-airbus-sas-airplanes",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol1102661w": {
+    "url": "https://openlibrary.org/works/OL1102661W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-c91ed62fac5bbf19dd3358a6": {
+    "url": "https://data.europa.eu/88u/dataset/35sfxwphpifliwx3neip3a",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "glottolog-baha1260": {
+    "url": "https://glottolog.org/resource/languoid/id/baha1260",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-47b5208c9f6607eeeaab": {
+    "url": "https://wp.nyu.edu/videolab/ece-6123-image-and-video-processing-spring-2021",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-19162": {
+    "url": "https://www.federalregister.gov/documents/2026/09/18/2026-19162/federal-acquisition-regulation-revolutionary-far-overhaul-parts-8-12-13-15-38-44-and-51",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol1168083w": {
+    "url": "https://openlibrary.org/works/OL1168083W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "curated-6c1615539dfab37f6521": {
+    "url": "https://quoraengineering.quora.com/MySQL-sharding-at-Quora",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-893e781ea182cc424a46": {
+    "url": "https://dl.acm.org/doi/10.1145/3086512.3086515",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-556861": {
+    "url": "https://www.metmuseum.org/art/collection/search/556861",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p150361": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P150361",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-1dc613a507cfb9b8ed78": {
+    "url": "https://slack.engineering/service-workers-at-slack-our-quest-for-faster-boot-times-and-offline-support",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-2446410": {
+    "url": "https://www.gbif.org/species/2446410",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-3de70828bb8900674fb1b152": {
+    "url": "https://data.europa.eu/88u/dataset/2p3jiiwmuvmhsfqgy0shpg",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-24690": {
+    "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24690/air-plan-approval-illinois-redesignation-of-the-illinois-portion-of-the-st-louis-mo-il-area-to",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol20473689w": {
+    "url": "https://openlibrary.org/works/OL20473689W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-173320": {
+    "url": "https://fdc.nal.usda.gov/food-details/173320/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-1839652": {
+    "url": "https://www.geonames.org/1839652/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q113160414": {
+    "url": "https://www.korea-u.ac.jp/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-28d6bc39328455e89c4c35c6": {
+    "url": "https://data.europa.eu/88u/dataset/ai07kq1lrdwuiy8cnnvq0a",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-20014": {
+    "url": "https://www.federalregister.gov/documents/2026/09/30/2026-20014/publication-of-russian-harmful-foreign-activities-sanctions-regulations-web-general-licenses-131e",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol12328335w": {
+    "url": "https://openlibrary.org/works/OL12328335W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q7170896": {
+    "url": "https://optusstadium.com.au/",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q107959237": {
+    "url": "https://www.inarchivists.org/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-ef65aa137d0f56b45744": {
+    "url": "https://services3.arcgis.com/nNrgvysckvWGLAkA/arcgis/rest/services/Electricity_network_map_Q2_FY25_26_WFL1/FeatureServer/0",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q101214419": {
+    "url": "https://morevnaproject.org/2021/03/17/morevna-project-now-officially-registered-non-profit",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol617981w": {
+    "url": "https://openlibrary.org/works/OL617981W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-e21f86adb84decae": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/sig1%20CrB%20b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-7ac72d7c772b3ae35bf0": {
+    "url": "https://hub.docker.com/r/wpscanteam/wpscan",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-24984": {
+    "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24984/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-body-temperature",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p123704": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P123704",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol16930175w": {
+    "url": "https://openlibrary.org/works/OL16930175W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2024-15047": {
+    "url": "https://www.federalregister.gov/documents/2024/07/09/2024-15047/state-personnel-development-grants",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-7d8de4091845c0c8112a": {
+    "url": "https://temporal.io/blog/media-processing-workflows",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol20578055w": {
+    "url": "https://openlibrary.org/works/OL20578055W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-c05c0a84a1e9351ba6ea855f": {
+    "url": "https://data.europa.eu/88u/dataset/de-dwd-mosmix-72785",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-abcece34e5f20271b9f6": {
+    "url": "https://thenewstack.io/a-platform-team-product-manager-determines-devops-success",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol716033w": {
+    "url": "https://openlibrary.org/works/OL716033W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-460660": {
+    "url": "https://www.metmuseum.org/art/collection/search/460660",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p081849": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P081849",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol25386363w": {
+    "url": "https://openlibrary.org/works/OL25386363W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "curated-5618a0adde736c8a3cdb": {
+    "url": "https://getdesign.md/binance/design-md",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-2878687": {
+    "url": "https://www.gbif.org/species/2878687",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol8086998w": {
+    "url": "https://openlibrary.org/works/OL8086998W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol21314154w": {
+    "url": "https://openlibrary.org/works/OL21314154W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-1907270": {
+    "url": "https://www.geonames.org/1907270/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-172225": {
+    "url": "https://fdc.nal.usda.gov/food-details/172225/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q113160122": {
+    "url": "https://www.waseda.jp/inst/cjl/about/support",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q18215791": {
+    "url": "https://www.cab1864.eu/",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol15662423w": {
+    "url": "https://openlibrary.org/works/OL15662423W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q104759169": {
+    "url": "https://www.healthserve.org.au/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q1814260": {
+    "url": "https://uaw.org/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q111524815": {
+    "url": "https://www.hprpc.co.uk/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p174322": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P174322",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol15829966w": {
+    "url": "https://openlibrary.org/works/OL15829966W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "curated-0645b393e7d8f5b14a1a": {
+    "url": "https://www.owasp.org/index.php/Testing_Checklist",
+    "status": 308,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-f8542b5a43ae6584": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD%2099706%20c",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p124292": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P124292",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-01a8800488f9a87ef5fada1c": {
+    "url": "https://data.europa.eu/88u/dataset/urn-ine-es-tabla-px-t20-e244-viviendas-p04-mun50_05",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol20812241w": {
+    "url": "https://openlibrary.org/works/OL20812241W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p146502": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P146502",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "glottolog-guiq1238": {
+    "url": "https://glottolog.org/resource/languoid/id/guiq1238",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol1837256w": {
+    "url": "https://openlibrary.org/works/OL1837256W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2024-10499": {
+    "url": "https://www.federalregister.gov/documents/2024/05/14/2024-10499/federal-acquisition-regulation-technical-amendments-correction",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol69178w": {
+    "url": "https://openlibrary.org/works/OL69178W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "curated-4e21e56eb7ca86415ea5": {
+    "url": "https://muart.ai/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-ffb86a950da6367f3c95": {
+    "url": "https://www.youtube.com/live/eDbQ18Fx0qU",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-227372": {
+    "url": "https://www.metmuseum.org/art/collection/search/227372",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p008342": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P008342",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q20065681": {
+    "url": "https://cva.court.gov.ua/sud2490",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-9a7a5ec59b3fbc6d5982": {
+    "url": "https://medium.com/@paularmstrong/twitter-lite-and-high-performance-react-progressive-web-apps-at-scale-d28a00e780a3",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-3090102": {
+    "url": "https://www.gbif.org/species/3090102",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol5225311w": {
+    "url": "https://openlibrary.org/works/OL5225311W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "noaa-ghcn-can07064180": {
+    "url": "https://www.ncei.noaa.gov/cdo-web/datasets/GHCND/stations/GHCND:CAN07064180/detail",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-2337765": {
+    "url": "https://www.geonames.org/2337765/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-2684444": {
+    "url": "https://fdc.nal.usda.gov/food-details/2684444/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p121462": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P121462",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol23464w": {
+    "url": "https://openlibrary.org/works/OL23464W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "curated-539a9cf05af69a1025ac": {
+    "url": "https://apps.apple.com/app/qq/id444934666",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q102114826": {
+    "url": "https://library.harvard.edu/libraries/loeb-music",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q100955999": {
+    "url": "https://sidrainstitute.org/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p006708": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006708",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol17536293w": {
+    "url": "https://openlibrary.org/works/OL17536293W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-4444a49d98b408a334a7bc92": {
+    "url": "https://data.europa.eu/88u/dataset/https-dane-gov-pl-pl-dataset-1147-zmiana-sprzedawcy-gazu-ziemnego-przez-odbiorcow-koncowych",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-cbd4f7191178b84c08ee": {
+    "url": "https://www.unknowncheats.me/forum/general-programming-and-reversing/154643-different-ways-hooking.html",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q124388028": {
+    "url": "https://bcophil.org/",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q125270187": {
+    "url": "https://www.mouratoglou.com/en",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-6e320235de1b28fc": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-1354%20b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p176559": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P176559",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol547814w": {
+    "url": "https://openlibrary.org/works/OL547814W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-e7aae443147151befa8f6ad9": {
+    "url": "https://data.europa.eu/88u/dataset/https-data-gov-lt-datasets-2205-",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p154990": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P154990",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-62b99c8b6576a23274a5": {
+    "url": "https://git.sr.ht/~jmaibaum/raspberry-mpv-kiosk",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol275853w": {
+    "url": "https://openlibrary.org/works/OL275853W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-dde089b1d9f56a4291db7e28": {
+    "url": "https://data.europa.eu/88u/dataset/1uah83b3jaj9m7epch7hg",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q142392019": {
+    "url": "https://www.txcourts.gov/3rdcoa",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-c3b7c7d3084a2333caa5": {
+    "url": "https://www.notion.com/blog/building-and-scaling-notions-data-lake",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-215154": {
+    "url": "https://www.metmuseum.org/art/collection/search/215154",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p157958": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P157958",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-3095f4a43ce8444d8dc2": {
+    "url": "https://www.youtube.com/watch?v=Wo2m3jaJixU",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol53918w": {
+    "url": "https://openlibrary.org/works/OL53918W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-3883776": {
+    "url": "https://www.gbif.org/species/3883776",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-681417f3829fb2110c5ba92a": {
+    "url": "https://data.europa.eu/88u/dataset/de-dwd-mosmix-l635",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-8443025": {
+    "url": "https://www.geonames.org/8443025/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-173729": {
+    "url": "https://fdc.nal.usda.gov/food-details/173729/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p066191": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P066191",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol1088882w": {
+    "url": "https://openlibrary.org/works/OL1088882W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-5ee8a312541eac3f42b2368a": {
+    "url": "https://data.europa.eu/88u/dataset/pla-ordenacio-urbanistica-municipal-castellet-gornal-octubre-2004",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q104839088": {
+    "url": "https://www.lesamisdesolan.org/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol8233104w": {
+    "url": "https://openlibrary.org/works/OL8233104W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-6c9d2c13c151246b51f59e82": {
+    "url": "https://data.europa.eu/88u/dataset/urn-ine-es-tabla-t3-571-48426",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2025-12383": {
+    "url": "https://www.federalregister.gov/documents/2025/07/03/2025-12383/revision-of-national-environmental-policy-act-implementing-procedures",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q941782": {
+    "url": "https://championsleague.len.eu/",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q2304660": {
+    "url": "https://www.sactwu.org.za/",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-ec90a230c36587e6": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/WASP-22%20b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol262211w": {
+    "url": "https://openlibrary.org/works/OL262211W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-0cbf286442b3f571de3fe655": {
+    "url": "https://data.europa.eu/88u/dataset/aal1xrcxfszbh38nuaajng",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-d84e6c5a011150055e57": {
+    "url": "https://medium.com/@sarang6489/root-detection-bypass-by-manual-code-manipulation-5478858f4ad1",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p009090": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P009090",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-15525": {
+    "url": "https://www.federalregister.gov/documents/2026/07/31/2026-15525/clingstone-peach-diversion-program-amendment-of-program-regulations",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-c1020b3daad1a58d8422": {
+    "url": "https://www.databricks.com/blog/2020/12/14/learn-how-disney-built-their-streaming-data-analytics-platform-with-databricks-and-aws-to-improve-the-customer-experience.html",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "glottolog-bang1347": {
+    "url": "https://glottolog.org/resource/languoid/id/bang1347",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol8099095w": {
+    "url": "https://openlibrary.org/works/OL8099095W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-852e847426c096c01be675db": {
+    "url": "https://data.europa.eu/88u/dataset/5pkhpwr9c6uydket5emw",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-25228": {
+    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25228/litigation-protections-for-system-safety-program-ssp-and-risk-reduction-program-rrp-information",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-261874": {
+    "url": "https://www.metmuseum.org/art/collection/search/261874",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-89e1939f18ef5f5f3d20": {
+    "url": "https://www.manning.com/books/platform-engineering-on-kubernetes",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-f44340311cf152c6adae": {
+    "url": "https://web.dev/milliseconds-make-millions",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p164279": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P164279",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-8605662": {
+    "url": "https://www.gbif.org/species/8605662",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q106315147": {
+    "url": "https://lawlibrary.colorado.edu/",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol22355777w": {
+    "url": "https://openlibrary.org/works/OL22355777W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-2f9dff91954070fe0a8f3052": {
+    "url": "https://data.europa.eu/88u/dataset/9e8yneg2e8nxcdxdqoaabg",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2025-00615": {
+    "url": "https://www.federalregister.gov/documents/2025/01/15/2025-00615/federal-acquisition-regulation-small-business-participation-on-certain-multiple-award-contracts",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-170128": {
+    "url": "https://fdc.nal.usda.gov/food-details/170128/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q101424884": {
+    "url": "https://www.bennett.edu/library",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-2228881": {
+    "url": "https://www.geonames.org/2228881/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q100965233": {
+    "url": "https://espacetheatre.com/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol52264w": {
+    "url": "https://openlibrary.org/works/OL52264W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-540e995ac2b5188384782d89": {
+    "url": "https://data.europa.eu/88u/dataset/uk-3-hourly-site-specific-forecast",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-416aa7bdf2c1b89df7e5": {
+    "url": "https://www.arcgis.com/home/item.html?id=47ccb8e8a1ad4ed5bf975579f601be69",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-17491": {
+    "url": "https://www.federalregister.gov/documents/2026/08/27/2026-17491/publication-of-iran-related-web-general-licenses-aa-and-bb",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-77e6a3902c29e88d1186": {
+    "url": "https://blog.oversecured.com/Two-weeks-of-securing-Samsung-devices-Part-2",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q106298411": {
+    "url": "https://www.ssnama.org/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-a33f974e69ec4502": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-4504%20d",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q109371668": {
+    "url": "https://www.rik.dk/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol22147624w": {
+    "url": "https://openlibrary.org/works/OL22147624W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-f4342344412a9b10bc79e4d1": {
+    "url": "https://data.europa.eu/88u/dataset/urn-ine-es-tabla-t3-275-3119",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-24980": {
+    "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24980/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-software-device-to",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-16631ab7a8e6c960dff9": {
+    "url": "https://dashif.org/CPIX",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol9155376w": {
+    "url": "https://openlibrary.org/works/OL9155376W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2023-11601": {
+    "url": "https://www.federalregister.gov/documents/2023/05/31/2023-11601/final-priority-and-definition-activities-for-underserved-populations",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-9b55fdc278ac7d868b142a48": {
+    "url": "https://data.europa.eu/88u/dataset/https-datos-gob-es-catalogo-pudat0001-seguridad-iot-trafico-de-red-en-condiciones-de-normalidad-xiaomi-mi-home-security-basic-camera-1080p-2-2",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-c28f697ab3e17e7b86b5": {
+    "url": "https://prometheus.io/docs/alerting/latest/alertmanager",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-22362": {
+    "url": "https://www.metmuseum.org/art/collection/search/22362",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p007192": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P007192",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-d13aa274a7e0b20847f1": {
+    "url": "https://www.atlassian.com/engineering/sync-architecture",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol27680520w": {
+    "url": "https://openlibrary.org/works/OL27680520W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-1730796": {
+    "url": "https://www.gbif.org/species/1730796",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2023-24275": {
+    "url": "https://www.federalregister.gov/documents/2023/11/09/2023-24275/federal-acquisition-regulation-implementation-of-federal-acquisition-supply-chain-security-act",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q1358798": {
+    "url": "https://www.hcourt.gov.au/",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-3613533": {
+    "url": "https://www.geonames.org/3613533/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-168561": {
+    "url": "https://fdc.nal.usda.gov/food-details/168561/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p041885": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P041885",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol19546483w": {
+    "url": "https://openlibrary.org/works/OL19546483W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-21289": {
+    "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21289/air-quality-plan-arizona-agricultural-best-management-practices-rules-for-the-west-pinal-county-pm10",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-c4f6551ed290a7dc6bea": {
+    "url": "https://apps.apple.com/app/microsoft-translator/id1018949559",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q11859648": {
+    "url": "https://finnfoto.fi/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol114440w": {
+    "url": "https://openlibrary.org/works/OL114440W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q104552838": {
+    "url": "https://www.olympique-geneve.ch/",
+    "status": "dns-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p078303": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P078303",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q109317914": {
+    "url": "https://www.ksusta.edu.ng/",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-1cc188d2b740d1e4": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-2068%20b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-ed8120d0b46b3b2c6b8b": {
+    "url": "https://www.youtube.com/watch?v=3asW-nBU-JU",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol1348798w": {
+    "url": "https://openlibrary.org/works/OL1348798W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p004876": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P004876",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q7644899": {
+    "url": "https://www.tsp.gob.cu/",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "glottolog-hlep1236": {
+    "url": "https://glottolog.org/resource/languoid/id/hlep1236",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol144815w": {
+    "url": "https://openlibrary.org/works/OL144815W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2023-21322": {
+    "url": "https://www.federalregister.gov/documents/2023/10/05/2023-21322/federal-acquisition-regulation-8a-program",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-ba2ab41a4e818618d8ea": {
+    "url": "https://www.simplehomelab.com/best-home-server-apps",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-d2e3e856ddff2824330b": {
+    "url": "https://platformengineering.org/platform-tooling",
+    "status": 308,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q1008950": {
+    "url": "https://rs-fachverband.de/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q7734510": {
+    "url": "https://www.floridabar.org/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-412461": {
+    "url": "https://www.metmuseum.org/art/collection/search/412461",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-bd3ce563afd8fb8b6923": {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Streaming",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p128702": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P128702",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-2122876": {
+    "url": "https://www.gbif.org/species/2122876",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-345eb97aaf507a43f7d20b1b": {
+    "url": "https://data.europa.eu/88u/dataset/https-data-gov-lt-datasets-2354-",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol6201246w": {
+    "url": "https://openlibrary.org/works/OL6201246W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-1794198": {
+    "url": "https://www.geonames.org/1794198/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-168014": {
+    "url": "https://fdc.nal.usda.gov/food-details/168014/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q111735874": {
+    "url": "https://www.aikoku-u.ac.jp/jp/campus/library",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol21012071w": {
+    "url": "https://openlibrary.org/works/OL21012071W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-fd5d0a1bb7fdeeccb9ac17ff": {
+    "url": "https://data.europa.eu/88u/dataset/5d3cbd38-87c1-4420-9531-fc48207b1334",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q1052972": {
+    "url": "https://rscm-rshm.org/",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p078455": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P078455",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q112657650": {
+    "url": "https://esmga.footeo.com/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q117792257": {
+    "url": "https://nzila.co.nz/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol28988w": {
+    "url": "https://openlibrary.org/works/OL28988W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "curated-bd245d5f747e2e54ca3a": {
+    "url": "https://services3.arcgis.com/nNrgvysckvWGLAkA/arcgis/rest/services/Electricity_network_map_Q3_FY25_26_WFL1/FeatureServer/10",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-9585adb53b721858def6217e": {
+    "url": "https://data.europa.eu/88u/dataset/cattle-evolbeefiness-identitas",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-5041161edc06d8234689": {
+    "url": "https://www.manning.com/books/cyber-threat-hunting",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-13b4f4a646cf4cfa": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-825%20c",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p174065": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P174065",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol24843910w": {
+    "url": "https://openlibrary.org/works/OL24843910W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-848042450fdd766e1ef2c44e": {
+    "url": "https://data.europa.eu/88u/dataset/7hxzyxldopajceivemgyeg",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p176033": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P176033",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2013-21053": {
+    "url": "https://www.federalregister.gov/documents/2013/08/29/2013-21053/availability-of-records-and-information",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-1b571c823997ce17fade": {
+    "url": "https://docs.verimatrix.com/docs/configure-drm-access-for-playready-widevine-and-fairplay-1",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-d823425ad1f0f6efc77a": {
+    "url": "https://www.listennotes.com/podcasts/the-new-stack-podcast-the-new-stack-2tdxfCmwZr6",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol2975640w": {
+    "url": "https://openlibrary.org/works/OL2975640W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-188429": {
+    "url": "https://www.metmuseum.org/art/collection/search/188429",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-616eb2728c02a37201a3ed30": {
+    "url": "https://data.europa.eu/88u/dataset/de-dwd-mosmix-e342",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q7700055": {
+    "url": "https://www.tncourts.gov/courts/court-appeals",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-60016393393e3fe11b3c": {
+    "url": "https://www.figma.com/blog/design-systems-101-what-is-a-design-system",
+    "status": 308,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p095681": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P095681",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-3089464": {
+    "url": "https://www.gbif.org/species/3089464",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "noaa-ghcn-us1flsl0046": {
+    "url": "https://www.ncei.noaa.gov/cdo-web/datasets/GHCND/stations/GHCND:US1FLSL0046/detail",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol803589w": {
+    "url": "https://openlibrary.org/works/OL803589W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-169800": {
+    "url": "https://fdc.nal.usda.gov/food-details/169800/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-1683881": {
+    "url": "https://www.geonames.org/1683881/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-f51d94a259c8b9b8136f8a05": {
+    "url": "https://data.europa.eu/88u/dataset/https-data-gov-lt-datasets-2244-",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p003786": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P003786",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q102216403": {
+    "url": "https://www.tekhelet.com/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol565228w": {
+    "url": "https://openlibrary.org/works/OL565228W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q121278475": {
+    "url": "https://www.netballnorthharbour.co.nz/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q125491207": {
+    "url": "https://nag.org.uk/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p157704": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P157704",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-23689": {
+    "url": "https://www.federalregister.gov/documents/2026/11/20/2026-23689/cotton-board-rules-and-regulations-adjusting-supplemental-assessment-on-imports-2025-amendments",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-d360c59b558d329f": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K2-369%20b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol505944w": {
+    "url": "https://openlibrary.org/works/OL505944W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-ef94c606947623245603615c": {
+    "url": "https://data.europa.eu/88u/dataset/urn-ine-es-tabla-px-t20-e244-avance-p02-7mun24",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2011-7336": {
+    "url": "https://www.federalregister.gov/documents/2011/03/29/2011-7336/national-voluntary-laboratory-accreditation-program-operating-procedures",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol147678w": {
+    "url": "https://openlibrary.org/works/OL147678W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-80df729b5e653e3407ca7e87": {
+    "url": "https://data.europa.eu/88u/dataset/4hadfqb2t9kg4mhqk688a",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-fe12dc7f2b49438138e2": {
+    "url": "https://shop.cta.tech/products/cta-5004-b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "glottolog-nuer1246": {
+    "url": "https://glottolog.org/resource/languoid/id/nuer1246",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-26022": {
+    "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26022/amendments-to-the-statement-of-agency-policy-and-certain-railroad-safety-regulations-to-codify",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-56339caa8bbf263b21cf": {
+    "url": "https://engineering.razorpay.com/how-razorpays-notification-service-handles-increasing-load-f787623a490f",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol2651233w": {
+    "url": "https://openlibrary.org/works/OL2651233W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-078f03a450fd1ee697a9c83c": {
+    "url": "https://data.europa.eu/88u/dataset/https-doi-org-10-5878-002657",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-768679": {
+    "url": "https://www.metmuseum.org/art/collection/search/768679",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-13ca95e1133f448f8f02": {
+    "url": "https://www.greatfrontend.com/system-design",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q4200557": {
+    "url": "https://www.mahkamahagung.go.id/",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-3363826": {
+    "url": "https://www.gbif.org/species/3363826",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q111735214": {
+    "url": "https://s-opac.sap.hokkyodai.ac.jp/library?q=sapporo",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p112769": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P112769",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2025-14976": {
+    "url": "https://www.federalregister.gov/documents/2025/08/07/2025-14976/federal-acquisition-regulation-federal-acquisition-circular-2025-05-introduction",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-2346388": {
+    "url": "https://fdc.nal.usda.gov/food-details/2346388/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-7858028": {
+    "url": "https://www.geonames.org/7858028/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol58316w": {
+    "url": "https://openlibrary.org/works/OL58316W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q111150151": {
+    "url": "https://library.ku.edu.tr/",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-218b66e9ae8fcef1dafc": {
+    "url": "https://apps.apple.com/app/baidu-maps/id452186370",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p003921": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P003921",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q102046864": {
+    "url": "https://www.cosmopolitanmusic.org/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q1277182": {
+    "url": "https://igmetall-sprockhoevel.de/",
+    "status": 401,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-21069": {
+    "url": "https://www.federalregister.gov/documents/2026/10/15/2026-21069/sale-and-issue-of-marketable-book-entry-treasury-bills-notes-and-bonds",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-e44efd40feb00ec70554f3f6": {
+    "url": "https://data.europa.eu/88u/dataset/6xrqzeh0w9rwfypafwzwlq",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-240e4476edee0352": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-396%20b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol4439701w": {
+    "url": "https://openlibrary.org/works/OL4439701W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q122888176": {
+    "url": "https://www.laseu.cat/viure-a-la-seu/esports/instal-lacions-esportives/palau-municipal-desports",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p043880": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P043880",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-07862": {
+    "url": "https://www.federalregister.gov/documents/2026/04/22/2026-07862/medical-devices-anesthesiology-devices-classification-of-the-device-for-sleep-apnea-testing-based-on",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol37505583w": {
+    "url": "https://openlibrary.org/works/OL37505583W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "curated-dc70f8fab0467b26bba8": {
+    "url": "https://www.surrey.ac.uk/cpd-and-short-courses/video-compression-techniques-next-generation-communication-infrastructures",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2025-09093": {
+    "url": "https://www.federalregister.gov/documents/2025/05/21/2025-09093/proposed-priorities-and-definitions-secretarys-supplemental-priorities-and-definitions-on",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-f524045efea6e5164b6e45f3": {
+    "url": "https://data.europa.eu/88u/dataset/de-dwd-mosmix-p697",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol15399514w": {
+    "url": "https://openlibrary.org/works/OL15399514W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "curated-65a679da68d5b77ee338": {
+    "url": "https://www.linkedin.com/blog/engineering/infrastructure/java-heap-memory-and-garbage-collection-tuning-for-high-performance-services",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-74576": {
+    "url": "https://www.metmuseum.org/art/collection/search/74576",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2024-31407": {
+    "url": "https://www.federalregister.gov/documents/2025/01/03/2024-31407/federal-acquisition-regulation-subcontracting-to-puerto-rican-and-covered-territory-small-businesses",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p000128": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P000128",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-065686563e3a315333ba837c": {
+    "url": "https://data.europa.eu/88u/dataset/nnss-pau",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol285292w": {
+    "url": "https://openlibrary.org/works/OL285292W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-2692666": {
+    "url": "https://www.gbif.org/species/2692666",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-68a88380eb5fb0657179d215": {
+    "url": "https://data.europa.eu/88u/dataset/primary-shopping-area2",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol10127878w": {
+    "url": "https://openlibrary.org/works/OL10127878W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-747448": {
+    "url": "https://fdc.nal.usda.gov/food-details/747448/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q101424892": {
+    "url": "https://www.tuskegee.edu/libraries/ford-motor-company-library",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-792767": {
+    "url": "https://www.geonames.org/792767/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-caa6c8ad51a7dbf0e452c479": {
+    "url": "https://data.europa.eu/88u/dataset/thurrock-strategic-open-space",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol1643770w": {
+    "url": "https://openlibrary.org/works/OL1643770W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q1050470": {
+    "url": "https://www.cso.org/",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q11145033": {
+    "url": "https://syril.no/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-13673": {
+    "url": "https://www.federalregister.gov/documents/2026/07/07/2026-13673/energy-conservation-program-review-of-does-analytic-methods-for-setting-energy-conservation",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p100122": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P100122",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-4093ca5827a15e27ccf7": {
+    "url": "https://hub.docker.com/r/opendns/security-ninjas",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q110736644": {
+    "url": "https://www.medi-verbund.de/medi-geno-deutschland-e-v",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-cb7e6081dc06bed8": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2019-BLG-0468L%20b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol1445824w": {
+    "url": "https://openlibrary.org/works/OL1445824W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q110163050": {
+    "url": "https://ks.tatarstan.ru/",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p121067": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P121067",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol2042078w": {
+    "url": "https://openlibrary.org/works/OL2042078W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "glottolog-sant1410": {
+    "url": "https://glottolog.org/resource/languoid/id/sant1410",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2023-08676": {
+    "url": "https://www.federalregister.gov/documents/2023/04/25/2023-08676/implementation-of-the-federal-civil-penalties-inflation-adjustment-act-and-adjustment-of-amounts-for",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p076807": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P076807",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-bd4a19fad1c7e3384a0ced45": {
+    "url": "https://data.europa.eu/88u/dataset/de-dwd-mosmix-07090",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-f551af1715de307fac4c": {
+    "url": "https://www.gurock.com/testrail",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "met-object-337509": {
+    "url": "https://www.metmuseum.org/art/collection/search/337509",
+    "status": 429,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol5955700w": {
+    "url": "https://openlibrary.org/works/OL5955700W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "curated-946f320eec1535276244": {
+    "url": "https://spritemo.com/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q7644946": {
+    "url": "https://www.supremecourt.mn/en",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "gbif-species-2990625": {
+    "url": "https://www.gbif.org/species/2990625",
+    "status": 403,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-db046d143e9ef4769734": {
+    "url": "https://slack.engineering/making-slack-faster-by-being-lazy-part-2",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "federal-register-2026-21618": {
+    "url": "https://www.federalregister.gov/documents/2026/10/22/2026-21618/utah-underground-injection-control-program-class-vi-primacy",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p004221": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P004221",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "geonames-5699404": {
+    "url": "https://www.geonames.org/5699404/",
+    "status": 302,
+    "checkedAt": "2026-12-28"
+  },
+  "fdc-food-2644288": {
+    "url": "https://fdc.nal.usda.gov/food-details/2644288/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q104185308": {
+    "url": "https://www.biu-montpellier.fr/",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol1554089w": {
+    "url": "https://openlibrary.org/works/OL1554089W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wb-project-p152064": {
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P152064",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q106595292": {
+    "url": "https://nusi.org.in/",
+    "status": 301,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol21279966w": {
+    "url": "https://openlibrary.org/works/OL21279966W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q11198999": {
+    "url": "https://www.fcimabari.com/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-d622304a1235f8e00cb6": {
+    "url": "https://www.arcgis.com/home/item.html?id=468aac7772054168859c253c24ea949d",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "eudata-20a6bd50a0d6b6b64003babd": {
+    "url": "https://data.europa.eu/88u/dataset/https-dane-gov-pl-pl-dataset-644-program-poznaj-dobra-zywnosc-wyroznieni-znakiem",
+    "status": 307,
+    "checkedAt": "2026-12-28"
+  },
+  "curated-711794622a7f40dae4b4": {
+    "url": "https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project",
+    "status": 308,
+    "checkedAt": "2026-12-28"
+  },
+  "nasa-exoplanet-ef305a401358929c": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-2545%20b",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "wikidata-q10512974": {
+    "url": "https://gotiskaforbundet.se/",
+    "status": 200,
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol71707w": {
+    "url": "https://openlibrary.org/works/OL71707W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol19764772w": {
+    "url": "https://openlibrary.org/works/OL19764772W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol81572w": {
+    "url": "https://openlibrary.org/works/OL81572W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol1244247w": {
+    "url": "https://openlibrary.org/works/OL1244247W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol18765313w": {
+    "url": "https://openlibrary.org/works/OL18765313W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol20697702w": {
+    "url": "https://openlibrary.org/works/OL20697702W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol1932956w": {
+    "url": "https://openlibrary.org/works/OL1932956W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol17451852w": {
+    "url": "https://openlibrary.org/works/OL17451852W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol8094938w": {
+    "url": "https://openlibrary.org/works/OL8094938W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol19742083w": {
+    "url": "https://openlibrary.org/works/OL19742083W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol12451965w": {
+    "url": "https://openlibrary.org/works/OL12451965W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol565176w": {
+    "url": "https://openlibrary.org/works/OL565176W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol8841808w": {
+    "url": "https://openlibrary.org/works/OL8841808W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol1793164w": {
+    "url": "https://openlibrary.org/works/OL1793164W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol3267304w": {
+    "url": "https://openlibrary.org/works/OL3267304W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol13743517w": {
+    "url": "https://openlibrary.org/works/OL13743517W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol26460434w": {
+    "url": "https://openlibrary.org/works/OL26460434W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol20805970w": {
+    "url": "https://openlibrary.org/works/OL20805970W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol1685760w": {
+    "url": "https://openlibrary.org/works/OL1685760W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol6988826w": {
+    "url": "https://openlibrary.org/works/OL6988826W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol15423622w": {
+    "url": "https://openlibrary.org/works/OL15423622W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol21329377w": {
+    "url": "https://openlibrary.org/works/OL21329377W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol2392324w": {
+    "url": "https://openlibrary.org/works/OL2392324W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol70052w": {
+    "url": "https://openlibrary.org/works/OL70052W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol7569062w": {
+    "url": "https://openlibrary.org/works/OL7569062W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol1871400w": {
+    "url": "https://openlibrary.org/works/OL1871400W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol25226147w": {
+    "url": "https://openlibrary.org/works/OL25226147W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol2329204w": {
+    "url": "https://openlibrary.org/works/OL2329204W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
+  },
+  "openlibrary-ol53959w": {
+    "url": "https://openlibrary.org/works/OL53959W",
+    "status": "network-error",
+    "checkedAt": "2026-12-28"
   }
 }
