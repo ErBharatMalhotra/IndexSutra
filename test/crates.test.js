@@ -18,3 +18,12 @@ test('Crate packs match the registry snapshot',async()=>{
  const m=read('data/crates-manifest.json');assert.equal(ids.size,m.indexed);assert.deepEqual(domains,m.domains);
 });
 
+
+test('crate search includes all declared categories and license',async()=>{
+ const {searchableText}=await import('../public/pack-filter.js');
+ const r=crateRecord({id:42,name:'example',version:'1.0.0',license:'MIT OR Apache-2.0',
+  categories:['graphics','gui','rendering','localization']});
+ const text=searchableText(r);
+ assert.ok(text.includes('localization'));
+ assert.ok(text.includes('apache-2.0'));
+});
