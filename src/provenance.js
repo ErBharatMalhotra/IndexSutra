@@ -1,4 +1,5 @@
 export const SOURCES = {
+  funders:'Crossref Open Funder Registry',
   crates:'crates.io registry',
   wikidataentities:'Wikidata classified entities',
   wikimediapages:'Wikimedia project page indexes',
@@ -33,6 +34,7 @@ export const SOURCES = {
   worldbank:'World Bank', worldbankprojects:'World Bank Projects', census:'U.S. Census Bureau', openlibrary:'Open Library', eudata:'European data portal', federalregister:'Federal Register', met:'Metropolitan Museum of Art', fooddata:'USDA FoodData Central', glottolog:'Glottolog', geonames:'GeoNames', wikidata:'Wikidata', curated:'Curated lists', community:'Other submissions'
 };
 export function sourceKind(entry) {
+  if (entry.funderSource) return 'funders';
   if (entry.crateSource) return 'crates';
   if (entry.wikidataEntitySource) return 'wikidataentities';
   if (entry.wikiPageSource) return 'wikimediapages';

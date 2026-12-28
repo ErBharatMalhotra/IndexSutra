@@ -5824,6 +5824,118 @@
     "prefix": "fdroid-security-"
   },
   {
+    "id": "funder-science-0",
+    "file": "funder-science-0.json.gz",
+    "domain": "science",
+    "source": "funders",
+    "prefix": "funder-science-0-"
+  },
+  {
+    "id": "funder-science-1",
+    "file": "funder-science-1.json.gz",
+    "domain": "science",
+    "source": "funders",
+    "prefix": "funder-science-1-"
+  },
+  {
+    "id": "funder-science-2",
+    "file": "funder-science-2.json.gz",
+    "domain": "science",
+    "source": "funders",
+    "prefix": "funder-science-2-"
+  },
+  {
+    "id": "funder-science-3",
+    "file": "funder-science-3.json.gz",
+    "domain": "science",
+    "source": "funders",
+    "prefix": "funder-science-3-"
+  },
+  {
+    "id": "funder-science-4",
+    "file": "funder-science-4.json.gz",
+    "domain": "science",
+    "source": "funders",
+    "prefix": "funder-science-4-"
+  },
+  {
+    "id": "funder-science-5",
+    "file": "funder-science-5.json.gz",
+    "domain": "science",
+    "source": "funders",
+    "prefix": "funder-science-5-"
+  },
+  {
+    "id": "funder-science-6",
+    "file": "funder-science-6.json.gz",
+    "domain": "science",
+    "source": "funders",
+    "prefix": "funder-science-6-"
+  },
+  {
+    "id": "funder-science-7",
+    "file": "funder-science-7.json.gz",
+    "domain": "science",
+    "source": "funders",
+    "prefix": "funder-science-7-"
+  },
+  {
+    "id": "funder-science-8",
+    "file": "funder-science-8.json.gz",
+    "domain": "science",
+    "source": "funders",
+    "prefix": "funder-science-8-"
+  },
+  {
+    "id": "funder-science-9",
+    "file": "funder-science-9.json.gz",
+    "domain": "science",
+    "source": "funders",
+    "prefix": "funder-science-9-"
+  },
+  {
+    "id": "funder-science-a",
+    "file": "funder-science-a.json.gz",
+    "domain": "science",
+    "source": "funders",
+    "prefix": "funder-science-a-"
+  },
+  {
+    "id": "funder-science-b",
+    "file": "funder-science-b.json.gz",
+    "domain": "science",
+    "source": "funders",
+    "prefix": "funder-science-b-"
+  },
+  {
+    "id": "funder-science-c",
+    "file": "funder-science-c.json.gz",
+    "domain": "science",
+    "source": "funders",
+    "prefix": "funder-science-c-"
+  },
+  {
+    "id": "funder-science-d",
+    "file": "funder-science-d.json.gz",
+    "domain": "science",
+    "source": "funders",
+    "prefix": "funder-science-d-"
+  },
+  {
+    "id": "funder-science-e",
+    "file": "funder-science-e.json.gz",
+    "domain": "science",
+    "source": "funders",
+    "prefix": "funder-science-e-"
+  },
+  {
+    "id": "funder-science-f",
+    "file": "funder-science-f.json.gz",
+    "domain": "science",
+    "source": "funders",
+    "prefix": "funder-science-f-"
+  },
+  {
     "id": "godot-design",
     "file": "godot-design.json.gz",
     "domain": "design",

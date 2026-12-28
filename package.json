@@ -80,6 +80,7 @@
     "import:cran": "node scripts/import-cran.js",
     "import:musicbrainz": "node scripts/import-musicbrainz.js",
     "import:uscode": "node scripts/import-uscode.js",
+    "import:funders": "node scripts/import-funders.js",
     "import:crates": "node scripts/import-crates.js",
     "import:wikidata-entities": "node scripts/import-wikidata-entities.js",
     "import:wikimedia-pages": "node scripts/import-wikimedia-pages.js",
