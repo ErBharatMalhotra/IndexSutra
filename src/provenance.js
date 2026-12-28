@@ -1,4 +1,5 @@
 export const SOURCES = {
+  gomodules:'Go module proxy index',
   members:'Crossref members',
   funders:'Crossref Open Funder Registry',
   crates:'crates.io registry',
@@ -35,6 +36,7 @@ export const SOURCES = {
   worldbank:'World Bank', worldbankprojects:'World Bank Projects', census:'U.S. Census Bureau', openlibrary:'Open Library', eudata:'European data portal', federalregister:'Federal Register', met:'Metropolitan Museum of Art', fooddata:'USDA FoodData Central', glottolog:'Glottolog', geonames:'GeoNames', wikidata:'Wikidata', curated:'Curated lists', community:'Other submissions'
 };
 export function sourceKind(entry) {
+  if (entry.goModuleSource) return 'gomodules';
   if (entry.memberSource) return 'members';
   if (entry.funderSource) return 'funders';
   if (entry.crateSource) return 'crates';

@@ -4,6 +4,7 @@ on:
     - cron: '11 5 * * *'
   workflow_dispatch:
 permissions:
+  actions: write
   contents: write
   pull-requests: write
 jobs:
@@ -65,6 +66,7 @@ jobs:
           npm run import:homebrew -- --refresh
           npm run import:mozilla-addons -- --refresh
           npm run import:godot-assets -- --refresh
+          npm run import:go-modules -- --refresh
           npm run import:members -- --refresh
           npm run import:funders -- --refresh
           npm run import:crates -- --refresh
@@ -103,18 +105,11 @@ jobs:
           path: .cache/data-proposal
           include-hidden-files: true
           retention-days: 14
-      - name: Open draft pull request
+      - name: Publish validated catalog updates
         if: steps.pending.outputs.count == '0' && steps.data_proposal.outputs.ready == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INDEXSUTRA_DATA_TOKEN: ${{ secrets.INDEXSUTRA_DATA_TOKEN }}
           COMMIT_NAME: ${{ vars.CATALOG_COMMIT_NAME }}
           COMMIT_EMAIL: ${{ vars.CATALOG_COMMIT_EMAIL }}
-        run: |
-          git add data third-party
-          if git diff --cached --quiet; then exit 0; fi
-          test -n "$COMMIT_NAME" && test -n "$COMMIT_EMAIL"
-          branch="automation/catalog-$GITHUB_RUN_ID"
-          git switch -c "$branch"
-          git -c user.name="$COMMIT_NAME" -c user.email="$COMMIT_EMAIL" commit -m "Refresh catalog sources and propose resources"
-          git push origin "$branch"
-          gh pr create --draft --head "$branch" --title "Review catalog refresh" --body "Review imported source changes and new unreviewed GitHub candidates before merging."
+        run: node scripts/publish-catalog.js

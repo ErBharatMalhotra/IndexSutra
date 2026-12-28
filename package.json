@@ -80,6 +80,7 @@
     "import:cran": "node scripts/import-cran.js",
     "import:musicbrainz": "node scripts/import-musicbrainz.js",
     "import:uscode": "node scripts/import-uscode.js",
+    "import:go-modules": "node scripts/import-go-modules.js",
     "import:members": "node scripts/import-members.js",
     "import:funders": "node scripts/import-funders.js",
     "import:crates": "node scripts/import-crates.js",

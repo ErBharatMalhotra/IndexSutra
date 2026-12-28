@@ -5957,6 +5957,118 @@
     "prefix": "godot-gaming-"
   },
   {
+    "id": "gomod-development-0",
+    "file": "gomod-development-0.json.gz",
+    "domain": "development",
+    "source": "gomodules",
+    "prefix": "gomod-development-0-"
+  },
+  {
+    "id": "gomod-development-1",
+    "file": "gomod-development-1.json.gz",
+    "domain": "development",
+    "source": "gomodules",
+    "prefix": "gomod-development-1-"
+  },
+  {
+    "id": "gomod-development-2",
+    "file": "gomod-development-2.json.gz",
+    "domain": "development",
+    "source": "gomodules",
+    "prefix": "gomod-development-2-"
+  },
+  {
+    "id": "gomod-development-3",
+    "file": "gomod-development-3.json.gz",
+    "domain": "development",
+    "source": "gomodules",
+    "prefix": "gomod-development-3-"
+  },
+  {
+    "id": "gomod-development-4",
+    "file": "gomod-development-4.json.gz",
+    "domain": "development",
+    "source": "gomodules",
+    "prefix": "gomod-development-4-"
+  },
+  {
+    "id": "gomod-development-5",
+    "file": "gomod-development-5.json.gz",
+    "domain": "development",
+    "source": "gomodules",
+    "prefix": "gomod-development-5-"
+  },
+  {
+    "id": "gomod-development-6",
+    "file": "gomod-development-6.json.gz",
+    "domain": "development",
+    "source": "gomodules",
+    "prefix": "gomod-development-6-"
+  },
+  {
+    "id": "gomod-development-7",
+    "file": "gomod-development-7.json.gz",
+    "domain": "development",
+    "source": "gomodules",
+    "prefix": "gomod-development-7-"
+  },
+  {
+    "id": "gomod-development-8",
+    "file": "gomod-development-8.json.gz",
+    "domain": "development",
+    "source": "gomodules",
+    "prefix": "gomod-development-8-"
+  },
+  {
+    "id": "gomod-development-9",
+    "file": "gomod-development-9.json.gz",
+    "domain": "development",
+    "source": "gomodules",
+    "prefix": "gomod-development-9-"
+  },
+  {
+    "id": "gomod-development-a",
+    "file": "gomod-development-a.json.gz",
+    "domain": "development",
+    "source": "gomodules",
+    "prefix": "gomod-development-a-"
+  },
+  {
+    "id": "gomod-development-b",
+    "file": "gomod-development-b.json.gz",
+    "domain": "development",
+    "source": "gomodules",
+    "prefix": "gomod-development-b-"
+  },
+  {
+    "id": "gomod-development-c",
+    "file": "gomod-development-c.json.gz",
+    "domain": "development",
+    "source": "gomodules",
+    "prefix": "gomod-development-c-"
+  },
+  {
+    "id": "gomod-development-d",
+    "file": "gomod-development-d.json.gz",
+    "domain": "development",
+    "source": "gomodules",
+    "prefix": "gomod-development-d-"
+  },
+  {
+    "id": "gomod-development-e",
+    "file": "gomod-development-e.json.gz",
+    "domain": "development",
+    "source": "gomodules",
+    "prefix": "gomod-development-e-"
+  },
+  {
+    "id": "gomod-development-f",
+    "file": "gomod-development-f.json.gz",
+    "domain": "development",
+    "source": "gomodules",
+    "prefix": "gomod-development-f-"
+  },
+  {
     "id": "mbartist-00",
     "file": "mbartist-00.json.gz",
     "domain": "media",
