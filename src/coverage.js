@@ -9,6 +9,7 @@ export function coverage(entries) {
     const source = sourceKind(entry);
     for (const counts of [total,domains[domainOf(entry)]]) {
       counts.resources++;
+      if (source==='members') counts.crossrefMembers=(counts.crossrefMembers || 0)+1;
       if (source==='funders') counts.researchFunders=(counts.researchFunders || 0)+1;
       if (source==='crates') counts.rustCrates=(counts.rustCrates || 0)+1;
       if (source==='wikidataentities') counts.wikidataEntities=(counts.wikidataEntities || 0)+1;

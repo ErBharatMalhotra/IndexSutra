@@ -2,7 +2,7 @@
 export function resourceIdentifiers(e) {
   if (Array.isArray(e.identifiers)) return e.identifiers;
   const fields=[
-    e.funderSource?.id,e.funderSource?.location,
+    e.memberSource?.id,e.memberSource?.location,e.funderSource?.id,e.funderSource?.location,
     ...(e.crateSource?.categories || []),e.crateSource?.version,e.crateSource?.license,
     e.uniprotSource?.accession,e.meshSource?.ui,e.nvdSource?.id,
     e.airportSource?.iata,e.airportSource?.icao,

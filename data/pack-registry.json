@@ -7749,6 +7749,118 @@
     "prefix": "mbartist-ff-"
   },
   {
+    "id": "member-business-0",
+    "file": "member-business-0.json.gz",
+    "domain": "business",
+    "source": "members",
+    "prefix": "member-business-0-"
+  },
+  {
+    "id": "member-business-1",
+    "file": "member-business-1.json.gz",
+    "domain": "business",
+    "source": "members",
+    "prefix": "member-business-1-"
+  },
+  {
+    "id": "member-business-2",
+    "file": "member-business-2.json.gz",
+    "domain": "business",
+    "source": "members",
+    "prefix": "member-business-2-"
+  },
+  {
+    "id": "member-business-3",
+    "file": "member-business-3.json.gz",
+    "domain": "business",
+    "source": "members",
+    "prefix": "member-business-3-"
+  },
+  {
+    "id": "member-business-4",
+    "file": "member-business-4.json.gz",
+    "domain": "business",
+    "source": "members",
+    "prefix": "member-business-4-"
+  },
+  {
+    "id": "member-business-5",
+    "file": "member-business-5.json.gz",
+    "domain": "business",
+    "source": "members",
+    "prefix": "member-business-5-"
+  },
+  {
+    "id": "member-business-6",
+    "file": "member-business-6.json.gz",
+    "domain": "business",
+    "source": "members",
+    "prefix": "member-business-6-"
+  },
+  {
+    "id": "member-business-7",
+    "file": "member-business-7.json.gz",
+    "domain": "business",
+    "source": "members",
+    "prefix": "member-business-7-"
+  },
+  {
+    "id": "member-business-8",
+    "file": "member-business-8.json.gz",
+    "domain": "business",
+    "source": "members",
+    "prefix": "member-business-8-"
+  },
+  {
+    "id": "member-business-9",
+    "file": "member-business-9.json.gz",
+    "domain": "business",
+    "source": "members",
+    "prefix": "member-business-9-"
+  },
+  {
+    "id": "member-business-a",
+    "file": "member-business-a.json.gz",
+    "domain": "business",
+    "source": "members",
+    "prefix": "member-business-a-"
+  },
+  {
+    "id": "member-business-b",
+    "file": "member-business-b.json.gz",
+    "domain": "business",
+    "source": "members",
+    "prefix": "member-business-b-"
+  },
+  {
+    "id": "member-business-c",
+    "file": "member-business-c.json.gz",
+    "domain": "business",
+    "source": "members",
+    "prefix": "member-business-c-"
+  },
+  {
+    "id": "member-business-d",
+    "file": "member-business-d.json.gz",
+    "domain": "business",
+    "source": "members",
+    "prefix": "member-business-d-"
+  },
+  {
+    "id": "member-business-e",
+    "file": "member-business-e.json.gz",
+    "domain": "business",
+    "source": "members",
+    "prefix": "member-business-e-"
+  },
+  {
+    "id": "member-business-f",
+    "file": "member-business-f.json.gz",
+    "domain": "business",
+    "source": "members",
+    "prefix": "member-business-f-"
+  },
+  {
     "id": "mesh-descriptors",
     "file": "mesh-descriptors.json.gz",
     "domain": "health",
