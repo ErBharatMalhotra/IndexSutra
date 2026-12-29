@@ -9,7 +9,7 @@ export function resourceIdentifiers(e) {
     e.crossrefSource?.doi,e.dataciteSource?.doi,e.clinicalTrialSource?.id,e.rorSource?.id,
     e.rfcSource?.number != null ? 'RFC '+e.rfcSource.number : null,
     e.gutenbergSource?.id != null ? 'Gutenberg '+e.gutenbergSource.id : null,
-    e.openLibrarySource?.work,e.openLibraryDumpSource?.work,e.openAlexSource?.id,
+    e.openLibrarySource?.work,e.openLibraryDumpSource?.work,e.openAlexSource?.id,e.openAlexSource?.field,e.openAlexSource?.subfield,
     e.openAlexJournalSource?.id,e.openAlexJournalSource?.issn,e.openAlexIndexJournalSource?.id,e.openAlexIndexJournalSource?.issn,e.debianSource?.sourcePackage,
     e.crateSource?.name,e.wikidataEntitySource?.id,e.wikiPageSource?.title,e.fdroidSource?.package,e.eiaSource?.id,e.usCodeSource?.identifier,e.musicbrainzSource?.id,e.cranSource?.name,e.unescoHeritageSource?.id,e.articSource?.id,e.apisGuruSource?.key,e.homebrewSource?.token,e.mozillaAddonSource?.slug,e.godotAssetSource?.id,e.openAlexWorkSource?.id,e.openAlexWorkSource?.doi,e.crossrefLicenseSource?.doi,e.worldBankSource?.code,e.worldBankCatalogSource?.code,e.worldBankProjectSource?.id,
     e.geoNamesSource?.id,e.gbifSource?.key,e.usgsSource?.id,e.glottologSource?.code
