@@ -2,7 +2,7 @@ import {readFile,writeFile,readdir} from 'node:fs/promises';
 import {join} from 'node:path';
 import {gzipSync,gunzipSync} from 'node:zlib';
 import {root} from '../src/catalog.js';
-import {npmTopics,npmPackage} from '../src/npm-packages.js';
+import {npmTopics,npmPackage,refreshNpmPackage} from '../src/npm-packages.js';
 import {replaceSourcePacks} from '../src/pack-registry.js';
 const read=async p=>JSON.parse(await readFile(join(root,p),'utf8'));
 const path=join(root,'data/npm-packages-manifest.json');
@@ -36,7 +36,9 @@ for(const [domain,keywords] of Object.entries(npmTopics))for(const keyword of ke
  const body=await res.json();if(!Array.isArray(body.objects))throw Error('Invalid npm response');
  for(const item of body.objects){
   const r=npmPackage(item,domain,keyword);
-  if(r && !occupied.has(r.name.toLowerCase()) && !rows.has(r.name))rows.set(r.name,r);
+  if(!r || occupied.has(r.name.toLowerCase()))continue;
+  if(rows.has(r.name))rows.set(r.name,refreshNpmPackage(rows.get(r.name),r));
+  else rows.set(r.name,r);
  }
  await new Promise(r=>setTimeout(r,800));
 }

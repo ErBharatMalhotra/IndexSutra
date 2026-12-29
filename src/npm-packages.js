@@ -17,3 +17,12 @@ export function npmPackage(item,domain,keyword){
   tags:['npm',keyword,domain],pricing:'unknown',
   npmSource:{name,version:p.version,keyword,license:typeof p.license==='string'?p.license.slice(0,100):null}};
 }
+
+// Refresh mutable registry fields without moving an existing listing between packs.
+export function refreshNpmPackage(existing, incoming) {
+ if (!existing?.npmSource || existing.name !== incoming?.name) return existing;
+ const {version,license}=incoming.npmSource;
+ const keyword=existing.npmSource.keyword;
+ return {...existing,summary:('npm package · '+version+' · '+keyword).slice(0,240),
+  npmSource:{...existing.npmSource,version,license}};
+}

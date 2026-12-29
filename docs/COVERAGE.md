@@ -284,3 +284,5 @@ supplies package names, versions, keywords and declared licenses. The weekly
 importer samples up to 250 results per configured keyword and requires the
 keyword to be explicitly present in the package metadata. Packages may have
 multiple uses and licenses. Search ranking is not a security assessment.
+
+Previously indexed npm packages found again in the weekly search have their version and license refreshed without changing their listing ID. Packages absent from sampled results retain their last observed metadata.
