@@ -276,3 +276,11 @@ provides registered type templates. IndexSutra indexes the template identifiers
 and links to the registry. The [IANA/IETF statement](https://www.iana.org/help/licensing-terms)
 permits free use of protocol registry data. No registration contact details are copied.
 The weekly importer covers nine media categories.
+
+## npm packages
+
+The [npm registry search API](https://github.com/npm/registry/blob/main/docs/REGISTRY-API.md)
+supplies package names, versions, keywords and declared licenses. The weekly
+importer samples up to 250 results per configured keyword and requires the
+keyword to be explicitly present in the package metadata. Packages may have
+multiple uses and licenses. Search ranking is not a security assessment.
