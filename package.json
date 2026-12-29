@@ -92,7 +92,8 @@
     "import:npm-packages": "node scripts/import-npm-packages.js",
     "import:iana": "node scripts/import-iana.js",
     "import:socrata": "node scripts/import-socrata.js",
-    "import:eia": "node scripts/import-eia.js"
+    "import:eia": "node scripts/import-eia.js",
+    "import:openfootball": "node scripts/import-openfootball.js"
   },
   "devDependencies": {
     "fflate": "^0.8.4",

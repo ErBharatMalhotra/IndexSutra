@@ -1,5 +1,14 @@
 # Coverage and evidence
 
+## OpenFootball
+
+The [OpenFootball JSON repository](https://github.com/openfootball/football.json)
+declares its data public domain. IndexSutra indexes league-season files with
+fixtures, preserving the source path, title and fixture count. The source commit
+is recorded in `data/openfootball-manifest.json`. Match rows are not copied.
+Run `npm run import:openfootball -- --refresh` for the weekly check. Python 3
+is required for archive inspection.
+
 The [APIs.guru directory](https://github.com/APIs-guru/openapi-directory) supplies one preferred OpenAPI specification link per API entry. IndexSutra stores titles, categories, version and source links, not the specification bodies. Directory inclusion does not verify API uptime, pricing or access. The weekly refresh uses `npm run import:apis-guru -- --refresh`.
 
 The [Art Institute of Chicago public API dump](https://github.com/art-institute-of-chicago/api-data) supplies artwork metadata. Only records flagged public domain are indexed. The snapshot records the archive ETag and SHA-256. Images and essays are excluded, and image rights should be checked with the museum. Run `npm run import:artic -- --refresh` to refresh the archive.

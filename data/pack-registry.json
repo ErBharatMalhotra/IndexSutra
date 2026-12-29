@@ -9534,6 +9534,13 @@
     "prefix": "openalex-travel-"
   },
   {
+    "id": "openfootball-sports",
+    "file": "openfootball-sports.json.gz",
+    "domain": "sports",
+    "source": "openfootball",
+    "prefix": "openfootball-sports-"
+  },
+  {
     "id": "ourairports-af",
     "file": "ourairports-af.json.gz",
     "domain": "transport",
