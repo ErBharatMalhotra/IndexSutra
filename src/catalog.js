@@ -131,12 +131,15 @@ export async function catalogEnricher({includeUnavailable=false}={}) {
     if (entry.wikidataSource && rorLinks[entry.wikidataSource.item]) entry.relatedRor=rorLinks[entry.wikidataSource.item];
     const link=linkChecks[entry.id], missing=missingChecks[entry.id];
     if (link?.url===entry.url) entry.linkHealth={status:link.status,checkedAt:link.checkedAt,scope:'head'};
-    if (!includeUnavailable && link?.url===entry.url && [404,410].includes(link.status) &&
-        missing?.url===entry.url && [404,410].includes(missing.status)) return null;
+    if (!includeUnavailable && isConfirmedMissing(entry,link,missing)) return null;
     const repo=githubRepository(entry.url), health=repo && quality[repo];
     if (health) entry.repositoryHealth={...health,scope:'repository'};
     return includeUnavailable || health?.status!=='unavailable' ? entry : null;
   };
+}
+export function isConfirmedMissing(entry,link,missing) {
+  return Boolean(link?.url===entry.url && [404,410].includes(link.status) &&
+    missing?.url===entry.url && [404,410].includes(missing.status));
 }
 // Stream complete records for API clients without retaining the bulk catalog.
 export async function* iterateCatalog({includeUnavailable=false,excludeIndexes=[]}={}) {

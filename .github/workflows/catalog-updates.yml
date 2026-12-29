@@ -92,6 +92,7 @@ jobs:
           npm run audit:links -- --limit=1000 --concurrency=32
           npm run audit:packed-links
           npm run confirm:missing
+          node scripts/prune-unavailable-packs.js
           npm run discover
           node scripts/reconcile-article-counts.js
           npm run validate
