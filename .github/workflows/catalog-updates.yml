@@ -88,6 +88,7 @@ jobs:
           npm run import:uniprot -- --refresh
           npm run audit:curated -- --refresh
           npm run audit:links -- --limit=1000 --concurrency=32
+          npm run audit:packed-links
           npm run confirm:missing
           npm run discover
           npm run validate

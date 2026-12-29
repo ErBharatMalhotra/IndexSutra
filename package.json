@@ -31,6 +31,7 @@
     "import:curated": "node scripts/import-curated.js",
     "audit:curated": "node scripts/audit-curated-github.js",
     "import:selfhosted": "node scripts/import-selfhosted.js",
+    "audit:packed-links": "node scripts/audit-packed-links.js",
     "audit:links": "node scripts/audit-public-links.js",
     "import:wikidata": "node scripts/import-wikidata.js",
     "stats": "node scripts/coverage.js",

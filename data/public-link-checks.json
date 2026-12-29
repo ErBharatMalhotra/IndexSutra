@@ -132653,5 +132653,180 @@
     "url": "https://openlibrary.org/works/OL53959W",
     "status": "network-error",
     "checkedAt": "2026-12-28"
+  },
+  "ccarticle-development-ab4e09f7e3c603de6fe0": {
+    "url": "https://doi.org/10.3390/info17121214",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "apisguru-general-2a34e3c15da32e1d815a": {
+    "url": "https://api.apis.guru/v2/specs/byautomata.io/1.0.1/openapi.json",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "mbartist-72-7294402d-ad64-436f-8816-5295b99dd1b7": {
+    "url": "https://musicbrainz.org/artist/7294402d-ad64-436f-8816-5295b99dd1b7",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "wiki-wiktionary-hi-d-d47a8739b02306e9bb837e2f": {
+    "url": "https://hi.wiktionary.org/wiki/%E0%A4%AA%E0%A4%A1%E0%A4%BC%E0%A4%B5%E0%A5%80",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "wdentity-arts-b-q3868167": {
+    "url": "https://www.wikidata.org/wiki/Q3868167",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "oajournal-productivity-s7407066447": {
+    "url": "https://openalex.org/S7407066447",
+    "status": 301,
+    "checkedAt": "2026-12-29"
+  },
+  "hf-models-b-bd5a6b6d61bc6f7665e50c6a": {
+    "url": "https://huggingface.co/Jackrong/Qwen3.5-9B-Claude-4.6-Opus-Reasoning-Distilled-v2-GGUF",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "brew-finance-d82e4427688f279f": {
+    "url": "https://formulae.brew.sh/formula/quantlib",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "wiki-wikiversity-fr-e-eea161c8028ece7b834100e7": {
+    "url": "https://fr.wikiversity.org/wiki/Triangle_rectangle/Triangles_rectangles_et_cercles",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "ccarticle-gaming-310a0bb42bd3b394df77": {
+    "url": "https://doi.org/10.3390/info17070678",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "doajjournal-data-s4210182636": {
+    "url": "https://openalex.org/S4210182636",
+    "status": 301,
+    "checkedAt": "2026-12-29"
+  },
+  "ourairports-af-318931": {
+    "url": "https://ourairports.com/airports/UG-0008/",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "wdentity-business-1-q142329335": {
+    "url": "https://www.wikidata.org/wiki/Q142329335",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "doajjournal-geography-s4387281923": {
+    "url": "https://openalex.org/S4387281923",
+    "status": 301,
+    "checkedAt": "2026-12-29"
+  },
+  "wdentity-design-6-q5830170": {
+    "url": "https://www.wikidata.org/wiki/Q5830170",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "oawork-agriculture-9ef645d6ebb788f0f9af": {
+    "url": "https://doi.org/10.1016/j.scitotenv.2015.11.125",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "uniprot-q9v7s5": {
+    "url": "https://www.uniprot.org/uniprotkb/Q9V7S5/entry",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "doajjournal-health-s4210238545": {
+    "url": "https://openalex.org/S4210238545",
+    "status": 301,
+    "checkedAt": "2026-12-29"
+  },
+  "eia-elec-88-88ef538809e0b1dfe2080aff": {
+    "url": "https://api.eia.gov/v2/seriesid/ELEC.PLANT.GEN.7984-NG-GT.Q",
+    "status": 403,
+    "checkedAt": "2026-12-29"
+  },
+  "ccarticle-environment-06f0be3a5b5d55a0a79c": {
+    "url": "https://doi.org/10.3390/agriculture14020232",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "usgs-earthquake-2020-us7000alei": {
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000alei",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "doajjournal-food-s4210236404": {
+    "url": "https://openalex.org/S4210236404",
+    "status": 301,
+    "checkedAt": "2026-12-29"
+  },
+  "wdentity-security-6-q53716359": {
+    "url": "https://www.wikidata.org/wiki/Q53716359",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "uscode-t16-2fe08895e806d552a827": {
+    "url": "https://uscode.house.gov/us/usc/119-162not155/t16/s832g/",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "wdentity-infrastructure-4-q106859609": {
+    "url": "https://www.wikidata.org/wiki/Q106859609",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "socrata-travel-f6ed8a0e067ad06108b5c6a5": {
+    "url": "https://datahub.austintexas.gov/d/q298-xbxm",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "wdentity-engineering-3-q5377830": {
+    "url": "https://www.wikidata.org/wiki/Q5377830",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "wiki-wikibooks-es-9-9dd49e7ed6c1f5e77a0f0a30": {
+    "url": "https://es.wikibooks.org/wiki/Patolog%C3%ADa_de_la_edificaci%C3%B3n/Estructuras_de_hormig%C3%B3n/Forjados/Inspecci%C3%B3n_y_control/Probetas_testigo",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "wdentity-mobile-8-q2555003": {
+    "url": "https://www.wikidata.org/wiki/Q2555003",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "wdentity-science-b-q3561018": {
+    "url": "https://www.wikidata.org/wiki/Q3561018",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "wdentity-government-1-q30256012": {
+    "url": "https://www.wikidata.org/wiki/Q30256012",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "wdentity-history-f-q127868614": {
+    "url": "https://www.wikidata.org/wiki/Q127868614",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "wdentity-lifestyle-3-q92159255": {
+    "url": "https://www.wikidata.org/wiki/Q92159255",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "wdentity-sports-0-q17318693": {
+    "url": "https://www.wikidata.org/wiki/Q17318693",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "wdentity-astronomy-9-q116162882": {
+    "url": "https://www.wikidata.org/wiki/Q116162882",
+    "status": 200,
+    "checkedAt": "2026-12-29"
   }
 }
