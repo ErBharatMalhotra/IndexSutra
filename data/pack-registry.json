@@ -6314,6 +6314,13 @@
     "prefix": "iana-media-media-"
   },
   {
+    "id": "jpl-small-bodies",
+    "file": "jpl-small-bodies.json.gz",
+    "domain": "astronomy",
+    "source": "jplsmallbodies",
+    "prefix": "jpl-small-body-"
+  },
+  {
     "id": "mbartist-00",
     "file": "mbartist-00.json.gz",
     "domain": "media",

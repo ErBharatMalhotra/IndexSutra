@@ -1,5 +1,14 @@
 # Coverage and evidence
 
+## NASA/JPL small bodies
+
+The [SBDB Query API](https://ssd-api.jpl.nasa.gov/doc/sbdb_query.html) supplies
+named asteroid and comet metadata. IndexSutra stores the SPK-ID, designation,
+name and orbit class and links to the JPL record. The monthly refresh pages by
+SPK-ID and rejects duplicate IDs or changes in the reported count during paging.
+Unnamed objects and orbital solutions are excluded. Consult JPL for current data.
+Run `npm run import:jpl-small-bodies -- --refresh` to check the snapshot.
+
 ## Cleveland Museum of Art
 
 The [Cleveland Open Access dataset](https://www.clevelandart.org/open-access)

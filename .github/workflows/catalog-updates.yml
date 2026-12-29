@@ -78,6 +78,7 @@ jobs:
           npm run import:iana -- --refresh
           npm run import:openfootball -- --refresh
           npm run import:cleveland -- --refresh
+          npm run import:jpl-small-bodies -- --refresh
           npm run import:socrata -- --refresh
           npm run import:eia -- --refresh
           npm run import:uscode -- --refresh

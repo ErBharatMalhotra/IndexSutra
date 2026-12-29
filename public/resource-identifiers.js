@@ -2,6 +2,7 @@
 export function resourceIdentifiers(e) {
   if (Array.isArray(e.identifiers)) return e.identifiers;
   const fields=[
+    e.jplSource?.spkid,e.jplSource?.name,e.jplSource?.orbitClass,
     e.clevelandSource?.accession,e.clevelandSource?.kind,e.clevelandSource?.date,e.clevelandSource?.license,
     e.openFootballSource?.path,e.openFootballSource?.license,
     e.npmSource?.name,e.npmSource?.version,e.npmSource?.license,e.ianaSource?.template,e.huggingFaceSource?.name,e.huggingFaceSource?.task,e.huggingFaceSource?.license,e.socrataSource?.id,e.socrataSource?.publisher,e.goModuleSource?.path,e.goModuleSource?.version,e.memberSource?.id,e.memberSource?.location,e.funderSource?.id,e.funderSource?.location,
