@@ -3,6 +3,7 @@ import {join} from 'node:path';
 import {gunzipSync} from 'node:zlib';
 import {createHash} from 'node:crypto';
 import {root} from '../src/catalog.js';
+import {orderedAuditPacks} from '../src/packed-audit-order.js';
 import {checkableUrl,probePublicUrl} from '../src/public-links.js';
 const read=async p=>JSON.parse(await readFile(join(root,p),'utf8'));
 const registry=await read('data/pack-registry.json');
@@ -17,8 +18,9 @@ for(const p of registry){
  groups.get(p.domain).push(p);
 }
 const selected=[];
-for(const [domain,packs] of groups){
- packs.sort((a,b)=>score(a.id)-score(b.id));
+for(let [domain,packs] of groups){
+ const day=Math.floor(Date.parse(today)/86400000);
+ packs=orderedAuditPacks(packs,day);
  for(const p of packs){
   const rows=JSON.parse(gunzipSync(await readFile(join(root,'data/indexes',p.file))));
   const start=score(p.id)%rows.length;
