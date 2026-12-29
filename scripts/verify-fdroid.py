@@ -19,7 +19,7 @@ with zipfile.ZipFile(sys.argv[1]) as z, tempfile.TemporaryDirectory() as tmp:
     der = run("x509","-in",root/"cert.pem","-outform","DER")
     if hashlib.sha256(der).hexdigest().upper() != PIN: raise ValueError("Untrusted F-Droid signing key")
     run("cms","-verify","-binary","-inform","DER","-in",root/"sig.der","-content",root/"sig.sf",
-        "-nointern","-certfile",root/"cert.pem","-noverify","-out",os.devnull)
+        "-nointern","-certfile",root/"cert.pem","-noverify","-out",root/"verified.sf")
     sf = z.read(stem+".SF").decode("ascii").replace("\r\n ","")
     manifest = z.read("META-INF/MANIFEST.MF")
     if "SHA-256-Digest-Manifest: "+digest(manifest) not in sf.splitlines(): raise ValueError("Manifest digest mismatch")
