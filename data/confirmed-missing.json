@@ -1124,11 +1124,6 @@
     "status": 404,
     "checkedAt": "2026-12-24"
   },
-  "wikidata-q1581154": {
-    "url": "https://www.mhk.gov.al/en/homeen",
-    "status": 404,
-    "checkedAt": "2026-12-24"
-  },
   "curated-a63ea3160d356fb9c274": {
     "url": "https://www.entegrus.com/capacitymap",
     "status": 404,
@@ -2608,5 +2603,190 @@
     "url": "https://fdc.nal.usda.gov/food-details/2644288/nutrients",
     "status": 404,
     "checkedAt": "2026-12-28"
+  },
+  "fdc-food-171151": {
+    "url": "https://fdc.nal.usda.gov/food-details/171151/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-170634": {
+    "url": "https://fdc.nal.usda.gov/food-details/170634/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-175076": {
+    "url": "https://fdc.nal.usda.gov/food-details/175076/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-171411": {
+    "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-171857": {
+    "url": "https://fdc.nal.usda.gov/food-details/171857/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-175022": {
+    "url": "https://fdc.nal.usda.gov/food-details/175022/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-168618": {
+    "url": "https://fdc.nal.usda.gov/food-details/168618/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-2747657": {
+    "url": "https://fdc.nal.usda.gov/food-details/2747657/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "wikidata-q111735867": {
+    "url": "https://www.kgwu.ac.jp/campuslife/library",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-175069": {
+    "url": "https://fdc.nal.usda.gov/food-details/175069/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-168503": {
+    "url": "https://fdc.nal.usda.gov/food-details/168503/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-168669": {
+    "url": "https://fdc.nal.usda.gov/food-details/168669/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-1750349": {
+    "url": "https://fdc.nal.usda.gov/food-details/1750349/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "wikidata-q108887134": {
+    "url": "https://www.hellasverona.it/en/stadio/sinergy-stadium",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-173535": {
+    "url": "https://fdc.nal.usda.gov/food-details/173535/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-170074": {
+    "url": "https://fdc.nal.usda.gov/food-details/170074/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-172204": {
+    "url": "https://fdc.nal.usda.gov/food-details/172204/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-169009": {
+    "url": "https://fdc.nal.usda.gov/food-details/169009/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-171363": {
+    "url": "https://fdc.nal.usda.gov/food-details/171363/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-172944": {
+    "url": "https://fdc.nal.usda.gov/food-details/172944/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-168802": {
+    "url": "https://fdc.nal.usda.gov/food-details/168802/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-168718": {
+    "url": "https://fdc.nal.usda.gov/food-details/168718/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-173112": {
+    "url": "https://fdc.nal.usda.gov/food-details/173112/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "curated-4dee41703733738ccb12": {
+    "url": "https://testng.org/doc/index.html",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-168268": {
+    "url": "https://fdc.nal.usda.gov/food-details/168268/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-174827": {
+    "url": "https://fdc.nal.usda.gov/food-details/174827/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-169434": {
+    "url": "https://fdc.nal.usda.gov/food-details/169434/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "wikidata-q113159531": {
+    "url": "https://www.matsuyama-u.ac.jp/site/lib",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-170864": {
+    "url": "https://fdc.nal.usda.gov/food-details/170864/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-169516": {
+    "url": "https://fdc.nal.usda.gov/food-details/169516/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-167737": {
+    "url": "https://fdc.nal.usda.gov/food-details/167737/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-169746": {
+    "url": "https://fdc.nal.usda.gov/food-details/169746/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-169992": {
+    "url": "https://fdc.nal.usda.gov/food-details/169992/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-171294": {
+    "url": "https://fdc.nal.usda.gov/food-details/171294/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-168039": {
+    "url": "https://fdc.nal.usda.gov/food-details/168039/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-169090": {
+    "url": "https://fdc.nal.usda.gov/food-details/169090/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "fdc-food-168984": {
+    "url": "https://fdc.nal.usda.gov/food-details/168984/nutrients",
+    "status": 404,
+    "checkedAt": "2026-12-29"
   }
 }

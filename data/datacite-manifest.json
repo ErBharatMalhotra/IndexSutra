@@ -91,9 +91,9 @@
   },
   "general": {
     "query": "interdisciplinary",
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-29",
     "rows": 300,
-    "indexed": 169
+    "indexed": 174
   },
   "health": {
     "query": "medical",

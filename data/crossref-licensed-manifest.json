@@ -21,8 +21,8 @@
       "indexed": 849
     },
     "design": {
-      "checkedAt": "2026-12-27T09:20:32.832Z",
-      "indexed": 798
+      "checkedAt": "2026-12-29T09:06:52.422Z",
+      "indexed": 796
     },
     "development": {
       "checkedAt": "2026-12-27T09:20:37.347Z",
@@ -49,7 +49,7 @@
       "indexed": 451
     },
     "food": {
-      "checkedAt": "2026-12-27T09:21:09.724Z",
+      "checkedAt": "2026-12-29T09:07:01.864Z",
       "indexed": 798
     },
     "gaming": {
@@ -77,8 +77,8 @@
       "indexed": 631
     },
     "languages": {
-      "checkedAt": "2026-12-27T09:21:47.299Z",
-      "indexed": 690
+      "checkedAt": "2026-12-29T09:07:11.316Z",
+      "indexed": 689
     },
     "law": {
       "checkedAt": "2026-12-27T09:21:52.844Z",
@@ -105,8 +105,8 @@
       "indexed": 704
     },
     "science": {
-      "checkedAt": "2026-12-27T09:22:33.566Z",
-      "indexed": 677
+      "checkedAt": "2026-12-29T09:07:22.597Z",
+      "indexed": 678
     },
     "security": {
       "checkedAt": "2026-12-27T09:22:40.383Z",
@@ -125,6 +125,6 @@
       "indexed": 782
     }
   },
-  "indexed": 20402,
+  "indexed": 20400,
   "scope": "Crossref journal articles since 2018, title-matched by topic, with a source-declared effective CC BY license for the version of record. Metadata only."
 }

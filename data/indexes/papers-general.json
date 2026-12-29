@@ -336,6 +336,27 @@
     }
   },
   {
+    "id": "paper-28a91040b5d058245070",
+    "type": "paper",
+    "domain": "general",
+    "name": "Complex System and Interdisciplinary Research",
+    "summary": "Journal article in Medwave (2023).",
+    "url": "https://doi.org/10.5867/medwave.2023.s1.uta151",
+    "source": "https://api.crossref.org/works/10.5867%2Fmedwave.2023.s1.uta151",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.5867/medwave.2023.s1.uta151",
+      "journal": "Medwave",
+      "year": 2023
+    }
+  },
+  {
     "id": "paper-dc586a7a339df273cee2",
     "type": "paper",
     "domain": "general",
@@ -374,27 +395,6 @@
     "crossrefSource": {
       "doi": "10.1093/eurheartjsupp/suad108",
       "journal": "European Heart Journal Supplements",
-      "year": 2023
-    }
-  },
-  {
-    "id": "paper-28a91040b5d058245070",
-    "type": "paper",
-    "domain": "general",
-    "name": "Complex System and Interdisciplinary Research",
-    "summary": "Journal article in Medwave (2023).",
-    "url": "https://doi.org/10.5867/medwave.2023.s1.uta151",
-    "source": "https://api.crossref.org/works/10.5867%2Fmedwave.2023.s1.uta151",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.5867/medwave.2023.s1.uta151",
-      "journal": "Medwave",
       "year": 2023
     }
   },
@@ -483,6 +483,27 @@
     }
   },
   {
+    "id": "paper-467f75a1c40df03d495d",
+    "type": "paper",
+    "domain": "general",
+    "name": "Interdisciplinary Research - the Right Path?",
+    "summary": "Journal article in Journal of Oral and Maxillofacial Pathology (2024).",
+    "url": "https://doi.org/10.4103/jomfp.jomfp_131_24",
+    "source": "https://api.crossref.org/works/10.4103%2Fjomfp.jomfp_131_24",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.4103/jomfp.jomfp_131_24",
+      "journal": "Journal of Oral and Maxillofacial Pathology",
+      "year": 2024
+    }
+  },
+  {
     "id": "paper-8b7939c4f2abfc2b6e70",
     "type": "paper",
     "domain": "general",
@@ -522,27 +543,6 @@
       "doi": "10.32782/hst-2025-22-99-30",
       "journal": "HUMANITIES STUDIES",
       "year": 2025
-    }
-  },
-  {
-    "id": "paper-467f75a1c40df03d495d",
-    "type": "paper",
-    "domain": "general",
-    "name": "Interdisciplinary Research - the Right Path?",
-    "summary": "Journal article in Journal of Oral and Maxillofacial Pathology (2024).",
-    "url": "https://doi.org/10.4103/jomfp.jomfp_131_24",
-    "source": "https://api.crossref.org/works/10.4103%2Fjomfp.jomfp_131_24",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.4103/jomfp.jomfp_131_24",
-      "journal": "Journal of Oral and Maxillofacial Pathology",
-      "year": 2024
     }
   },
   {
@@ -630,27 +630,6 @@
     }
   },
   {
-    "id": "paper-bd10e4006bd26bedd302",
-    "type": "paper",
-    "domain": "general",
-    "name": "Interdisciplinary Research—Future of Cardiology",
-    "summary": "Journal article in Indian Journal of Clinical Cardiology (2022).",
-    "url": "https://doi.org/10.1177/26324636221141127",
-    "source": "https://api.crossref.org/works/10.1177%2F26324636221141127",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1177/26324636221141127",
-      "journal": "Indian Journal of Clinical Cardiology",
-      "year": 2022
-    }
-  },
-  {
     "id": "paper-cd6e24c533f8a77f45c3",
     "type": "paper",
     "domain": "general",
@@ -693,6 +672,27 @@
     }
   },
   {
+    "id": "paper-bd10e4006bd26bedd302",
+    "type": "paper",
+    "domain": "general",
+    "name": "Interdisciplinary Research—Future of Cardiology",
+    "summary": "Journal article in Indian Journal of Clinical Cardiology (2022).",
+    "url": "https://doi.org/10.1177/26324636221141127",
+    "source": "https://api.crossref.org/works/10.1177%2F26324636221141127",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1177/26324636221141127",
+      "journal": "Indian Journal of Clinical Cardiology",
+      "year": 2022
+    }
+  },
+  {
     "id": "paper-0ef42fd1ba5d8d4ef370",
     "type": "paper",
     "domain": "general",
@@ -711,27 +711,6 @@
       "doi": "10.26661/2522-1566/2025-1/31-04",
       "journal": "Management and Entrepreneurship: Trends of Development",
       "year": 2025
-    }
-  },
-  {
-    "id": "paper-c918a20e92dd2e58df8d",
-    "type": "paper",
-    "domain": "general",
-    "name": "The role of interdisciplinary funding in supporting impactful interdisciplinary research",
-    "summary": "Journal article in Journal of Informetrics (2026).",
-    "url": "https://doi.org/10.1016/j.joi.2026.101844",
-    "source": "https://api.crossref.org/works/10.1016%2Fj.joi.2026.101844",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1016/j.joi.2026.101844",
-      "journal": "Journal of Informetrics",
-      "year": 2026
     }
   },
   {
@@ -773,6 +752,27 @@
     "crossrefSource": {
       "doi": "10.51889/2959-6017.2026.88.1.024",
       "journal": "Вестник КазНПУ имени Абая. Серия: Исторические и социально-политические науки",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-c918a20e92dd2e58df8d",
+    "type": "paper",
+    "domain": "general",
+    "name": "The role of interdisciplinary funding in supporting impactful interdisciplinary research",
+    "summary": "Journal article in Journal of Informetrics (2026).",
+    "url": "https://doi.org/10.1016/j.joi.2026.101844",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.joi.2026.101844",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1016/j.joi.2026.101844",
+      "journal": "Journal of Informetrics",
       "year": 2026
     }
   },
@@ -882,27 +882,6 @@
     }
   },
   {
-    "id": "paper-155e0c907f1903f7becc",
-    "type": "paper",
-    "domain": "general",
-    "name": "Neo-emotions: An Interdisciplinary Research Agenda",
-    "summary": "Journal article in Emotion Review (2023).",
-    "url": "https://doi.org/10.1177/17540739231198636",
-    "source": "https://api.crossref.org/works/10.1177%2F17540739231198636",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1177/17540739231198636",
-      "journal": "Emotion Review",
-      "year": 2023
-    }
-  },
-  {
     "id": "paper-bc7ed752b63f11eacfd8",
     "type": "paper",
     "domain": "general",
@@ -921,6 +900,27 @@
       "doi": "10.5363/tits.25.7_29",
       "journal": "TRENDS IN THE SCIENCES",
       "year": 2020
+    }
+  },
+  {
+    "id": "paper-155e0c907f1903f7becc",
+    "type": "paper",
+    "domain": "general",
+    "name": "Neo-emotions: An Interdisciplinary Research Agenda",
+    "summary": "Journal article in Emotion Review (2023).",
+    "url": "https://doi.org/10.1177/17540739231198636",
+    "source": "https://api.crossref.org/works/10.1177%2F17540739231198636",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1177/17540739231198636",
+      "journal": "Emotion Review",
+      "year": 2023
     }
   },
   {
@@ -1155,6 +1155,27 @@
     }
   },
   {
+    "id": "paper-4a1de21f7333998f13b8",
+    "type": "paper",
+    "domain": "general",
+    "name": "Interdisciplinary Consciousness Research: 30 years on",
+    "summary": "Journal article in Вопросы философии (2018).",
+    "url": "https://doi.org/10.31857/s004287440002578-0",
+    "source": "https://api.crossref.org/works/10.31857%2Fs004287440002578-0",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.31857/s004287440002578-0",
+      "journal": "Вопросы философии",
+      "year": 2018
+    }
+  },
+  {
     "id": "paper-0732e8407a3a8f151740",
     "type": "paper",
     "domain": "general",
@@ -1239,48 +1260,6 @@
     }
   },
   {
-    "id": "paper-4a1de21f7333998f13b8",
-    "type": "paper",
-    "domain": "general",
-    "name": "Interdisciplinary Consciousness Research: 30 years on",
-    "summary": "Journal article in Вопросы философии (2018).",
-    "url": "https://doi.org/10.31857/s004287440002578-0",
-    "source": "https://api.crossref.org/works/10.31857%2Fs004287440002578-0",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.31857/s004287440002578-0",
-      "journal": "Вопросы философии",
-      "year": 2018
-    }
-  },
-  {
-    "id": "paper-29c42b160b52c1390178",
-    "type": "paper",
-    "domain": "general",
-    "name": "Coexistence research requires more interdisciplinary communication",
-    "summary": "Journal article in Ecology and Evolution (2022).",
-    "url": "https://doi.org/10.1002/ece3.8914",
-    "source": "https://api.crossref.org/works/10.1002%2Fece3.8914",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1002/ece3.8914",
-      "journal": "Ecology and Evolution",
-      "year": 2022
-    }
-  },
-  {
     "id": "paper-249636bcfebdf7c1759c",
     "type": "paper",
     "domain": "general",
@@ -1362,6 +1341,27 @@
       "doi": "10.1016/j.ipm.2024.103826",
       "journal": "Information Processing & Management",
       "year": 2024
+    }
+  },
+  {
+    "id": "paper-29c42b160b52c1390178",
+    "type": "paper",
+    "domain": "general",
+    "name": "Coexistence research requires more interdisciplinary communication",
+    "summary": "Journal article in Ecology and Evolution (2022).",
+    "url": "https://doi.org/10.1002/ece3.8914",
+    "source": "https://api.crossref.org/works/10.1002%2Fece3.8914",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1002/ece3.8914",
+      "journal": "Ecology and Evolution",
+      "year": 2022
     }
   },
   {
@@ -1701,27 +1701,6 @@
     }
   },
   {
-    "id": "paper-7bb77b7d1339a1c5bf8c",
-    "type": "paper",
-    "domain": "general",
-    "name": "INTERDISCIPLINARY RESEARCH METHODS IN INTERNATIONAL STUDIES",
-    "summary": "Journal article in International Affairs: Politics, Economics, Law (2023).",
-    "url": "https://doi.org/10.63407/610930",
-    "source": "https://api.crossref.org/works/10.63407%2F610930",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.63407/610930",
-      "journal": "International Affairs: Politics, Economics, Law",
-      "year": 2023
-    }
-  },
-  {
     "id": "paper-87b0ccb6927e6d8fb6f1",
     "type": "paper",
     "domain": "general",
@@ -1803,6 +1782,27 @@
       "doi": "10.26463/rjds.12_2_4",
       "journal": "RGUHS Journal of Dental Sciences",
       "year": 2020
+    }
+  },
+  {
+    "id": "paper-7bb77b7d1339a1c5bf8c",
+    "type": "paper",
+    "domain": "general",
+    "name": "INTERDISCIPLINARY RESEARCH METHODS IN INTERNATIONAL STUDIES",
+    "summary": "Journal article in International Affairs: Politics, Economics, Law (2023).",
+    "url": "https://doi.org/10.63407/610930",
+    "source": "https://api.crossref.org/works/10.63407%2F610930",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.63407/610930",
+      "journal": "International Affairs: Politics, Economics, Law",
+      "year": 2023
     }
   },
   {
@@ -1932,27 +1932,6 @@
     }
   },
   {
-    "id": "paper-4c41412b89d50fd27061",
-    "type": "paper",
-    "domain": "general",
-    "name": "Managing collaborative research data for integrated, interdisciplinary environmental research",
-    "summary": "Journal article in Earth Science Informatics (2020).",
-    "url": "https://doi.org/10.1007/s12145-020-00441-0",
-    "source": "https://api.crossref.org/works/10.1007%2Fs12145-020-00441-0",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1007/s12145-020-00441-0",
-      "journal": "Earth Science Informatics",
-      "year": 2020
-    }
-  },
-  {
     "id": "paper-17364fbc0b9371ea3ad3",
     "type": "paper",
     "domain": "general",
@@ -1971,6 +1950,27 @@
       "doi": "10.1007/s00607-021-01016-7",
       "journal": "Computing",
       "year": 2021
+    }
+  },
+  {
+    "id": "paper-4c41412b89d50fd27061",
+    "type": "paper",
+    "domain": "general",
+    "name": "Managing collaborative research data for integrated, interdisciplinary environmental research",
+    "summary": "Journal article in Earth Science Informatics (2020).",
+    "url": "https://doi.org/10.1007/s12145-020-00441-0",
+    "source": "https://api.crossref.org/works/10.1007%2Fs12145-020-00441-0",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1007/s12145-020-00441-0",
+      "journal": "Earth Science Informatics",
+      "year": 2020
     }
   },
   {
@@ -2075,27 +2075,6 @@
     "crossrefSource": {
       "doi": "10.15407/csc.2023.04.052",
       "journal": "Control Systems and Computers",
-      "year": 2023
-    }
-  },
-  {
-    "id": "paper-d5032318be13f6482e4e",
-    "type": "paper",
-    "domain": "general",
-    "name": "Binge-watching as an interdisciplinary research field",
-    "summary": "Journal article in Media - Kultura - Komunikacja Społeczna (2023).",
-    "url": "https://doi.org/10.31648/mkks.7583.7018",
-    "source": "https://api.crossref.org/works/10.31648%2Fmkks.7583.7018",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.31648/mkks.7583.7018",
-      "journal": "Media - Kultura - Komunikacja Społeczna",
       "year": 2023
     }
   },
@@ -2205,48 +2184,6 @@
     }
   },
   {
-    "id": "paper-d268c6662e85dd421cf4",
-    "type": "paper",
-    "domain": "general",
-    "name": "Interdisciplinary research: advancing knowledge and sustainable solutions",
-    "summary": "Journal article in Revista Brasileira de Ciência, Tecnologia e Inovação (2023).",
-    "url": "https://doi.org/10.18554/rbcti.v8i1.7105",
-    "source": "https://api.crossref.org/works/10.18554%2Frbcti.v8i1.7105",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.18554/rbcti.v8i1.7105",
-      "journal": "Revista Brasileira de Ciência, Tecnologia e Inovação",
-      "year": 2023
-    }
-  },
-  {
-    "id": "paper-4355f00bbfaadeb93fb9",
-    "type": "paper",
-    "domain": "general",
-    "name": "Team principles for successful interdisciplinary research teams",
-    "summary": "Journal article in American Heart Journal Plus: Cardiology Research and Practice (2023).",
-    "url": "https://doi.org/10.1016/j.ahjo.2023.100306",
-    "source": "https://api.crossref.org/works/10.1016%2Fj.ahjo.2023.100306",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1016/j.ahjo.2023.100306",
-      "journal": "American Heart Journal Plus: Cardiology Research and Practice",
-      "year": 2023
-    }
-  },
-  {
     "id": "paper-43e8fedc16d05c7d0c82",
     "type": "paper",
     "domain": "general",
@@ -2307,6 +2244,69 @@
       "doi": "10.1155/2022/2524491",
       "journal": "Complexity",
       "year": 2022
+    }
+  },
+  {
+    "id": "paper-d5032318be13f6482e4e",
+    "type": "paper",
+    "domain": "general",
+    "name": "Binge-watching as an interdisciplinary research field",
+    "summary": "Journal article in Media - Kultura - Komunikacja Społeczna (2023).",
+    "url": "https://doi.org/10.31648/mkks.7583.7018",
+    "source": "https://api.crossref.org/works/10.31648%2Fmkks.7583.7018",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.31648/mkks.7583.7018",
+      "journal": "Media - Kultura - Komunikacja Społeczna",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-d268c6662e85dd421cf4",
+    "type": "paper",
+    "domain": "general",
+    "name": "Interdisciplinary research: advancing knowledge and sustainable solutions",
+    "summary": "Journal article in Revista Brasileira de Ciência, Tecnologia e Inovação (2023).",
+    "url": "https://doi.org/10.18554/rbcti.v8i1.7105",
+    "source": "https://api.crossref.org/works/10.18554%2Frbcti.v8i1.7105",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.18554/rbcti.v8i1.7105",
+      "journal": "Revista Brasileira de Ciência, Tecnologia e Inovação",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-4355f00bbfaadeb93fb9",
+    "type": "paper",
+    "domain": "general",
+    "name": "Team principles for successful interdisciplinary research teams",
+    "summary": "Journal article in American Heart Journal Plus: Cardiology Research and Practice (2023).",
+    "url": "https://doi.org/10.1016/j.ahjo.2023.100306",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.ahjo.2023.100306",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1016/j.ahjo.2023.100306",
+      "journal": "American Heart Journal Plus: Cardiology Research and Practice",
+      "year": 2023
     }
   },
   {
@@ -2583,27 +2583,6 @@
     }
   },
   {
-    "id": "paper-f7cbcf848e0cba3fd846",
-    "type": "paper",
-    "domain": "general",
-    "name": "Scientific Impact of Interdisciplinary Research During Crises",
-    "summary": "Journal article in Academy of Management Proceedings (2026).",
-    "url": "https://doi.org/10.5465/amproc.2026.11859abstract",
-    "source": "https://api.crossref.org/works/10.5465%2Famproc.2026.11859abstract",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.5465/amproc.2026.11859abstract",
-      "journal": "Academy of Management Proceedings",
-      "year": 2026
-    }
-  },
-  {
     "id": "paper-d079ace50a64c1bd7a86",
     "type": "paper",
     "domain": "general",
@@ -2667,6 +2646,27 @@
     }
   },
   {
+    "id": "paper-f7cbcf848e0cba3fd846",
+    "type": "paper",
+    "domain": "general",
+    "name": "Scientific Impact of Interdisciplinary Research During Crises",
+    "summary": "Journal article in Academy of Management Proceedings (2026).",
+    "url": "https://doi.org/10.5465/amproc.2026.11859abstract",
+    "source": "https://api.crossref.org/works/10.5465%2Famproc.2026.11859abstract",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.5465/amproc.2026.11859abstract",
+      "journal": "Academy of Management Proceedings",
+      "year": 2026
+    }
+  },
+  {
     "id": "paper-9ea6cc08bc300bb84f95",
     "type": "paper",
     "domain": "general",
@@ -2709,27 +2709,6 @@
     }
   },
   {
-    "id": "paper-70b8bd96587736c89af3",
-    "type": "paper",
-    "domain": "general",
-    "name": "The Interdisciplinary Research Team not the Interdisciplinarist",
-    "summary": "Journal article in Europasian Journal of Medical Sciences (2021).",
-    "url": "https://doi.org/10.46405/ejms.v3i2.317",
-    "source": "https://api.crossref.org/works/10.46405%2Fejms.v3i2.317",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.46405/ejms.v3i2.317",
-      "journal": "Europasian Journal of Medical Sciences",
-      "year": 2021
-    }
-  },
-  {
     "id": "paper-0e07abc239e16041de28",
     "type": "paper",
     "domain": "general",
@@ -2769,6 +2748,27 @@
       "doi": "10.46724/noos.2026.3.74-80",
       "journal": "NOOSPHERIC STUDIES",
       "year": 2026
+    }
+  },
+  {
+    "id": "paper-70b8bd96587736c89af3",
+    "type": "paper",
+    "domain": "general",
+    "name": "The Interdisciplinary Research Team not the Interdisciplinarist",
+    "summary": "Journal article in Europasian Journal of Medical Sciences (2021).",
+    "url": "https://doi.org/10.46405/ejms.v3i2.317",
+    "source": "https://api.crossref.org/works/10.46405%2Fejms.v3i2.317",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.46405/ejms.v3i2.317",
+      "journal": "Europasian Journal of Medical Sciences",
+      "year": 2021
     }
   },
   {
@@ -2877,6 +2877,48 @@
     }
   },
   {
+    "id": "paper-a78f9a89fa5af0af53a1",
+    "type": "paper",
+    "domain": "general",
+    "name": "Childhood as an object of interdisciplinary research",
+    "summary": "Journal article in Research Result Social Studies and Humanities (2022).",
+    "url": "https://doi.org/10.18413/2408-932x-2022-8-1-0-6",
+    "source": "https://api.crossref.org/works/10.18413%2F2408-932x-2022-8-1-0-6",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.18413/2408-932x-2022-8-1-0-6",
+      "journal": "Research Result Social Studies and Humanities",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-c81c76a020fe3933f538",
+    "type": "paper",
+    "domain": "general",
+    "name": "Becoming and belonging in interdisciplinary PhD research",
+    "summary": "Journal article in Septentrio Conference Series (2020).",
+    "url": "https://doi.org/10.7557/5.5401",
+    "source": "https://api.crossref.org/works/10.7557%2F5.5401",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.7557/5.5401",
+      "journal": "Septentrio Conference Series",
+      "year": 2020
+    }
+  },
+  {
     "id": "paper-6c26605ffb71ee31e60e",
     "type": "paper",
     "domain": "general",
@@ -2940,48 +2982,6 @@
     }
   },
   {
-    "id": "paper-a78f9a89fa5af0af53a1",
-    "type": "paper",
-    "domain": "general",
-    "name": "Childhood as an object of interdisciplinary research",
-    "summary": "Journal article in Research Result Social Studies and Humanities (2022).",
-    "url": "https://doi.org/10.18413/2408-932x-2022-8-1-0-6",
-    "source": "https://api.crossref.org/works/10.18413%2F2408-932x-2022-8-1-0-6",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.18413/2408-932x-2022-8-1-0-6",
-      "journal": "Research Result Social Studies and Humanities",
-      "year": 2022
-    }
-  },
-  {
-    "id": "paper-c81c76a020fe3933f538",
-    "type": "paper",
-    "domain": "general",
-    "name": "Becoming and belonging in interdisciplinary PhD research",
-    "summary": "Journal article in Septentrio Conference Series (2020).",
-    "url": "https://doi.org/10.7557/5.5401",
-    "source": "https://api.crossref.org/works/10.7557%2F5.5401",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.7557/5.5401",
-      "journal": "Septentrio Conference Series",
-      "year": 2020
-    }
-  },
-  {
     "id": "paper-192a7edd4c8e2131fed3",
     "type": "paper",
     "domain": "general",
@@ -3024,27 +3024,6 @@
     }
   },
   {
-    "id": "paper-2d51bcc09555466bedbe",
-    "type": "paper",
-    "domain": "general",
-    "name": "Tackling the challenge of interdisciplinary energy research: A research toolkit",
-    "summary": "Journal article in Energy Research & Social Science (2021).",
-    "url": "https://doi.org/10.1016/j.erss.2021.101966",
-    "source": "https://api.crossref.org/works/10.1016%2Fj.erss.2021.101966",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1016/j.erss.2021.101966",
-      "journal": "Energy Research & Social Science",
-      "year": 2021
-    }
-  },
-  {
     "id": "paper-df8aece52518fd2a1c78",
     "type": "paper",
     "domain": "general",
@@ -3063,6 +3042,27 @@
       "doi": "10.1080/07347324.2019.1701598",
       "journal": "Alcoholism Treatment Quarterly",
       "year": 2019
+    }
+  },
+  {
+    "id": "paper-2d51bcc09555466bedbe",
+    "type": "paper",
+    "domain": "general",
+    "name": "Tackling the challenge of interdisciplinary energy research: A research toolkit",
+    "summary": "Journal article in Energy Research & Social Science (2021).",
+    "url": "https://doi.org/10.1016/j.erss.2021.101966",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.erss.2021.101966",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1016/j.erss.2021.101966",
+      "journal": "Energy Research & Social Science",
+      "year": 2021
     }
   },
   {
@@ -3087,6 +3087,27 @@
     }
   },
   {
+    "id": "paper-fd98b44ba383a682efcb",
+    "type": "paper",
+    "domain": "general",
+    "name": "INTERDISCIPLINARY COLLABORATIVE RESEARCH: AN IMMEDIATE NEED IN TODAY’S PHARMACEUTICAL RESEARCH",
+    "summary": "Journal article in INDIAN DRUGS (2018).",
+    "url": "https://doi.org/10.53879/id.55.01.p0005",
+    "source": "https://api.crossref.org/works/10.53879%2Fid.55.01.p0005",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.53879/id.55.01.p0005",
+      "journal": "INDIAN DRUGS",
+      "year": 2018
+    }
+  },
+  {
     "id": "paper-d02b4cfd614ad85fd41e",
     "type": "paper",
     "domain": "general",
@@ -3105,6 +3126,111 @@
       "doi": "10.24158/fik.2024.3.4",
       "journal": "Общество: философия, история, культура",
       "year": 2024
+    }
+  },
+  {
+    "id": "paper-69708c58b15e73d64ea7",
+    "type": "paper",
+    "domain": "general",
+    "name": "Outside the Lines: Issues in Interdisciplinary Research",
+    "summary": "Journal article in Journal of Educational Thought / Revue de la Pensée Educative (2018).",
+    "url": "https://doi.org/10.55016/ojs/jet.v31i3.52494",
+    "source": "https://api.crossref.org/works/10.55016%2Fojs%2Fjet.v31i3.52494",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.55016/ojs/jet.v31i3.52494",
+      "journal": "Journal of Educational Thought / Revue de la Pensée Educative",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-25d0f074d833fc8994ce",
+    "type": "paper",
+    "domain": "general",
+    "name": "Investigative Knowledge as Object of Interdisciplinary Research",
+    "summary": "Journal article in Lex Russica (2019).",
+    "url": "https://doi.org/10.17803/1729-5920.2019.147.2.092-106",
+    "source": "https://api.crossref.org/works/10.17803%2F1729-5920.2019.147.2.092-106",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.17803/1729-5920.2019.147.2.092-106",
+      "journal": "Lex Russica",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-2af43dec0e5b6735310b",
+    "type": "paper",
+    "domain": "general",
+    "name": "Academic accounting and interdisciplinary research – Australian evidence",
+    "summary": "Journal article in Accounting, Auditing & Accountability Journal (2024).",
+    "url": "https://doi.org/10.1108/aaaj-02-2023-6297",
+    "source": "https://api.crossref.org/works/10.1108%2Faaaj-02-2023-6297",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1108/aaaj-02-2023-6297",
+      "journal": "Accounting, Auditing & Accountability Journal",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-710515b71cef07621ae2",
+    "type": "paper",
+    "domain": "general",
+    "name": "Incentivising interdisciplinary research collaboration: evidence from Australia",
+    "summary": "Journal article in Journal of Higher Education Policy and Management (2023).",
+    "url": "https://doi.org/10.1080/1360080x.2023.2267719",
+    "source": "https://api.crossref.org/works/10.1080%2F1360080x.2023.2267719",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/1360080x.2023.2267719",
+      "journal": "Journal of Higher Education Policy and Management",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-0475aeb11165f8f3fc8f",
+    "type": "paper",
+    "domain": "general",
+    "name": "Engineering and Science Fiction: Significant Interdisciplinary Research",
+    "summary": "Journal article in Journal of Engineering Studies (2026).",
+    "url": "https://doi.org/10.3724/j.issn.1674-4969.20260019",
+    "source": "https://api.crossref.org/works/10.3724%2Fj.issn.1674-4969.20260019",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.3724/j.issn.1674-4969.20260019",
+      "journal": "Journal of Engineering Studies",
+      "year": 2026
     }
   },
   {
@@ -3171,132 +3297,6 @@
     }
   },
   {
-    "id": "paper-fd98b44ba383a682efcb",
-    "type": "paper",
-    "domain": "general",
-    "name": "INTERDISCIPLINARY COLLABORATIVE RESEARCH: AN IMMEDIATE NEED IN TODAY’S PHARMACEUTICAL RESEARCH",
-    "summary": "Journal article in INDIAN DRUGS (2018).",
-    "url": "https://doi.org/10.53879/id.55.01.p0005",
-    "source": "https://api.crossref.org/works/10.53879%2Fid.55.01.p0005",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.53879/id.55.01.p0005",
-      "journal": "INDIAN DRUGS",
-      "year": 2018
-    }
-  },
-  {
-    "id": "paper-69708c58b15e73d64ea7",
-    "type": "paper",
-    "domain": "general",
-    "name": "Outside the Lines: Issues in Interdisciplinary Research",
-    "summary": "Journal article in Journal of Educational Thought / Revue de la Pensée Educative (2018).",
-    "url": "https://doi.org/10.55016/ojs/jet.v31i3.52494",
-    "source": "https://api.crossref.org/works/10.55016%2Fojs%2Fjet.v31i3.52494",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.55016/ojs/jet.v31i3.52494",
-      "journal": "Journal of Educational Thought / Revue de la Pensée Educative",
-      "year": 2018
-    }
-  },
-  {
-    "id": "paper-25d0f074d833fc8994ce",
-    "type": "paper",
-    "domain": "general",
-    "name": "Investigative Knowledge as Object of Interdisciplinary Research",
-    "summary": "Journal article in Lex Russica (2019).",
-    "url": "https://doi.org/10.17803/1729-5920.2019.147.2.092-106",
-    "source": "https://api.crossref.org/works/10.17803%2F1729-5920.2019.147.2.092-106",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.17803/1729-5920.2019.147.2.092-106",
-      "journal": "Lex Russica",
-      "year": 2019
-    }
-  },
-  {
-    "id": "paper-710515b71cef07621ae2",
-    "type": "paper",
-    "domain": "general",
-    "name": "Incentivising interdisciplinary research collaboration: evidence from Australia",
-    "summary": "Journal article in Journal of Higher Education Policy and Management (2023).",
-    "url": "https://doi.org/10.1080/1360080x.2023.2267719",
-    "source": "https://api.crossref.org/works/10.1080%2F1360080x.2023.2267719",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1080/1360080x.2023.2267719",
-      "journal": "Journal of Higher Education Policy and Management",
-      "year": 2023
-    }
-  },
-  {
-    "id": "paper-2af43dec0e5b6735310b",
-    "type": "paper",
-    "domain": "general",
-    "name": "Academic accounting and interdisciplinary research – Australian evidence",
-    "summary": "Journal article in Accounting, Auditing & Accountability Journal (2024).",
-    "url": "https://doi.org/10.1108/aaaj-02-2023-6297",
-    "source": "https://api.crossref.org/works/10.1108%2Faaaj-02-2023-6297",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1108/aaaj-02-2023-6297",
-      "journal": "Accounting, Auditing & Accountability Journal",
-      "year": 2024
-    }
-  },
-  {
-    "id": "paper-0475aeb11165f8f3fc8f",
-    "type": "paper",
-    "domain": "general",
-    "name": "Engineering and Science Fiction: Significant Interdisciplinary Research",
-    "summary": "Journal article in Journal of Engineering Studies (2026).",
-    "url": "https://doi.org/10.3724/j.issn.1674-4969.20260019",
-    "source": "https://api.crossref.org/works/10.3724%2Fj.issn.1674-4969.20260019",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.3724/j.issn.1674-4969.20260019",
-      "journal": "Journal of Engineering Studies",
-      "year": 2026
-    }
-  },
-  {
     "id": "paper-98cebcd32b070fd105f9",
     "type": "paper",
     "domain": "general",
@@ -3315,27 +3315,6 @@
       "doi": "10.1016/j.procs.2022.10.177",
       "journal": "Procedia Computer Science",
       "year": 2022
-    }
-  },
-  {
-    "id": "paper-605f0fa12915379e0178",
-    "type": "paper",
-    "domain": "general",
-    "name": "Towards the notion of Research Program Lattice for interdisciplinary research",
-    "summary": "Journal article in Principia: an international journal of epistemology (2026).",
-    "url": "https://doi.org/10.5007/1808-1711.2026.e114892",
-    "source": "https://api.crossref.org/works/10.5007%2F1808-1711.2026.e114892",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.5007/1808-1711.2026.e114892",
-      "journal": "Principia: an international journal of epistemology",
-      "year": 2026
     }
   },
   {
@@ -3465,6 +3444,27 @@
     }
   },
   {
+    "id": "paper-605f0fa12915379e0178",
+    "type": "paper",
+    "domain": "general",
+    "name": "Towards the notion of Research Program Lattice for interdisciplinary research",
+    "summary": "Journal article in Principia: an international journal of epistemology (2026).",
+    "url": "https://doi.org/10.5007/1808-1711.2026.e114892",
+    "source": "https://api.crossref.org/works/10.5007%2F1808-1711.2026.e114892",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.5007/1808-1711.2026.e114892",
+      "journal": "Principia: an international journal of epistemology",
+      "year": 2026
+    }
+  },
+  {
     "id": "paper-5150ca8d17338a63455d",
     "type": "paper",
     "domain": "general",
@@ -3549,27 +3549,6 @@
     }
   },
   {
-    "id": "paper-cca1df6e223078bbff82",
-    "type": "paper",
-    "domain": "general",
-    "name": "Research Foundations of Discourse Studies : Expanding as an Interdisciplinary Research Methodology",
-    "summary": "Journal article in Korean Association for Qualitative Inquiry (2020).",
-    "url": "https://doi.org/10.30940/jqi.2020.6.1.1",
-    "source": "https://api.crossref.org/works/10.30940%2Fjqi.2020.6.1.1",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.30940/jqi.2020.6.1.1",
-      "journal": "Korean Association for Qualitative Inquiry",
-      "year": 2020
-    }
-  },
-  {
     "id": "paper-adbd8159d30634e32f97",
     "type": "paper",
     "domain": "general",
@@ -3588,6 +3567,27 @@
       "doi": "10.1007/s10531-026-03291-2",
       "journal": "Biodiversity and Conservation",
       "year": 2026
+    }
+  },
+  {
+    "id": "paper-cca1df6e223078bbff82",
+    "type": "paper",
+    "domain": "general",
+    "name": "Research Foundations of Discourse Studies : Expanding as an Interdisciplinary Research Methodology",
+    "summary": "Journal article in Korean Association for Qualitative Inquiry (2020).",
+    "url": "https://doi.org/10.30940/jqi.2020.6.1.1",
+    "source": "https://api.crossref.org/works/10.30940%2Fjqi.2020.6.1.1",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.30940/jqi.2020.6.1.1",
+      "journal": "Korean Association for Qualitative Inquiry",
+      "year": 2020
     }
   },
   {
@@ -3906,111 +3906,6 @@
     }
   },
   {
-    "id": "paper-d00ab53fd89551dc888c",
-    "type": "paper",
-    "domain": "general",
-    "name": "Service Dogs: A Scoping Review of Interdisciplinary Research",
-    "summary": "Journal article in People and Animals: The International Journal of Research and Practice (2023).",
-    "url": "https://doi.org/10.62845/txjrucs",
-    "source": "https://api.crossref.org/works/10.62845%2Ftxjrucs",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.62845/txjrucs",
-      "journal": "People and Animals: The International Journal of Research and Practice",
-      "year": 2023
-    }
-  },
-  {
-    "id": "paper-60389bb68e6e0354fdb8",
-    "type": "paper",
-    "domain": "general",
-    "name": "iWords: Exploring the interdisciplinary vocabularies of information research",
-    "summary": "Journal article in Proceedings of the Association for Information Science and Technology (2018).",
-    "url": "https://doi.org/10.1002/pra2.2018.14505501173",
-    "source": "https://api.crossref.org/works/10.1002%2Fpra2.2018.14505501173",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1002/pra2.2018.14505501173",
-      "journal": "Proceedings of the Association for Information Science and Technology",
-      "year": 2018
-    }
-  },
-  {
-    "id": "paper-2f7481554b9a2d9cf728",
-    "type": "paper",
-    "domain": "general",
-    "name": "Interdisciplinary research: Motivations and challenges for researcher careers",
-    "summary": "Journal article in Quantitative Science Studies (2023).",
-    "url": "https://doi.org/10.1162/qss_a_00265",
-    "source": "https://api.crossref.org/works/10.1162%2Fqss_a_00265",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1162/qss_a_00265",
-      "journal": "Quantitative Science Studies",
-      "year": 2023
-    }
-  },
-  {
-    "id": "paper-3add12ff20f9fe8d12de",
-    "type": "paper",
-    "domain": "general",
-    "name": "Interdisciplinary research: Friend or foe to ethical AI?",
-    "summary": "Journal article in Cambridge Forum on AI: Culture and Society (2026).",
-    "url": "https://doi.org/10.1017/cfc.2026.10015",
-    "source": "https://api.crossref.org/works/10.1017%2Fcfc.2026.10015",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1017/cfc.2026.10015",
-      "journal": "Cambridge Forum on AI: Culture and Society",
-      "year": 2026
-    }
-  },
-  {
-    "id": "paper-ced67a405a6b227a2132",
-    "type": "paper",
-    "domain": "general",
-    "name": "Universities’ commitment to interdisciplinary research: To what end?",
-    "summary": "Journal article in Research Policy (2020).",
-    "url": "https://doi.org/10.1016/j.respol.2019.103910",
-    "source": "https://api.crossref.org/works/10.1016%2Fj.respol.2019.103910",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1016/j.respol.2019.103910",
-      "journal": "Research Policy",
-      "year": 2020
-    }
-  },
-  {
     "id": "paper-7285e0960a5fa70b5b43",
     "type": "paper",
     "domain": "general",
@@ -4179,6 +4074,237 @@
     }
   },
   {
+    "id": "paper-4793ddcdba70fb529d7b",
+    "type": "paper",
+    "domain": "general",
+    "name": "Towards an Interdisciplinary Approach in Public Legal Research",
+    "summary": "Journal article in Courier of Kutafin Moscow State Law University (MSAL)) (2023).",
+    "url": "https://doi.org/10.17803/2311-5998.2023.104.4.041-051",
+    "source": "https://api.crossref.org/works/10.17803%2F2311-5998.2023.104.4.041-051",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.17803/2311-5998.2023.104.4.041-051",
+      "journal": "Courier of Kutafin Moscow State Law University (MSAL))",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-7cfc9f330394f511f886",
+    "type": "paper",
+    "domain": "general",
+    "name": "Interdisciplinary Research in Artificial Intelligence: Challenges and Opportunities",
+    "summary": "Journal article in Frontiers in Big Data (2020).",
+    "url": "https://doi.org/10.3389/fdata.2020.577974",
+    "source": "https://api.crossref.org/works/10.3389%2Ffdata.2020.577974",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.3389/fdata.2020.577974",
+      "journal": "Frontiers in Big Data",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-a59c0025d275c522083e",
+    "type": "paper",
+    "domain": "general",
+    "name": "Five interdisciplinary tensions and opportunities in neurodiversity research",
+    "summary": "Journal article in eLife (2024).",
+    "url": "https://doi.org/10.7554/elife.98461",
+    "source": "https://api.crossref.org/works/10.7554%2Felife.98461",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.7554/elife.98461",
+      "journal": "eLife",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-263ce009c3ca0eef10a5",
+    "type": "paper",
+    "domain": "general",
+    "name": "Interdisciplinary research: shaping the healthcare of the future",
+    "summary": "Journal article in Future Healthcare Journal (2021).",
+    "url": "https://doi.org/10.7861/fhj.2021-0025",
+    "source": "https://api.crossref.org/works/10.7861%2Ffhj.2021-0025",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.7861/fhj.2021-0025",
+      "journal": "Future Healthcare Journal",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-b296c80813d591042338",
+    "type": "paper",
+    "domain": "general",
+    "name": "Psychological Perspectives in Interdisciplinary Research on Health Literacy",
+    "summary": "Journal article in European Journal of Health Psychology (2026).",
+    "url": "https://doi.org/10.1027/2512-8442/a000206",
+    "source": "https://api.crossref.org/works/10.1027%2F2512-8442%2Fa000206",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1027/2512-8442/a000206",
+      "journal": "European Journal of Health Psychology",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-688ae353f138a53d819d",
+    "type": "paper",
+    "domain": "general",
+    "name": "Interdisciplinary Research in Public Health: Not quite straightforward",
+    "summary": "Journal article in Health Prospect (2019).",
+    "url": "https://doi.org/10.3126/hprospect.v18i1.19337",
+    "source": "https://api.crossref.org/works/10.3126%2Fhprospect.v18i1.19337",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.3126/hprospect.v18i1.19337",
+      "journal": "Health Prospect",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-d00ab53fd89551dc888c",
+    "type": "paper",
+    "domain": "general",
+    "name": "Service Dogs: A Scoping Review of Interdisciplinary Research",
+    "summary": "Journal article in People and Animals: The International Journal of Research and Practice (2023).",
+    "url": "https://doi.org/10.62845/txjrucs",
+    "source": "https://api.crossref.org/works/10.62845%2Ftxjrucs",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.62845/txjrucs",
+      "journal": "People and Animals: The International Journal of Research and Practice",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-60389bb68e6e0354fdb8",
+    "type": "paper",
+    "domain": "general",
+    "name": "iWords: Exploring the interdisciplinary vocabularies of information research",
+    "summary": "Journal article in Proceedings of the Association for Information Science and Technology (2018).",
+    "url": "https://doi.org/10.1002/pra2.2018.14505501173",
+    "source": "https://api.crossref.org/works/10.1002%2Fpra2.2018.14505501173",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1002/pra2.2018.14505501173",
+      "journal": "Proceedings of the Association for Information Science and Technology",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-2f7481554b9a2d9cf728",
+    "type": "paper",
+    "domain": "general",
+    "name": "Interdisciplinary research: Motivations and challenges for researcher careers",
+    "summary": "Journal article in Quantitative Science Studies (2023).",
+    "url": "https://doi.org/10.1162/qss_a_00265",
+    "source": "https://api.crossref.org/works/10.1162%2Fqss_a_00265",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1162/qss_a_00265",
+      "journal": "Quantitative Science Studies",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-3add12ff20f9fe8d12de",
+    "type": "paper",
+    "domain": "general",
+    "name": "Interdisciplinary research: Friend or foe to ethical AI?",
+    "summary": "Journal article in Cambridge Forum on AI: Culture and Society (2026).",
+    "url": "https://doi.org/10.1017/cfc.2026.10015",
+    "source": "https://api.crossref.org/works/10.1017%2Fcfc.2026.10015",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1017/cfc.2026.10015",
+      "journal": "Cambridge Forum on AI: Culture and Society",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-ced67a405a6b227a2132",
+    "type": "paper",
+    "domain": "general",
+    "name": "Universities’ commitment to interdisciplinary research: To what end?",
+    "summary": "Journal article in Research Policy (2020).",
+    "url": "https://doi.org/10.1016/j.respol.2019.103910",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.respol.2019.103910",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1016/j.respol.2019.103910",
+      "journal": "Research Policy",
+      "year": 2020
+    }
+  },
+  {
     "id": "paper-2fbfc9d4e3323c673cd2",
     "type": "paper",
     "domain": "general",
@@ -4263,195 +4389,6 @@
     }
   },
   {
-    "id": "paper-4793ddcdba70fb529d7b",
-    "type": "paper",
-    "domain": "general",
-    "name": "Towards an Interdisciplinary Approach in Public Legal Research",
-    "summary": "Journal article in Courier of Kutafin Moscow State Law University (MSAL)) (2023).",
-    "url": "https://doi.org/10.17803/2311-5998.2023.104.4.041-051",
-    "source": "https://api.crossref.org/works/10.17803%2F2311-5998.2023.104.4.041-051",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.17803/2311-5998.2023.104.4.041-051",
-      "journal": "Courier of Kutafin Moscow State Law University (MSAL))",
-      "year": 2023
-    }
-  },
-  {
-    "id": "paper-7cfc9f330394f511f886",
-    "type": "paper",
-    "domain": "general",
-    "name": "Interdisciplinary Research in Artificial Intelligence: Challenges and Opportunities",
-    "summary": "Journal article in Frontiers in Big Data (2020).",
-    "url": "https://doi.org/10.3389/fdata.2020.577974",
-    "source": "https://api.crossref.org/works/10.3389%2Ffdata.2020.577974",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.3389/fdata.2020.577974",
-      "journal": "Frontiers in Big Data",
-      "year": 2020
-    }
-  },
-  {
-    "id": "paper-263ce009c3ca0eef10a5",
-    "type": "paper",
-    "domain": "general",
-    "name": "Interdisciplinary research: shaping the healthcare of the future",
-    "summary": "Journal article in Future Healthcare Journal (2021).",
-    "url": "https://doi.org/10.7861/fhj.2021-0025",
-    "source": "https://api.crossref.org/works/10.7861%2Ffhj.2021-0025",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.7861/fhj.2021-0025",
-      "journal": "Future Healthcare Journal",
-      "year": 2021
-    }
-  },
-  {
-    "id": "paper-a59c0025d275c522083e",
-    "type": "paper",
-    "domain": "general",
-    "name": "Five interdisciplinary tensions and opportunities in neurodiversity research",
-    "summary": "Journal article in eLife (2024).",
-    "url": "https://doi.org/10.7554/elife.98461",
-    "source": "https://api.crossref.org/works/10.7554%2Felife.98461",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.7554/elife.98461",
-      "journal": "eLife",
-      "year": 2024
-    }
-  },
-  {
-    "id": "paper-b296c80813d591042338",
-    "type": "paper",
-    "domain": "general",
-    "name": "Psychological Perspectives in Interdisciplinary Research on Health Literacy",
-    "summary": "Journal article in European Journal of Health Psychology (2026).",
-    "url": "https://doi.org/10.1027/2512-8442/a000206",
-    "source": "https://api.crossref.org/works/10.1027%2F2512-8442%2Fa000206",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1027/2512-8442/a000206",
-      "journal": "European Journal of Health Psychology",
-      "year": 2026
-    }
-  },
-  {
-    "id": "paper-688ae353f138a53d819d",
-    "type": "paper",
-    "domain": "general",
-    "name": "Interdisciplinary Research in Public Health: Not quite straightforward",
-    "summary": "Journal article in Health Prospect (2019).",
-    "url": "https://doi.org/10.3126/hprospect.v18i1.19337",
-    "source": "https://api.crossref.org/works/10.3126%2Fhprospect.v18i1.19337",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.3126/hprospect.v18i1.19337",
-      "journal": "Health Prospect",
-      "year": 2019
-    }
-  },
-  {
-    "id": "paper-0cd8d39ea1345bbe51b8",
-    "type": "paper",
-    "domain": "general",
-    "name": "Food systems resilience: towards an interdisciplinary research agenda",
-    "summary": "Journal article in Emerald Open Research (2019).",
-    "url": "https://doi.org/10.1108/eor-10-2023-0001",
-    "source": "https://api.crossref.org/works/10.1108%2Feor-10-2023-0001",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1108/eor-10-2023-0001",
-      "journal": "Emerald Open Research",
-      "year": 2019
-    }
-  },
-  {
-    "id": "paper-728ac6e3c141568d4648",
-    "type": "paper",
-    "domain": "general",
-    "name": "Biographical research in the context of interdisciplinary synthesis",
-    "summary": "Journal article in Bibliosphere (2018).",
-    "url": "https://doi.org/10.20913/1815-3186-2018-1-31-35",
-    "source": "https://api.crossref.org/works/10.20913%2F1815-3186-2018-1-31-35",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.20913/1815-3186-2018-1-31-35",
-      "journal": "Bibliosphere",
-      "year": 2018
-    }
-  },
-  {
-    "id": "paper-7da374d8e51ef265a6c0",
-    "type": "paper",
-    "domain": "general",
-    "name": "Systematic literature reviews: Four applications for interdisciplinary research",
-    "summary": "Journal article in Journal of Pragmatics (2019).",
-    "url": "https://doi.org/10.1016/j.pragma.2019.04.004",
-    "source": "https://api.crossref.org/works/10.1016%2Fj.pragma.2019.04.004",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1016/j.pragma.2019.04.004",
-      "journal": "Journal of Pragmatics",
-      "year": 2019
-    }
-  },
-  {
     "id": "paper-7611887b19192fe97090",
     "type": "paper",
     "domain": "general",
@@ -4533,6 +4470,69 @@
       "doi": "10.46779/epj.v1i1.17",
       "journal": "Economic Perspectives",
       "year": 2021
+    }
+  },
+  {
+    "id": "paper-0cd8d39ea1345bbe51b8",
+    "type": "paper",
+    "domain": "general",
+    "name": "Food systems resilience: towards an interdisciplinary research agenda",
+    "summary": "Journal article in Emerald Open Research (2019).",
+    "url": "https://doi.org/10.1108/eor-10-2023-0001",
+    "source": "https://api.crossref.org/works/10.1108%2Feor-10-2023-0001",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1108/eor-10-2023-0001",
+      "journal": "Emerald Open Research",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-7da374d8e51ef265a6c0",
+    "type": "paper",
+    "domain": "general",
+    "name": "Systematic literature reviews: Four applications for interdisciplinary research",
+    "summary": "Journal article in Journal of Pragmatics (2019).",
+    "url": "https://doi.org/10.1016/j.pragma.2019.04.004",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.pragma.2019.04.004",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1016/j.pragma.2019.04.004",
+      "journal": "Journal of Pragmatics",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-728ac6e3c141568d4648",
+    "type": "paper",
+    "domain": "general",
+    "name": "Biographical research in the context of interdisciplinary synthesis",
+    "summary": "Journal article in Bibliosphere (2018).",
+    "url": "https://doi.org/10.20913/1815-3186-2018-1-31-35",
+    "source": "https://api.crossref.org/works/10.20913%2F1815-3186-2018-1-31-35",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.20913/1815-3186-2018-1-31-35",
+      "journal": "Bibliosphere",
+      "year": 2018
     }
   },
   {
@@ -4788,6 +4788,90 @@
     }
   },
   {
+    "id": "paper-6055f0d28fb19576420b",
+    "type": "paper",
+    "domain": "general",
+    "name": "Research on Interdisciplinary Expression Forms Derived from Animation",
+    "summary": "Journal article in E3S Web of Conferences (2021).",
+    "url": "https://doi.org/10.1051/e3sconf/202125303087",
+    "source": "https://api.crossref.org/works/10.1051%2Fe3sconf%2F202125303087",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1051/e3sconf/202125303087",
+      "journal": "E3S Web of Conferences",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-03a8285a62647eb3135c",
+    "type": "paper",
+    "domain": "general",
+    "name": "The Interdisciplinary Nature of Biophysics in Modern Research",
+    "summary": "Journal article in Austra & Lian Journal of Basic Sciences (2021).",
+    "url": "https://doi.org/10.71465/aljb3258",
+    "source": "https://api.crossref.org/works/10.71465%2Faljb3258",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.71465/aljb3258",
+      "journal": "Austra & Lian Journal of Basic Sciences",
+      "year": 2021
+    }
+  },
+  {
+    "id": "paper-3d0771754e19d9944809",
+    "type": "paper",
+    "domain": "general",
+    "name": "How does aggregation‐induced emission aggregate interdisciplinary research?",
+    "summary": "Journal article in Aggregate (2023).",
+    "url": "https://doi.org/10.1002/agt2.451",
+    "source": "https://api.crossref.org/works/10.1002%2Fagt2.451",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1002/agt2.451",
+      "journal": "Aggregate",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-fa7409fd663b576033af",
+    "type": "paper",
+    "domain": "general",
+    "name": "Real-World Data for Interdisciplinary Health Care Research",
+    "summary": "Journal article in Advances in Nursing Science (2023).",
+    "url": "https://doi.org/10.1097/ans.0000000000000496",
+    "source": "https://api.crossref.org/works/10.1097%2Fans.0000000000000496",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1097/ans.0000000000000496",
+      "journal": "Advances in Nursing Science",
+      "year": 2023
+    }
+  },
+  {
     "id": "paper-004a155e5c4705ab5595",
     "type": "paper",
     "domain": "general",
@@ -4931,90 +5015,6 @@
     "crossrefSource": {
       "doi": "10.1016/j.cpa.2023.102578",
       "journal": "Critical Perspectives on Accounting",
-      "year": 2023
-    }
-  },
-  {
-    "id": "paper-6055f0d28fb19576420b",
-    "type": "paper",
-    "domain": "general",
-    "name": "Research on Interdisciplinary Expression Forms Derived from Animation",
-    "summary": "Journal article in E3S Web of Conferences (2021).",
-    "url": "https://doi.org/10.1051/e3sconf/202125303087",
-    "source": "https://api.crossref.org/works/10.1051%2Fe3sconf%2F202125303087",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1051/e3sconf/202125303087",
-      "journal": "E3S Web of Conferences",
-      "year": 2021
-    }
-  },
-  {
-    "id": "paper-03a8285a62647eb3135c",
-    "type": "paper",
-    "domain": "general",
-    "name": "The Interdisciplinary Nature of Biophysics in Modern Research",
-    "summary": "Journal article in Austra & Lian Journal of Basic Sciences (2021).",
-    "url": "https://doi.org/10.71465/aljb3258",
-    "source": "https://api.crossref.org/works/10.71465%2Faljb3258",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.71465/aljb3258",
-      "journal": "Austra & Lian Journal of Basic Sciences",
-      "year": 2021
-    }
-  },
-  {
-    "id": "paper-3d0771754e19d9944809",
-    "type": "paper",
-    "domain": "general",
-    "name": "How does aggregation‐induced emission aggregate interdisciplinary research?",
-    "summary": "Journal article in Aggregate (2023).",
-    "url": "https://doi.org/10.1002/agt2.451",
-    "source": "https://api.crossref.org/works/10.1002%2Fagt2.451",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1002/agt2.451",
-      "journal": "Aggregate",
-      "year": 2023
-    }
-  },
-  {
-    "id": "paper-fa7409fd663b576033af",
-    "type": "paper",
-    "domain": "general",
-    "name": "Real-World Data for Interdisciplinary Health Care Research",
-    "summary": "Journal article in Advances in Nursing Science (2023).",
-    "url": "https://doi.org/10.1097/ans.0000000000000496",
-    "source": "https://api.crossref.org/works/10.1097%2Fans.0000000000000496",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1097/ans.0000000000000496",
-      "journal": "Advances in Nursing Science",
       "year": 2023
     }
   },
@@ -5187,27 +5187,6 @@
     }
   },
   {
-    "id": "paper-46a4f8c599a268ce20f8",
-    "type": "paper",
-    "domain": "general",
-    "name": "Interdisciplinary Inquiry and Spatial Green Stormwater Infrastructure Research",
-    "summary": "Journal article in Sustainability (2022).",
-    "url": "https://doi.org/10.3390/su14031198",
-    "source": "https://api.crossref.org/works/10.3390%2Fsu14031198",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.3390/su14031198",
-      "journal": "Sustainability",
-      "year": 2022
-    }
-  },
-  {
     "id": "paper-1a66e7857024a4ffbe39",
     "type": "paper",
     "domain": "general",
@@ -5331,6 +5310,27 @@
       "doi": "10.1007/s13194-025-00685-x",
       "journal": "European Journal for Philosophy of Science",
       "year": 2025
+    }
+  },
+  {
+    "id": "paper-46a4f8c599a268ce20f8",
+    "type": "paper",
+    "domain": "general",
+    "name": "Interdisciplinary Inquiry and Spatial Green Stormwater Infrastructure Research",
+    "summary": "Journal article in Sustainability (2022).",
+    "url": "https://doi.org/10.3390/su14031198",
+    "source": "https://api.crossref.org/works/10.3390%2Fsu14031198",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.3390/su14031198",
+      "journal": "Sustainability",
+      "year": 2022
     }
   },
   {
@@ -5628,48 +5628,6 @@
     }
   },
   {
-    "id": "paper-85b28fec3fd90952fc0f",
-    "type": "paper",
-    "domain": "general",
-    "name": "Theoretical Framework for Neuroaesthetics as an Interdisciplinary Research",
-    "summary": "Journal article in Mihak - The Korean Journal of Aesthetics (2019).",
-    "url": "https://doi.org/10.52720/mihak.85.4.1",
-    "source": "https://api.crossref.org/works/10.52720%2Fmihak.85.4.1",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.52720/mihak.85.4.1",
-      "journal": "Mihak - The Korean Journal of Aesthetics",
-      "year": 2019
-    }
-  },
-  {
-    "id": "paper-7f7f2f6b80f00b8b1fa8",
-    "type": "paper",
-    "domain": "general",
-    "name": "Translational Medicine: Insights from Interdisciplinary Graduate Research Training",
-    "summary": "Journal article in Trends in Biotechnology (2019).",
-    "url": "https://doi.org/10.1016/j.tibtech.2018.12.003",
-    "source": "https://api.crossref.org/works/10.1016%2Fj.tibtech.2018.12.003",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1016/j.tibtech.2018.12.003",
-      "journal": "Trends in Biotechnology",
-      "year": 2019
-    }
-  },
-  {
     "id": "paper-6d56075d5f5afbbc37a1",
     "type": "paper",
     "domain": "general",
@@ -5688,90 +5646,6 @@
       "doi": "10.1111/ijcs.12979",
       "journal": "International Journal of Consumer Studies",
       "year": 2023
-    }
-  },
-  {
-    "id": "paper-ef4777e20336cbdf44e5",
-    "type": "paper",
-    "domain": "general",
-    "name": "Addressing Emerging Public Health Issues through Interdisciplinary Research",
-    "summary": "Journal article in Journal of Nepal Health Research Council (2020).",
-    "url": "https://doi.org/10.33314/jnhrc.v18i2.3054",
-    "source": "https://api.crossref.org/works/10.33314%2Fjnhrc.v18i2.3054",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.33314/jnhrc.v18i2.3054",
-      "journal": "Journal of Nepal Health Research Council",
-      "year": 2020
-    }
-  },
-  {
-    "id": "paper-6a6034923b6edfcdd9ca",
-    "type": "paper",
-    "domain": "general",
-    "name": "Interdisciplinary Research Overview of Secondary School Music Education",
-    "summary": "Journal article in Asian Journal of Education and Social Studies (2023).",
-    "url": "https://doi.org/10.9734/ajess/2023/v49i41229",
-    "source": "https://api.crossref.org/works/10.9734%2Fajess%2F2023%2Fv49i41229",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.9734/ajess/2023/v49i41229",
-      "journal": "Asian Journal of Education and Social Studies",
-      "year": 2023
-    }
-  },
-  {
-    "id": "paper-60b95af0667a08349100",
-    "type": "paper",
-    "domain": "general",
-    "name": "Improving Research in Radiation Oncology through Interdisciplinary Collaboration",
-    "summary": "Journal article in Radiation Research (2018).",
-    "url": "https://doi.org/10.1667/rr15023.1",
-    "source": "https://api.crossref.org/works/10.1667%2Frr15023.1",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1667/rr15023.1",
-      "journal": "Radiation Research",
-      "year": 2018
-    }
-  },
-  {
-    "id": "paper-10e0caa30ee5310c390b",
-    "type": "paper",
-    "domain": "general",
-    "name": "Reflections on interdisciplinary critical intellectual capital accounting research",
-    "summary": "Journal article in Accounting, Auditing & Accountability Journal (2019).",
-    "url": "https://doi.org/10.1108/aaaj-08-2018-3636",
-    "source": "https://api.crossref.org/works/10.1108%2Faaaj-08-2018-3636",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1108/aaaj-08-2018-3636",
-      "journal": "Accounting, Auditing & Accountability Journal",
-      "year": 2019
     }
   },
   {
@@ -5835,6 +5709,132 @@
       "doi": "10.1093/pnasnexus/pgag219",
       "journal": "PNAS Nexus",
       "year": 2026
+    }
+  },
+  {
+    "id": "paper-85b28fec3fd90952fc0f",
+    "type": "paper",
+    "domain": "general",
+    "name": "Theoretical Framework for Neuroaesthetics as an Interdisciplinary Research",
+    "summary": "Journal article in Mihak - The Korean Journal of Aesthetics (2019).",
+    "url": "https://doi.org/10.52720/mihak.85.4.1",
+    "source": "https://api.crossref.org/works/10.52720%2Fmihak.85.4.1",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.52720/mihak.85.4.1",
+      "journal": "Mihak - The Korean Journal of Aesthetics",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-7f7f2f6b80f00b8b1fa8",
+    "type": "paper",
+    "domain": "general",
+    "name": "Translational Medicine: Insights from Interdisciplinary Graduate Research Training",
+    "summary": "Journal article in Trends in Biotechnology (2019).",
+    "url": "https://doi.org/10.1016/j.tibtech.2018.12.003",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.tibtech.2018.12.003",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1016/j.tibtech.2018.12.003",
+      "journal": "Trends in Biotechnology",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-ef4777e20336cbdf44e5",
+    "type": "paper",
+    "domain": "general",
+    "name": "Addressing Emerging Public Health Issues through Interdisciplinary Research",
+    "summary": "Journal article in Journal of Nepal Health Research Council (2020).",
+    "url": "https://doi.org/10.33314/jnhrc.v18i2.3054",
+    "source": "https://api.crossref.org/works/10.33314%2Fjnhrc.v18i2.3054",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.33314/jnhrc.v18i2.3054",
+      "journal": "Journal of Nepal Health Research Council",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-6a6034923b6edfcdd9ca",
+    "type": "paper",
+    "domain": "general",
+    "name": "Interdisciplinary Research Overview of Secondary School Music Education",
+    "summary": "Journal article in Asian Journal of Education and Social Studies (2023).",
+    "url": "https://doi.org/10.9734/ajess/2023/v49i41229",
+    "source": "https://api.crossref.org/works/10.9734%2Fajess%2F2023%2Fv49i41229",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.9734/ajess/2023/v49i41229",
+      "journal": "Asian Journal of Education and Social Studies",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-10e0caa30ee5310c390b",
+    "type": "paper",
+    "domain": "general",
+    "name": "Reflections on interdisciplinary critical intellectual capital accounting research",
+    "summary": "Journal article in Accounting, Auditing & Accountability Journal (2019).",
+    "url": "https://doi.org/10.1108/aaaj-08-2018-3636",
+    "source": "https://api.crossref.org/works/10.1108%2Faaaj-08-2018-3636",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1108/aaaj-08-2018-3636",
+      "journal": "Accounting, Auditing & Accountability Journal",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-60b95af0667a08349100",
+    "type": "paper",
+    "domain": "general",
+    "name": "Improving Research in Radiation Oncology through Interdisciplinary Collaboration",
+    "summary": "Journal article in Radiation Research (2018).",
+    "url": "https://doi.org/10.1667/rr15023.1",
+    "source": "https://api.crossref.org/works/10.1667%2Frr15023.1",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1667/rr15023.1",
+      "journal": "Radiation Research",
+      "year": 2018
     }
   },
   {
@@ -6657,132 +6657,6 @@
     }
   },
   {
-    "id": "paper-48417301a941d1d70970",
-    "type": "paper",
-    "domain": "general",
-    "name": "Investigation on Interdisciplinary Research Trends for Korean Linguistics Education",
-    "summary": "Journal article in Korean Linguistics (2023).",
-    "url": "https://doi.org/10.20405/kl.2023.11.101.1",
-    "source": "https://api.crossref.org/works/10.20405%2Fkl.2023.11.101.1",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.20405/kl.2023.11.101.1",
-      "journal": "Korean Linguistics",
-      "year": 2023
-    }
-  },
-  {
-    "id": "paper-7a036aa04ec2f9cec5de",
-    "type": "paper",
-    "domain": "general",
-    "name": "AN INTERDISCIPLINARY EXPLORATION ON CLIMATE NOTION IN DIGITAL RESEARCH",
-    "summary": "Journal article in Eskişehir Technical University Journal of Science and Technology A - Applied Sciences and Engineering (2022).",
-    "url": "https://doi.org/10.18038/estubtda.1170974",
-    "source": "https://api.crossref.org/works/10.18038%2Festubtda.1170974",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.18038/estubtda.1170974",
-      "journal": "Eskişehir Technical University Journal of Science and Technology A - Applied Sciences and Engineering",
-      "year": 2022
-    }
-  },
-  {
-    "id": "paper-0e4638d1484c79339847",
-    "type": "paper",
-    "domain": "general",
-    "name": "Towards FAIR and federated data ecosystems for interdisciplinary research",
-    "summary": "Journal article in PLOS Computational Biology (2026).",
-    "url": "https://doi.org/10.1371/journal.pcbi.1013806",
-    "source": "https://api.crossref.org/works/10.1371%2Fjournal.pcbi.1013806",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1371/journal.pcbi.1013806",
-      "journal": "PLOS Computational Biology",
-      "year": 2026
-    }
-  },
-  {
-    "id": "paper-25635528957813a706cc",
-    "type": "paper",
-    "domain": "general",
-    "name": "Adapt to Remain Adept? Evolving Perspective on Interdisciplinary Research",
-    "summary": "Journal article in Journal of Liberal Arts & Interdisciplinary Sciences (2026).",
-    "url": "https://doi.org/10.1177/jlais.261476892",
-    "source": "https://api.crossref.org/works/10.1177%2Fjlais.261476892",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1177/jlais.261476892",
-      "journal": "Journal of Liberal Arts & Interdisciplinary Sciences",
-      "year": 2026
-    }
-  },
-  {
-    "id": "paper-765160ea9497c26f7d2e",
-    "type": "paper",
-    "domain": "general",
-    "name": "Collaboration, creativity, conflict and chaos: doing interdisciplinary sustainability research",
-    "summary": "Journal article in Sustainability Science (2020).",
-    "url": "https://doi.org/10.1007/s11625-020-00784-z",
-    "source": "https://api.crossref.org/works/10.1007%2Fs11625-020-00784-z",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1007/s11625-020-00784-z",
-      "journal": "Sustainability Science",
-      "year": 2020
-    }
-  },
-  {
-    "id": "paper-a4c81d2df3b33f0b6d22",
-    "type": "paper",
-    "domain": "general",
-    "name": "Water, health, and peace: a call for interdisciplinary research",
-    "summary": "Journal article in The Lancet (2024).",
-    "url": "https://doi.org/10.1016/s0140-6736(24)00588-9",
-    "source": "https://api.crossref.org/works/10.1016%2Fs0140-6736(24)00588-9",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1016/s0140-6736(24)00588-9",
-      "journal": "The Lancet",
-      "year": 2024
-    }
-  },
-  {
     "id": "paper-fb67fda55916e2d03a6f",
     "type": "paper",
     "domain": "general",
@@ -6930,6 +6804,48 @@
     }
   },
   {
+    "id": "paper-78aa423de7c623bd8b96",
+    "type": "paper",
+    "domain": "general",
+    "name": "Serendipity as a Catalyst. Knowledge Generation in Interdisciplinary Research",
+    "summary": "Journal article in The Design Journal (2019).",
+    "url": "https://doi.org/10.1080/14606925.2019.1595038",
+    "source": "https://api.crossref.org/works/10.1080%2F14606925.2019.1595038",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/14606925.2019.1595038",
+      "journal": "The Design Journal",
+      "year": 2019
+    }
+  },
+  {
+    "id": "paper-66c23d0d80f1e5bc74d2",
+    "type": "paper",
+    "domain": "general",
+    "name": "Learning to collaborate while collaborating: advancing interdisciplinary sustainability research",
+    "summary": "Journal article in Sustainability Science (2019).",
+    "url": "https://doi.org/10.1007/s11625-019-00701-z",
+    "source": "https://api.crossref.org/works/10.1007%2Fs11625-019-00701-z",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1007/s11625-019-00701-z",
+      "journal": "Sustainability Science",
+      "year": 2019
+    }
+  },
+  {
     "id": "paper-338f0685e5a5fbb19593",
     "type": "paper",
     "domain": "general",
@@ -7014,6 +6930,132 @@
     }
   },
   {
+    "id": "paper-48417301a941d1d70970",
+    "type": "paper",
+    "domain": "general",
+    "name": "Investigation on Interdisciplinary Research Trends for Korean Linguistics Education",
+    "summary": "Journal article in Korean Linguistics (2023).",
+    "url": "https://doi.org/10.20405/kl.2023.11.101.1",
+    "source": "https://api.crossref.org/works/10.20405%2Fkl.2023.11.101.1",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.20405/kl.2023.11.101.1",
+      "journal": "Korean Linguistics",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-7a036aa04ec2f9cec5de",
+    "type": "paper",
+    "domain": "general",
+    "name": "AN INTERDISCIPLINARY EXPLORATION ON CLIMATE NOTION IN DIGITAL RESEARCH",
+    "summary": "Journal article in Eskişehir Technical University Journal of Science and Technology A - Applied Sciences and Engineering (2022).",
+    "url": "https://doi.org/10.18038/estubtda.1170974",
+    "source": "https://api.crossref.org/works/10.18038%2Festubtda.1170974",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.18038/estubtda.1170974",
+      "journal": "Eskişehir Technical University Journal of Science and Technology A - Applied Sciences and Engineering",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-0e4638d1484c79339847",
+    "type": "paper",
+    "domain": "general",
+    "name": "Towards FAIR and federated data ecosystems for interdisciplinary research",
+    "summary": "Journal article in PLOS Computational Biology (2026).",
+    "url": "https://doi.org/10.1371/journal.pcbi.1013806",
+    "source": "https://api.crossref.org/works/10.1371%2Fjournal.pcbi.1013806",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1371/journal.pcbi.1013806",
+      "journal": "PLOS Computational Biology",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-25635528957813a706cc",
+    "type": "paper",
+    "domain": "general",
+    "name": "Adapt to Remain Adept? Evolving Perspective on Interdisciplinary Research",
+    "summary": "Journal article in Journal of Liberal Arts & Interdisciplinary Sciences (2026).",
+    "url": "https://doi.org/10.1177/jlais.261476892",
+    "source": "https://api.crossref.org/works/10.1177%2Fjlais.261476892",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1177/jlais.261476892",
+      "journal": "Journal of Liberal Arts & Interdisciplinary Sciences",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-765160ea9497c26f7d2e",
+    "type": "paper",
+    "domain": "general",
+    "name": "Collaboration, creativity, conflict and chaos: doing interdisciplinary sustainability research",
+    "summary": "Journal article in Sustainability Science (2020).",
+    "url": "https://doi.org/10.1007/s11625-020-00784-z",
+    "source": "https://api.crossref.org/works/10.1007%2Fs11625-020-00784-z",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1007/s11625-020-00784-z",
+      "journal": "Sustainability Science",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-a4c81d2df3b33f0b6d22",
+    "type": "paper",
+    "domain": "general",
+    "name": "Water, health, and peace: a call for interdisciplinary research",
+    "summary": "Journal article in The Lancet (2024).",
+    "url": "https://doi.org/10.1016/s0140-6736(24)00588-9",
+    "source": "https://api.crossref.org/works/10.1016%2Fs0140-6736(24)00588-9",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1016/s0140-6736(24)00588-9",
+      "journal": "The Lancet",
+      "year": 2024
+    }
+  },
+  {
     "id": "paper-ae7f8269582e55a9e565",
     "type": "paper",
     "domain": "general",
@@ -7095,90 +7137,6 @@
       "doi": "10.30888/2709-2267.2026-35-00-017",
       "journal": "Sworld-Us Conference proceedings",
       "year": 2023
-    }
-  },
-  {
-    "id": "paper-78aa423de7c623bd8b96",
-    "type": "paper",
-    "domain": "general",
-    "name": "Serendipity as a Catalyst. Knowledge Generation in Interdisciplinary Research",
-    "summary": "Journal article in The Design Journal (2019).",
-    "url": "https://doi.org/10.1080/14606925.2019.1595038",
-    "source": "https://api.crossref.org/works/10.1080%2F14606925.2019.1595038",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1080/14606925.2019.1595038",
-      "journal": "The Design Journal",
-      "year": 2019
-    }
-  },
-  {
-    "id": "paper-66c23d0d80f1e5bc74d2",
-    "type": "paper",
-    "domain": "general",
-    "name": "Learning to collaborate while collaborating: advancing interdisciplinary sustainability research",
-    "summary": "Journal article in Sustainability Science (2019).",
-    "url": "https://doi.org/10.1007/s11625-019-00701-z",
-    "source": "https://api.crossref.org/works/10.1007%2Fs11625-019-00701-z",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1007/s11625-019-00701-z",
-      "journal": "Sustainability Science",
-      "year": 2019
-    }
-  },
-  {
-    "id": "paper-c1092b31cd62fa5e489a",
-    "type": "paper",
-    "domain": "general",
-    "name": "Future practices of interdisciplinary research in collective animal behaviour",
-    "summary": "Journal article in Journal of the Royal Society Interface (2026).",
-    "url": "https://doi.org/10.1098/rsif.2025.0582",
-    "source": "https://api.crossref.org/works/10.1098%2Frsif.2025.0582",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1098/rsif.2025.0582",
-      "journal": "Journal of the Royal Society Interface",
-      "year": 2026
-    }
-  },
-  {
-    "id": "paper-e231a4735ceca5f2d463",
-    "type": "paper",
-    "domain": "general",
-    "name": "Geography and Interdisciplinary Research: A Case Study from Singapore",
-    "summary": "Journal article in Journal of Geography (2026).",
-    "url": "https://doi.org/10.1080/00221341.2026.2675543",
-    "source": "https://api.crossref.org/works/10.1080%2F00221341.2026.2675543",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1080/00221341.2026.2675543",
-      "journal": "Journal of Geography",
-      "year": 2026
     }
   },
   {
@@ -7476,6 +7434,27 @@
     }
   },
   {
+    "id": "paper-73519ed8f36a5d4b96b0",
+    "type": "paper",
+    "domain": "general",
+    "name": "Studying extreme events: An interdisciplinary review of recent research",
+    "summary": "Journal article in Heliyon (2024).",
+    "url": "https://doi.org/10.1016/j.heliyon.2024.e41024",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.heliyon.2024.e41024",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1016/j.heliyon.2024.e41024",
+      "journal": "Heliyon",
+      "year": 2024
+    }
+  },
+  {
     "id": "paper-685b8857b9b3e83133cb",
     "type": "paper",
     "domain": "general",
@@ -7515,27 +7494,6 @@
       "doi": "10.31499/2617-2100.14.2025.328726",
       "journal": "Psychological Journal",
       "year": 2025
-    }
-  },
-  {
-    "id": "paper-bd0f620a96666c6f672f",
-    "type": "paper",
-    "domain": "general",
-    "name": "Five Organizational Features That Enable Successful Interdisciplinary Marine Research",
-    "summary": "Journal article in Frontiers in Marine Science (2020).",
-    "url": "https://doi.org/10.3389/fmars.2020.539111",
-    "source": "https://api.crossref.org/works/10.3389%2Ffmars.2020.539111",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.3389/fmars.2020.539111",
-      "journal": "Frontiers in Marine Science",
-      "year": 2020
     }
   },
   {
@@ -7581,13 +7539,13 @@
     }
   },
   {
-    "id": "paper-73519ed8f36a5d4b96b0",
+    "id": "paper-bd0f620a96666c6f672f",
     "type": "paper",
     "domain": "general",
-    "name": "Studying extreme events: An interdisciplinary review of recent research",
-    "summary": "Journal article in Heliyon (2024).",
-    "url": "https://doi.org/10.1016/j.heliyon.2024.e41024",
-    "source": "https://api.crossref.org/works/10.1016%2Fj.heliyon.2024.e41024",
+    "name": "Five Organizational Features That Enable Successful Interdisciplinary Marine Research",
+    "summary": "Journal article in Frontiers in Marine Science (2020).",
+    "url": "https://doi.org/10.3389/fmars.2020.539111",
+    "source": "https://api.crossref.org/works/10.3389%2Ffmars.2020.539111",
     "tags": [
       "general",
       "research",
@@ -7596,9 +7554,51 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.1016/j.heliyon.2024.e41024",
-      "journal": "Heliyon",
-      "year": 2024
+      "doi": "10.3389/fmars.2020.539111",
+      "journal": "Frontiers in Marine Science",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-c1092b31cd62fa5e489a",
+    "type": "paper",
+    "domain": "general",
+    "name": "Future practices of interdisciplinary research in collective animal behaviour",
+    "summary": "Journal article in Journal of the Royal Society Interface (2026).",
+    "url": "https://doi.org/10.1098/rsif.2025.0582",
+    "source": "https://api.crossref.org/works/10.1098%2Frsif.2025.0582",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1098/rsif.2025.0582",
+      "journal": "Journal of the Royal Society Interface",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-e231a4735ceca5f2d463",
+    "type": "paper",
+    "domain": "general",
+    "name": "Geography and Interdisciplinary Research: A Case Study from Singapore",
+    "summary": "Journal article in Journal of Geography (2026).",
+    "url": "https://doi.org/10.1080/00221341.2026.2675543",
+    "source": "https://api.crossref.org/works/10.1080%2F00221341.2026.2675543",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/00221341.2026.2675543",
+      "journal": "Journal of Geography",
+      "year": 2026
     }
   },
   {
@@ -7938,27 +7938,6 @@
     }
   },
   {
-    "id": "paper-2e287d749cbe090f4944",
-    "type": "paper",
-    "domain": "general",
-    "name": "Interdisciplinary Nursing Research Forum Successfully Held in Hong Kong",
-    "summary": "Journal article in Interdisciplinary Nursing Research (2025).",
-    "url": "https://doi.org/10.1097/nr9.0000000000000104",
-    "source": "https://api.crossref.org/works/10.1097%2Fnr9.0000000000000104",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1097/nr9.0000000000000104",
-      "journal": "Interdisciplinary Nursing Research",
-      "year": 2025
-    }
-  },
-  {
     "id": "paper-3733d7e127a61ee681be",
     "type": "paper",
     "domain": "general",
@@ -8019,6 +7998,27 @@
       "doi": "10.20965/jaciii.2021.p0301",
       "journal": "Journal of Advanced Computational Intelligence and Intelligent Informatics",
       "year": 2021
+    }
+  },
+  {
+    "id": "paper-2e287d749cbe090f4944",
+    "type": "paper",
+    "domain": "general",
+    "name": "Interdisciplinary Nursing Research Forum successfully held in Hong Kong",
+    "summary": "Journal article in Interdisciplinary Nursing Research (2025).",
+    "url": "https://doi.org/10.1097/nr9.0000000000000104",
+    "source": "https://api.crossref.org/works/10.1097%2Fnr9.0000000000000104",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1097/nr9.0000000000000104",
+      "journal": "Interdisciplinary Nursing Research",
+      "year": 2025
     }
   },
   {
@@ -8145,27 +8145,6 @@
       "doi": "10.1057/s41599-024-03091-5",
       "journal": "Humanities and Social Sciences Communications",
       "year": 2024
-    }
-  },
-  {
-    "id": "paper-16f220ea6c7f3ccf536f",
-    "type": "paper",
-    "domain": "general",
-    "name": "An extensible software platform for interdisciplinary cardiovascular imaging research",
-    "summary": "Journal article in Computer Methods and Programs in Biomedicine (2020).",
-    "url": "https://doi.org/10.1016/j.cmpb.2019.105277",
-    "source": "https://api.crossref.org/works/10.1016%2Fj.cmpb.2019.105277",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1016/j.cmpb.2019.105277",
-      "journal": "Computer Methods and Programs in Biomedicine",
-      "year": 2020
     }
   },
   {
@@ -8376,6 +8355,27 @@
       "doi": "10.3389/fnins.2024.1453945",
       "journal": "Frontiers in Neuroscience",
       "year": 2024
+    }
+  },
+  {
+    "id": "paper-16f220ea6c7f3ccf536f",
+    "type": "paper",
+    "domain": "general",
+    "name": "An extensible software platform for interdisciplinary cardiovascular imaging research",
+    "summary": "Journal article in Computer Methods and Programs in Biomedicine (2020).",
+    "url": "https://doi.org/10.1016/j.cmpb.2019.105277",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.cmpb.2019.105277",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1016/j.cmpb.2019.105277",
+      "journal": "Computer Methods and Programs in Biomedicine",
+      "year": 2020
     }
   },
   {
@@ -8694,6 +8694,174 @@
     }
   },
   {
+    "id": "paper-e64d5abf696bda459bba",
+    "type": "paper",
+    "domain": "general",
+    "name": "Virtue research collaboration between European and Chinese interdisciplinary academics",
+    "summary": "Journal article in Cogent Education (2024).",
+    "url": "https://doi.org/10.1080/2331186x.2024.2355827",
+    "source": "https://api.crossref.org/works/10.1080%2F2331186x.2024.2355827",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/2331186x.2024.2355827",
+      "journal": "Cogent Education",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-a386e15c5b1dad028a20",
+    "type": "paper",
+    "domain": "general",
+    "name": "AI in education research drives international and interdisciplinary collaboration",
+    "summary": "Journal article in American Journal of STEM Education (2026).",
+    "url": "https://doi.org/10.32674/fhxc0f41",
+    "source": "https://api.crossref.org/works/10.32674%2Ffhxc0f41",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.32674/fhxc0f41",
+      "journal": "American Journal of STEM Education",
+      "year": 2026
+    }
+  },
+  {
+    "id": "paper-a95bef35c2fb568bcd21",
+    "type": "paper",
+    "domain": "general",
+    "name": "Cabbages and Kings: Research Directions in Integrated/ Interdisciplinary Curriculum",
+    "summary": "Journal article in Journal of Educational Thought / Revue de la Pensée Educative (2018).",
+    "url": "https://doi.org/10.55016/ojs/jet.v27i3.52336",
+    "source": "https://api.crossref.org/works/10.55016%2Fojs%2Fjet.v27i3.52336",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.55016/ojs/jet.v27i3.52336",
+      "journal": "Journal of Educational Thought / Revue de la Pensée Educative",
+      "year": 2018
+    }
+  },
+  {
+    "id": "paper-f443305e88c647b25b8b",
+    "type": "paper",
+    "domain": "general",
+    "name": "Advancing Management Theory through Interdisciplinary Research: Challenges and Opportunities",
+    "summary": "Journal article in Academy of Management Journal (2024).",
+    "url": "https://doi.org/10.5465/amj.2024.4006",
+    "source": "https://api.crossref.org/works/10.5465%2Famj.2024.4006",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.5465/amj.2024.4006",
+      "journal": "Academy of Management Journal",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-4b6ac0704e55c6cfc014",
+    "type": "paper",
+    "domain": "general",
+    "name": "Psychology and pedagogy in the context of interdisciplinary research",
+    "summary": "Journal article in TRENDS IN THE DEVELOPMENT OF SCIENCE AND EDUCATION (2020).",
+    "url": "https://doi.org/10.18411/lj-10-2020-142",
+    "source": "https://api.crossref.org/works/10.18411%2Flj-10-2020-142",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.18411/lj-10-2020-142",
+      "journal": "TRENDS IN THE DEVELOPMENT OF SCIENCE AND EDUCATION",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-db71ed0c594ad62f0616",
+    "type": "paper",
+    "domain": "general",
+    "name": "Culture, Dissociation, Possession and Identity: More Interdisciplinary Research Needed",
+    "summary": "Journal article in Journal of Trauma & Dissociation (2020).",
+    "url": "https://doi.org/10.1080/15299732.2020.1820365",
+    "source": "https://api.crossref.org/works/10.1080%2F15299732.2020.1820365",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1080/15299732.2020.1820365",
+      "journal": "Journal of Trauma & Dissociation",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-c9d7f5734180a51b8df8",
+    "type": "paper",
+    "domain": "general",
+    "name": "Team learning in interdisciplinary research teams: antecedents and consequences",
+    "summary": "Journal article in Journal of Knowledge Management (2020).",
+    "url": "https://doi.org/10.1108/jkm-07-2019-0372",
+    "source": "https://api.crossref.org/works/10.1108%2Fjkm-07-2019-0372",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1108/jkm-07-2019-0372",
+      "journal": "Journal of Knowledge Management",
+      "year": 2020
+    }
+  },
+  {
+    "id": "paper-f3f1b9934e1a221bf155",
+    "type": "paper",
+    "domain": "general",
+    "name": "Artificial Intelligence in Artistic Research: Interdisciplinary Perspectives and Opportunities",
+    "summary": "Journal article in Symbolon (2026).",
+    "url": "https://doi.org/10.46522/s.2026.01.28",
+    "source": "https://api.crossref.org/works/10.46522%2Fs.2026.01.28",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.46522/s.2026.01.28",
+      "journal": "Symbolon",
+      "year": 2026
+    }
+  },
+  {
     "id": "paper-032f8c7c6b5d4bc67eef",
     "type": "paper",
     "domain": "general",
@@ -8799,90 +8967,6 @@
     }
   },
   {
-    "id": "paper-e64d5abf696bda459bba",
-    "type": "paper",
-    "domain": "general",
-    "name": "Virtue research collaboration between European and Chinese interdisciplinary academics",
-    "summary": "Journal article in Cogent Education (2024).",
-    "url": "https://doi.org/10.1080/2331186x.2024.2355827",
-    "source": "https://api.crossref.org/works/10.1080%2F2331186x.2024.2355827",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1080/2331186x.2024.2355827",
-      "journal": "Cogent Education",
-      "year": 2024
-    }
-  },
-  {
-    "id": "paper-a386e15c5b1dad028a20",
-    "type": "paper",
-    "domain": "general",
-    "name": "AI in education research drives international and interdisciplinary collaboration",
-    "summary": "Journal article in American Journal of STEM Education (2026).",
-    "url": "https://doi.org/10.32674/fhxc0f41",
-    "source": "https://api.crossref.org/works/10.32674%2Ffhxc0f41",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.32674/fhxc0f41",
-      "journal": "American Journal of STEM Education",
-      "year": 2026
-    }
-  },
-  {
-    "id": "paper-a95bef35c2fb568bcd21",
-    "type": "paper",
-    "domain": "general",
-    "name": "Cabbages and Kings: Research Directions in Integrated/ Interdisciplinary Curriculum",
-    "summary": "Journal article in Journal of Educational Thought / Revue de la Pensée Educative (2018).",
-    "url": "https://doi.org/10.55016/ojs/jet.v27i3.52336",
-    "source": "https://api.crossref.org/works/10.55016%2Fojs%2Fjet.v27i3.52336",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.55016/ojs/jet.v27i3.52336",
-      "journal": "Journal of Educational Thought / Revue de la Pensée Educative",
-      "year": 2018
-    }
-  },
-  {
-    "id": "paper-f443305e88c647b25b8b",
-    "type": "paper",
-    "domain": "general",
-    "name": "Advancing Management Theory through Interdisciplinary Research: Challenges and Opportunities",
-    "summary": "Journal article in Academy of Management Journal (2024).",
-    "url": "https://doi.org/10.5465/amj.2024.4006",
-    "source": "https://api.crossref.org/works/10.5465%2Famj.2024.4006",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.5465/amj.2024.4006",
-      "journal": "Academy of Management Journal",
-      "year": 2024
-    }
-  },
-  {
     "id": "paper-3a6ceec897ac609a5628",
     "type": "paper",
     "domain": "general",
@@ -8900,27 +8984,6 @@
     "crossrefSource": {
       "doi": "10.3390/rel16101239",
       "journal": "Religions",
-      "year": 2025
-    }
-  },
-  {
-    "id": "paper-b5bb3d161dcbbe06261a",
-    "type": "paper",
-    "domain": "general",
-    "name": "Cultural barriers to interdisciplinary research collaboration: evidence from Australia",
-    "summary": "Journal article in Humanities and Social Sciences Communications (2025).",
-    "url": "https://doi.org/10.1057/s41599-025-05196-x",
-    "source": "https://api.crossref.org/works/10.1057%2Fs41599-025-05196-x",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1057/s41599-025-05196-x",
-      "journal": "Humanities and Social Sciences Communications",
       "year": 2025
     }
   },
@@ -8946,6 +9009,27 @@
     }
   },
   {
+    "id": "paper-b5bb3d161dcbbe06261a",
+    "type": "paper",
+    "domain": "general",
+    "name": "Cultural barriers to interdisciplinary research collaboration: evidence from Australia",
+    "summary": "Journal article in Humanities and Social Sciences Communications (2025).",
+    "url": "https://doi.org/10.1057/s41599-025-05196-x",
+    "source": "https://api.crossref.org/works/10.1057%2Fs41599-025-05196-x",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1057/s41599-025-05196-x",
+      "journal": "Humanities and Social Sciences Communications",
+      "year": 2025
+    }
+  },
+  {
     "id": "paper-4f521b33d04bba9b56b0",
     "type": "paper",
     "domain": "general",
@@ -8964,90 +9048,6 @@
       "doi": "10.3828/mlo.v0i0.423",
       "journal": "Modern Languages Open",
       "year": 2023
-    }
-  },
-  {
-    "id": "paper-4b6ac0704e55c6cfc014",
-    "type": "paper",
-    "domain": "general",
-    "name": "Psychology and pedagogy in the context of interdisciplinary research",
-    "summary": "Journal article in TRENDS IN THE DEVELOPMENT OF SCIENCE AND EDUCATION (2020).",
-    "url": "https://doi.org/10.18411/lj-10-2020-142",
-    "source": "https://api.crossref.org/works/10.18411%2Flj-10-2020-142",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.18411/lj-10-2020-142",
-      "journal": "TRENDS IN THE DEVELOPMENT OF SCIENCE AND EDUCATION",
-      "year": 2020
-    }
-  },
-  {
-    "id": "paper-db71ed0c594ad62f0616",
-    "type": "paper",
-    "domain": "general",
-    "name": "Culture, Dissociation, Possession and Identity: More Interdisciplinary Research Needed",
-    "summary": "Journal article in Journal of Trauma & Dissociation (2020).",
-    "url": "https://doi.org/10.1080/15299732.2020.1820365",
-    "source": "https://api.crossref.org/works/10.1080%2F15299732.2020.1820365",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1080/15299732.2020.1820365",
-      "journal": "Journal of Trauma & Dissociation",
-      "year": 2020
-    }
-  },
-  {
-    "id": "paper-c9d7f5734180a51b8df8",
-    "type": "paper",
-    "domain": "general",
-    "name": "Team learning in interdisciplinary research teams: antecedents and consequences",
-    "summary": "Journal article in Journal of Knowledge Management (2020).",
-    "url": "https://doi.org/10.1108/jkm-07-2019-0372",
-    "source": "https://api.crossref.org/works/10.1108%2Fjkm-07-2019-0372",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1108/jkm-07-2019-0372",
-      "journal": "Journal of Knowledge Management",
-      "year": 2020
-    }
-  },
-  {
-    "id": "paper-f3f1b9934e1a221bf155",
-    "type": "paper",
-    "domain": "general",
-    "name": "Artificial Intelligence in Artistic Research: Interdisciplinary Perspectives and Opportunities",
-    "summary": "Journal article in Symbolon (2026).",
-    "url": "https://doi.org/10.46522/s.2026.01.28",
-    "source": "https://api.crossref.org/works/10.46522%2Fs.2026.01.28",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.46522/s.2026.01.28",
-      "journal": "Symbolon",
-      "year": 2026
     }
   },
   {
@@ -9429,6 +9429,27 @@
     }
   },
   {
+    "id": "paper-c2656b76de9b7f08ebdb",
+    "type": "paper",
+    "domain": "general",
+    "name": "The 2024 Materials Research Society Fall Meeting & Exhibit reports interdisciplinary materials research",
+    "summary": "Journal article in MRS Bulletin (2025).",
+    "url": "https://doi.org/10.1557/s43577-025-00927-6",
+    "source": "https://api.crossref.org/works/10.1557%2Fs43577-025-00927-6",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1557/s43577-025-00927-6",
+      "journal": "MRS Bulletin",
+      "year": 2025
+    }
+  },
+  {
     "id": "paper-0ee7b630f335a63a9e57",
     "type": "paper",
     "domain": "general",
@@ -9467,27 +9488,6 @@
     "crossrefSource": {
       "doi": "10.1007/s10912-025-09931-y",
       "journal": "Journal of Medical Humanities",
-      "year": 2025
-    }
-  },
-  {
-    "id": "paper-c2656b76de9b7f08ebdb",
-    "type": "paper",
-    "domain": "general",
-    "name": "The 2024 Materials Research Society Fall Meeting & Exhibit reports interdisciplinary materials research",
-    "summary": "Journal article in MRS Bulletin (2025).",
-    "url": "https://doi.org/10.1557/s43577-025-00927-6",
-    "source": "https://api.crossref.org/works/10.1557%2Fs43577-025-00927-6",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1557/s43577-025-00927-6",
-      "journal": "MRS Bulletin",
       "year": 2025
     }
   },
@@ -9531,48 +9531,6 @@
       "doi": "10.1080/10528008.2024.2337922",
       "journal": "Marketing Education Review",
       "year": 2024
-    }
-  },
-  {
-    "id": "paper-fb7ed91d3e96de16d2bd",
-    "type": "paper",
-    "domain": "general",
-    "name": "Labor and Labor Relations in the Horizon of Interdisciplinary Research",
-    "summary": "Journal article in IZVESTIYA VUZOV SEVERO-KAVKAZSKII REGION SOCIAL SCIENCE (2022).",
-    "url": "https://doi.org/10.18522/2687-0770-2022-2-10-19",
-    "source": "https://api.crossref.org/works/10.18522%2F2687-0770-2022-2-10-19",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.18522/2687-0770-2022-2-10-19",
-      "journal": "IZVESTIYA VUZOV SEVERO-KAVKAZSKII REGION SOCIAL SCIENCE",
-      "year": 2022
-    }
-  },
-  {
-    "id": "paper-87d1c37fb07aedaeac41",
-    "type": "paper",
-    "domain": "general",
-    "name": "Advancing Interdisciplinary and Transdisciplinary Research for Planetary Health in Nepal",
-    "summary": "Journal article in Europasian Journal of Medical Sciences (2026).",
-    "url": "https://doi.org/10.46405/ejms.v8i11.613",
-    "source": "https://api.crossref.org/works/10.46405%2Fejms.v8i11.613",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.46405/ejms.v8i11.613",
-      "journal": "Europasian Journal of Medical Sciences",
-      "year": 2026
     }
   },
   {
@@ -9639,6 +9597,48 @@
     }
   },
   {
+    "id": "paper-fb7ed91d3e96de16d2bd",
+    "type": "paper",
+    "domain": "general",
+    "name": "Labor and Labor Relations in the Horizon of Interdisciplinary Research",
+    "summary": "Journal article in IZVESTIYA VUZOV SEVERO-KAVKAZSKII REGION SOCIAL SCIENCE (2022).",
+    "url": "https://doi.org/10.18522/2687-0770-2022-2-10-19",
+    "source": "https://api.crossref.org/works/10.18522%2F2687-0770-2022-2-10-19",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.18522/2687-0770-2022-2-10-19",
+      "journal": "IZVESTIYA VUZOV SEVERO-KAVKAZSKII REGION SOCIAL SCIENCE",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-87d1c37fb07aedaeac41",
+    "type": "paper",
+    "domain": "general",
+    "name": "Advancing Interdisciplinary and Transdisciplinary Research for Planetary Health in Nepal",
+    "summary": "Journal article in Europasian Journal of Medical Sciences (2026).",
+    "url": "https://doi.org/10.46405/ejms.v8i11.613",
+    "source": "https://api.crossref.org/works/10.46405%2Fejms.v8i11.613",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.46405/ejms.v8i11.613",
+      "journal": "Europasian Journal of Medical Sciences",
+      "year": 2026
+    }
+  },
+  {
     "id": "paper-b2f557eff6ab02b7bc23",
     "type": "paper",
     "domain": "general",
@@ -9699,111 +9699,6 @@
       "doi": "10.1007/s00287-022-01475-y",
       "journal": "Informatik Spektrum",
       "year": 2022
-    }
-  },
-  {
-    "id": "paper-15b4aec842f7a787b0f8",
-    "type": "paper",
-    "domain": "general",
-    "name": "Mapping Mental Health Research in Higher Education: An Interdisciplinary Perspective",
-    "summary": "Journal article in International Journal of Academic Research in Business and Social Sciences (2025).",
-    "url": "https://doi.org/10.6007/ijarbss/v15-i5/25344",
-    "source": "https://api.crossref.org/works/10.6007%2Fijarbss%2Fv15-i5%2F25344",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.6007/ijarbss/v15-i5/25344",
-      "journal": "International Journal of Academic Research in Business and Social Sciences",
-      "year": 2025
-    }
-  },
-  {
-    "id": "paper-3efe4b1ab21b90a767ef",
-    "type": "paper",
-    "domain": "general",
-    "name": "A Multimodal Sensing Platform for Interdisciplinary Research in Agrarian Environments",
-    "summary": "Journal article in Sensors (2022).",
-    "url": "https://doi.org/10.3390/s22155582",
-    "source": "https://api.crossref.org/works/10.3390%2Fs22155582",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.3390/s22155582",
-      "journal": "Sensors",
-      "year": 2022
-    }
-  },
-  {
-    "id": "paper-87a766c2c6085d1fa6d4",
-    "type": "paper",
-    "domain": "general",
-    "name": "Research and Practice on Innovation of Interdisciplinary Talent Training Model",
-    "summary": "Journal article in Advances in Education (2024).",
-    "url": "https://doi.org/10.12677/ae.2024.14122386",
-    "source": "https://api.crossref.org/works/10.12677%2Fae.2024.14122386",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.12677/ae.2024.14122386",
-      "journal": "Advances in Education",
-      "year": 2024
-    }
-  },
-  {
-    "id": "paper-fbfc51f75b0fdc9856bb",
-    "type": "paper",
-    "domain": "general",
-    "name": "Interdisciplinary research center programs positively impact graduate and postdoctoral training",
-    "summary": "Journal article in MRS Bulletin (2024).",
-    "url": "https://doi.org/10.1557/s43577-024-00800-y",
-    "source": "https://api.crossref.org/works/10.1557%2Fs43577-024-00800-y",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1557/s43577-024-00800-y",
-      "journal": "MRS Bulletin",
-      "year": 2024
-    }
-  },
-  {
-    "id": "paper-470ae6e412e3dec1f1ea",
-    "type": "paper",
-    "domain": "general",
-    "name": "Analytic Autoethnography: A Methodological Framework for Interdisciplinary Practice-Based Research",
-    "summary": "Journal article in The International Journal of Critical Cultural Studies (2024).",
-    "url": "https://doi.org/10.18848/2327-0055/cgp/v23i01/1-21",
-    "source": "https://api.crossref.org/works/10.18848%2F2327-0055%2Fcgp%2Fv23i01%2F1-21",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.18848/2327-0055/cgp/v23i01/1-21",
-      "journal": "The International Journal of Critical Cultural Studies",
-      "year": 2024
     }
   },
   {
@@ -9954,6 +9849,69 @@
     }
   },
   {
+    "id": "paper-06e8a5529d35ab57a524",
+    "type": "paper",
+    "domain": "general",
+    "name": "Qualitative research in the context of healthcare training: interdisciplinary perspectives",
+    "summary": "Journal article in Ciência & Saúde Coletiva (2024).",
+    "url": "https://doi.org/10.1590/1413-81232024298.06122024en",
+    "source": "https://api.crossref.org/works/10.1590%2F1413-81232024298.06122024en",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1590/1413-81232024298.06122024en",
+      "journal": "Ciência & Saúde Coletiva",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-a62e5fa8ad8b7787fe39",
+    "type": "paper",
+    "domain": "general",
+    "name": "PREFACE: INTERNATIONAL CONFERENCE ON ADVANCEMENTS IN INTERDISCIPLINARY RESEARCH (AIR-2022)",
+    "summary": "Journal article in Composites: Mechanics, Computations, Applications: An International Journal (2023).",
+    "url": "https://doi.org/10.1615/compmechcomputapplintj.v14.i2.10",
+    "source": "https://api.crossref.org/works/10.1615%2Fcompmechcomputapplintj.v14.i2.10",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1615/compmechcomputapplintj.v14.i2.10",
+      "journal": "Composites: Mechanics, Computations, Applications: An International Journal",
+      "year": 2023
+    }
+  },
+  {
+    "id": "paper-1833466432a3a07fc50e",
+    "type": "paper",
+    "domain": "general",
+    "name": "Digital entrepreneurship: An interdisciplinary structured literature review and research agenda",
+    "summary": "Journal article in Technological Forecasting and Social Change (2019).",
+    "url": "https://doi.org/10.1016/j.techfore.2019.119735",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.techfore.2019.119735",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1016/j.techfore.2019.119735",
+      "journal": "Technological Forecasting and Social Change",
+      "year": 2019
+    }
+  },
+  {
     "id": "paper-9858609bf6594a9a73ad",
     "type": "paper",
     "domain": "general",
@@ -10101,13 +10059,13 @@
     }
   },
   {
-    "id": "paper-435b350557ff0b3ca1b4",
+    "id": "paper-15b4aec842f7a787b0f8",
     "type": "paper",
     "domain": "general",
-    "name": "Human bones, archaeology and interdisciplinary research in France: From excavation to conservation for research",
-    "summary": "Journal article in Ethics, Medicine and Public Health (2021).",
-    "url": "https://doi.org/10.1016/j.jemep.2021.100675",
-    "source": "https://api.crossref.org/works/10.1016%2Fj.jemep.2021.100675",
+    "name": "Mapping Mental Health Research in Higher Education: An Interdisciplinary Perspective",
+    "summary": "Journal article in International Journal of Academic Research in Business and Social Sciences (2025).",
+    "url": "https://doi.org/10.6007/ijarbss/v15-i5/25344",
+    "source": "https://api.crossref.org/works/10.6007%2Fijarbss%2Fv15-i5%2F25344",
     "tags": [
       "general",
       "research",
@@ -10116,9 +10074,93 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.1016/j.jemep.2021.100675",
-      "journal": "Ethics, Medicine and Public Health",
-      "year": 2021
+      "doi": "10.6007/ijarbss/v15-i5/25344",
+      "journal": "International Journal of Academic Research in Business and Social Sciences",
+      "year": 2025
+    }
+  },
+  {
+    "id": "paper-3efe4b1ab21b90a767ef",
+    "type": "paper",
+    "domain": "general",
+    "name": "A Multimodal Sensing Platform for Interdisciplinary Research in Agrarian Environments",
+    "summary": "Journal article in Sensors (2022).",
+    "url": "https://doi.org/10.3390/s22155582",
+    "source": "https://api.crossref.org/works/10.3390%2Fs22155582",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.3390/s22155582",
+      "journal": "Sensors",
+      "year": 2022
+    }
+  },
+  {
+    "id": "paper-87a766c2c6085d1fa6d4",
+    "type": "paper",
+    "domain": "general",
+    "name": "Research and Practice on Innovation of Interdisciplinary Talent Training Model",
+    "summary": "Journal article in Advances in Education (2024).",
+    "url": "https://doi.org/10.12677/ae.2024.14122386",
+    "source": "https://api.crossref.org/works/10.12677%2Fae.2024.14122386",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.12677/ae.2024.14122386",
+      "journal": "Advances in Education",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-fbfc51f75b0fdc9856bb",
+    "type": "paper",
+    "domain": "general",
+    "name": "Interdisciplinary research center programs positively impact graduate and postdoctoral training",
+    "summary": "Journal article in MRS Bulletin (2024).",
+    "url": "https://doi.org/10.1557/s43577-024-00800-y",
+    "source": "https://api.crossref.org/works/10.1557%2Fs43577-024-00800-y",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1557/s43577-024-00800-y",
+      "journal": "MRS Bulletin",
+      "year": 2024
+    }
+  },
+  {
+    "id": "paper-470ae6e412e3dec1f1ea",
+    "type": "paper",
+    "domain": "general",
+    "name": "Analytic Autoethnography: A Methodological Framework for Interdisciplinary Practice-Based Research",
+    "summary": "Journal article in The International Journal of Critical Cultural Studies (2024).",
+    "url": "https://doi.org/10.18848/2327-0055/cgp/v23i01/1-21",
+    "source": "https://api.crossref.org/works/10.18848%2F2327-0055%2Fcgp%2Fv23i01%2F1-21",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.18848/2327-0055/cgp/v23i01/1-21",
+      "journal": "The International Journal of Critical Cultural Studies",
+      "year": 2024
     }
   },
   {
@@ -10206,6 +10248,27 @@
     }
   },
   {
+    "id": "paper-435b350557ff0b3ca1b4",
+    "type": "paper",
+    "domain": "general",
+    "name": "Human bones, archaeology and interdisciplinary research in France: From excavation to conservation for research",
+    "summary": "Journal article in Ethics, Medicine and Public Health (2021).",
+    "url": "https://doi.org/10.1016/j.jemep.2021.100675",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.jemep.2021.100675",
+    "tags": [
+      "general",
+      "research",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "crossrefSource": {
+      "doi": "10.1016/j.jemep.2021.100675",
+      "journal": "Ethics, Medicine and Public Health",
+      "year": 2021
+    }
+  },
+  {
     "id": "paper-373e644cbee1237257a2",
     "type": "paper",
     "domain": "general",
@@ -10227,13 +10290,13 @@
     }
   },
   {
-    "id": "paper-06e8a5529d35ab57a524",
+    "id": "paper-8a6cfd8575d9d5ad4d03",
     "type": "paper",
     "domain": "general",
-    "name": "Qualitative research in the context of healthcare training: interdisciplinary perspectives",
-    "summary": "Journal article in Ciência & Saúde Coletiva (2024).",
-    "url": "https://doi.org/10.1590/1413-81232024298.06122024en",
-    "source": "https://api.crossref.org/works/10.1590%2F1413-81232024298.06122024en",
+    "name": "Interdisciplinary collaboration for open research: reflections by Graduate Engagement Leads",
+    "summary": "Journal article in Insights the UKSG journal (2026).",
+    "url": "https://doi.org/10.1629/uksg.731",
+    "source": "https://api.crossref.org/works/10.1629%2Fuksg.731",
     "tags": [
       "general",
       "research",
@@ -10242,19 +10305,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.1590/1413-81232024298.06122024en",
-      "journal": "Ciência & Saúde Coletiva",
-      "year": 2024
+      "doi": "10.1629/uksg.731",
+      "journal": "Insights the UKSG journal",
+      "year": 2026
     }
   },
   {
-    "id": "paper-a62e5fa8ad8b7787fe39",
+    "id": "paper-6c8a26944c3e61be6f5a",
     "type": "paper",
     "domain": "general",
-    "name": "PREFACE: INTERNATIONAL CONFERENCE ON ADVANCEMENTS IN INTERDISCIPLINARY RESEARCH (AIR-2022)",
-    "summary": "Journal article in Composites: Mechanics, Computations, Applications: An International Journal (2023).",
-    "url": "https://doi.org/10.1615/compmechcomputapplintj.v14.i2.10",
-    "source": "https://api.crossref.org/works/10.1615%2Fcompmechcomputapplintj.v14.i2.10",
+    "name": "Cocreation across Spaces of Uncertainty: Interdisciplinary Research and Collaborative Learning",
+    "summary": "Journal article in Leonardo (2020).",
+    "url": "https://doi.org/10.1162/leon_a_01697",
+    "source": "https://api.crossref.org/works/10.1162%2Fleon_a_01697",
     "tags": [
       "general",
       "research",
@@ -10263,19 +10326,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.1615/compmechcomputapplintj.v14.i2.10",
-      "journal": "Composites: Mechanics, Computations, Applications: An International Journal",
-      "year": 2023
+      "doi": "10.1162/leon_a_01697",
+      "journal": "Leonardo",
+      "year": 2020
     }
   },
   {
-    "id": "paper-1833466432a3a07fc50e",
+    "id": "paper-999600125c53441bd8de",
     "type": "paper",
     "domain": "general",
-    "name": "Digital entrepreneurship: An interdisciplinary structured literature review and research agenda",
-    "summary": "Journal article in Technological Forecasting and Social Change (2019).",
-    "url": "https://doi.org/10.1016/j.techfore.2019.119735",
-    "source": "https://api.crossref.org/works/10.1016%2Fj.techfore.2019.119735",
+    "name": "Critical reflections on the process of interdisciplinary building science research",
+    "summary": "Journal article in Buildings and Cities (2026).",
+    "url": "https://doi.org/10.5334/bc.797",
+    "source": "https://api.crossref.org/works/10.5334%2Fbc.797",
     "tags": [
       "general",
       "research",
@@ -10284,72 +10347,9 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "crossrefSource": {
-      "doi": "10.1016/j.techfore.2019.119735",
-      "journal": "Technological Forecasting and Social Change",
-      "year": 2019
-    }
-  },
-  {
-    "id": "paper-e41c47899163bcae239b",
-    "type": "paper",
-    "domain": "general",
-    "name": "Meeting on Foundations and Applications of Interdisciplinary Research (JFAI-2024)",
-    "summary": "Journal article in SCT Proceedings in Interdisciplinary Insights and Innovations (2024).",
-    "url": "https://doi.org/10.56294/piii2024255",
-    "source": "https://api.crossref.org/works/10.56294%2Fpiii2024255",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.56294/piii2024255",
-      "journal": "SCT Proceedings in Interdisciplinary Insights and Innovations",
-      "year": 2024
-    }
-  },
-  {
-    "id": "paper-fbe2f18933906d8b6fa1",
-    "type": "paper",
-    "domain": "general",
-    "name": "Modeling and Simulation as Boundary Objects to Facilitate Interdisciplinary Research",
-    "summary": "Journal article in Systems Research and Behavioral Science (2018).",
-    "url": "https://doi.org/10.1002/sres.2564",
-    "source": "https://api.crossref.org/works/10.1002%2Fsres.2564",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1002/sres.2564",
-      "journal": "Systems Research and Behavioral Science",
-      "year": 2018
-    }
-  },
-  {
-    "id": "paper-3f10ada74a6214015fae",
-    "type": "paper",
-    "domain": "general",
-    "name": "The future of interpersonal violence research: Steps towards interdisciplinary integration",
-    "summary": "Journal article in Humanities and Social Sciences Communications (2024).",
-    "url": "https://doi.org/10.1057/s41599-024-03760-5",
-    "source": "https://api.crossref.org/works/10.1057%2Fs41599-024-03760-5",
-    "tags": [
-      "general",
-      "research",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "crossrefSource": {
-      "doi": "10.1057/s41599-024-03760-5",
-      "journal": "Humanities and Social Sciences Communications",
-      "year": 2024
+      "doi": "10.5334/bc.797",
+      "journal": "Buildings and Cities",
+      "year": 2026
     }
   }
 ]

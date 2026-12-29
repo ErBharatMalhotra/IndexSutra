@@ -42,12 +42,13 @@
   {
     "repo": "avelino/awesome-go",
     "domain": "development",
-    "revision": "bd2b7ef63ef4dcdf4f7cab71d7d18866e8991838",
+    "revision": "9cd6b056356545d118f4188dd9779a87399e25a6",
     "license": "MIT",
     "notice": "third-party/curated/avelino--awesome-go-LICENSE.txt",
-    "found": 3246,
-    "added": 3229,
-    "status": "indexed"
+    "found": 3248,
+    "added": 3231,
+    "status": "indexed",
+    "retained": 1
   },
   {
     "repo": "vuejs/awesome-vue",
@@ -62,13 +63,13 @@
   {
     "repo": "awesomedata/awesome-public-datasets",
     "domain": "data",
-    "revision": "8413ca4859ee2b40d0138b16c94924c84133d720",
+    "revision": "4b0e8a5b1b5afb5f8cf3f67c0513656d75ef7456",
     "license": "MIT",
     "notice": "third-party/curated/awesomedata--awesome-public-datasets-LICENSE.txt",
-    "found": 989,
-    "added": 971,
+    "found": 986,
+    "added": 968,
     "status": "indexed",
-    "retained": 16
+    "retained": 20
   },
   {
     "repo": "bradtraversy/design-resources-for-developers",
@@ -233,11 +234,11 @@
   {
     "repo": "zslucky/awesome-AI-books",
     "domain": "reading",
-    "revision": "501dd5c553b17c818501b453d3b85acc733e1750",
+    "revision": "851111b4d4310c1093d870606f79880f2ee03f0d",
     "license": "MIT",
     "notice": "third-party/curated/zslucky--awesome-AI-books-LICENSE.txt",
-    "found": 66,
-    "added": 64,
+    "found": 67,
+    "added": 65,
     "status": "indexed"
   },
   {
@@ -344,22 +345,22 @@
   {
     "repo": "tonyzedginidze/awesome-opensource-ai",
     "domain": "ai",
-    "revision": "15ea794bc50ba8ae993c0585a5bad34bb3f0f2d5",
+    "revision": "16ed44413fa449187c1f2186fafc40f75cdd6e8f",
     "license": "CC0-1.0",
     "notice": "third-party/curated/tonyzedginidze--awesome-opensource-ai-LICENSE.txt",
-    "found": 1277,
-    "added": 1137,
+    "found": 1284,
+    "added": 1144,
     "status": "indexed",
-    "retained": 1
+    "retained": 2
   },
   {
     "repo": "manekinekko/awesome-devcontainers",
     "domain": "infrastructure",
-    "revision": "71874917586e351201e96d4bfd77a4e7a68a996d",
+    "revision": "b29767cccdb00b963d862f019c121f939c59f8a4",
     "license": "CC0-1.0",
     "notice": "third-party/curated/manekinekko--awesome-devcontainers-LICENSE.txt",
-    "found": 79,
-    "added": 78,
+    "found": 80,
+    "added": 79,
     "status": "indexed",
     "retained": 1
   },
@@ -396,7 +397,7 @@
   {
     "repo": "mthcht/awesome-lists",
     "domain": "general",
-    "revision": "8717cf931cf5283394fc510ed003e73ac72dc5b0",
+    "revision": "8a38396cb9c9659bea43f5b20591d6066ea39eb3",
     "license": "MIT",
     "notice": "third-party/curated/mthcht--awesome-lists-LICENSE.txt",
     "found": 660,
@@ -406,7 +407,7 @@
   {
     "repo": "YSGStudyHards/Awesome-Tools",
     "domain": "general",
-    "revision": "a4aa5f22a3c7c726f1b9a5742290691916446502",
+    "revision": "dbc09c50e0ac27bebdf66b472bd171affb83da85",
     "license": "MIT",
     "notice": "third-party/curated/YSGStudyHards--Awesome-Tools-LICENSE.txt",
     "found": 1,
@@ -496,7 +497,7 @@
   {
     "repo": "gmh5225/awesome-game-security",
     "domain": "security",
-    "revision": "3b08eb726ed6cdf17e8ad6e0c3a00783334ef731",
+    "revision": "6ffd280777f697343d13ec494d2431b395b3357d",
     "license": "MIT",
     "notice": "third-party/curated/gmh5225--awesome-game-security-LICENSE.txt",
     "found": 85,
@@ -646,7 +647,7 @@
   {
     "repo": "AI4Finance-Foundation/Awesome_AI4Finance",
     "domain": "finance",
-    "revision": "30333208ff74284687486387d020e1bf99f80cd6",
+    "revision": "6895e9b562e040ebda63a27002c32d6f03f75f7a",
     "license": "MIT",
     "notice": "third-party/curated/AI4Finance-Foundation--Awesome_AI4Finance-LICENSE.txt",
     "found": 18,

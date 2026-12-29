@@ -15025,7 +15025,7 @@
     ]
   },
   "Q16735822": {
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-29",
     "rows": [
       {
         "id": "Q1005863",
@@ -17782,250 +17782,250 @@
         "website": "https://cocopah.com/departments/cocopah-museum"
       },
       {
-        "id": "Q1445391",
-        "label": "International Red Cross Museum",
-        "description": "museum in Italy",
-        "website": "https://micr.cri.it/"
+        "id": "Q143205736",
+        "label": "Museum Ridderkerk Oudheidkamer",
+        "description": "local history museum in Ridderkerk, Netherlands",
+        "website": "https://www.oudridderkerk.nl/"
       },
       {
-        "id": "Q1469493",
-        "label": "Whitby Abbey",
-        "description": "abbey",
-        "website": "https://www.english-heritage.org.uk/visit/places/whitby-abbey/"
+        "id": "Q143205745",
+        "label": "Museum Zevenbergen",
+        "description": "local history museum in Zevenbergen, Netherlands",
+        "website": "https://heemkundezevenbergen.nl/?page_id=3402"
       },
       {
-        "id": "Q14705586",
-        "label": "Hoboken Historical Museum",
-        "description": "history museum in Hoboken, New Jersey, USA",
-        "website": "https://www.hobokenmuseum.org/"
+        "id": "Q143206926",
+        "label": "Museum het Joodse Schooltje",
+        "description": "Jewish history museum in Leek, Netherlands",
+        "website": "https://www.museumjoodseschooltje.nl/"
       },
       {
-        "id": "Q1478728",
-        "label": "Hailes Abbey",
-        "description": "abbey in the Cotswolds, United Kingdom",
-        "website": "https://www.english-heritage.org.uk/visit/places/hailes-abbey/"
+        "id": "Q143206931",
+        "label": "Historisch Museum Heiloo",
+        "description": "local history museum in Heiloo, Netherlands",
+        "website": "https://www.hvheiloo.nl/museumkwartier/"
       },
       {
-        "id": "Q148543",
-        "label": "Kyushu National Museum",
-        "description": "national museum in Fukuoka, Japan",
-        "website": "https://www.kyuhaku.jp/"
+        "id": "Q143206939",
+        "label": "Museum Overschie",
+        "description": "local history museum in Rotterdam-Overschie, Netherlands",
+        "website": "https://museumoverschie.nl/"
       },
       {
-        "id": "Q148543",
-        "label": "Kyushu National Museum",
-        "description": "national museum in Fukuoka, Japan",
-        "website": "https://www.kyuhaku.jp/en/"
+        "id": "Q143206940",
+        "label": "Museum Amstelland",
+        "description": "local history museum in Ouderkerk aan de Amstel, Netherlands",
+        "website": "https://www.historischamstelland.nl/ontdekken/museum-ouder-amstel/"
       },
       {
-        "id": "Q148543",
-        "label": "Kyushu National Museum",
-        "description": "national museum in Fukuoka, Japan",
-        "website": "https://www.kyuhaku.jp/ko/"
+        "id": "Q143206950",
+        "label": "Stadsmuseum Genemuiden",
+        "description": "city museum in Genemuiden, Netherlands",
+        "website": "https://stadsmuseumgenemuiden.nl/"
       },
       {
-        "id": "Q148543",
-        "label": "Kyushu National Museum",
-        "description": "national museum in Fukuoka, Japan",
-        "website": "https://www.kyuhaku.jp/zh/"
+        "id": "Q143206952",
+        "label": "Museum Valkenheide",
+        "description": "museum about the history of youth care in Maarsbergen, Netherlands",
+        "website": "https://www.museumvalkenheide.nl/"
       },
       {
-        "id": "Q1491563",
-        "label": "Italian War History Museum",
-        "description": "Italian museum",
-        "website": "https://museomitag.it/"
+        "id": "Q143206953",
+        "label": "Museum Eenigenburg",
+        "description": "local history museum in Eenigenburg, Netherlands",
+        "website": "https://museumeenigenburg.nl/"
       },
       {
-        "id": "Q1496027",
-        "label": "Pointe-à-Callière Museum",
-        "description": "museum of archaeology and history in Old Montreal, Quebec",
-        "website": "https://pacmusee.qc.ca/en/"
+        "id": "Q143206955",
+        "label": "Onderduikersmuseum De Duikelaar",
+        "description": "museum about people in hiding during World War II in Nieuwlande, Netherlands",
+        "website": "https://museumnieuwlande.nl/"
       },
       {
-        "id": "Q1501330",
-        "label": "Plovdiv Regional History Museum",
-        "description": "history museum in Plovdiv, Bulgaria",
-        "website": "https://rimplovdiv.wordpress.com/"
+        "id": "Q143206958",
+        "label": "Buurtmuseum Kamperpoort",
+        "description": "neighbourhood museum in Zwolle, Netherlands",
+        "website": "https://www.buurtmuseumkamperpoort.nl/"
       },
       {
-        "id": "Q15122158",
-        "label": "Museum of the Bavarian Kings",
-        "description": "museum in Hohenschwangau, Germany",
-        "website": "https://www.hohenschwangau.de/museum-der-bayerischen-koenige/"
+        "id": "Q143206961",
+        "label": "Historisch Museum Hazerswoude",
+        "description": "local history museum in Hazerswoude-Dorp, Netherlands",
+        "website": "https://www.museumhazerswoude.nl/"
       },
       {
-        "id": "Q1517435",
-        "label": "Museum für Ur- und Frühgeschichte",
-        "description": "museum at the Willibaldsburg in Eichstätt, Bavaria, Germany",
-        "website": "https://www.histver.de/museum/"
+        "id": "Q143206966",
+        "label": "Torenmuseum Goedereede",
+        "description": "museum in the tower of Goedereede in Goedereede, Netherlands",
+        "website": "https://torenmuseum.nl/"
       },
       {
-        "id": "Q15251785",
-        "label": "Matterhorn Museum",
-        "description": "museum in Zermatt in the canton of Valais in Switzerland",
-        "website": "https://www.zermatt.ch/museum"
+        "id": "Q143206971",
+        "label": "Museum Oud Alkemade",
+        "description": "local history museum in Oude Wetering, Netherlands",
+        "website": "https://stichtingoudalkemade.nl/museum.php"
       },
       {
-        "id": "Q15251785",
-        "label": "Matterhorn Museum",
-        "description": "museum in Zermatt in the canton of Valais in Switzerland",
-        "website": "https://zermatt.swiss/entdecken-erleben/tradition-kultur/museum"
+        "id": "Q143206986",
+        "label": "Museumboerderij Tante Jaantje",
+        "description": "farmhouse museum in Callantsoog, Netherlands",
+        "website": "https://tantejaantje.nl/"
       },
       {
-        "id": "Q1526318",
-        "label": "Historical Museum (collection)",
-        "description": "museum collection in the city of Lucerne, Switzerland",
-        "website": "https://historischesmuseum.lu.ch/"
+        "id": "Q143207000",
+        "label": "Cultuur Historisch Museum Ter Aar",
+        "description": "local history museum in Ter Aar, Netherlands",
+        "website": "https://chvteraar.nl/museum-3/museum-2/"
       },
       {
-        "id": "Q15268553",
-        "label": "Museum of Famous Kharkiv Citizens",
-        "description": "museum of local history in Kharkiv, Ukraine",
-        "website": "https://muzeyshulzenko.jimdo.com/"
+        "id": "Q143207026",
+        "label": "Museum Stadhuis Geervliet",
+        "description": "local history museum in Geervliet, Netherlands",
+        "website": "https://oudgeervliet.nl/"
       },
       {
-        "id": "Q1530823",
-        "label": "Museum im Stern",
-        "description": "museum in Warburg, Germany",
-        "website": "https://www.warburg.de/buergerservice-verwaltung/buergerservice/service-von-a-z/1189-museum-im-stern"
+        "id": "Q143207033",
+        "label": "Museum GGZ Drenthe",
+        "description": "museum of the history of psychiatry in Assen, Netherlands",
+        "website": "https://www.ggzdrenthe.nl/locaties/dennenweg-assen/museum"
       },
       {
-        "id": "Q153306",
-        "label": "National Museum in Warsaw",
-        "description": "national museum in Warsaw, Poland",
-        "website": "https://www.mnw.art.pl/"
+        "id": "Q143207056",
+        "label": "Helders Museum",
+        "description": "local history museum in Den Helder, Netherlands",
+        "website": "https://heldersmuseum.nl/"
       },
       {
-        "id": "Q156591",
-        "label": "Yad Vashem",
-        "description": "Israel's official memorial to the Jewish victims of the Holocaust",
-        "website": "https://www.yadvashem.org/"
+        "id": "Q143207064",
+        "label": "Torenmuseum Valkenburg",
+        "description": "local history museum in a tower in Valkenburg (South Holland), Netherlands",
+        "website": "https://oudvalkenburgzh.nl/museum/torenmuseum/"
       },
       {
-        "id": "Q156591",
-        "label": "Yad Vashem",
-        "description": "Israel's official memorial to the Jewish victims of the Holocaust",
-        "website": "https://www.yadvashem.org/ar.html"
+        "id": "Q143207072",
+        "label": "Stadsmuseum De Knoperij",
+        "description": "city museum in Montfoort, Netherlands",
+        "website": "https://www.oudmontfoort.nl/stadsmuseum-de-knoperij"
       },
       {
-        "id": "Q156591",
-        "label": "Yad Vashem",
-        "description": "Israel's official memorial to the Jewish victims of the Holocaust",
-        "website": "https://www.yadvashem.org/de"
+        "id": "Q143211285",
+        "label": "Het Oude Brandspuithuis",
+        "description": "museum of regional and fire brigade history in Serooskerke (Walcheren), Netherlands",
+        "website": "https://www.hetoudebrandspuithuis.nl/"
       },
       {
-        "id": "Q156591",
-        "label": "Yad Vashem",
-        "description": "Israel's official memorial to the Jewish victims of the Holocaust",
-        "website": "https://www.yadvashem.org/es.html"
+        "id": "Q143211292",
+        "label": "Historama Wereld",
+        "description": "museum of dioramas and educational wall charts in Best, Netherlands",
+        "website": "https://www.historamawereld.nl/"
       },
       {
-        "id": "Q156591",
-        "label": "Yad Vashem",
-        "description": "Israel's official memorial to the Jewish victims of the Holocaust",
-        "website": "https://www.yadvashem.org/fa.html"
+        "id": "Q143211314",
+        "label": "Museumboerderij 't Hofshuus",
+        "description": "farmhouse museum in Varsseveld, Netherlands",
+        "website": "https://hofshuus.nl/"
       },
       {
-        "id": "Q156591",
-        "label": "Yad Vashem",
-        "description": "Israel's official memorial to the Jewish victims of the Holocaust",
-        "website": "https://www.yadvashem.org/fr.html"
+        "id": "Q143211335",
+        "label": "Museum De Turfschuur",
+        "description": "local history museum in Kolhorn, Netherlands",
+        "website": "https://www.stichtingmuseumkolhorn.nl/"
       },
       {
-        "id": "Q156591",
-        "label": "Yad Vashem",
-        "description": "Israel's official memorial to the Jewish victims of the Holocaust",
-        "website": "https://www.yadvashem.org/he"
+        "id": "Q143211346",
+        "label": "Museumboerderij Pasmans Huus",
+        "description": "farmhouse museum in Ruinen, Netherlands",
+        "website": "https://www.stichtinghistorievanruinen.nl/index.php/museum-boerderij"
       },
       {
-        "id": "Q156591",
-        "label": "Yad Vashem",
-        "description": "Israel's official memorial to the Jewish victims of the Holocaust",
-        "website": "https://www.yadvashem.org/ru.html"
+        "id": "Q143211349",
+        "label": "Museum Eungs Schöppe",
+        "description": "museum of regional dress and history in Markelo, Netherlands",
+        "website": "https://www.eungsschoppe.nl/"
       },
       {
-        "id": "Q156722",
-        "label": "Altes Museum",
-        "description": "antiquities museum in Berlin, Germany",
-        "website": "https://www.smb.museum/museen-einrichtungen/altes-museum/home/"
+        "id": "Q143211351",
+        "label": "Info Centrum Vechtdal",
+        "description": "museum about Gramsbergen and the river Vecht in Gramsbergen, Netherlands",
+        "website": "https://www.museumgramsbergen.nl/"
       },
       {
-        "id": "Q1568029",
-        "label": "Cotehele",
-        "description": "Grade I listed historic house museum in Calstock, Cornwall, England, UK",
-        "website": "https://www.nationaltrust.org.uk/cotehele"
+        "id": "Q143211353",
+        "label": "Het Oale Meestershuus",
+        "description": "local history museum in Slagharen, Netherlands",
+        "website": "https://museumslagharen.nl/"
       },
       {
-        "id": "Q1568029",
-        "label": "Cotehele",
-        "description": "Grade I listed historic house museum in Calstock, Cornwall, England, UK",
-        "website": "https://www.nationaltrust.org.uk/cotehele/"
+        "id": "Q143211361",
+        "label": "Wevershuisje Almelo",
+        "description": "museum of textile history in Almelo, Netherlands",
+        "website": "https://www.wevershuisje.nl/"
       },
       {
-        "id": "Q15730370",
-        "label": "Napoleon museum Arenenberg",
-        "description": "historical museum at Ahrenberg castle in Salenstein in the canton of Thurgau, Switzerland",
-        "website": "https://napoleonmuseum.tg.ch"
+        "id": "Q143211368",
+        "label": "Museumboerderij Wendezoele",
+        "description": "farmhouse museum in Hof van Twente, Netherlands",
+        "website": "https://www.wendezoele.nl/"
       },
       {
-        "id": "Q1581154",
-        "label": "National Historical Museum",
-        "description": "national historical museum in Tirana, Albania",
-        "website": "https://www.mhk.gov.al/en/homeen/"
+        "id": "Q143215690",
+        "label": "Museum Bleiswijk",
+        "description": "local history museum in Bleiswijk, Netherlands",
+        "website": "https://www.ovmb.nl/"
       },
       {
-        "id": "Q15815671",
-        "label": "Historisches Museum Olten",
-        "description": "historical museum in Olten (Switzerland)",
-        "website": "https://hausdermuseen.ch/historisches-museum"
+        "id": "Q143215695",
+        "label": "Historisch Museum 's-Gravenhof",
+        "description": "local history museum in Capelle aan den IJssel, Netherlands",
+        "website": "https://hvc-capelle.nl/"
       },
       {
-        "id": "Q1586390",
-        "label": "Museum of the Occupation of Latvia",
-        "description": "museum in Latvia",
-        "website": "https://okupacijasmuzejs.lv/en"
+        "id": "Q143215705",
+        "label": "Historisch Centrum Ons Verleden",
+        "description": "local history museum in Zevenhuizen (South Holland), Netherlands",
+        "website": "https://www.oudzevenhuizenmoerkapelle.nl/"
       },
       {
-        "id": "Q1590812",
-        "label": "Haus der Stadtgeschichte (Offenbach)",
-        "description": "museum in Germany",
-        "website": "https://www.offenbach.de/microsite/haus_der_stadtgeschichte/index.php"
+        "id": "Q143215711",
+        "label": "Verhalenkamer Willibrordus",
+        "description": "museum about psychiatry in Heiloo, Netherlands",
+        "website": "https://verhalenkamerwillibrordus.nl/"
       },
       {
-        "id": "Q15911438",
-        "label": "El Paso Museum of History",
-        "description": "museum in El Paso, Texas, United States",
-        "website": "https://history.elpasotexas.gov/"
+        "id": "Q143222500",
+        "label": "Museum De Ronde Venen",
+        "description": "peat extraction museum in Vinkeveen, Netherlands",
+        "website": "https://museumderondevenen.nl/"
       },
       {
-        "id": "Q15961580",
-        "label": "Martial Arts History Museum",
-        "description": "Sports museum in Glendale, California",
-        "website": "https://martialartsmuseum.com/"
+        "id": "Q143222504",
+        "label": "Museumboerderij Den Tip",
+        "description": "farmhouse museum in Herveld, Netherlands",
+        "website": "https://museumboerderijdentip.nl/"
       },
       {
-        "id": "Q16003215",
-        "label": "Morpurgo museum",
-        "description": "museum in Italy",
-        "website": "https://www.museomorpurgo.it"
+        "id": "Q143222508",
+        "label": "Museum Oud Rijnsburg",
+        "description": "local history museum in Rijnsburg, Netherlands",
+        "website": "https://genootschapoudrijnsburg.nl/"
       },
       {
-        "id": "Q1614045",
-        "label": "Old Armoury",
-        "description": "museum building in the city of Solothurn, Switzerland",
-        "website": "https://museum-alteszeughaus.so.ch/"
+        "id": "Q143222511",
+        "label": "Museum Dorpsbehoud Papendrecht",
+        "description": "local history museum in Papendrecht, Netherlands",
+        "website": "https://www.dorpsbehoud-papendrecht.nl/"
       },
       {
-        "id": "Q1614375",
-        "label": "Hanover Historical Museum",
-        "description": "museum in Hanover, Germany",
-        "website": "https://historisches-museum.hannover.de/"
+        "id": "Q143222512",
+        "label": "Museum Het Reghthuys",
+        "description": "local history museum in Giessenburg, Netherlands",
+        "website": "https://www.museumhetreghthuys.nl/"
       },
       {
-        "id": "Q16148433",
-        "label": "America's Islamic Heritage Museum",
-        "description": "museum in D.C., United States",
-        "website": "https://www.aihmuseum.org"
+        "id": "Q143222514",
+        "label": "Museum Het Voorhuis",
+        "description": "local history museum in Bleskensgraaf, Netherlands",
+        "website": "https://binnenwaard.nl/museum-het-voorhuis-bestaat-15-jaar/"
       }
     ]
   },
@@ -28944,7 +28944,7 @@
     ]
   },
   "Q16917": {
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-29",
     "rows": [
       {
         "id": "Q1000307",
@@ -30609,6 +30609,12 @@
         "website": "https://www.dongfangyy.com.cn/"
       },
       {
+        "id": "Q110239453",
+        "label": "Sleman Regional General Hospital",
+        "description": "hospital in Sleman, Indonesia",
+        "website": "https://rsudsleman.slemankab.go.id/"
+      },
+      {
         "id": "Q110239564",
         "label": "Jakarta Medical Center General Hospital",
         "description": "hospital in Jakarta, Indonesia",
@@ -31939,12 +31945,6 @@
         "label": "Hokkaido Medical Center for Child Health and Rehabilitation",
         "description": "hospital in Japan",
         "website": "https://kodomo.hospital.hokkaido.jp/"
-      },
-      {
-        "id": "Q11403902",
-        "label": "Kitaakita Municipal Hospital",
-        "description": "hospital in Japan",
-        "website": "https://www.kitaakita-hp.jp"
       }
     ]
   },
@@ -41123,7 +41123,7 @@
     ]
   },
   "Q106760956": {
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-29",
     "rows": [
       {
         "id": "Q110020179",
@@ -48880,7 +48880,7 @@
     ]
   },
   "Q31855": {
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-29",
     "rows": [
       {
         "id": "Q100063135",
@@ -65331,7 +65331,7 @@
     ]
   },
   "Q54047178": {
-    "checkedAt": "2026-12-25",
+    "checkedAt": "2026-12-29",
     "rows": [
       {
         "id": "Q115798877",
@@ -69907,7 +69907,7 @@
     ]
   },
   "Q32766": {
-    "checkedAt": "2026-12-25",
+    "checkedAt": "2026-12-29",
     "rows": [
       {
         "id": "Q106898579",
@@ -77316,7 +77316,7 @@
     ]
   },
   "Q5155929": {
-    "checkedAt": "2026-12-25",
+    "checkedAt": "2026-12-29",
     "rows": [
       {
         "id": "Q106880914",
@@ -78293,7 +78293,7 @@
     ]
   },
   "Q25104632": {
-    "checkedAt": "2026-12-25",
+    "checkedAt": "2026-12-29",
     "rows": [
       {
         "id": "Q138880742",

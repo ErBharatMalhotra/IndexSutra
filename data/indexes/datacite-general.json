@@ -1,5 +1,131 @@
 [
   {
+    "id": "datacite-b3540f37ea5ce697b56c",
+    "type": "dataset",
+    "domain": "general",
+    "name": "Interdisciplinary Dataset on the Fracture Network of the Tromm Granite, Southern Odenwald, SW Germany",
+    "summary": "Research dataset · Technische Universität Darmstadt (2021).",
+    "url": "https://doi.org/10.48328/tudatalib-632",
+    "source": "https://api.datacite.org/dois/10.48328/tudatalib-632",
+    "tags": [
+      "general",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.48328/tudatalib-632",
+      "year": 2021,
+      "publisher": "Technische Universität Darmstadt"
+    }
+  },
+  {
+    "id": "datacite-0ff3ae3855caeb54d80f",
+    "type": "dataset",
+    "domain": "general",
+    "name": "Interdisciplinary Literature Synthesis on Neurodiversity-Supportive Workforce Training and Construction Dispute Prevention",
+    "summary": "Research dataset · FIU Research Data Portal (2026).",
+    "url": "https://doi.org/10.34703/gzx1-9v95/f059uk",
+    "source": "https://api.datacite.org/dois/10.34703/gzx1-9v95/f059uk",
+    "tags": [
+      "general",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.34703/gzx1-9v95/f059uk",
+      "year": 2026,
+      "publisher": "FIU Research Data Portal"
+    }
+  },
+  {
+    "id": "datacite-c15990a6cb308374b3fa",
+    "type": "dataset",
+    "domain": "general",
+    "name": "Citation Proximity-Context Analysis for Interdisciplinary Common Knowledge Discovery",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.27319",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.27319",
+    "tags": [
+      "general",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.27319",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-8b657d6e84a8c2c9d923",
+    "type": "dataset",
+    "domain": "general",
+    "name": "Pre-service Teachers’ Experiences and Competence Development in AI agent-supported Interdisciplinary Lesson Planning: A Mixed Study",
+    "summary": "Research dataset · Science Data Bank (2026).",
+    "url": "https://doi.org/10.57760/sciencedb.012ou",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.012ou",
+    "tags": [
+      "general",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.012ou",
+      "year": 2026,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-c7010d8543f2d0869573",
+    "type": "dataset",
+    "domain": "general",
+    "name": "Demographic Information, Course Background, Technical Proficiency in Animal Husbandry, Digital Self-Efficacy, and Experiences of 287 Students in an Interdisciplinary Program in Animal Science and Computer Science",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.22392",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.22392",
+    "tags": [
+      "general",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.22392",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
+    "id": "datacite-cff2fe67c618b3fc7a0e",
+    "type": "dataset",
+    "domain": "general",
+    "name": "Research on the Construction and Practice of Generative AI-Driven Interdisciplinary Courses in High Schools —— Completed Preliminary Work",
+    "summary": "Research dataset · Science Data Bank (2025).",
+    "url": "https://doi.org/10.57760/sciencedb.27303",
+    "source": "https://api.datacite.org/dois/10.57760/sciencedb.27303",
+    "tags": [
+      "general",
+      "dataset",
+      "doi"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "dataciteSource": {
+      "doi": "10.57760/sciencedb.27303",
+      "year": 2025,
+      "publisher": "Science Data Bank"
+    }
+  },
+  {
     "id": "datacite-457deac46f5d4a88e5f2",
     "type": "dataset",
     "domain": "general",
@@ -105,13 +231,13 @@
     }
   },
   {
-    "id": "datacite-051a977375fccb85837b",
+    "id": "datacite-4d7c741610db04360a0b",
     "type": "dataset",
     "domain": "general",
     "name": "The Tripartite Methodology (Sanxuelun) in Chinese Painting and Calligraphy Authentication: An Interdisciplinary Open-Science Framework Integrating Visual Connoisseurship, Long/Short-Wave UV Fluorescence Spectroscopy, and LLM-Assisted Historiography|書畫科學鑑定「三學論」跨領域方法論:整合傳統目學、長短波紫外線螢光光譜與大型語言模型史文統計之開放科學總綱架構",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.24707098",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.24707098",
+    "url": "https://doi.org/10.5281/zenodo.24246754",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24246754",
     "tags": [
       "general",
       "dataset",
@@ -120,7 +246,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.24707098",
+      "doi": "10.5281/zenodo.24246754",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -315,13 +441,13 @@
     }
   },
   {
-    "id": "datacite-f56d2cd614b8d7176d94",
+    "id": "datacite-20c5e125c601a72c3ad3",
     "type": "dataset",
     "domain": "general",
     "name": "Interdisciplinary Approaches Towards Stable Isotope Labelled Pseudouridine and N1-Methylpseudouridine RNA Building Blocks",
     "summary": "Research dataset · Universität Innsbruck (2026).",
-    "url": "https://doi.org/10.48323/thar5-dpt16",
-    "source": "https://api.datacite.org/dois/10.48323/thar5-dpt16",
+    "url": "https://doi.org/10.48323/k672p-30x73",
+    "source": "https://api.datacite.org/dois/10.48323/k672p-30x73",
     "tags": [
       "general",
       "dataset",
@@ -330,7 +456,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.48323/thar5-dpt16",
+      "doi": "10.48323/k672p-30x73",
       "year": 2026,
       "publisher": "Universität Innsbruck"
     }
@@ -378,13 +504,13 @@
     }
   },
   {
-    "id": "datacite-9a988a7471132fe21f38",
+    "id": "datacite-852c13906a100139558c",
     "type": "dataset",
     "domain": "general",
     "name": "Predicting the Interdisciplinary Spread of Research Topics From the Field Diversity of Early Citers: Dataset",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.21963251",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.21963251",
+    "url": "https://doi.org/10.5281/zenodo.21963250",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21963250",
     "tags": [
       "general",
       "dataset",
@@ -393,19 +519,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.21963251",
+      "doi": "10.5281/zenodo.21963250",
       "year": 2026,
       "publisher": "Zenodo"
     }
   },
   {
-    "id": "datacite-66ccdfff891e92f281d7",
+    "id": "datacite-766eeb7a067735066de0",
     "type": "dataset",
     "domain": "general",
     "name": "INTERDISCIPLINARY DIMENSIONS OF CRIME AND DETECTIVE LITERATURE: CRIMINOLOGY, MEDIA, AND ETHICS",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.24689393",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.24689393",
+    "url": "https://doi.org/10.5281/zenodo.24689392",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24689392",
     "tags": [
       "general",
       "dataset",
@@ -414,19 +540,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.24689393",
+      "doi": "10.5281/zenodo.24689392",
       "year": 2026,
       "publisher": "Zenodo"
     }
   },
   {
-    "id": "datacite-c7324247b494fcd4e29c",
+    "id": "datacite-1b41c7e3608da6903c70",
     "type": "dataset",
     "domain": "general",
     "name": "More interdisciplinary Ph.D. graduates are less frequently placed at top ranking in their disciplines",
     "summary": "Research dataset · figshare (2026).",
-    "url": "https://doi.org/10.6084/m9.figshare.32148256.v1",
-    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32148256.v1",
+    "url": "https://doi.org/10.6084/m9.figshare.32148256",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32148256",
     "tags": [
       "general",
       "dataset",
@@ -435,7 +561,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.6084/m9.figshare.32148256.v1",
+      "doi": "10.6084/m9.figshare.32148256",
       "year": 2026,
       "publisher": "figshare"
     }
@@ -504,13 +630,13 @@
     }
   },
   {
-    "id": "datacite-3496aa93dbc3950a38fa",
+    "id": "datacite-b8dd67cb24e6f5945dea",
     "type": "dataset",
     "domain": "general",
     "name": "Hypergraph Interdisciplinary: networking the Italian academia",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.24536523",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.24536523",
+    "url": "https://doi.org/10.5281/zenodo.24536524",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24536524",
     "tags": [
       "general",
       "dataset",
@@ -519,7 +645,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.24536523",
+      "doi": "10.5281/zenodo.24536524",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -546,13 +672,13 @@
     }
   },
   {
-    "id": "datacite-f4424c4e23392288a1ec",
+    "id": "datacite-ab4e4c66e78595a110b8",
     "type": "dataset",
     "domain": "general",
     "name": "Interdisciplinary collaboration in school mental health: a scoping review",
     "summary": "Research dataset · Taylor & Francis (2026).",
-    "url": "https://doi.org/10.6084/m9.figshare.31399219",
-    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.31399219",
+    "url": "https://doi.org/10.6084/m9.figshare.31399219.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.31399219.v1",
     "tags": [
       "general",
       "dataset",
@@ -561,19 +687,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.6084/m9.figshare.31399219",
+      "doi": "10.6084/m9.figshare.31399219.v1",
       "year": 2026,
       "publisher": "Taylor & Francis"
     }
   },
   {
-    "id": "datacite-7faa260016317c1fcc21",
+    "id": "datacite-2172dc5192c099e4fc15",
     "type": "dataset",
     "domain": "general",
     "name": "The Scholars Got Something To Say: A South-Facing Dataset for Interdisciplinary Hip-Hop Research",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.24449388",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.24449388",
+    "url": "https://doi.org/10.5281/zenodo.23933278",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23933278",
     "tags": [
       "general",
       "dataset",
@@ -582,7 +708,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.24449388",
+      "doi": "10.5281/zenodo.23933278",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -777,13 +903,13 @@
     }
   },
   {
-    "id": "datacite-86b2039442c106749c53",
+    "id": "datacite-c5ab481bcda93eb9371c",
     "type": "dataset",
     "domain": "general",
     "name": "Developing Professional English Competence among First-Year University Students through Interdisciplinary Collaboration between English Language and Specialization Teachers",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.24090357",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.24090357",
+    "url": "https://doi.org/10.5281/zenodo.24090356",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.24090356",
     "tags": [
       "general",
       "dataset",
@@ -792,7 +918,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.24090357",
+      "doi": "10.5281/zenodo.24090356",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -924,13 +1050,13 @@
     }
   },
   {
-    "id": "datacite-a974abf8c9bef6bc5be8",
+    "id": "datacite-0b86005f1d7a7e096b2d",
     "type": "dataset",
     "domain": "general",
     "name": "Data from: From Structure to Mechanisms: An Interdisciplinary Conceptual Framework and TERGMs for Urban Network Evolution",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.21911285",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.21911285",
+    "url": "https://doi.org/10.5281/zenodo.21911286",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21911286",
     "tags": [
       "general",
       "dataset",
@@ -939,7 +1065,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.21911285",
+      "doi": "10.5281/zenodo.21911286",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -1008,13 +1134,13 @@
     }
   },
   {
-    "id": "datacite-f6f02dfa4e981c6777de",
+    "id": "datacite-e082decf84c263a92ce7",
     "type": "dataset",
     "domain": "general",
     "name": "Interdisciplinary research integration survey 2021",
     "summary": "Research dataset · figshare (2021).",
-    "url": "https://doi.org/10.6084/m9.figshare.13994858.v2",
-    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.13994858.v2",
+    "url": "https://doi.org/10.6084/m9.figshare.13994858",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.13994858",
     "tags": [
       "general",
       "dataset",
@@ -1023,7 +1149,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.6084/m9.figshare.13994858.v2",
+      "doi": "10.6084/m9.figshare.13994858",
       "year": 2021,
       "publisher": "figshare"
     }
@@ -1071,13 +1197,13 @@
     }
   },
   {
-    "id": "datacite-2390c05c3449d2b8e1d9",
+    "id": "datacite-945fa9274d49103482b0",
     "type": "dataset",
     "domain": "general",
     "name": "Technology Research Impact and Security Study dataset – underlying data for \"Interdisciplinary consultations to protect science from disinformation\"",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.23527567",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.23527567",
+    "url": "https://doi.org/10.5281/zenodo.23527568",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23527568",
     "tags": [
       "general",
       "dataset",
@@ -1086,19 +1212,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.23527567",
+      "doi": "10.5281/zenodo.23527568",
       "year": 2026,
       "publisher": "Zenodo"
     }
   },
   {
-    "id": "datacite-0dda2aea9c7bf0fd32c6",
+    "id": "datacite-31e22b4c1242d23b3071",
     "type": "dataset",
     "domain": "general",
     "name": "DEVELOPING CRITICAL THINKING COMPETENCE IN MASTER'S STUDENTS SPECIALIZING IN PEDAGOGY THROUGH AN INTERDISCIPLINARY APPROACH",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.23495917",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.23495917",
+    "url": "https://doi.org/10.5281/zenodo.23495918",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23495918",
     "tags": [
       "general",
       "dataset",
@@ -1107,7 +1233,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.23495917",
+      "doi": "10.5281/zenodo.23495918",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -1218,13 +1344,13 @@
     }
   },
   {
-    "id": "datacite-ef8f92a14dffe2bef8f9",
+    "id": "datacite-54d146ef0e51a0298875",
     "type": "dataset",
     "domain": "general",
     "name": "An integrated model for interdisciplinary graduate education",
     "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
-    "url": "https://doi.org/10.3886/e147003v1",
-    "source": "https://api.datacite.org/dois/10.3886/e147003v1",
+    "url": "https://doi.org/10.3886/e147003",
+    "source": "https://api.datacite.org/dois/10.3886/e147003",
     "tags": [
       "general",
       "dataset",
@@ -1233,7 +1359,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.3886/e147003v1",
+      "doi": "10.3886/e147003",
       "year": 2026,
       "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
     }
@@ -1260,13 +1386,13 @@
     }
   },
   {
-    "id": "datacite-418563367307ccad7f76",
+    "id": "datacite-87340ab9e24af5f4f804",
     "type": "dataset",
     "domain": "general",
     "name": "COGNITIVE STYLISTICS AND THE INTERDISCIPLINARY EXPANSION OF MODERN STYLISTIC THEORY",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.23230519",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.23230519",
+    "url": "https://doi.org/10.5281/zenodo.23230518",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.23230518",
     "tags": [
       "general",
       "dataset",
@@ -1275,19 +1401,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.23230519",
+      "doi": "10.5281/zenodo.23230518",
       "year": 2026,
       "publisher": "Zenodo"
     }
   },
   {
-    "id": "datacite-5a15521baad6d98bbd88",
+    "id": "datacite-c6099549004d74c9bc27",
     "type": "dataset",
     "domain": "general",
     "name": "Anonymised Questionnaire Dataset: Prospective Primary Teachers’ Mathematical Meaning-Making Through Interdisciplinary Representations",
     "summary": "Research dataset · figshare (2026).",
-    "url": "https://doi.org/10.6084/m9.figshare.34092996",
-    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34092996",
+    "url": "https://doi.org/10.6084/m9.figshare.34092996.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34092996.v1",
     "tags": [
       "general",
       "dataset",
@@ -1296,19 +1422,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.6084/m9.figshare.34092996",
+      "doi": "10.6084/m9.figshare.34092996.v1",
       "year": 2026,
       "publisher": "figshare"
     }
   },
   {
-    "id": "datacite-ffe960d2956251f55808",
+    "id": "datacite-4750c967c48f630c6fb3",
     "type": "dataset",
     "domain": "general",
     "name": "Additional file 1 of Interdisciplinary modelling approaches for One Health in agri-food systems: a scoping review and conceptual analysis",
     "summary": "Research dataset · figshare (2026).",
-    "url": "https://doi.org/10.6084/m9.figshare.34063809.v1",
-    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34063809.v1",
+    "url": "https://doi.org/10.6084/m9.figshare.34063809",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34063809",
     "tags": [
       "general",
       "dataset",
@@ -1317,7 +1443,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.6084/m9.figshare.34063809.v1",
+      "doi": "10.6084/m9.figshare.34063809",
       "year": 2026,
       "publisher": "figshare"
     }
@@ -1365,13 +1491,13 @@
     }
   },
   {
-    "id": "datacite-feefc4f76cc6458ce145",
+    "id": "datacite-8224a122be20a823aa4d",
     "type": "dataset",
     "domain": "general",
     "name": "Interdisciplinary National Study Investigating Genetics and Health Testing at Work (INSIGHT@Work): Modified Delphi Process, United States, 2020-2025",
     "summary": "Research dataset · ICPSR - Interuniversity Consortium for Political and Social Research (2026).",
-    "url": "https://doi.org/10.3886/icpsr39647.v1",
-    "source": "https://api.datacite.org/dois/10.3886/icpsr39647.v1",
+    "url": "https://doi.org/10.3886/icpsr39647",
+    "source": "https://api.datacite.org/dois/10.3886/icpsr39647",
     "tags": [
       "general",
       "dataset",
@@ -1380,7 +1506,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.3886/icpsr39647.v1",
+      "doi": "10.3886/icpsr39647",
       "year": 2026,
       "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research"
     }
@@ -1449,13 +1575,13 @@
     }
   },
   {
-    "id": "datacite-40d07fc59a360ee0f48b",
+    "id": "datacite-13f173b4d656cc4a78b8",
     "type": "dataset",
     "domain": "general",
     "name": "AI-Powered Pedagogical Agents: An Interdisciplinary Delphi Study",
     "summary": "Research dataset · figshare (2026).",
-    "url": "https://doi.org/10.6084/m9.figshare.34030569",
-    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34030569",
+    "url": "https://doi.org/10.6084/m9.figshare.34030569.v1",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.34030569.v1",
     "tags": [
       "general",
       "dataset",
@@ -1464,7 +1590,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.6084/m9.figshare.34030569",
+      "doi": "10.6084/m9.figshare.34030569.v1",
       "year": 2026,
       "publisher": "figshare"
     }
@@ -1554,27 +1680,6 @@
     }
   },
   {
-    "id": "datacite-8b657d6e84a8c2c9d923",
-    "type": "dataset",
-    "domain": "general",
-    "name": "Pre-service Teachers’ Experiences and Competence Development in AI agent-supported Interdisciplinary Lesson Planning: A Mixed Study",
-    "summary": "Research dataset · Science Data Bank (2026).",
-    "url": "https://doi.org/10.57760/sciencedb.012ou",
-    "source": "https://api.datacite.org/dois/10.57760/sciencedb.012ou",
-    "tags": [
-      "general",
-      "dataset",
-      "doi"
-    ],
-    "pricing": "unknown",
-    "reviewedAt": null,
-    "dataciteSource": {
-      "doi": "10.57760/sciencedb.012ou",
-      "year": 2026,
-      "publisher": "Science Data Bank"
-    }
-  },
-  {
     "id": "datacite-88a6c7eebe467c90e0d6",
     "type": "dataset",
     "domain": "general",
@@ -1596,13 +1701,13 @@
     }
   },
   {
-    "id": "datacite-d556b6a56337a5696484",
+    "id": "datacite-aa5c4ebf67dad6a2e4ea",
     "type": "dataset",
     "domain": "general",
     "name": "Data and reproducibility code for \"Interdisciplinary teaching experience and student satisfaction in postgraduate design education\"",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.22844537",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.22844537",
+    "url": "https://doi.org/10.5281/zenodo.21869166",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21869166",
     "tags": [
       "general",
       "dataset",
@@ -1611,7 +1716,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.22844537",
+      "doi": "10.5281/zenodo.21869166",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -1785,13 +1890,13 @@
     }
   },
   {
-    "id": "datacite-608377bcd7bdf85029bc",
+    "id": "datacite-6c7053893c48524c13f8",
     "type": "dataset",
     "domain": "general",
     "name": "Accessible decision-making capacity evaluations for patients with aphasia: a quality improvement project to develop, implement, and evaluate an online training module for interdisciplinary healthcare providers",
     "summary": "Research dataset · Taylor & Francis (2026).",
-    "url": "https://doi.org/10.6084/m9.figshare.31346193.v1",
-    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.31346193.v1",
+    "url": "https://doi.org/10.6084/m9.figshare.31346193",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.31346193",
     "tags": [
       "general",
       "dataset",
@@ -1800,7 +1905,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.6084/m9.figshare.31346193.v1",
+      "doi": "10.6084/m9.figshare.31346193",
       "year": 2026,
       "publisher": "Taylor & Francis"
     }
@@ -2331,13 +2436,13 @@
     }
   },
   {
-    "id": "datacite-86d6fe694fe90287acdc",
+    "id": "datacite-53af19f3f04d9a82a26e",
     "type": "dataset",
     "domain": "general",
     "name": "Discovery Infrastructures and Interdisciplinary Corpus Reconstruction",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.22135541",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.22135541",
+    "url": "https://doi.org/10.5281/zenodo.22135540",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.22135540",
     "tags": [
       "general",
       "dataset",
@@ -2346,19 +2451,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.22135541",
+      "doi": "10.5281/zenodo.22135540",
       "year": 2026,
       "publisher": "Zenodo"
     }
   },
   {
-    "id": "datacite-9cbb2e48f38617bf173f",
+    "id": "datacite-7bb69b0eaadb7d5ac127",
     "type": "dataset",
     "domain": "general",
     "name": "External validation of four models predicting treatment success after interdisciplinary multimodal pain treatment",
     "summary": "Research dataset · Taylor & Francis (2026).",
-    "url": "https://doi.org/10.6084/m9.figshare.31829836.v1",
-    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.31829836.v1",
+    "url": "https://doi.org/10.6084/m9.figshare.31829836",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.31829836",
     "tags": [
       "general",
       "dataset",
@@ -2367,7 +2472,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.6084/m9.figshare.31829836.v1",
+      "doi": "10.6084/m9.figshare.31829836",
       "year": 2026,
       "publisher": "Taylor & Francis"
     }
@@ -2625,13 +2730,13 @@
     }
   },
   {
-    "id": "datacite-18393cf3724a452158a4",
+    "id": "datacite-1267d008edb67e0787c4",
     "type": "dataset",
     "domain": "general",
     "name": "A Unified Probabilistic Falsifiable Framework (UPFF) for Interdisciplinary Scientific Prediction: Bayesian Hierarchical Modeling, Global Sensitivity Analysis, and Quantitative Falsifiability",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.17850034",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.17850034",
+    "url": "https://doi.org/10.5281/zenodo.21911928",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.21911928",
     "tags": [
       "general",
       "dataset",
@@ -2640,7 +2745,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.17850034",
+      "doi": "10.5281/zenodo.21911928",
       "year": 2026,
       "publisher": "Zenodo"
     }
@@ -2856,13 +2961,13 @@
     }
   },
   {
-    "id": "datacite-d80fb6bc67d022830ef6",
+    "id": "datacite-8345643f9ae3ddc152c2",
     "type": "dataset",
     "domain": "general",
     "name": "Data supporting the PhD thesis: Designing Challenge Based Research and Learning Curriculum for Interdisciplinary and Transdisciplinary Research Competencies in Engineering and Science Education: A Constructivist Educational Design Research",
     "summary": "Research dataset · 4TU.ResearchData (2026).",
-    "url": "https://doi.org/10.4121/05034efb-58a2-4e50-8932-d2baaf1cddd7",
-    "source": "https://api.datacite.org/dois/10.4121/05034efb-58a2-4e50-8932-d2baaf1cddd7",
+    "url": "https://doi.org/10.4121/05034efb-58a2-4e50-8932-d2baaf1cddd7.v1",
+    "source": "https://api.datacite.org/dois/10.4121/05034efb-58a2-4e50-8932-d2baaf1cddd7.v1",
     "tags": [
       "general",
       "dataset",
@@ -2871,7 +2976,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.4121/05034efb-58a2-4e50-8932-d2baaf1cddd7",
+      "doi": "10.4121/05034efb-58a2-4e50-8932-d2baaf1cddd7.v1",
       "year": 2026,
       "publisher": "4TU.ResearchData"
     }
@@ -3024,13 +3129,13 @@
     }
   },
   {
-    "id": "datacite-15d2b13a6b648f323090",
+    "id": "datacite-a72730e87038d1bbbc0f",
     "type": "dataset",
     "domain": "general",
     "name": "Interdisciplinary doctoral students and Bourdieu's theory",
     "summary": "Research dataset · figshare (2026).",
-    "url": "https://doi.org/10.6084/m9.figshare.32330043.v1",
-    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32330043.v1",
+    "url": "https://doi.org/10.6084/m9.figshare.32330043",
+    "source": "https://api.datacite.org/dois/10.6084/m9.figshare.32330043",
     "tags": [
       "general",
       "dataset",
@@ -3039,7 +3144,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.6084/m9.figshare.32330043.v1",
+      "doi": "10.6084/m9.figshare.32330043",
       "year": 2026,
       "publisher": "figshare"
     }
@@ -3465,13 +3570,13 @@
     }
   },
   {
-    "id": "datacite-4320c68ba7937fe403ff",
+    "id": "datacite-eee6af712049d748f1c6",
     "type": "dataset",
     "domain": "general",
     "name": "LINGUOPOEETICS AS AN INTERDISCIPLINARY FIELD : LANGUAGE, MEANING AND AESTHETIC FUNCTION",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.19321916",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.19321916",
+    "url": "https://doi.org/10.5281/zenodo.19321917",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19321917",
     "tags": [
       "general",
       "dataset",
@@ -3480,19 +3585,19 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.19321916",
+      "doi": "10.5281/zenodo.19321917",
       "year": 2026,
       "publisher": "Zenodo"
     }
   },
   {
-    "id": "datacite-e5503120f1b533337a19",
+    "id": "datacite-0626469a6eb625023aad",
     "type": "dataset",
     "domain": "general",
     "name": "DEVELOPING CREATIVE COMPETENCE IN STUDENTS THROUGH INTERDISCIPLINARY PEDAGOGICAL TRAINING",
     "summary": "Research dataset · Zenodo (2026).",
-    "url": "https://doi.org/10.5281/zenodo.19185746",
-    "source": "https://api.datacite.org/dois/10.5281/zenodo.19185746",
+    "url": "https://doi.org/10.5281/zenodo.19185747",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.19185747",
     "tags": [
       "general",
       "dataset",
@@ -3501,7 +3606,7 @@
     "pricing": "unknown",
     "reviewedAt": null,
     "dataciteSource": {
-      "doi": "10.5281/zenodo.19185746",
+      "doi": "10.5281/zenodo.19185747",
       "year": 2026,
       "publisher": "Zenodo"
     }

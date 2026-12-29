@@ -165,7 +165,7 @@
       ]
     },
     "business": {
-      "checkedAt": "2026-12-27T07:11:57.151Z",
+      "checkedAt": "2026-12-29T09:05:23.391Z",
       "indexed": 1000,
       "topics": [
         "T14185",
@@ -401,7 +401,7 @@
       ]
     },
     "environment": {
-      "checkedAt": "2026-12-27T07:13:09.501Z",
+      "checkedAt": "2026-12-29T09:05:44.387Z",
       "indexed": 1000,
       "topics": [
         "T10895",
@@ -653,7 +653,7 @@
       ]
     },
     "health": {
-      "checkedAt": "2026-12-27T07:14:25.966Z",
+      "checkedAt": "2026-12-29T09:05:57.133Z",
       "indexed": 1000,
       "topics": [
         "T10038",
@@ -883,8 +883,8 @@
       ]
     },
     "productivity": {
-      "checkedAt": "2026-12-27T07:15:42.908Z",
-      "indexed": 999,
+      "checkedAt": "2026-12-29T09:06:08.400Z",
+      "indexed": 1000,
       "topics": [
         "T10395",
         "T10068",
@@ -1060,6 +1060,6 @@
       ]
     }
   },
-  "indexed": 32998,
+  "indexed": 32999,
   "scope": "DOI-bearing non-retracted articles, sampled by citation count from diverse topic filters. Metadata only; OpenAlex CC0."
 }
