@@ -6314,6 +6314,13 @@
     "prefix": "iana-media-media-"
   },
   {
+    "id": "izzy-mobile",
+    "file": "izzy-mobile.json.gz",
+    "domain": "mobile",
+    "source": "izzyondroid",
+    "prefix": "izzy-app-"
+  },
+  {
     "id": "jpl-small-bodies",
     "file": "jpl-small-bodies.json.gz",
     "domain": "astronomy",

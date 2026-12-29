@@ -1,5 +1,6 @@
 import base64, hashlib, os, pathlib, re, shutil, subprocess, sys, tempfile, zipfile
-PIN = "43238D512C1E5EB2D6569F4A3AFBF5523418B82E0A3ED1552770ABB9A9C9CCAB"
+PIN = sys.argv[2].upper() if len(sys.argv)>2 else "43238D512C1E5EB2D6569F4A3AFBF5523418B82E0A3ED1552770ABB9A9C9CCAB"
+if not re.fullmatch(r"[A-F0-9]{64}", PIN): raise ValueError("Invalid signing key fingerprint")
 openssl = shutil.which("openssl") or (r"C:\Program Files\Git\usr\bin\openssl.exe" if os.name == "nt" else None)
 if not openssl: raise RuntimeError("OpenSSL is required to verify the F-Droid index signature")
 def digest(b): return base64.b64encode(hashlib.sha256(b).digest()).decode()

@@ -1,4 +1,5 @@
 export const SOURCES = {
+  izzyondroid:'IzzyOnDroid Android repository',
   jplsmallbodies:'NASA/JPL Small-Body DataBase',
   cleveland:'Cleveland Museum of Art Open Access',
   openfootball:'OpenFootball public-domain datasets',
@@ -43,6 +44,7 @@ export const SOURCES = {
   worldbank:'World Bank', worldbankprojects:'World Bank Projects', census:'U.S. Census Bureau', openlibrary:'Open Library', eudata:'European data portal', federalregister:'Federal Register', met:'Metropolitan Museum of Art', fooddata:'USDA FoodData Central', glottolog:'Glottolog', geonames:'GeoNames', wikidata:'Wikidata', curated:'Curated lists', community:'Other submissions'
 };
 export function sourceKind(entry) {
+  if (entry.izzySource) return 'izzyondroid';
   if (entry.jplSource) return 'jplsmallbodies';
   if (entry.clevelandSource) return 'cleveland';
   if (entry.openFootballSource) return 'openfootball';

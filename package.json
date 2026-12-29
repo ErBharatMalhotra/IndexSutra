@@ -95,7 +95,8 @@
     "import:eia": "node scripts/import-eia.js",
     "import:openfootball": "node scripts/import-openfootball.js",
     "import:cleveland": "node scripts/import-cleveland-art.js",
-    "import:jpl-small-bodies": "node scripts/import-jpl-small-bodies.js"
+    "import:jpl-small-bodies": "node scripts/import-jpl-small-bodies.js",
+    "import:izzy": "node scripts/import-izzy.js"
   },
   "devDependencies": {
     "fflate": "^0.8.4",

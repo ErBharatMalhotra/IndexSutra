@@ -1,5 +1,14 @@
 # Coverage and evidence
 
+## IzzyOnDroid
+
+The [IzzyOnDroid repository](https://apt.izzysoft.de/fdroid/repo) supplies signed
+Android app metadata. The importer verifies the repository signature against
+the [published fingerprint](https://carmel.qumran.org/repo/info), then checks the
+index SHA-256 and size. Package IDs already in the F-Droid snapshot are excluded.
+App licenses vary and are recorded as declared. No APKs are copied. Run
+`npm run import:izzy -- --refresh` for the weekly check. Python and OpenSSL are required.
+
 ## NASA/JPL small bodies
 
 The [SBDB Query API](https://ssd-api.jpl.nasa.gov/doc/sbdb_query.html) supplies
