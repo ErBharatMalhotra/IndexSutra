@@ -45,7 +45,9 @@ if (changes.length && token) {
     const git=(...args)=>run('git',['-c','credential.helper=','-c','credential.helper=!gh auth git-credential',...args],dir);
     if (git('status','--porcelain')) throw Error('Dirty data checkout: '+repo.repository);
     const branch='automation/catalog-'+(process.env.GITHUB_RUN_ID || Date.now())+'-'+(process.env.GITHUB_RUN_ATTEMPT || '1');
-    git('switch','-c',branch);
+    git('fetch','origin','main');
+    if(git('rev-parse','HEAD^{tree}')!==git('rev-parse','FETCH_HEAD^{tree}')) throw Error('Data main differs from pinned snapshot: '+repo.repository);
+    git('switch','-c',branch,'FETCH_HEAD');
     for (const p of changed) await copyFile(join(root,'data/indexes',p.file),join(dir,'packs',p.file));
     for (const p of removed) {
       if (!/^[a-z0-9-]+\.json\.gz$/.test(p.file)) throw Error('Invalid removed pack');
