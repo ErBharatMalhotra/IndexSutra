@@ -374,7 +374,7 @@ function packOverlays() {
   if (pack) {
     const [rows,overlays]=await Promise.all([loadPack(pack),packOverlays()]);
     const entry=rows.find(e=>e.id===id);
-    return entry ? {...entry,...overlays[id]} : undefined;
+    return entry && !overlays[id]?.unavailable ? {...entry,...overlays[id]} : undefined;
   }
   const bucket = resourceBucket(id);
   if (!shardCache.has(bucket)) shardCache.set(bucket,(async () => {

@@ -58,3 +58,11 @@ Available tools are `search_resources`, `get_resource`, `list_categories` and `l
 
 The catalog search also matches IndexSutra IDs and recorded source identifiers, including DOI, ClinicalTrials.gov, ROR, RFC, OpenAlex and Open Library identifiers. Use the identifier as the `q` parameter. Search uses the metadata recorded in the snapshot and does not resolve external URLs.
 
+## Packed API v3 visibility
+
+The v3 manifest lists raw pack `count` and published `visibleCount`. The
+site-root-relative `overlays` URL points to a gzip JSON object keyed by resource
+ID. Apply each overlay to its raw record and omit records with
+`unavailable: true`. The source snapshot remains intact for provenance. The
+manifest total and website search count only visible records.
+

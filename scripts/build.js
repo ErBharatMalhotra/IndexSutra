@@ -122,7 +122,7 @@ await write('api/v2/manifest.json',json({version:2,total:legacyEntries.length+vi
   base:{count:legacyEntries.length,path:'../v1/resources.json'},
   delta:{count:virtualEntries.length,hash:'fnv1a32-high-byte',shards}}));
 await write('api/v3/manifest.json',json({version:3,total:packed.total,
-  base:'../v2/manifest.json',packUrlsRelativeTo:'site-root',packs}));
+  base:'../v2/manifest.json',packUrlsRelativeTo:'site-root',overlays:'data/pack-overlays.json.gz',packs}));
 let base = process.env.INDEXSUTRA_SITE_URL || '';
 if (base) {
   const url = new URL(base);

@@ -52,7 +52,7 @@ test('built site and read-only HTTP API serve the same catalog', async () => {
     assert.equal(manifest.base.count,all.count);
     const v3 = await (await get('/api/v3/manifest.json')).json();
     assert.equal(shards.reduce((n,shard) => n+shard.length,0),manifest.total);
-    assert.equal(v3.total,manifest.total + v3.packs.reduce((n,p) => n+p.count,0));
+    assert.equal(v3.total,manifest.total + v3.packs.reduce((n,p) => n+(p.visibleCount ?? p.count),0));
     if (v3.packs.length) {
       const pack=v3.packs[0];
       const response=await get('/packs/' + pack.file);

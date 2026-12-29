@@ -48,9 +48,10 @@ async function search(filters, limit, signal, progress) {
       ? null : json(p.url,signal,true)));
     for (let j=0;j<batch.length;j++) {
       const pack=batch[j], rows=shards[j];
-      if (rows===null) { total+=pack.count; continue; }
+      if (rows===null) { total+=pack.visibleCount ?? pack.count; continue; }
       if (!Array.isArray(rows) || rows.length!==pack.count) throw Error('Invalid catalog pack '+pack.id);
-      consume(rows.map((row,index)=>packSearchRow({...row,...overlays[row.id]},pack,index)));
+      consume(rows.flatMap((row,index)=>overlays[row.id]?.unavailable ? [] :
+        [packSearchRow({...row,...overlays[row.id]},pack,index)]));
     }
     done+=shards.length; progress(done,steps);
   }
