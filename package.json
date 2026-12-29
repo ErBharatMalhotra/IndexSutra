@@ -89,6 +89,7 @@
     "import:wikimedia-pages": "node scripts/import-wikimedia-pages.js",
     "import:fdroid": "node scripts/import-fdroid.js",
     "import:hugging-face": "node scripts/import-hugging-face.js",
+    "import:npm-packages": "node scripts/import-npm-packages.js",
     "import:iana": "node scripts/import-iana.js",
     "import:socrata": "node scripts/import-socrata.js",
     "import:eia": "node scripts/import-eia.js"

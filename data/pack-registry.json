@@ -8302,6 +8302,125 @@
     "prefix": "mesh-c"
   },
   {
+    "id": "npm-ai",
+    "file": "npm-ai.json.gz",
+    "domain": "ai",
+    "source": "npmpackages",
+    "prefix": "npm-ai-"
+  },
+  {
+    "id": "npm-business",
+    "file": "npm-business.json.gz",
+    "domain": "business",
+    "source": "npmpackages",
+    "prefix": "npm-business-"
+  },
+  {
+    "id": "npm-data",
+    "file": "npm-data.json.gz",
+    "domain": "data",
+    "source": "npmpackages",
+    "prefix": "npm-data-"
+  },
+  {
+    "id": "npm-design",
+    "file": "npm-design.json.gz",
+    "domain": "design",
+    "source": "npmpackages",
+    "prefix": "npm-design-"
+  },
+  {
+    "id": "npm-development",
+    "file": "npm-development.json.gz",
+    "domain": "development",
+    "source": "npmpackages",
+    "prefix": "npm-development-"
+  },
+  {
+    "id": "npm-education",
+    "file": "npm-education.json.gz",
+    "domain": "education",
+    "source": "npmpackages",
+    "prefix": "npm-education-"
+  },
+  {
+    "id": "npm-engineering",
+    "file": "npm-engineering.json.gz",
+    "domain": "engineering",
+    "source": "npmpackages",
+    "prefix": "npm-engineering-"
+  },
+  {
+    "id": "npm-finance",
+    "file": "npm-finance.json.gz",
+    "domain": "finance",
+    "source": "npmpackages",
+    "prefix": "npm-finance-"
+  },
+  {
+    "id": "npm-food",
+    "file": "npm-food.json.gz",
+    "domain": "food",
+    "source": "npmpackages",
+    "prefix": "npm-food-"
+  },
+  {
+    "id": "npm-gaming",
+    "file": "npm-gaming.json.gz",
+    "domain": "gaming",
+    "source": "npmpackages",
+    "prefix": "npm-gaming-"
+  },
+  {
+    "id": "npm-infrastructure",
+    "file": "npm-infrastructure.json.gz",
+    "domain": "infrastructure",
+    "source": "npmpackages",
+    "prefix": "npm-infrastructure-"
+  },
+  {
+    "id": "npm-languages",
+    "file": "npm-languages.json.gz",
+    "domain": "languages",
+    "source": "npmpackages",
+    "prefix": "npm-languages-"
+  },
+  {
+    "id": "npm-media",
+    "file": "npm-media.json.gz",
+    "domain": "media",
+    "source": "npmpackages",
+    "prefix": "npm-media-"
+  },
+  {
+    "id": "npm-mobile",
+    "file": "npm-mobile.json.gz",
+    "domain": "mobile",
+    "source": "npmpackages",
+    "prefix": "npm-mobile-"
+  },
+  {
+    "id": "npm-productivity",
+    "file": "npm-productivity.json.gz",
+    "domain": "productivity",
+    "source": "npmpackages",
+    "prefix": "npm-productivity-"
+  },
+  {
+    "id": "npm-science",
+    "file": "npm-science.json.gz",
+    "domain": "science",
+    "source": "npmpackages",
+    "prefix": "npm-science-"
+  },
+  {
+    "id": "npm-security",
+    "file": "npm-security.json.gz",
+    "domain": "security",
+    "source": "npmpackages",
+    "prefix": "npm-security-"
+  },
+  {
     "id": "nvd-2002",
     "file": "nvd-2002.json.gz",
     "domain": "security",
