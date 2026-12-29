@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-29T09:09:10.485Z",
-  "cursor": "2026-12-01T00:59:29.786693Z",
-  "indexed": 33865,
+  "checkedAt": "2026-12-29T15:10:11.376Z",
+  "cursor": "2026-12-01T19:36:44.007213Z",
+  "indexed": 41637,
   "scope": "Go proxy index since the initial 30-day window; up to 50 pages per run. One most recently observed version per module, not necessarily latest release."
 }

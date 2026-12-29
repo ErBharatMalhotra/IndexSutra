@@ -397,7 +397,7 @@
   {
     "repo": "mthcht/awesome-lists",
     "domain": "general",
-    "revision": "8a38396cb9c9659bea43f5b20591d6066ea39eb3",
+    "revision": "78e00c3de22d6b44008f9af27f0dc6edd4e272fe",
     "license": "MIT",
     "notice": "third-party/curated/mthcht--awesome-lists-LICENSE.txt",
     "found": 660,
@@ -407,7 +407,7 @@
   {
     "repo": "YSGStudyHards/Awesome-Tools",
     "domain": "general",
-    "revision": "dbc09c50e0ac27bebdf66b472bd171affb83da85",
+    "revision": "de5a46226d1d57d416abd8002db6747968812324",
     "license": "MIT",
     "notice": "third-party/curated/YSGStudyHards--Awesome-Tools-LICENSE.txt",
     "found": 1,
@@ -497,7 +497,7 @@
   {
     "repo": "gmh5225/awesome-game-security",
     "domain": "security",
-    "revision": "6ffd280777f697343d13ec494d2431b395b3357d",
+    "revision": "ad2a3f763ff3885110c5ec069cc885755077ad1e",
     "license": "MIT",
     "notice": "third-party/curated/gmh5225--awesome-game-security-LICENSE.txt",
     "found": 85,

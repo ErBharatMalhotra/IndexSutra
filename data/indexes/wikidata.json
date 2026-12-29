@@ -254726,6 +254726,28 @@
     }
   },
   {
+    "id": "wikidata-q143286430",
+    "type": "website",
+    "domain": "lifestyle",
+    "virtual": true,
+    "name": "DUAL",
+    "summary": "fitness creator platform and training app by DUAL Fitness App Pty Ltd",
+    "url": "https://dual.fit/",
+    "source": "https://www.wikidata.org/wiki/Q143286430",
+    "tags": [
+      "lifestyle",
+      "wikidata"
+    ],
+    "pricing": "unknown",
+    "reviewedAt": null,
+    "wikidataSource": {
+      "item": "Q143286430",
+      "class": "Q25104632",
+      "checkedAt": "2026-12-29",
+      "license": "CC0-1.0"
+    }
+  },
+  {
     "id": "wikidata-q25377472",
     "type": "website",
     "domain": "lifestyle",
