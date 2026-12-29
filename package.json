@@ -93,7 +93,8 @@
     "import:iana": "node scripts/import-iana.js",
     "import:socrata": "node scripts/import-socrata.js",
     "import:eia": "node scripts/import-eia.js",
-    "import:openfootball": "node scripts/import-openfootball.js"
+    "import:openfootball": "node scripts/import-openfootball.js",
+    "import:cleveland": "node scripts/import-cleveland-art.js"
   },
   "devDependencies": {
     "fflate": "^0.8.4",

@@ -679,6 +679,13 @@
     "prefix": "ccarticle-travel-"
   },
   {
+    "id": "cleveland-artworks",
+    "file": "cleveland-artworks.json.gz",
+    "domain": "arts",
+    "source": "cleveland",
+    "prefix": "cleveland-art-"
+  },
+  {
     "id": "cran-agriculture",
     "file": "cran-agriculture.json.gz",
     "domain": "agriculture",

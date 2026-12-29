@@ -1,5 +1,14 @@
 # Coverage and evidence
 
+## Cleveland Museum of Art
+
+The [Cleveland Open Access dataset](https://www.clevelandart.org/open-access)
+provides CC0 metadata. IndexSutra streams the [official repository](https://github.com/ClevelandMuseumArt/openaccess)
+and indexes CC0-designated artworks with accession numbers. The manifest records
+the source commit, byte count and SHA-256. Images and essays are excluded and
+image rights should be checked separately. Run `npm run import:cleveland -- --refresh`
+for the weekly source check.
+
 ## OpenFootball
 
 The [OpenFootball JSON repository](https://github.com/openfootball/football.json)
