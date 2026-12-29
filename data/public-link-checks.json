@@ -137848,5 +137848,530 @@
     "url": "https://www.wikidata.org/wiki/Q116180210",
     "status": 200,
     "checkedAt": "2026-12-29"
+  },
+  "openalex-arts-t13150": {
+    "url": "https://openalex.org/T13150",
+    "status": 301,
+    "checkedAt": "2026-12-29"
+  },
+  "oawork-arts-bfed5a8c362f967b42c8": {
+    "url": "https://doi.org/10.2307/2801433",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "apisguru-business-d123d7ef8072a98dfb00": {
+    "url": "https://api.apis.guru/v2/specs/ebay.com/sell-negotiation/v1.1.0/openapi.json",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "cran-business-ba0fb56f0b9bc3215b8d": {
+    "url": "https://cran.r-project.org/web/packages/BMA/index.html",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "olwork-design-ol44764149w": {
+    "url": "https://openlibrary.org/works/OL44764149W",
+    "status": 303,
+    "checkedAt": "2026-12-29"
+  },
+  "gomod-development-3-3c2595900e9bc8d13221e766": {
+    "url": "https://pkg.go.dev/github.com/altessa-s/go-aip/backend/mongo",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "brew-development-63ea429e27299154": {
+    "url": "https://formulae.brew.sh/formula/lzsa",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "amo-development-3008609": {
+    "url": "https://addons.mozilla.org/firefox/addon/discord-tokens/",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "canada-business-dataset-53194277-7f62-4a20-8c83-c943bdf57c2b": {
+    "url": "https://open.canada.ca/data/en/dataset/53194277-7f62-4a20-8c83-c943bdf57c2b",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "socrata-design-81f21a088349c91794bde959": {
+    "url": "https://data.brla.gov/d/qm9w-ytji",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "oajournal-arts-s4210181877": {
+    "url": "https://openalex.org/S4210181877",
+    "status": 301,
+    "checkedAt": "2026-12-29"
+  },
+  "oawork-design-864ca746bcd85724f5c8": {
+    "url": "https://doi.org/10.2217/pmt.10.15",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "debian-gaming-xpat2-8833fe6c9e6c": {
+    "url": "https://packages.debian.org/trixie/xpat2",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "crate-gaming-f-568670": {
+    "url": "https://crates.io/crates/pronto-graphics",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "amo-general-801946": {
+    "url": "https://addons.mozilla.org/firefox/addon/smartup/",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "olwork-languages-ol38814025w": {
+    "url": "https://openlibrary.org/works/OL38814025W",
+    "status": 303,
+    "checkedAt": "2026-12-29"
+  },
+  "ccarticle-gaming-34123d7a3696634b8392": {
+    "url": "https://doi.org/10.3389/fnagi.2025.1756970",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "doajjournal-general-s2737189844": {
+    "url": "https://openalex.org/S2737189844",
+    "status": 301,
+    "checkedAt": "2026-12-29"
+  },
+  "wdentity-languages-a-q25474080": {
+    "url": "https://www.wikidata.org/wiki/Q25474080",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "socrata-languages-4b6dffdb8e8409eca7589957": {
+    "url": "https://data.wa.gov/d/g4qj-yi5j",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "debian-general-sitesummary-client-6c82e9be7e06": {
+    "url": "https://packages.debian.org/trixie/sitesummary-client",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "brew-productivity-62f00791c502b070": {
+    "url": "https://formulae.brew.sh/cask/bloom",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "olwork-media-ol43446430w": {
+    "url": "https://openlibrary.org/works/OL43446430W",
+    "status": 303,
+    "checkedAt": "2026-12-29"
+  },
+  "socrata-media-932808d67b9090ba656bca3f": {
+    "url": "https://transparencyarchive.michigan.gov/d/jj79-k6bq",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "apisguru-security-8281d88f9b8af8924c3d": {
+    "url": "https://api.apis.guru/v2/specs/patrowl.local/1.0.0/openapi.json",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "doajjournal-productivity-s4306526401": {
+    "url": "https://openalex.org/S4306526401",
+    "status": 301,
+    "checkedAt": "2026-12-29"
+  },
+  "oawork-media-1f05ff567015641c57d0": {
+    "url": "https://doi.org/10.1111/j.1083-6101.2007.00379.x",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "debian-productivity-fcitx-table-wanfeng-547209335849": {
+    "url": "https://packages.debian.org/trixie/fcitx-table-wanfeng",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "crate-security-4-2099536": {
+    "url": "https://crates.io/crates/axum-oidc-client",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "apisguru-ai-87e796389478efa81cb7": {
+    "url": "https://api.apis.guru/v2/specs/datumbox.com/1.0/openapi.json",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "socrata-ai-71e9864970d739ed9fbb814a": {
+    "url": "https://data.ct.gov/d/8kut-uzcx",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "ccarticle-security-3ec4f4f35fa33a4c202f": {
+    "url": "https://doi.org/10.3390/a15060211",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "canada-data-dataset-bd7557a0-d1a2-464d-8999-92493d279930": {
+    "url": "https://open.canada.ca/data/en/dataset/bd7557a0-d1a2-464d-8999-92493d279930",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "openalex-education-t13081": {
+    "url": "https://openalex.org/T13081",
+    "status": 301,
+    "checkedAt": "2026-12-29"
+  },
+  "wdentity-ai-2-q142293001": {
+    "url": "https://www.wikidata.org/wiki/Q142293001",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "unesco-heritage-geography-455": {
+    "url": "https://whc.unesco.org/en/list/455/",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "oawork-education-c2447908e81fe1980a20": {
+    "url": "https://doi.org/10.3102/00028312037002479",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "apisguru-data-4eea9e2f34e75d33ef8e": {
+    "url": "https://api.apis.guru/v2/specs/cybertaxonomy.eu/1.0/swagger.json",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "oajournal-education-s7407065833": {
+    "url": "https://openalex.org/S7407065833",
+    "status": 301,
+    "checkedAt": "2026-12-29"
+  },
+  "canada-finance-dataset-33ee0fd0-2796-4f9d-aba7-50c351a56122": {
+    "url": "https://open.canada.ca/data/en/dataset/33ee0fd0-2796-4f9d-aba7-50c351a56122",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "cran-finance-31ab3be6669c7d9d4b65": {
+    "url": "https://cran.r-project.org/web/packages/IBMPopSim/index.html",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "cran-data-3b79e1308435c157fdde": {
+    "url": "https://cran.r-project.org/web/packages/ergmito/index.html",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "wdentity-geography-2-q7056805": {
+    "url": "https://www.wikidata.org/wiki/Q7056805",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "apisguru-finance-1d6c29924062b8f42cc4": {
+    "url": "https://api.apis.guru/v2/specs/adyen.com/CheckoutUtilityService/1/openapi.json",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "oawork-mobile-c78c370c152afc697945": {
+    "url": "https://doi.org/10.1109/tac.2007.904277",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "wbcat-transport-00677756cb9426105cb541e6": {
+    "url": "https://data.worldbank.org/indicator/LP.LPI.OVRL.RK.ZS?source=66",
+    "status": 403,
+    "checkedAt": "2026-12-29"
+  },
+  "cran-infrastructure-3ba9bbbf57acd6235aa6": {
+    "url": "https://cran.r-project.org/web/packages/poLCA/index.html",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "canada-infrastructure-dataset-1d31d0dc-ed33-5734-8867-da75d67797d1": {
+    "url": "https://open.canada.ca/data/en/dataset/1d31d0dc-ed33-5734-8867-da75d67797d1",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "apisguru-geography-05d2639e2712bd0fcdce": {
+    "url": "https://api.apis.guru/v2/specs/staging-ecotaco.com/1.0.0/openapi.json",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "wbcat-engineering-60a74918bbe4bda58914e380": {
+    "url": "https://data.worldbank.org/indicator/IS.VEH.ROAD.K1?source=11",
+    "status": 403,
+    "checkedAt": "2026-12-29"
+  },
+  "ietf-rfc-mobile-3002": {
+    "url": "https://www.rfc-editor.org/info/rfc3002/",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "openalex-health-t10598": {
+    "url": "https://openalex.org/T10598",
+    "status": 301,
+    "checkedAt": "2026-12-29"
+  },
+  "wdentity-transport-9-q55616342": {
+    "url": "https://www.wikidata.org/wiki/Q55616342",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "oawork-health-38a3b074840438d7ebbd": {
+    "url": "https://doi.org/10.1021/jm9602928",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "apisguru-infrastructure-21e1e7dbe8f54b2640e9": {
+    "url": "https://api.apis.guru/v2/specs/azure.com/blockchain/2018-06-01-preview/swagger.json",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "canada-engineering-dataset-2beb4093-9701-5b85-9438-a7e8cbc5f47e": {
+    "url": "https://open.canada.ca/data/en/dataset/2beb4093-9701-5b85-9438-a7e8cbc5f47e",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "wdentity-engineering-0-q1524579": {
+    "url": "https://www.wikidata.org/wiki/Q1524579",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "cran-science-8e324781d50e9ee608c7": {
+    "url": "https://cran.r-project.org/web/packages/hms/index.html",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "oajournal-health-s2764689668": {
+    "url": "https://openalex.org/S2764689668",
+    "status": 301,
+    "checkedAt": "2026-12-29"
+  },
+  "wdentity-agriculture-9-q17219741": {
+    "url": "https://www.wikidata.org/wiki/Q17219741",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "canada-science-dataset-ad88dadb-9286-4550-aaf5-e8bc9a2adaed": {
+    "url": "https://open.canada.ca/data/en/dataset/ad88dadb-9286-4550-aaf5-e8bc9a2adaed",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "crate-science-7-2917046": {
+    "url": "https://crates.io/crates/mathverse-core",
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "ukdata-agriculture-dataset-170f9ad7-89c0-47d5-8a40-72c16be0854b": {
+    "url": "https://www.data.gov.uk/dataset/170f9ad7-89c0-47d5-8a40-72c16be0854b/2014-2014-centre-for-environment-fisheries-aquaculture-science-cefas-south-falls-disposal-2015",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "apisguru-transport-fede23fae00a03568945": {
+    "url": "https://api.apis.guru/v2/specs/wmata.com/incidents/1.0/swagger.json",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "socrata-biology-73b67d035215bd2942e9be23": {
+    "url": "https://data.delaware.gov/d/d6e9-w6dv",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "olwork-mobile-ol44520575w": {
+    "url": "https://openlibrary.org/works/OL44520575W",
+    "status": "network-error",
+    "checkedAt": "2026-12-29"
+  },
+  "uniprot-q58629": {
+    "url": "https://www.uniprot.org/uniprotkb/Q58629/entry",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "socrata-agriculture-96406be7e527cded835dfe60": {
+    "url": "https://data.pa.gov/d/m9jv-zv4k",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "wdentity-energy-6-q131429270": {
+    "url": "https://www.wikidata.org/wiki/Q131429270",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "unesco-heritage-environment-1186": {
+    "url": "https://whc.unesco.org/en/list/1186/",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "ukdata-biology-dataset-2b89ad59-e650-4eca-b974-19dda42a8572": {
+    "url": "https://www.data.gov.uk/dataset/2b89ad59-e650-4eca-b974-19dda42a8572/maritime-cliff-and-slope-habitat-network",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "socrata-energy-4a9c4e4be524dba0a35abf7c": {
+    "url": "https://opendata.howardcountymd.gov/d/d44y-g22e",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "wdentity-environment-8-q1666801": {
+    "url": "https://www.wikidata.org/wiki/Q1666801",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "socrata-food-a16b062329295cc279bfdab1": {
+    "url": "https://data.cdc.gov/d/x66v-w5ka",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "doajjournal-government-s4210170450": {
+    "url": "https://openalex.org/S4210170450",
+    "status": 301,
+    "checkedAt": "2026-12-29"
+  },
+  "usgs-earthquake-2000-usp0009ks6": {
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/usp0009ks6",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "ukdata-energy-dataset-edc54596-5c60-464b-816f-fc08e4d59884": {
+    "url": "https://www.data.gov.uk/dataset/edc54596-5c60-464b-816f-fc08e4d59884/telecoms-ai-synthetic-datasets-for-energy-optimisation-in-stadium-private-5g-networks",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "ukdata-environment-dataset-cda44778-9522-4923-bad6-c5d0c741c0f7": {
+    "url": "https://www.data.gov.uk/dataset/cda44778-9522-4923-bad6-c5d0c741c0f7/tree-preservation-order-areas",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "oawork-history-80bc3c1116af5400bdd7": {
+    "url": "https://doi.org/10.1126/science.122.3166.415.b",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "openalex-government-t10628": {
+    "url": "https://openalex.org/T10628",
+    "status": 301,
+    "checkedAt": "2026-12-29"
+  },
+  "ukdata-food-dataset-3c41443c-20df-4e77-9af6-62e6c56c2c90": {
+    "url": "https://www.data.gov.uk/dataset/3c41443c-20df-4e77-9af6-62e6c56c2c90/r-script-for-modelling-framework-to-quantify-the-risk-of-amr-exposure-via-food-products",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "oajournal-government-s4306508606": {
+    "url": "https://openalex.org/S4306508606",
+    "status": 301,
+    "checkedAt": "2026-12-29"
+  },
+  "oawork-law-a478266e7e77f6c577fc": {
+    "url": "https://doi.org/10.2307/974990",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "ukdata-geology-dataset-0d6b880b-fa9c-4dfe-8a4e-7017fc772b78": {
+    "url": "https://www.data.gov.uk/dataset/0d6b880b-fa9c-4dfe-8a4e-7017fc772b78/bedrock-polygon4",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "olwork-food-ol3921952w": {
+    "url": "https://openlibrary.org/works/OL3921952W",
+    "status": "network-error",
+    "checkedAt": "2026-12-29"
+  },
+  "oajournal-history-s5407049355": {
+    "url": "https://openalex.org/S5407049355",
+    "status": 301,
+    "checkedAt": "2026-12-29"
+  },
+  "socrata-lifestyle-52bae67d6f38e9c8c3feee7a": {
+    "url": "https://data.delaware.gov/d/ever-58ni",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "olwork-geology-ol4216801w": {
+    "url": "https://openlibrary.org/works/OL4216801W",
+    "status": "network-error",
+    "checkedAt": "2026-12-29"
+  },
+  "ukdata-lifestyle-dataset-43a19c63-ecf3-47e7-82d6-869f6e9b4628": {
+    "url": "https://www.data.gov.uk/dataset/43a19c63-ecf3-47e7-82d6-869f6e9b4628/analysis-two-tier-general-migrants",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "oawork-sports-86605edfcc951370f031": {
+    "url": "https://doi.org/10.1080/01621459.1993.10476395",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "oajournal-law-s4210181685": {
+    "url": "https://openalex.org/S4210181685",
+    "status": 301,
+    "checkedAt": "2026-12-29"
+  },
+  "oawork-travel-a2e1d74ec2ffe5c7d5be": {
+    "url": "https://doi.org/10.1016/s0160-7383(02)00034-8",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "openalex-sports-t11674": {
+    "url": "https://openalex.org/T11674",
+    "status": 301,
+    "checkedAt": "2026-12-29"
+  },
+  "ror-reading-org-01dxemz65": {
+    "url": "https://ror.org/01dxemz65",
+    "status": 429,
+    "checkedAt": "2026-12-29"
+  },
+  "olwork-history-ol19341062w": {
+    "url": "https://openlibrary.org/works/OL19341062W",
+    "status": "network-error",
+    "checkedAt": "2026-12-29"
+  },
+  "wdentity-reading-c-q112872963": {
+    "url": "https://www.wikidata.org/wiki/Q112872963",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "oajournal-sports-s49327401": {
+    "url": "https://openalex.org/S49327401",
+    "status": 301,
+    "checkedAt": "2026-12-29"
+  },
+  "socrata-reading-bbb9c3171b75459766b9dce8": {
+    "url": "https://data.colorado.gov/d/b7zn-sry4",
+    "status": 302,
+    "checkedAt": "2026-12-29"
+  },
+  "olwork-law-ol45651702w": {
+    "url": "https://openlibrary.org/works/OL45651702W",
+    "status": "network-error",
+    "checkedAt": "2026-12-29"
+  },
+  "debian-astronomy-starlink-pal-java-doc-79274e35a3fd": {
+    "url": "https://packages.debian.org/trixie/starlink-pal-java-doc",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "oajournal-travel-s4210175431": {
+    "url": "https://openalex.org/S4210175431",
+    "status": 301,
+    "checkedAt": "2026-12-29"
+  },
+  "wdentity-astronomy-1-q115217732": {
+    "url": "https://www.wikidata.org/wiki/Q115217732",
+    "status": 200,
+    "checkedAt": "2026-12-29"
+  },
+  "olwork-lifestyle-ol26807277w": {
+    "url": "https://openlibrary.org/works/OL26807277W",
+    "status": "network-error",
+    "checkedAt": "2026-12-29"
+  },
+  "olwork-travel-ol23287137w": {
+    "url": "https://openlibrary.org/works/OL23287137W",
+    "status": "network-error",
+    "checkedAt": "2026-12-29"
+  },
+  "olwork-astronomy-ol15330577w": {
+    "url": "https://openlibrary.org/works/OL15330577W",
+    "status": "network-error",
+    "checkedAt": "2026-12-29"
   }
 }

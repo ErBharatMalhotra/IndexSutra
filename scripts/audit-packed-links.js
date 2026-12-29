@@ -21,16 +21,17 @@ const selected=[];
 for(let [domain,packs] of groups){
  const day=Math.floor(Date.parse(today)/86400000);
  packs=orderedAuditPacks(packs,day);
+ const sources=new Set();
  for(const p of packs){
+  if(sources.has(p.source))continue;
   const rows=JSON.parse(gunzipSync(await readFile(join(root,'data/indexes',p.file))));
   const start=score(p.id)%rows.length;
-  let candidate=null;
   for(let i=0;i<rows.length;i++){
    const row=rows[(start+i)%rows.length],url=checkableUrl(row.url),previous=checks[row.id];
    if(!url || (previous?.url===row.url && Date.now()-Date.parse(previous.checkedAt)<30*86400000))continue;
-   candidate={row,url,domain};break;
+   selected.push({row,url,domain});sources.add(p.source);break;
   }
-  if(candidate){selected.push(candidate);break;}
+  if(sources.size>=3)break;
  }
 }
 const hostTimes=new Map();let cursor=0;
