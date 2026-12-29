@@ -884,7 +884,7 @@
     },
     "productivity": {
       "checkedAt": "2026-12-29T09:06:08.400Z",
-      "indexed": 1000,
+      "indexed": 999,
       "topics": [
         "T10395",
         "T10068",
@@ -1060,6 +1060,6 @@
       ]
     }
   },
-  "indexed": 32999,
+  "indexed": 32998,
   "scope": "DOI-bearing non-retracted articles, sampled by citation count from diverse topic filters. Metadata only; OpenAlex CC0."
 }

@@ -92,6 +92,7 @@ jobs:
           npm run audit:packed-links
           npm run confirm:missing
           npm run discover
+          node scripts/reconcile-article-counts.js
           npm run validate
           npm test
       - name: Save discovered candidates for community review
