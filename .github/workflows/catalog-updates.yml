@@ -74,6 +74,7 @@ jobs:
           npm run import:wikimedia-pages -- --refresh
           npm run import:fdroid -- --refresh
           npm run import:hugging-face -- --refresh
+          npm run import:iana -- --refresh
           npm run import:socrata -- --refresh
           npm run import:eia -- --refresh
           npm run import:uscode -- --refresh

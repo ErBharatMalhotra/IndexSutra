@@ -268,3 +268,11 @@ free access or reuse rights. Gating and declared license tags are shown when
 available. No weights, model cards or dataset rows are copied. Popularity is a
 sampling bias, and counts are a snapshot. Run
 `npm run import:hugging-face -- --refresh` to check the snapshot.
+
+## IANA media types
+
+The [IANA media type registry](https://www.iana.org/assignments/media-types/)
+provides registered type templates. IndexSutra indexes the template identifiers
+and links to the registry. The [IANA/IETF statement](https://www.iana.org/help/licensing-terms)
+permits free use of protocol registry data. No registration contact details are copied.
+The weekly importer covers nine media categories.

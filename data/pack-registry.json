@@ -6293,6 +6293,20 @@
     "prefix": "hf-models-f-"
   },
   {
+    "id": "iana-media-development",
+    "file": "iana-media-development.json.gz",
+    "domain": "development",
+    "source": "iana",
+    "prefix": "iana-media-development-"
+  },
+  {
+    "id": "iana-media-media",
+    "file": "iana-media-media.json.gz",
+    "domain": "media",
+    "source": "iana",
+    "prefix": "iana-media-media-"
+  },
+  {
     "id": "mbartist-00",
     "file": "mbartist-00.json.gz",
     "domain": "media",
