@@ -10430,6 +10430,118 @@
     "prefix": "mbartist-ff-"
   },
   {
+    "id": "mcp-registry-0",
+    "file": "mcp-registry-0.json.gz",
+    "domain": "ai",
+    "source": "mcpregistry",
+    "prefix": "mcp-registry-0-"
+  },
+  {
+    "id": "mcp-registry-1",
+    "file": "mcp-registry-1.json.gz",
+    "domain": "ai",
+    "source": "mcpregistry",
+    "prefix": "mcp-registry-1-"
+  },
+  {
+    "id": "mcp-registry-2",
+    "file": "mcp-registry-2.json.gz",
+    "domain": "ai",
+    "source": "mcpregistry",
+    "prefix": "mcp-registry-2-"
+  },
+  {
+    "id": "mcp-registry-3",
+    "file": "mcp-registry-3.json.gz",
+    "domain": "ai",
+    "source": "mcpregistry",
+    "prefix": "mcp-registry-3-"
+  },
+  {
+    "id": "mcp-registry-4",
+    "file": "mcp-registry-4.json.gz",
+    "domain": "ai",
+    "source": "mcpregistry",
+    "prefix": "mcp-registry-4-"
+  },
+  {
+    "id": "mcp-registry-5",
+    "file": "mcp-registry-5.json.gz",
+    "domain": "ai",
+    "source": "mcpregistry",
+    "prefix": "mcp-registry-5-"
+  },
+  {
+    "id": "mcp-registry-6",
+    "file": "mcp-registry-6.json.gz",
+    "domain": "ai",
+    "source": "mcpregistry",
+    "prefix": "mcp-registry-6-"
+  },
+  {
+    "id": "mcp-registry-7",
+    "file": "mcp-registry-7.json.gz",
+    "domain": "ai",
+    "source": "mcpregistry",
+    "prefix": "mcp-registry-7-"
+  },
+  {
+    "id": "mcp-registry-8",
+    "file": "mcp-registry-8.json.gz",
+    "domain": "ai",
+    "source": "mcpregistry",
+    "prefix": "mcp-registry-8-"
+  },
+  {
+    "id": "mcp-registry-9",
+    "file": "mcp-registry-9.json.gz",
+    "domain": "ai",
+    "source": "mcpregistry",
+    "prefix": "mcp-registry-9-"
+  },
+  {
+    "id": "mcp-registry-a",
+    "file": "mcp-registry-a.json.gz",
+    "domain": "ai",
+    "source": "mcpregistry",
+    "prefix": "mcp-registry-a-"
+  },
+  {
+    "id": "mcp-registry-b",
+    "file": "mcp-registry-b.json.gz",
+    "domain": "ai",
+    "source": "mcpregistry",
+    "prefix": "mcp-registry-b-"
+  },
+  {
+    "id": "mcp-registry-c",
+    "file": "mcp-registry-c.json.gz",
+    "domain": "ai",
+    "source": "mcpregistry",
+    "prefix": "mcp-registry-c-"
+  },
+  {
+    "id": "mcp-registry-d",
+    "file": "mcp-registry-d.json.gz",
+    "domain": "ai",
+    "source": "mcpregistry",
+    "prefix": "mcp-registry-d-"
+  },
+  {
+    "id": "mcp-registry-e",
+    "file": "mcp-registry-e.json.gz",
+    "domain": "ai",
+    "source": "mcpregistry",
+    "prefix": "mcp-registry-e-"
+  },
+  {
+    "id": "mcp-registry-f",
+    "file": "mcp-registry-f.json.gz",
+    "domain": "ai",
+    "source": "mcpregistry",
+    "prefix": "mcp-registry-f-"
+  },
+  {
     "id": "member-business-0",
     "file": "member-business-0.json.gz",
     "domain": "business",

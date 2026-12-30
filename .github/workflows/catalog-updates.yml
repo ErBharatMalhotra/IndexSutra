@@ -46,6 +46,7 @@ jobs:
           npm run import:federalregister -- --refresh
           npm run import:met -- --refresh
           npm run import:fooddata -- --refresh
+          npm run import:mcp-registry -- --refresh
           npm run import:agrovoc -- --refresh
           npm run import:fdc-branded -- --refresh
           npm run import:glottolog -- --refresh

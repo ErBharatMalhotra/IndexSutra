@@ -1,5 +1,15 @@
 # Coverage and evidence
 
+## Official MCP Registry
+
+The [MCP Registry API](https://modelcontextprotocol.org/registry/registry-aggregators)
+supplies the latest published server versions. IndexSutra retains active
+versions declaring a package registry type or supported remote transport.
+Server names, versions, transport types and update timestamps are recorded.
+Descriptions, credentials and configuration values are excluded. Publication
+does not verify functionality, safety, licensing or price. The weekly refresh
+uses `npm run import:mcp-registry -- --refresh` and follows all cursors.
+
 ## Flathub applications
 
 The [Flathub AppStream catalogs](https://dl.flathub.org/repo/appstream/)

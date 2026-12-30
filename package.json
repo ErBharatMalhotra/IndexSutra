@@ -46,6 +46,7 @@
     "import:federalregister": "node scripts/import-federal-register.js",
     "import:met": "node scripts/import-met.js",
     "import:fooddata": "node scripts/import-fooddata.js",
+    "import:mcp-registry": "node scripts/import-mcp-registry.js",
     "import:flathub": "node scripts/import-flathub.js",
     "import:agrovoc": "node scripts/import-agrovoc.js",
     "import:fdc-branded": "node scripts/import-fdc-branded.js",

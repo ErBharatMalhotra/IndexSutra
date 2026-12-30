@@ -10,7 +10,7 @@ export function resourceIdentifiers(e) {
     e.openFootballSource?.path,e.openFootballSource?.license,
     e.npmSource?.name,e.npmSource?.version,e.npmSource?.license,e.ianaSource?.template,e.huggingFaceSource?.name,e.huggingFaceSource?.task,e.huggingFaceSource?.license,e.socrataSource?.id,e.socrataSource?.publisher,e.goModuleSource?.path,e.goModuleSource?.version,e.memberSource?.id,e.memberSource?.location,e.funderSource?.id,e.funderSource?.location,
     ...(e.crateSource?.categories || []),e.crateSource?.version,e.crateSource?.license,
-    e.uniprotSource?.accession,e.meshSource?.ui,e.nvdSource?.id,e.fdcBrandedSource?.gtin,e.fdcBrandedSource?.fdcId,
+    e.uniprotSource?.accession,e.meshSource?.ui,e.nvdSource?.id,e.mcpRegistrySource?.name,e.mcpRegistrySource?.version,e.fdcBrandedSource?.gtin,e.fdcBrandedSource?.fdcId,
     e.airportSource?.iata,e.airportSource?.icao,
     e.crossrefSource?.doi,e.dataciteSource?.doi,e.clinicalTrialSource?.id,e.rorSource?.id,
     e.rfcSource?.number != null ? 'RFC '+e.rfcSource.number : null,
