@@ -1,5 +1,9 @@
 # Coverage and evidence
 
+## USGS reports
+
+The [USGS Publications Warehouse API](https://pubs.usgs.gov/documentation/web_service_documentation) supplies numbered report metadata. The weekly importer samples the first 2,000 report results and retains USGS Numbered Series records with identifiers and DOI where available. Full text is excluded.
+
 ## IzzyOnDroid
 
 The [IzzyOnDroid repository](https://apt.izzysoft.de/fdroid/repo) supplies signed

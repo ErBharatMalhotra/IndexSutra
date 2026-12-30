@@ -10745,6 +10745,13 @@
     "prefix": "usgs-earthquake-2024-"
   },
   {
+    "id": "usgs-reports",
+    "file": "usgs-reports.json.gz",
+    "domain": "geology",
+    "source": "usgsreports",
+    "prefix": "usgs-report-"
+  },
+  {
     "id": "wbcat-agriculture",
     "file": "wbcat-agriculture.json.gz",
     "domain": "agriculture",

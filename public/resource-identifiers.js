@@ -2,6 +2,7 @@
 export function resourceIdentifiers(e) {
   if (Array.isArray(e.identifiers)) return e.identifiers;
   const fields=[
+    e.usgsReportSource?.id,e.usgsReportSource?.doi,e.usgsReportSource?.series,
     e.izzySource?.package,e.izzySource?.version,e.izzySource?.license,...(e.izzySource?.categories || []),
     e.jplSource?.spkid,e.jplSource?.name,e.jplSource?.orbitClass,
     e.clevelandSource?.accession,e.clevelandSource?.kind,e.clevelandSource?.date,e.clevelandSource?.license,
