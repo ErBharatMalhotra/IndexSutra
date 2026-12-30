@@ -193,6 +193,7 @@ for (const handle of new Set([...entries.map(e => e.contributor), ...contributor
 const config = { repository: process.env.INDEXSUTRA_REPOSITORY || process.env.GITHUB_REPOSITORY || '' };
 await write('data/config.json', json(config));
 const report = {...buildStats.report(),resources:packed.total};
+console.log('Build size by group: '+JSON.stringify(report.groups));
 const maxBytes = Number(process.env.INDEXSUTRA_MAX_SITE_BYTES || 0);
 if (maxBytes && report.bytes >= maxBytes) throw Error('Site exceeds byte budget: ' + report.bytes + ' >= ' + maxBytes);
 // The report excludes its own small file.

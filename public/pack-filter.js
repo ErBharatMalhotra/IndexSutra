@@ -22,7 +22,9 @@ export function createPackFilter(entries) {
   const unique=new Set();
   // URLs are included for duplicate checks. Search still matches only searchableText.
   for (const e of entries) for (const gram of grams(searchableText(e)+' '+String(e.url || '').toLowerCase())) unique.add(gram);
-  const size=Math.max(64,Math.ceil(unique.size*12/8)*8), bytes=new Uint8Array(size/8);
+  // Ten bits per trigram keeps the static index compact. Readers derive the
+  // bit count from the encoded filter, so older filters remain compatible.
+  const size=Math.max(64,Math.ceil(unique.size*10/8)*8), bytes=new Uint8Array(size/8);
   for (const gram of unique) for (const bit of hashes(gram,size)) bytes[bit >>> 3] |= 1 << (bit & 7);
   // Keep the wire format independent of Node's Buffer.
   let binary='';
