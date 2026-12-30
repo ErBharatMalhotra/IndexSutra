@@ -49,6 +49,11 @@ export async function scanPackedBuild(entries, registry, {buildFilters=true,enri
         throw Error('Invalid pack registry');
       const rows=JSON.parse(gunzipSync(readFileSync(join(root,'data/indexes',spec.file))).toString('utf8'));
       if (!Array.isArray(rows) || !rows.length) throw Error('Empty pack '+spec.id);
+      if (spec.resourceIds) {
+        const routes=new Set(spec.resourceIds);
+        if (routes.size!==spec.resourceIds.length || routes.size!==rows.length || rows.some(row=>!routes.has(row.id)))
+          throw Error('Stale resource routing table: '+spec.id);
+      }
       const facet={types:new Set(),pricing:new Set(),quality:new Set(),languages:new Set(),tags:new Set()};
       let commonTags=null;
       const available=[];
