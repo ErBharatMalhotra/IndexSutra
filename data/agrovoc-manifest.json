@@ -1,0 +1,8 @@
+{
+  "source": "https://agrovoc.fao.org/latestAgrovoc/agrovoc_lod.nt.zip",
+  "sha256": "ea97e6408fdf9f747ebd5de6fe535779658e5eaa4d3ff34384a75f875d8e696a",
+  "concepts": 32352,
+  "checkedAt": "2026-12-30T14:10:32.812Z",
+  "license": "CC-BY-IGO-3.0",
+  "scope": "English-labeled AGROVOC concepts with preferred labels in six FAO languages. Metadata adapted from FAO."
+}

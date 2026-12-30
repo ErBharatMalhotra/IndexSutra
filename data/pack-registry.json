@@ -1,5 +1,453 @@
 [
   {
+    "id": "agrovoc-00",
+    "file": "agrovoc-00.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-00-"
+  },
+  {
+    "id": "agrovoc-01",
+    "file": "agrovoc-01.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-01-"
+  },
+  {
+    "id": "agrovoc-02",
+    "file": "agrovoc-02.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-02-"
+  },
+  {
+    "id": "agrovoc-03",
+    "file": "agrovoc-03.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-03-"
+  },
+  {
+    "id": "agrovoc-04",
+    "file": "agrovoc-04.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-04-"
+  },
+  {
+    "id": "agrovoc-05",
+    "file": "agrovoc-05.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-05-"
+  },
+  {
+    "id": "agrovoc-06",
+    "file": "agrovoc-06.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-06-"
+  },
+  {
+    "id": "agrovoc-07",
+    "file": "agrovoc-07.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-07-"
+  },
+  {
+    "id": "agrovoc-08",
+    "file": "agrovoc-08.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-08-"
+  },
+  {
+    "id": "agrovoc-09",
+    "file": "agrovoc-09.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-09-"
+  },
+  {
+    "id": "agrovoc-0a",
+    "file": "agrovoc-0a.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-0a-"
+  },
+  {
+    "id": "agrovoc-0b",
+    "file": "agrovoc-0b.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-0b-"
+  },
+  {
+    "id": "agrovoc-0c",
+    "file": "agrovoc-0c.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-0c-"
+  },
+  {
+    "id": "agrovoc-0d",
+    "file": "agrovoc-0d.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-0d-"
+  },
+  {
+    "id": "agrovoc-0e",
+    "file": "agrovoc-0e.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-0e-"
+  },
+  {
+    "id": "agrovoc-0f",
+    "file": "agrovoc-0f.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-0f-"
+  },
+  {
+    "id": "agrovoc-10",
+    "file": "agrovoc-10.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-10-"
+  },
+  {
+    "id": "agrovoc-11",
+    "file": "agrovoc-11.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-11-"
+  },
+  {
+    "id": "agrovoc-12",
+    "file": "agrovoc-12.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-12-"
+  },
+  {
+    "id": "agrovoc-13",
+    "file": "agrovoc-13.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-13-"
+  },
+  {
+    "id": "agrovoc-14",
+    "file": "agrovoc-14.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-14-"
+  },
+  {
+    "id": "agrovoc-15",
+    "file": "agrovoc-15.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-15-"
+  },
+  {
+    "id": "agrovoc-16",
+    "file": "agrovoc-16.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-16-"
+  },
+  {
+    "id": "agrovoc-17",
+    "file": "agrovoc-17.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-17-"
+  },
+  {
+    "id": "agrovoc-18",
+    "file": "agrovoc-18.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-18-"
+  },
+  {
+    "id": "agrovoc-19",
+    "file": "agrovoc-19.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-19-"
+  },
+  {
+    "id": "agrovoc-1a",
+    "file": "agrovoc-1a.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-1a-"
+  },
+  {
+    "id": "agrovoc-1b",
+    "file": "agrovoc-1b.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-1b-"
+  },
+  {
+    "id": "agrovoc-1c",
+    "file": "agrovoc-1c.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-1c-"
+  },
+  {
+    "id": "agrovoc-1d",
+    "file": "agrovoc-1d.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-1d-"
+  },
+  {
+    "id": "agrovoc-1e",
+    "file": "agrovoc-1e.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-1e-"
+  },
+  {
+    "id": "agrovoc-1f",
+    "file": "agrovoc-1f.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-1f-"
+  },
+  {
+    "id": "agrovoc-20",
+    "file": "agrovoc-20.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-20-"
+  },
+  {
+    "id": "agrovoc-21",
+    "file": "agrovoc-21.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-21-"
+  },
+  {
+    "id": "agrovoc-22",
+    "file": "agrovoc-22.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-22-"
+  },
+  {
+    "id": "agrovoc-23",
+    "file": "agrovoc-23.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-23-"
+  },
+  {
+    "id": "agrovoc-24",
+    "file": "agrovoc-24.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-24-"
+  },
+  {
+    "id": "agrovoc-25",
+    "file": "agrovoc-25.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-25-"
+  },
+  {
+    "id": "agrovoc-26",
+    "file": "agrovoc-26.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-26-"
+  },
+  {
+    "id": "agrovoc-27",
+    "file": "agrovoc-27.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-27-"
+  },
+  {
+    "id": "agrovoc-28",
+    "file": "agrovoc-28.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-28-"
+  },
+  {
+    "id": "agrovoc-29",
+    "file": "agrovoc-29.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-29-"
+  },
+  {
+    "id": "agrovoc-2a",
+    "file": "agrovoc-2a.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-2a-"
+  },
+  {
+    "id": "agrovoc-2b",
+    "file": "agrovoc-2b.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-2b-"
+  },
+  {
+    "id": "agrovoc-2c",
+    "file": "agrovoc-2c.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-2c-"
+  },
+  {
+    "id": "agrovoc-2d",
+    "file": "agrovoc-2d.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-2d-"
+  },
+  {
+    "id": "agrovoc-2e",
+    "file": "agrovoc-2e.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-2e-"
+  },
+  {
+    "id": "agrovoc-2f",
+    "file": "agrovoc-2f.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-2f-"
+  },
+  {
+    "id": "agrovoc-30",
+    "file": "agrovoc-30.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-30-"
+  },
+  {
+    "id": "agrovoc-31",
+    "file": "agrovoc-31.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-31-"
+  },
+  {
+    "id": "agrovoc-32",
+    "file": "agrovoc-32.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-32-"
+  },
+  {
+    "id": "agrovoc-33",
+    "file": "agrovoc-33.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-33-"
+  },
+  {
+    "id": "agrovoc-34",
+    "file": "agrovoc-34.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-34-"
+  },
+  {
+    "id": "agrovoc-35",
+    "file": "agrovoc-35.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-35-"
+  },
+  {
+    "id": "agrovoc-36",
+    "file": "agrovoc-36.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-36-"
+  },
+  {
+    "id": "agrovoc-37",
+    "file": "agrovoc-37.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-37-"
+  },
+  {
+    "id": "agrovoc-38",
+    "file": "agrovoc-38.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-38-"
+  },
+  {
+    "id": "agrovoc-39",
+    "file": "agrovoc-39.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-39-"
+  },
+  {
+    "id": "agrovoc-3a",
+    "file": "agrovoc-3a.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-3a-"
+  },
+  {
+    "id": "agrovoc-3b",
+    "file": "agrovoc-3b.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-3b-"
+  },
+  {
+    "id": "agrovoc-3c",
+    "file": "agrovoc-3c.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-3c-"
+  },
+  {
+    "id": "agrovoc-3d",
+    "file": "agrovoc-3d.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-3d-"
+  },
+  {
+    "id": "agrovoc-3e",
+    "file": "agrovoc-3e.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-3e-"
+  },
+  {
+    "id": "agrovoc-3f",
+    "file": "agrovoc-3f.json.gz",
+    "domain": "agriculture",
+    "source": "agrovoc",
+    "prefix": "agrovoc-3f-"
+  },
+  {
     "id": "aic-artworks",
     "file": "aic-artworks.json.gz",
     "domain": "arts",

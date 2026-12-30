@@ -5,8 +5,23 @@ const result=JSON.parse(await readFile('.cache/data-proposal/result.json','utf8'
 if(!result.ready || !process.env.GH_TOKEN || !process.env.COMMIT_NAME || !process.env.COMMIT_EMAIL)
  throw Error('Publication prerequisites missing');
 run('git',['fetch','origin','main']);
-if(run('git',['rev-parse','HEAD'])!==run('git',['rev-parse','origin/main']))
- throw Error('Main changed during refresh; retry on the next schedule');
+if(run('git',['rev-parse','HEAD'])!==run('git',['rev-parse','origin/main'])) {
+ // A push can still land after the pre-proposal check. Close only drafts
+ // created by this run whose heads have not changed since validation.
+ for(const p of result.proposals) {
+  if(!/^ErBharatMalhotra\/IndexSutra-(Tech|Science|World)$/.test(p.repository) ||
+     !/^[a-f0-9]{40}$/.test(p.revision) ||
+     !p.url.startsWith('https://github.com/'+p.repository+'/pull/'))continue;
+  const env={...process.env,GH_TOKEN:process.env.INDEXSUTRA_DATA_TOKEN};
+  if(!env.GH_TOKEN)continue;
+  const args=['--repo',p.repository,p.url];
+  const pr=JSON.parse(run('gh',['pr','view',...args,'--json','headRefOid,isDraft,state'],env));
+  if(pr.state==='OPEN' && pr.isDraft && pr.headRefOid===p.revision)
+   run('gh',['pr','close',...args,'--comment','Refresh base changed. A later scheduled run will regenerate this proposal.'],env);
+ }
+ console.log('Main changed during refresh; skipped publication. The next schedule will retry.');
+ process.exit(0);
+}
 for(const p of result.proposals){
  if(!/^ErBharatMalhotra\/IndexSutra-(Tech|Science|World)$/.test(p.repository) || !/^[a-f0-9]{40}$/.test(p.revision))
   throw Error('Invalid data proposal');

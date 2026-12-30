@@ -46,6 +46,7 @@ jobs:
           npm run import:federalregister -- --refresh
           npm run import:met -- --refresh
           npm run import:fooddata -- --refresh
+          npm run import:agrovoc -- --refresh
           npm run import:fdc-branded -- --refresh
           npm run import:glottolog -- --refresh
           npm run import:worldbank-projects -- --refresh
@@ -112,8 +113,19 @@ jobs:
           path: .cache/candidates.json
           include-hidden-files: true
           retention-days: 14
-      - name: Prepare versioned data repository proposals
+      - name: Check that the refresh base is still current
         if: steps.pending.outputs.count == '0'
+        id: base
+        run: |
+          git fetch origin main
+          if [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ]; then
+            echo "current=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "current=false" >> "$GITHUB_OUTPUT"
+            echo "Main changed during refresh. The next scheduled run will retry." >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Prepare versioned data repository proposals
+        if: steps.pending.outputs.count == '0' && steps.base.outputs.current == 'true'
         id: data_proposal
         env:
           INDEXSUTRA_DATA_TOKEN: ${{ secrets.INDEXSUTRA_DATA_TOKEN }}
@@ -127,7 +139,7 @@ jobs:
           include-hidden-files: true
           retention-days: 14
       - name: Publish validated catalog updates
-        if: steps.pending.outputs.count == '0' && steps.data_proposal.outputs.ready == 'true'
+        if: steps.pending.outputs.count == '0' && steps.base.outputs.current == 'true' && steps.data_proposal.outputs.ready == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           INDEXSUTRA_DATA_TOKEN: ${{ secrets.INDEXSUTRA_DATA_TOKEN }}

@@ -1,4 +1,5 @@
 export const SOURCES = {
+  agrovoc:'FAO AGROVOC multilingual thesaurus',
   fdcbranded:'USDA FoodData Central branded foods',
   wbcountries:'World Bank country and economy profiles',
   usgsreports:'USGS Publications Warehouse reports',
@@ -47,6 +48,7 @@ export const SOURCES = {
   worldbank:'World Bank', worldbankprojects:'World Bank Projects', census:'U.S. Census Bureau', openlibrary:'Open Library', eudata:'European data portal', federalregister:'Federal Register', met:'Metropolitan Museum of Art', fooddata:'USDA FoodData Central', glottolog:'Glottolog', geonames:'GeoNames', wikidata:'Wikidata', curated:'Curated lists', community:'Other submissions'
 };
 export function sourceKind(entry) {
+  if(entry.agrovocSource)return 'agrovoc';
   if(entry.fdcBrandedSource)return 'fdcbranded';
   if(entry.wbCountrySource)return 'wbcountries';
   if (entry.usgsReportSource) return 'usgsreports';

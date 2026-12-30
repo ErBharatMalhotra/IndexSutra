@@ -1,5 +1,15 @@
 # Coverage and evidence
 
+## FAO AGROVOC
+
+The [AGROVOC LOD release](https://www.fao.org/agrovoc/releases) supplies
+agricultural thesaurus concepts and preferred labels. IndexSutra adapts English,
+French, Spanish, Arabic, Russian and Chinese labels with attribution to FAO
+under [CC BY IGO 3.0](https://creativecommons.org/licenses/by/3.0/igo/).
+Other language contributions are excluded because their rights may differ.
+Labels are searchable and link to the original concept. The monthly refresh
+uses `npm run import:agrovoc -- --refresh` and records the archive SHA-256.
+
 ## USDA branded foods
 
 The [USDA FoodData Central downloads](https://fdc.nal.usda.gov/download-datasets/)
