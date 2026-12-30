@@ -1,5 +1,15 @@
 # Coverage and evidence
 
+## Flathub applications
+
+The [Flathub AppStream catalogs](https://dl.flathub.org/repo/appstream/)
+provide desktop and console application identifiers, names, categories,
+architectures and declared project licenses. IndexSutra indexes these factual
+fields and links to each Flathub listing. App descriptions, screenshots and
+icons are excluded. Project licenses may be proprietary and do not establish
+price or metadata licensing. Check the application listing for current terms.
+The weekly refresh uses `npm run import:flathub -- --refresh` and Python 3.
+
 ## FAO AGROVOC
 
 The [AGROVOC LOD release](https://www.fao.org/agrovoc/releases) supplies

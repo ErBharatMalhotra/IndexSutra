@@ -8071,6 +8071,76 @@
     "prefix": "fdroid-security-"
   },
   {
+    "id": "flathub-design",
+    "file": "flathub-design.json.gz",
+    "domain": "design",
+    "source": "flathub",
+    "prefix": "flathub-design-"
+  },
+  {
+    "id": "flathub-development",
+    "file": "flathub-development.json.gz",
+    "domain": "development",
+    "source": "flathub",
+    "prefix": "flathub-development-"
+  },
+  {
+    "id": "flathub-education",
+    "file": "flathub-education.json.gz",
+    "domain": "education",
+    "source": "flathub",
+    "prefix": "flathub-education-"
+  },
+  {
+    "id": "flathub-finance",
+    "file": "flathub-finance.json.gz",
+    "domain": "finance",
+    "source": "flathub",
+    "prefix": "flathub-finance-"
+  },
+  {
+    "id": "flathub-gaming",
+    "file": "flathub-gaming.json.gz",
+    "domain": "gaming",
+    "source": "flathub",
+    "prefix": "flathub-gaming-"
+  },
+  {
+    "id": "flathub-general",
+    "file": "flathub-general.json.gz",
+    "domain": "general",
+    "source": "flathub",
+    "prefix": "flathub-general-"
+  },
+  {
+    "id": "flathub-infrastructure",
+    "file": "flathub-infrastructure.json.gz",
+    "domain": "infrastructure",
+    "source": "flathub",
+    "prefix": "flathub-infrastructure-"
+  },
+  {
+    "id": "flathub-media",
+    "file": "flathub-media.json.gz",
+    "domain": "media",
+    "source": "flathub",
+    "prefix": "flathub-media-"
+  },
+  {
+    "id": "flathub-productivity",
+    "file": "flathub-productivity.json.gz",
+    "domain": "productivity",
+    "source": "flathub",
+    "prefix": "flathub-productivity-"
+  },
+  {
+    "id": "flathub-science",
+    "file": "flathub-science.json.gz",
+    "domain": "science",
+    "source": "flathub",
+    "prefix": "flathub-science-"
+  },
+  {
     "id": "funder-science-0",
     "file": "funder-science-0.json.gz",
     "domain": "science",

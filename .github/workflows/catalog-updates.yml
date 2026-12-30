@@ -76,6 +76,7 @@ jobs:
           npm run import:wikidata-entities -- --refresh
           npm run import:wikimedia-pages -- --refresh
           npm run import:fdroid -- --refresh
+          npm run import:flathub -- --refresh
           npm run import:izzy -- --refresh
           npm run import:usgs-reports -- --refresh
           npm run import:hugging-face -- --refresh

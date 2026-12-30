@@ -1,0 +1,9 @@
+{
+  "sha256": {
+    "x86_64": "5f68cc4a347398baffe7a924d4f7fbb12cde87e1c5d158e3678274bd4ebbd401",
+    "aarch64": "ec7c19dbcaefad6021ed67e7a52ff06fffe17d28baa4968080c2dba0d105835f"
+  },
+  "count": 3491,
+  "checkedAt": "2026-12-30T15:32:10.199Z",
+  "scope": "Desktop and console application IDs, names, categories and architectures. Project licenses are upstream declarations; pricing is unknown."
+}
