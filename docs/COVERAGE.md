@@ -1,5 +1,9 @@
 # Coverage and evidence
 
+## Python Package Index
+
+The [PyPI Simple Index](https://docs.pypi.org/api/index-api/) supplies registered project names. IndexSutra normalizes names and links to project pages. Registration does not establish installability, license, maintenance or safety. No package code is downloaded. Run `npm run import:pypi -- --refresh` for the weekly check.
+
 ## Official MCP Registry
 
 The [MCP Registry API](https://modelcontextprotocol.org/registry/registry-aggregators)

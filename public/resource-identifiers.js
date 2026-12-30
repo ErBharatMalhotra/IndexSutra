@@ -2,6 +2,7 @@
 export function resourceIdentifiers(e) {
   if (Array.isArray(e.identifiers)) return e.identifiers;
   const fields=[
+    e.pypiSource?.name,
     e.wbCountrySource?.code,e.wbCountrySource?.region,e.wbCountrySource?.income,
     e.usgsReportSource?.id,e.usgsReportSource?.doi,e.usgsReportSource?.series,
     e.izzySource?.package,e.izzySource?.version,e.izzySource?.license,...(e.izzySource?.categories || []),
