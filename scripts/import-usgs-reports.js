@@ -38,7 +38,7 @@ for(const [domain,items] of groups){
  const id='usgs-reports-'+domain,file=id+'.json.gz';
  items.sort((a,b)=>a.id.localeCompare(b.id));
  await writeFile(join(root,'data/indexes',file),gzipSync(JSON.stringify(items)));
- specs.push({id,file,domain,source:'usgsreports',prefix:'usgs-report-'});
+ specs.push({id,file,domain,source:'usgsreports',prefix:'usgs-report-',resourceIds:items.map(r=>r.id)});
 }
 await replaceSourcePacks('usgsreports',specs);
 await rm(join(root,'data/indexes/usgs-reports.json.gz'),{force:true});

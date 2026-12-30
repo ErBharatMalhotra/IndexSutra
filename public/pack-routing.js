@@ -9,6 +9,8 @@ export function packForResource(id, packs) {
     return packs.find(p=>p.id==='uniprot-'+((hash>>>0)%16));
   }
   const candidates=packs.filter(p=>id.startsWith(p.prefix)).sort((a,b)=>b.prefix.length-a.prefix.length);
-  if (!candidates.length || candidates[1]?.prefix.length===candidates[0].prefix.length) return undefined;
+  if (!candidates.length) return undefined;
+  if (candidates[1]?.prefix.length===candidates[0].prefix.length)
+    return candidates.find(p=>p.prefix.length===candidates[0].prefix.length && p.resourceIds?.includes(id));
   return candidates[0];
 }
