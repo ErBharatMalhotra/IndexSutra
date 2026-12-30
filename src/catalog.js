@@ -7,6 +7,7 @@ import { sourceKind } from './provenance.js';
 import { rankResults } from '../public/search-ranking.js';
 import { searchableText } from '../public/pack-filter.js';
 import { matchesPricing } from '../public/pricing-filter.js';
+import { enrichKev } from './cisa-kev.js';
 
 export const root = fileURLToPath(new URL('../', import.meta.url));
 export const TYPES = ['tool', 'agent', 'mcp', 'skill', 'api', 'model', 'dataset', 'framework', 'plugin', 'prompt', 'workflow', 'project', 'list', 'website', 'course', 'book', 'paper', 'reference', 'community', 'software', 'service'];
@@ -107,10 +108,11 @@ export async function catalogEnricher({includeUnavailable=false}={}) {
     try { return JSON.parse(await readFile(join(root,'data',name),'utf8')); }
     catch (error) { if (error.code==='ENOENT') return {}; throw error; }
   }
-  const [access,licenses,reviews,quality,linkChecks,missingChecks,rorLinks]=await Promise.all(
+  const [access,licenses,reviews,quality,linkChecks,missingChecks,rorLinks,kev]=await Promise.all(
     ['list-access.json','repository-licenses.json','pricing-reviews.json','github-quality.json',
-      'public-link-checks.json','confirmed-missing.json','ror-wikidata-links.json'].map(load));
+      'public-link-checks.json','confirmed-missing.json','ror-wikidata-links.json','cisa-kev.json'].map(load));
   return entry => {
+    enrichKev(entry,kev);
     const check=access[entry.id];
     if (entry.type==='list' && (!entry.pricing || entry.pricing==='unknown') &&
         check?.url===entry.url && check.status===200 && /^\d{4}-\d{2}-\d{2}$/.test(check.checkedAt)) {

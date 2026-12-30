@@ -1,5 +1,15 @@
 # Coverage and evidence
 
+## CISA Known Exploited Vulnerabilities
+
+The [CISA KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
+is matched by CVE ID to existing NVD records. Catalog version, date added,
+remediation due date and the reported ransomware-use flag are displayed as
+separate evidence. Absence from KEV does not establish that a vulnerability
+has never been exploited. Dates are CISA catalog information and may change.
+The daily refresh uses `npm run import:cisa-kev -- --refresh`. No exploit
+payloads or advisory text are copied.
+
 ## World Bank country profiles
 
 The [World Bank country API](https://datahelpdesk.worldbank.org/knowledgebase/articles/898590-country-api-queries)

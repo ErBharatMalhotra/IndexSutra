@@ -64,7 +64,7 @@ export async function scanPackedBuild(entries, registry, {buildFilters=true,enri
         const url=canonicalUrl(row.url);
         if (ids.has(row.id) || urls.has(url)) throw Error('Duplicate id or URL: '+row.id);
         ids.add(row.id); urls.add(url);
-        const before=row.pricing;
+        const before=row.pricing, beforeTags=row.tags;
         if (!enrich(row)) {
           overlays[row.id]={unavailable:true};
           unavailable++;
@@ -74,7 +74,8 @@ export async function scanPackedBuild(entries, registry, {buildFilters=true,enri
         commonTags ||= new Set(row.tags);
         const overlay={};
         if (row.pricing!==before) overlay.pricing=row.pricing;
-        for (const key of ['pricingEvidence','repositoryHealth','repositoryLicense','linkHealth','relatedRor'])
+        if (row.tags!==beforeTags) overlay.tags=row.tags;
+        for (const key of ['pricingEvidence','repositoryHealth','repositoryLicense','linkHealth','relatedRor','cisaKev'])
           if (row[key]) overlay[key]=row[key];
         if (Object.keys(overlay).length) overlays[row.id]=overlay;
         facet.types.add(row.type); facet.pricing.add(row.pricing || 'unknown');

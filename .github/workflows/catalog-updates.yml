@@ -91,6 +91,7 @@ jobs:
           npm run import:artic -- --refresh
           npm run import:apis-guru -- --refresh
           npm run import:nvd -- --refresh
+          npm run import:cisa-kev -- --refresh
           npm run import:ourairports -- --refresh
           npm run import:mesh -- --refresh
           npm run import:uniprot -- --refresh
