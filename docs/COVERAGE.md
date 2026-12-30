@@ -1,5 +1,16 @@
 # Coverage and evidence
 
+## USDA branded foods
+
+The [USDA FoodData Central downloads](https://fdc.nal.usda.gov/download-datasets/)
+provide branded-food metadata under [CC0](https://fdc.nal.usda.gov/).
+The importer retains records with a barcode, brand and market country,
+excludes discontinued entries, and selects the latest modified record for
+each barcode and country. A listing describes a source snapshot and does not
+establish current availability, ingredients or nutritional suitability.
+The monthly refresh uses `npm run import:fdc-branded -- --refresh` and
+requires Python 3 with SQLite. Archive SHA-256 is recorded in the manifest.
+
 ## CISA Known Exploited Vulnerabilities
 
 The [CISA KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)

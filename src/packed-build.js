@@ -8,6 +8,7 @@ import { qualityReport, summarizeQuality } from './quality-report.js';
 import { bookLanguages } from './gutenberg.js';
 import { createPackFilter } from '../public/pack-filter.js';
 import { matchesPricing } from '../public/pricing-filter.js';
+import { UniqueKeys } from './unique-keys.js';
 
 function addCounts(target, source) {
   for (const [key,value] of Object.entries(source)) {
@@ -24,7 +25,8 @@ function addCounts(target, source) {
 export async function scanPackedBuild(entries, registry, {buildFilters=true,enricher}={}) {
   const enrich=enricher || await catalogEnricher(), packs=[], filters={}, overlays={}, browseCounts=new Map(), contributions=[],
     languageCounts=new Map(), quality=qualityReport(entries);
-  const ids=new Set(entries.map(e=>e.id)), urls=new Set(entries.map(e=>canonicalUrl(e.url)));
+  const ids=new UniqueKeys(), urls=new UniqueKeys();
+  for(const entry of entries){ids.add(entry.id);urls.add(canonicalUrl(entry.url));}
   let order=entries.length, unavailable=0;
   function count(entry) {
     if (entry.contributor) {
@@ -62,7 +64,6 @@ export async function scanPackedBuild(entries, registry, {buildFilters=true,enri
         if (errors.length || !row.virtual || row.pack!==spec.id || domainOf(row)!==spec.domain ||
             sourceKind(row)!==spec.source || !row.id.startsWith(spec.prefix)) throw Error('Invalid pack member '+row.id);
         const url=canonicalUrl(row.url);
-        if (ids.has(row.id) || urls.has(url)) throw Error('Duplicate id or URL: '+row.id);
         ids.add(row.id); urls.add(url);
         const before=row.pricing, beforeTags=row.tags;
         if (!enrich(row)) {
@@ -99,5 +100,17 @@ export async function scanPackedBuild(entries, registry, {buildFilters=true,enri
     }
   }
   const catalogCoverage=coverage(scan());
+  // Re-read original values only if fingerprints collided. This also catches
+  // duplicates among unavailable records, which are still part of the packs.
+  function* originals(kind){
+    const value=e=>kind==='id'?e.id:canonicalUrl(e.url);
+    for(const e of entries)yield value(e);
+    for(const spec of registry){
+      const rows=JSON.parse(gunzipSync(readFileSync(join(root,'data/indexes',spec.file))).toString('utf8'));
+      for(const row of rows)yield value(row);
+    }
+  }
+  ids.verify(originals('id'),'id');
+  urls.verify(originals('url'),'URL');
   return {packs,filters,overlays,browseCounts,languageCounts,quality:summarizeQuality(quality),contributions,coverage:catalogCoverage,total:order-unavailable};
 }

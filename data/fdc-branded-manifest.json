@@ -1,0 +1,8 @@
+{
+  "file": "FoodData_Central_branded_food_csv_2026-10-29.zip",
+  "sha256": "17f1e52ea91854d8c6c266487597bf1dd6ce63441bfe27c9e61f64e2768440c7",
+  "indexed": 474186,
+  "checkedAt": "2026-12-30T13:15:38.385Z",
+  "license": "CC0-1.0",
+  "scope": "Branded foods with a barcode, brand and market country, excluding discontinued records. Latest modified record per barcode and country."
+}

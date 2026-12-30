@@ -5782,6 +5782,1798 @@
     "prefix": "eia-steo-f-"
   },
   {
+    "id": "fdc-brand-00",
+    "file": "fdc-brand-00.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-00-"
+  },
+  {
+    "id": "fdc-brand-01",
+    "file": "fdc-brand-01.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-01-"
+  },
+  {
+    "id": "fdc-brand-02",
+    "file": "fdc-brand-02.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-02-"
+  },
+  {
+    "id": "fdc-brand-03",
+    "file": "fdc-brand-03.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-03-"
+  },
+  {
+    "id": "fdc-brand-04",
+    "file": "fdc-brand-04.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-04-"
+  },
+  {
+    "id": "fdc-brand-05",
+    "file": "fdc-brand-05.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-05-"
+  },
+  {
+    "id": "fdc-brand-06",
+    "file": "fdc-brand-06.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-06-"
+  },
+  {
+    "id": "fdc-brand-07",
+    "file": "fdc-brand-07.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-07-"
+  },
+  {
+    "id": "fdc-brand-08",
+    "file": "fdc-brand-08.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-08-"
+  },
+  {
+    "id": "fdc-brand-09",
+    "file": "fdc-brand-09.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-09-"
+  },
+  {
+    "id": "fdc-brand-0a",
+    "file": "fdc-brand-0a.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-0a-"
+  },
+  {
+    "id": "fdc-brand-0b",
+    "file": "fdc-brand-0b.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-0b-"
+  },
+  {
+    "id": "fdc-brand-0c",
+    "file": "fdc-brand-0c.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-0c-"
+  },
+  {
+    "id": "fdc-brand-0d",
+    "file": "fdc-brand-0d.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-0d-"
+  },
+  {
+    "id": "fdc-brand-0e",
+    "file": "fdc-brand-0e.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-0e-"
+  },
+  {
+    "id": "fdc-brand-0f",
+    "file": "fdc-brand-0f.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-0f-"
+  },
+  {
+    "id": "fdc-brand-10",
+    "file": "fdc-brand-10.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-10-"
+  },
+  {
+    "id": "fdc-brand-11",
+    "file": "fdc-brand-11.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-11-"
+  },
+  {
+    "id": "fdc-brand-12",
+    "file": "fdc-brand-12.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-12-"
+  },
+  {
+    "id": "fdc-brand-13",
+    "file": "fdc-brand-13.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-13-"
+  },
+  {
+    "id": "fdc-brand-14",
+    "file": "fdc-brand-14.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-14-"
+  },
+  {
+    "id": "fdc-brand-15",
+    "file": "fdc-brand-15.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-15-"
+  },
+  {
+    "id": "fdc-brand-16",
+    "file": "fdc-brand-16.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-16-"
+  },
+  {
+    "id": "fdc-brand-17",
+    "file": "fdc-brand-17.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-17-"
+  },
+  {
+    "id": "fdc-brand-18",
+    "file": "fdc-brand-18.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-18-"
+  },
+  {
+    "id": "fdc-brand-19",
+    "file": "fdc-brand-19.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-19-"
+  },
+  {
+    "id": "fdc-brand-1a",
+    "file": "fdc-brand-1a.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-1a-"
+  },
+  {
+    "id": "fdc-brand-1b",
+    "file": "fdc-brand-1b.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-1b-"
+  },
+  {
+    "id": "fdc-brand-1c",
+    "file": "fdc-brand-1c.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-1c-"
+  },
+  {
+    "id": "fdc-brand-1d",
+    "file": "fdc-brand-1d.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-1d-"
+  },
+  {
+    "id": "fdc-brand-1e",
+    "file": "fdc-brand-1e.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-1e-"
+  },
+  {
+    "id": "fdc-brand-1f",
+    "file": "fdc-brand-1f.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-1f-"
+  },
+  {
+    "id": "fdc-brand-20",
+    "file": "fdc-brand-20.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-20-"
+  },
+  {
+    "id": "fdc-brand-21",
+    "file": "fdc-brand-21.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-21-"
+  },
+  {
+    "id": "fdc-brand-22",
+    "file": "fdc-brand-22.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-22-"
+  },
+  {
+    "id": "fdc-brand-23",
+    "file": "fdc-brand-23.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-23-"
+  },
+  {
+    "id": "fdc-brand-24",
+    "file": "fdc-brand-24.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-24-"
+  },
+  {
+    "id": "fdc-brand-25",
+    "file": "fdc-brand-25.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-25-"
+  },
+  {
+    "id": "fdc-brand-26",
+    "file": "fdc-brand-26.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-26-"
+  },
+  {
+    "id": "fdc-brand-27",
+    "file": "fdc-brand-27.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-27-"
+  },
+  {
+    "id": "fdc-brand-28",
+    "file": "fdc-brand-28.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-28-"
+  },
+  {
+    "id": "fdc-brand-29",
+    "file": "fdc-brand-29.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-29-"
+  },
+  {
+    "id": "fdc-brand-2a",
+    "file": "fdc-brand-2a.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-2a-"
+  },
+  {
+    "id": "fdc-brand-2b",
+    "file": "fdc-brand-2b.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-2b-"
+  },
+  {
+    "id": "fdc-brand-2c",
+    "file": "fdc-brand-2c.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-2c-"
+  },
+  {
+    "id": "fdc-brand-2d",
+    "file": "fdc-brand-2d.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-2d-"
+  },
+  {
+    "id": "fdc-brand-2e",
+    "file": "fdc-brand-2e.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-2e-"
+  },
+  {
+    "id": "fdc-brand-2f",
+    "file": "fdc-brand-2f.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-2f-"
+  },
+  {
+    "id": "fdc-brand-30",
+    "file": "fdc-brand-30.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-30-"
+  },
+  {
+    "id": "fdc-brand-31",
+    "file": "fdc-brand-31.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-31-"
+  },
+  {
+    "id": "fdc-brand-32",
+    "file": "fdc-brand-32.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-32-"
+  },
+  {
+    "id": "fdc-brand-33",
+    "file": "fdc-brand-33.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-33-"
+  },
+  {
+    "id": "fdc-brand-34",
+    "file": "fdc-brand-34.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-34-"
+  },
+  {
+    "id": "fdc-brand-35",
+    "file": "fdc-brand-35.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-35-"
+  },
+  {
+    "id": "fdc-brand-36",
+    "file": "fdc-brand-36.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-36-"
+  },
+  {
+    "id": "fdc-brand-37",
+    "file": "fdc-brand-37.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-37-"
+  },
+  {
+    "id": "fdc-brand-38",
+    "file": "fdc-brand-38.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-38-"
+  },
+  {
+    "id": "fdc-brand-39",
+    "file": "fdc-brand-39.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-39-"
+  },
+  {
+    "id": "fdc-brand-3a",
+    "file": "fdc-brand-3a.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-3a-"
+  },
+  {
+    "id": "fdc-brand-3b",
+    "file": "fdc-brand-3b.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-3b-"
+  },
+  {
+    "id": "fdc-brand-3c",
+    "file": "fdc-brand-3c.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-3c-"
+  },
+  {
+    "id": "fdc-brand-3d",
+    "file": "fdc-brand-3d.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-3d-"
+  },
+  {
+    "id": "fdc-brand-3e",
+    "file": "fdc-brand-3e.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-3e-"
+  },
+  {
+    "id": "fdc-brand-3f",
+    "file": "fdc-brand-3f.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-3f-"
+  },
+  {
+    "id": "fdc-brand-40",
+    "file": "fdc-brand-40.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-40-"
+  },
+  {
+    "id": "fdc-brand-41",
+    "file": "fdc-brand-41.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-41-"
+  },
+  {
+    "id": "fdc-brand-42",
+    "file": "fdc-brand-42.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-42-"
+  },
+  {
+    "id": "fdc-brand-43",
+    "file": "fdc-brand-43.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-43-"
+  },
+  {
+    "id": "fdc-brand-44",
+    "file": "fdc-brand-44.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-44-"
+  },
+  {
+    "id": "fdc-brand-45",
+    "file": "fdc-brand-45.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-45-"
+  },
+  {
+    "id": "fdc-brand-46",
+    "file": "fdc-brand-46.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-46-"
+  },
+  {
+    "id": "fdc-brand-47",
+    "file": "fdc-brand-47.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-47-"
+  },
+  {
+    "id": "fdc-brand-48",
+    "file": "fdc-brand-48.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-48-"
+  },
+  {
+    "id": "fdc-brand-49",
+    "file": "fdc-brand-49.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-49-"
+  },
+  {
+    "id": "fdc-brand-4a",
+    "file": "fdc-brand-4a.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-4a-"
+  },
+  {
+    "id": "fdc-brand-4b",
+    "file": "fdc-brand-4b.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-4b-"
+  },
+  {
+    "id": "fdc-brand-4c",
+    "file": "fdc-brand-4c.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-4c-"
+  },
+  {
+    "id": "fdc-brand-4d",
+    "file": "fdc-brand-4d.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-4d-"
+  },
+  {
+    "id": "fdc-brand-4e",
+    "file": "fdc-brand-4e.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-4e-"
+  },
+  {
+    "id": "fdc-brand-4f",
+    "file": "fdc-brand-4f.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-4f-"
+  },
+  {
+    "id": "fdc-brand-50",
+    "file": "fdc-brand-50.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-50-"
+  },
+  {
+    "id": "fdc-brand-51",
+    "file": "fdc-brand-51.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-51-"
+  },
+  {
+    "id": "fdc-brand-52",
+    "file": "fdc-brand-52.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-52-"
+  },
+  {
+    "id": "fdc-brand-53",
+    "file": "fdc-brand-53.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-53-"
+  },
+  {
+    "id": "fdc-brand-54",
+    "file": "fdc-brand-54.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-54-"
+  },
+  {
+    "id": "fdc-brand-55",
+    "file": "fdc-brand-55.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-55-"
+  },
+  {
+    "id": "fdc-brand-56",
+    "file": "fdc-brand-56.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-56-"
+  },
+  {
+    "id": "fdc-brand-57",
+    "file": "fdc-brand-57.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-57-"
+  },
+  {
+    "id": "fdc-brand-58",
+    "file": "fdc-brand-58.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-58-"
+  },
+  {
+    "id": "fdc-brand-59",
+    "file": "fdc-brand-59.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-59-"
+  },
+  {
+    "id": "fdc-brand-5a",
+    "file": "fdc-brand-5a.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-5a-"
+  },
+  {
+    "id": "fdc-brand-5b",
+    "file": "fdc-brand-5b.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-5b-"
+  },
+  {
+    "id": "fdc-brand-5c",
+    "file": "fdc-brand-5c.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-5c-"
+  },
+  {
+    "id": "fdc-brand-5d",
+    "file": "fdc-brand-5d.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-5d-"
+  },
+  {
+    "id": "fdc-brand-5e",
+    "file": "fdc-brand-5e.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-5e-"
+  },
+  {
+    "id": "fdc-brand-5f",
+    "file": "fdc-brand-5f.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-5f-"
+  },
+  {
+    "id": "fdc-brand-60",
+    "file": "fdc-brand-60.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-60-"
+  },
+  {
+    "id": "fdc-brand-61",
+    "file": "fdc-brand-61.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-61-"
+  },
+  {
+    "id": "fdc-brand-62",
+    "file": "fdc-brand-62.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-62-"
+  },
+  {
+    "id": "fdc-brand-63",
+    "file": "fdc-brand-63.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-63-"
+  },
+  {
+    "id": "fdc-brand-64",
+    "file": "fdc-brand-64.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-64-"
+  },
+  {
+    "id": "fdc-brand-65",
+    "file": "fdc-brand-65.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-65-"
+  },
+  {
+    "id": "fdc-brand-66",
+    "file": "fdc-brand-66.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-66-"
+  },
+  {
+    "id": "fdc-brand-67",
+    "file": "fdc-brand-67.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-67-"
+  },
+  {
+    "id": "fdc-brand-68",
+    "file": "fdc-brand-68.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-68-"
+  },
+  {
+    "id": "fdc-brand-69",
+    "file": "fdc-brand-69.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-69-"
+  },
+  {
+    "id": "fdc-brand-6a",
+    "file": "fdc-brand-6a.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-6a-"
+  },
+  {
+    "id": "fdc-brand-6b",
+    "file": "fdc-brand-6b.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-6b-"
+  },
+  {
+    "id": "fdc-brand-6c",
+    "file": "fdc-brand-6c.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-6c-"
+  },
+  {
+    "id": "fdc-brand-6d",
+    "file": "fdc-brand-6d.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-6d-"
+  },
+  {
+    "id": "fdc-brand-6e",
+    "file": "fdc-brand-6e.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-6e-"
+  },
+  {
+    "id": "fdc-brand-6f",
+    "file": "fdc-brand-6f.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-6f-"
+  },
+  {
+    "id": "fdc-brand-70",
+    "file": "fdc-brand-70.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-70-"
+  },
+  {
+    "id": "fdc-brand-71",
+    "file": "fdc-brand-71.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-71-"
+  },
+  {
+    "id": "fdc-brand-72",
+    "file": "fdc-brand-72.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-72-"
+  },
+  {
+    "id": "fdc-brand-73",
+    "file": "fdc-brand-73.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-73-"
+  },
+  {
+    "id": "fdc-brand-74",
+    "file": "fdc-brand-74.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-74-"
+  },
+  {
+    "id": "fdc-brand-75",
+    "file": "fdc-brand-75.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-75-"
+  },
+  {
+    "id": "fdc-brand-76",
+    "file": "fdc-brand-76.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-76-"
+  },
+  {
+    "id": "fdc-brand-77",
+    "file": "fdc-brand-77.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-77-"
+  },
+  {
+    "id": "fdc-brand-78",
+    "file": "fdc-brand-78.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-78-"
+  },
+  {
+    "id": "fdc-brand-79",
+    "file": "fdc-brand-79.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-79-"
+  },
+  {
+    "id": "fdc-brand-7a",
+    "file": "fdc-brand-7a.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-7a-"
+  },
+  {
+    "id": "fdc-brand-7b",
+    "file": "fdc-brand-7b.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-7b-"
+  },
+  {
+    "id": "fdc-brand-7c",
+    "file": "fdc-brand-7c.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-7c-"
+  },
+  {
+    "id": "fdc-brand-7d",
+    "file": "fdc-brand-7d.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-7d-"
+  },
+  {
+    "id": "fdc-brand-7e",
+    "file": "fdc-brand-7e.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-7e-"
+  },
+  {
+    "id": "fdc-brand-7f",
+    "file": "fdc-brand-7f.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-7f-"
+  },
+  {
+    "id": "fdc-brand-80",
+    "file": "fdc-brand-80.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-80-"
+  },
+  {
+    "id": "fdc-brand-81",
+    "file": "fdc-brand-81.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-81-"
+  },
+  {
+    "id": "fdc-brand-82",
+    "file": "fdc-brand-82.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-82-"
+  },
+  {
+    "id": "fdc-brand-83",
+    "file": "fdc-brand-83.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-83-"
+  },
+  {
+    "id": "fdc-brand-84",
+    "file": "fdc-brand-84.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-84-"
+  },
+  {
+    "id": "fdc-brand-85",
+    "file": "fdc-brand-85.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-85-"
+  },
+  {
+    "id": "fdc-brand-86",
+    "file": "fdc-brand-86.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-86-"
+  },
+  {
+    "id": "fdc-brand-87",
+    "file": "fdc-brand-87.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-87-"
+  },
+  {
+    "id": "fdc-brand-88",
+    "file": "fdc-brand-88.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-88-"
+  },
+  {
+    "id": "fdc-brand-89",
+    "file": "fdc-brand-89.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-89-"
+  },
+  {
+    "id": "fdc-brand-8a",
+    "file": "fdc-brand-8a.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-8a-"
+  },
+  {
+    "id": "fdc-brand-8b",
+    "file": "fdc-brand-8b.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-8b-"
+  },
+  {
+    "id": "fdc-brand-8c",
+    "file": "fdc-brand-8c.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-8c-"
+  },
+  {
+    "id": "fdc-brand-8d",
+    "file": "fdc-brand-8d.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-8d-"
+  },
+  {
+    "id": "fdc-brand-8e",
+    "file": "fdc-brand-8e.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-8e-"
+  },
+  {
+    "id": "fdc-brand-8f",
+    "file": "fdc-brand-8f.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-8f-"
+  },
+  {
+    "id": "fdc-brand-90",
+    "file": "fdc-brand-90.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-90-"
+  },
+  {
+    "id": "fdc-brand-91",
+    "file": "fdc-brand-91.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-91-"
+  },
+  {
+    "id": "fdc-brand-92",
+    "file": "fdc-brand-92.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-92-"
+  },
+  {
+    "id": "fdc-brand-93",
+    "file": "fdc-brand-93.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-93-"
+  },
+  {
+    "id": "fdc-brand-94",
+    "file": "fdc-brand-94.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-94-"
+  },
+  {
+    "id": "fdc-brand-95",
+    "file": "fdc-brand-95.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-95-"
+  },
+  {
+    "id": "fdc-brand-96",
+    "file": "fdc-brand-96.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-96-"
+  },
+  {
+    "id": "fdc-brand-97",
+    "file": "fdc-brand-97.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-97-"
+  },
+  {
+    "id": "fdc-brand-98",
+    "file": "fdc-brand-98.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-98-"
+  },
+  {
+    "id": "fdc-brand-99",
+    "file": "fdc-brand-99.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-99-"
+  },
+  {
+    "id": "fdc-brand-9a",
+    "file": "fdc-brand-9a.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-9a-"
+  },
+  {
+    "id": "fdc-brand-9b",
+    "file": "fdc-brand-9b.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-9b-"
+  },
+  {
+    "id": "fdc-brand-9c",
+    "file": "fdc-brand-9c.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-9c-"
+  },
+  {
+    "id": "fdc-brand-9d",
+    "file": "fdc-brand-9d.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-9d-"
+  },
+  {
+    "id": "fdc-brand-9e",
+    "file": "fdc-brand-9e.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-9e-"
+  },
+  {
+    "id": "fdc-brand-9f",
+    "file": "fdc-brand-9f.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-9f-"
+  },
+  {
+    "id": "fdc-brand-a0",
+    "file": "fdc-brand-a0.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-a0-"
+  },
+  {
+    "id": "fdc-brand-a1",
+    "file": "fdc-brand-a1.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-a1-"
+  },
+  {
+    "id": "fdc-brand-a2",
+    "file": "fdc-brand-a2.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-a2-"
+  },
+  {
+    "id": "fdc-brand-a3",
+    "file": "fdc-brand-a3.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-a3-"
+  },
+  {
+    "id": "fdc-brand-a4",
+    "file": "fdc-brand-a4.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-a4-"
+  },
+  {
+    "id": "fdc-brand-a5",
+    "file": "fdc-brand-a5.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-a5-"
+  },
+  {
+    "id": "fdc-brand-a6",
+    "file": "fdc-brand-a6.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-a6-"
+  },
+  {
+    "id": "fdc-brand-a7",
+    "file": "fdc-brand-a7.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-a7-"
+  },
+  {
+    "id": "fdc-brand-a8",
+    "file": "fdc-brand-a8.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-a8-"
+  },
+  {
+    "id": "fdc-brand-a9",
+    "file": "fdc-brand-a9.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-a9-"
+  },
+  {
+    "id": "fdc-brand-aa",
+    "file": "fdc-brand-aa.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-aa-"
+  },
+  {
+    "id": "fdc-brand-ab",
+    "file": "fdc-brand-ab.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-ab-"
+  },
+  {
+    "id": "fdc-brand-ac",
+    "file": "fdc-brand-ac.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-ac-"
+  },
+  {
+    "id": "fdc-brand-ad",
+    "file": "fdc-brand-ad.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-ad-"
+  },
+  {
+    "id": "fdc-brand-ae",
+    "file": "fdc-brand-ae.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-ae-"
+  },
+  {
+    "id": "fdc-brand-af",
+    "file": "fdc-brand-af.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-af-"
+  },
+  {
+    "id": "fdc-brand-b0",
+    "file": "fdc-brand-b0.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-b0-"
+  },
+  {
+    "id": "fdc-brand-b1",
+    "file": "fdc-brand-b1.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-b1-"
+  },
+  {
+    "id": "fdc-brand-b2",
+    "file": "fdc-brand-b2.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-b2-"
+  },
+  {
+    "id": "fdc-brand-b3",
+    "file": "fdc-brand-b3.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-b3-"
+  },
+  {
+    "id": "fdc-brand-b4",
+    "file": "fdc-brand-b4.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-b4-"
+  },
+  {
+    "id": "fdc-brand-b5",
+    "file": "fdc-brand-b5.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-b5-"
+  },
+  {
+    "id": "fdc-brand-b6",
+    "file": "fdc-brand-b6.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-b6-"
+  },
+  {
+    "id": "fdc-brand-b7",
+    "file": "fdc-brand-b7.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-b7-"
+  },
+  {
+    "id": "fdc-brand-b8",
+    "file": "fdc-brand-b8.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-b8-"
+  },
+  {
+    "id": "fdc-brand-b9",
+    "file": "fdc-brand-b9.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-b9-"
+  },
+  {
+    "id": "fdc-brand-ba",
+    "file": "fdc-brand-ba.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-ba-"
+  },
+  {
+    "id": "fdc-brand-bb",
+    "file": "fdc-brand-bb.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-bb-"
+  },
+  {
+    "id": "fdc-brand-bc",
+    "file": "fdc-brand-bc.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-bc-"
+  },
+  {
+    "id": "fdc-brand-bd",
+    "file": "fdc-brand-bd.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-bd-"
+  },
+  {
+    "id": "fdc-brand-be",
+    "file": "fdc-brand-be.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-be-"
+  },
+  {
+    "id": "fdc-brand-bf",
+    "file": "fdc-brand-bf.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-bf-"
+  },
+  {
+    "id": "fdc-brand-c0",
+    "file": "fdc-brand-c0.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-c0-"
+  },
+  {
+    "id": "fdc-brand-c1",
+    "file": "fdc-brand-c1.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-c1-"
+  },
+  {
+    "id": "fdc-brand-c2",
+    "file": "fdc-brand-c2.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-c2-"
+  },
+  {
+    "id": "fdc-brand-c3",
+    "file": "fdc-brand-c3.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-c3-"
+  },
+  {
+    "id": "fdc-brand-c4",
+    "file": "fdc-brand-c4.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-c4-"
+  },
+  {
+    "id": "fdc-brand-c5",
+    "file": "fdc-brand-c5.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-c5-"
+  },
+  {
+    "id": "fdc-brand-c6",
+    "file": "fdc-brand-c6.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-c6-"
+  },
+  {
+    "id": "fdc-brand-c7",
+    "file": "fdc-brand-c7.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-c7-"
+  },
+  {
+    "id": "fdc-brand-c8",
+    "file": "fdc-brand-c8.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-c8-"
+  },
+  {
+    "id": "fdc-brand-c9",
+    "file": "fdc-brand-c9.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-c9-"
+  },
+  {
+    "id": "fdc-brand-ca",
+    "file": "fdc-brand-ca.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-ca-"
+  },
+  {
+    "id": "fdc-brand-cb",
+    "file": "fdc-brand-cb.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-cb-"
+  },
+  {
+    "id": "fdc-brand-cc",
+    "file": "fdc-brand-cc.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-cc-"
+  },
+  {
+    "id": "fdc-brand-cd",
+    "file": "fdc-brand-cd.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-cd-"
+  },
+  {
+    "id": "fdc-brand-ce",
+    "file": "fdc-brand-ce.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-ce-"
+  },
+  {
+    "id": "fdc-brand-cf",
+    "file": "fdc-brand-cf.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-cf-"
+  },
+  {
+    "id": "fdc-brand-d0",
+    "file": "fdc-brand-d0.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-d0-"
+  },
+  {
+    "id": "fdc-brand-d1",
+    "file": "fdc-brand-d1.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-d1-"
+  },
+  {
+    "id": "fdc-brand-d2",
+    "file": "fdc-brand-d2.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-d2-"
+  },
+  {
+    "id": "fdc-brand-d3",
+    "file": "fdc-brand-d3.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-d3-"
+  },
+  {
+    "id": "fdc-brand-d4",
+    "file": "fdc-brand-d4.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-d4-"
+  },
+  {
+    "id": "fdc-brand-d5",
+    "file": "fdc-brand-d5.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-d5-"
+  },
+  {
+    "id": "fdc-brand-d6",
+    "file": "fdc-brand-d6.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-d6-"
+  },
+  {
+    "id": "fdc-brand-d7",
+    "file": "fdc-brand-d7.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-d7-"
+  },
+  {
+    "id": "fdc-brand-d8",
+    "file": "fdc-brand-d8.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-d8-"
+  },
+  {
+    "id": "fdc-brand-d9",
+    "file": "fdc-brand-d9.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-d9-"
+  },
+  {
+    "id": "fdc-brand-da",
+    "file": "fdc-brand-da.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-da-"
+  },
+  {
+    "id": "fdc-brand-db",
+    "file": "fdc-brand-db.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-db-"
+  },
+  {
+    "id": "fdc-brand-dc",
+    "file": "fdc-brand-dc.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-dc-"
+  },
+  {
+    "id": "fdc-brand-dd",
+    "file": "fdc-brand-dd.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-dd-"
+  },
+  {
+    "id": "fdc-brand-de",
+    "file": "fdc-brand-de.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-de-"
+  },
+  {
+    "id": "fdc-brand-df",
+    "file": "fdc-brand-df.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-df-"
+  },
+  {
+    "id": "fdc-brand-e0",
+    "file": "fdc-brand-e0.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-e0-"
+  },
+  {
+    "id": "fdc-brand-e1",
+    "file": "fdc-brand-e1.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-e1-"
+  },
+  {
+    "id": "fdc-brand-e2",
+    "file": "fdc-brand-e2.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-e2-"
+  },
+  {
+    "id": "fdc-brand-e3",
+    "file": "fdc-brand-e3.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-e3-"
+  },
+  {
+    "id": "fdc-brand-e4",
+    "file": "fdc-brand-e4.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-e4-"
+  },
+  {
+    "id": "fdc-brand-e5",
+    "file": "fdc-brand-e5.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-e5-"
+  },
+  {
+    "id": "fdc-brand-e6",
+    "file": "fdc-brand-e6.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-e6-"
+  },
+  {
+    "id": "fdc-brand-e7",
+    "file": "fdc-brand-e7.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-e7-"
+  },
+  {
+    "id": "fdc-brand-e8",
+    "file": "fdc-brand-e8.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-e8-"
+  },
+  {
+    "id": "fdc-brand-e9",
+    "file": "fdc-brand-e9.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-e9-"
+  },
+  {
+    "id": "fdc-brand-ea",
+    "file": "fdc-brand-ea.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-ea-"
+  },
+  {
+    "id": "fdc-brand-eb",
+    "file": "fdc-brand-eb.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-eb-"
+  },
+  {
+    "id": "fdc-brand-ec",
+    "file": "fdc-brand-ec.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-ec-"
+  },
+  {
+    "id": "fdc-brand-ed",
+    "file": "fdc-brand-ed.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-ed-"
+  },
+  {
+    "id": "fdc-brand-ee",
+    "file": "fdc-brand-ee.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-ee-"
+  },
+  {
+    "id": "fdc-brand-ef",
+    "file": "fdc-brand-ef.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-ef-"
+  },
+  {
+    "id": "fdc-brand-f0",
+    "file": "fdc-brand-f0.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-f0-"
+  },
+  {
+    "id": "fdc-brand-f1",
+    "file": "fdc-brand-f1.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-f1-"
+  },
+  {
+    "id": "fdc-brand-f2",
+    "file": "fdc-brand-f2.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-f2-"
+  },
+  {
+    "id": "fdc-brand-f3",
+    "file": "fdc-brand-f3.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-f3-"
+  },
+  {
+    "id": "fdc-brand-f4",
+    "file": "fdc-brand-f4.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-f4-"
+  },
+  {
+    "id": "fdc-brand-f5",
+    "file": "fdc-brand-f5.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-f5-"
+  },
+  {
+    "id": "fdc-brand-f6",
+    "file": "fdc-brand-f6.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-f6-"
+  },
+  {
+    "id": "fdc-brand-f7",
+    "file": "fdc-brand-f7.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-f7-"
+  },
+  {
+    "id": "fdc-brand-f8",
+    "file": "fdc-brand-f8.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-f8-"
+  },
+  {
+    "id": "fdc-brand-f9",
+    "file": "fdc-brand-f9.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-f9-"
+  },
+  {
+    "id": "fdc-brand-fa",
+    "file": "fdc-brand-fa.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-fa-"
+  },
+  {
+    "id": "fdc-brand-fb",
+    "file": "fdc-brand-fb.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-fb-"
+  },
+  {
+    "id": "fdc-brand-fc",
+    "file": "fdc-brand-fc.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-fc-"
+  },
+  {
+    "id": "fdc-brand-fd",
+    "file": "fdc-brand-fd.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-fd-"
+  },
+  {
+    "id": "fdc-brand-fe",
+    "file": "fdc-brand-fe.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-fe-"
+  },
+  {
+    "id": "fdc-brand-ff",
+    "file": "fdc-brand-ff.json.gz",
+    "domain": "food",
+    "source": "fdcbranded",
+    "prefix": "fdc-brand-ff-"
+  },
+  {
     "id": "fdroid-design",
     "file": "fdroid-design.json.gz",
     "domain": "design",
