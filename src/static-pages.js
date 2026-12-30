@@ -24,6 +24,29 @@ function compactLayout(title, description, body, prefix, canonical = '') {
 }
 export function resourcePage(entry, related, base = '') {
   const domain = domainOf(entry), path = 'resources/'+entry.id+'.html', prefix = '../';
+  // High-volume reference pages keep their public URLs and source attribution
+  // while sharing a smaller HTML template.
+  if (entry.gutenbergSource || entry.worldBankProjectSource) {
+    const link=(url,label)=>'<a href="'+html(url)+'">'+html(label)+'</a>';
+    const license=link('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0');
+    const note=entry.gutenbergSource ?
+      'Project Gutenberg · Language '+html(entry.gutenbergSource.language)+'. Rights vary by jurisdiction.' :
+      'World Bank project '+html(entry.worldBankProjectSource.id)+' · '+html(entry.worldBankProjectSource.country)+
+        ' · '+license+' · Metadata adapted.';
+    return '<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">'+
+      '<title>'+html(entry.name)+' | IndexSutra</title>'+
+      (base?'<link rel=canonical href="'+html(entry.id)+'.html">':'')+
+      '<link rel=stylesheet href="../style.css"><main class="shell panel">'+
+      link('../','IndexSutra')+' · '+link('../topics/'+domain+'-1.html',DOMAINS[domain])+
+      '<h1>'+html(entry.name)+'</h1><p>'+html(entry.summary)+'</p><p>'+note+'</p>'+
+      '<p>Pricing / access: '+html(entry.pricing || 'unknown')+'</p>'+
+      (entry.repositoryHealth?'<p>Repository checked '+html(entry.repositoryHealth.checkedAt)+
+        (entry.repositoryHealth.archived?' · Archived':' · Public, not archived')+'</p>':'')+
+      (entry.linkHealth?'<p>Link HEAD check '+html(entry.linkHealth.status)+' · '+html(entry.linkHealth.checkedAt)+'</p>':'')+
+      '<p>'+link(entry.url,'Visit resource ↗')+(entry.source!==entry.url?' · '+link(entry.source,'Source ↗'):'')+'</p>'+
+      (related.length?'<h2>'+(entry.gutenbergSource?'More by this author':'Related resources')+'</h2><ul>'+
+        related.map(e=>'<li>'+link(e.id+'.html',e.name)+'</li>').join('')+'</ul>':'')+'</main></html>';
+  }
   if (entry.geoNamesSource) {
     const geo=entry.geoNamesSource;
     const body='<section class="panel"><p><a href="../topics/geography-1.html">Geography &amp; Places</a></p>' +
