@@ -1,5 +1,12 @@
 # Coverage and evidence
 
+## World Bank country profiles
+
+The [World Bank country API](https://datahelpdesk.worldbank.org/knowledgebase/articles/898590-country-api-queries)
+supplies country, economy and aggregate profiles. Region and income classifications
+are stored as reported and can change. Run `npm run import:wb-countries -- --refresh`
+for the monthly check. Aggregate groups are indexed under finance.
+
 ## USGS reports
 
 The [USGS Publications Warehouse API](https://pubs.usgs.gov/documentation/web_service_documentation) supplies numbered report metadata. The weekly importer pages through reports from 1880 onward in five-year windows, retaining USGS Numbered Series records and earlier discoveries. Identifiers and DOI are recorded where available. Full text is excluded.

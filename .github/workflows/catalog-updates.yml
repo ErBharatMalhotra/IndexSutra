@@ -39,6 +39,7 @@ jobs:
           npm run import:datacite -- --refresh
           npm run import:gutenberg -- --refresh
           npm run import:worldbank -- --refresh
+          npm run import:wb-countries -- --refresh
           npm run import:worldbank-catalog -- --refresh
           npm run import:census -- --refresh
           npm run import:eudata -- --refresh

@@ -97,7 +97,8 @@
     "import:cleveland": "node scripts/import-cleveland-art.js",
     "import:jpl-small-bodies": "node scripts/import-jpl-small-bodies.js",
     "import:izzy": "node scripts/import-izzy.js",
-    "import:usgs-reports": "node scripts/import-usgs-reports.js"
+    "import:usgs-reports": "node scripts/import-usgs-reports.js",
+    "import:wb-countries": "node scripts/import-wb-countries.js"
   },
   "devDependencies": {
     "fflate": "^0.8.4",
