@@ -1,8 +1,8 @@
-import {readFile,writeFile} from 'node:fs/promises';
+import {readFile,writeFile,rm} from 'node:fs/promises';
 import {join} from 'node:path';
 import {gzipSync,gunzipSync} from 'node:zlib';
 import {root} from '../src/catalog.js';
-import {usgsPublication} from '../src/usgs-publications.js';
+import {usgsPublication,usgsDomain} from '../src/usgs-publications.js';
 import {replaceSourcePacks} from '../src/pack-registry.js';
 const path=join(root,'data/usgs-reports-manifest.json');let old={};
 try{old=JSON.parse(await readFile(path,'utf8'));}catch(e){if(e.code!=='ENOENT')throw e;}
@@ -28,7 +28,19 @@ for(let start=2000;start<=currentYear;start+=5){
  }
 }
 if(rows.size<500)throw Error('Incomplete USGS snapshot');
-await writeFile(join(root,'data/indexes/usgs-reports.json.gz'),gzipSync(JSON.stringify([...rows.values()].sort((a,b)=>a.id.localeCompare(b.id)))));
-await replaceSourcePacks('usgsreports',[{id:'usgs-reports',file:'usgs-reports.json.gz',domain:'geology',source:'usgsreports',prefix:'usgs-report-'}]);
+const groups=new Map();
+for(const row of rows.values()){
+ const domain=usgsDomain(row.name);row.domain=domain;row.pack='usgs-reports-'+domain;
+ if(!groups.has(domain))groups.set(domain,[]);groups.get(domain).push(row);
+}
+const specs=[];
+for(const [domain,items] of groups){
+ const id='usgs-reports-'+domain,file=id+'.json.gz';
+ items.sort((a,b)=>a.id.localeCompare(b.id));
+ await writeFile(join(root,'data/indexes',file),gzipSync(JSON.stringify(items)));
+ specs.push({id,file,domain,source:'usgsreports',prefix:'usgs-report-'});
+}
+await replaceSourcePacks('usgsreports',specs);
+await rm(join(root,'data/indexes/usgs-reports.json.gz'),{force:true});
 await writeFile(path,JSON.stringify({checkedAt:new Date().toISOString(),indexed:rows.size,scope:'USGS numbered reports from 2000 onward plus retained earlier discoveries. Metadata only.'},null,2)+'\n');
 console.log('Indexed '+rows.size+' USGS reports.');

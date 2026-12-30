@@ -10745,8 +10745,29 @@
     "prefix": "usgs-earthquake-2024-"
   },
   {
-    "id": "usgs-reports",
-    "file": "usgs-reports.json.gz",
+    "id": "usgs-reports-agriculture",
+    "file": "usgs-reports-agriculture.json.gz",
+    "domain": "agriculture",
+    "source": "usgsreports",
+    "prefix": "usgs-report-"
+  },
+  {
+    "id": "usgs-reports-energy",
+    "file": "usgs-reports-energy.json.gz",
+    "domain": "energy",
+    "source": "usgsreports",
+    "prefix": "usgs-report-"
+  },
+  {
+    "id": "usgs-reports-environment",
+    "file": "usgs-reports-environment.json.gz",
+    "domain": "environment",
+    "source": "usgsreports",
+    "prefix": "usgs-report-"
+  },
+  {
+    "id": "usgs-reports-geology",
+    "file": "usgs-reports-geology.json.gz",
     "domain": "geology",
     "source": "usgsreports",
     "prefix": "usgs-report-"
