@@ -2,7 +2,7 @@
 
 ## USGS reports
 
-The [USGS Publications Warehouse API](https://pubs.usgs.gov/documentation/web_service_documentation) supplies numbered report metadata. The weekly importer pages through reports from 2000 onward in five-year windows, retaining USGS Numbered Series records and earlier discoveries. Identifiers and DOI are recorded where available. Full text is excluded.
+The [USGS Publications Warehouse API](https://pubs.usgs.gov/documentation/web_service_documentation) supplies numbered report metadata. The weekly importer pages through reports from 1880 onward in five-year windows, retaining USGS Numbered Series records and earlier discoveries. Identifiers and DOI are recorded where available. Full text is excluded.
 
 ## IzzyOnDroid
 

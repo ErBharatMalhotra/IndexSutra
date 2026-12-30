@@ -8,11 +8,11 @@ const path=join(root,'data/usgs-reports-manifest.json');let old={};
 try{old=JSON.parse(await readFile(path,'utf8'));}catch(e){if(e.code!=='ENOENT')throw e;}
 if(process.argv.includes('--refresh')&&old.checkedAt&&Date.now()-Date.parse(old.checkedAt)<7*86400000)process.exit(0);
 const rows=new Map();
-try {
- for(const row of JSON.parse(gunzipSync(await readFile(join(root,'data/indexes/usgs-reports.json.gz')))))rows.set(row.id,row);
-} catch(e){if(e.code!=='ENOENT')throw e;}
+const registry=JSON.parse(await readFile(join(root,'data/pack-registry.json'),'utf8'));
+for(const pack of registry.filter(p=>p.source==='usgsreports'))
+ for(const row of JSON.parse(gunzipSync(await readFile(join(root,'data/indexes',pack.file)))))rows.set(row.id,row);
 const currentYear=new Date().getUTCFullYear();
-for(let start=2000;start<=currentYear;start+=5){
+for(let start=1880;start<=currentYear;start+=5){
  const end=Math.min(start+4,currentYear);let received=0,expected;
  for(let page=1;;page++){
  const url=new URL('https://pubs.usgs.gov/pubs-services/publication/');
@@ -42,5 +42,5 @@ for(const [domain,items] of groups){
 }
 await replaceSourcePacks('usgsreports',specs);
 await rm(join(root,'data/indexes/usgs-reports.json.gz'),{force:true});
-await writeFile(path,JSON.stringify({checkedAt:new Date().toISOString(),indexed:rows.size,scope:'USGS numbered reports from 2000 onward plus retained earlier discoveries. Metadata only.'},null,2)+'\n');
+await writeFile(path,JSON.stringify({checkedAt:new Date().toISOString(),indexed:rows.size,scope:'USGS numbered reports from 1880 onward plus retained discoveries. Metadata only.'},null,2)+'\n');
 console.log('Indexed '+rows.size+' USGS reports.');
