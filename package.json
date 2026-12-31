@@ -55,6 +55,7 @@
     "import:openstax": "node scripts/import-openstax.js",
     "import:mit-ocw": "node scripts/import-mit-ocw.js",
     "import:androidx": "node scripts/import-androidx.js",
+    "import:google-android": "node scripts/import-androidx.js --google-android",
     "import:home-assistant": "node scripts/import-home-assistant.js",
     "import:open-vsx": "node scripts/import-open-vsx.js",
     "import:pypi": "node scripts/import-pypi.js",

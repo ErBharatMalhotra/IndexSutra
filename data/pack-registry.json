@@ -8498,6 +8498,118 @@
     "prefix": "gomod-development-f-"
   },
   {
+    "id": "google-android-0",
+    "file": "google-android-0.json.gz",
+    "domain": "mobile",
+    "source": "googleandroid",
+    "prefix": "google-android-0-"
+  },
+  {
+    "id": "google-android-1",
+    "file": "google-android-1.json.gz",
+    "domain": "mobile",
+    "source": "googleandroid",
+    "prefix": "google-android-1-"
+  },
+  {
+    "id": "google-android-2",
+    "file": "google-android-2.json.gz",
+    "domain": "mobile",
+    "source": "googleandroid",
+    "prefix": "google-android-2-"
+  },
+  {
+    "id": "google-android-3",
+    "file": "google-android-3.json.gz",
+    "domain": "mobile",
+    "source": "googleandroid",
+    "prefix": "google-android-3-"
+  },
+  {
+    "id": "google-android-4",
+    "file": "google-android-4.json.gz",
+    "domain": "mobile",
+    "source": "googleandroid",
+    "prefix": "google-android-4-"
+  },
+  {
+    "id": "google-android-5",
+    "file": "google-android-5.json.gz",
+    "domain": "mobile",
+    "source": "googleandroid",
+    "prefix": "google-android-5-"
+  },
+  {
+    "id": "google-android-6",
+    "file": "google-android-6.json.gz",
+    "domain": "mobile",
+    "source": "googleandroid",
+    "prefix": "google-android-6-"
+  },
+  {
+    "id": "google-android-7",
+    "file": "google-android-7.json.gz",
+    "domain": "mobile",
+    "source": "googleandroid",
+    "prefix": "google-android-7-"
+  },
+  {
+    "id": "google-android-8",
+    "file": "google-android-8.json.gz",
+    "domain": "mobile",
+    "source": "googleandroid",
+    "prefix": "google-android-8-"
+  },
+  {
+    "id": "google-android-9",
+    "file": "google-android-9.json.gz",
+    "domain": "mobile",
+    "source": "googleandroid",
+    "prefix": "google-android-9-"
+  },
+  {
+    "id": "google-android-a",
+    "file": "google-android-a.json.gz",
+    "domain": "mobile",
+    "source": "googleandroid",
+    "prefix": "google-android-a-"
+  },
+  {
+    "id": "google-android-b",
+    "file": "google-android-b.json.gz",
+    "domain": "mobile",
+    "source": "googleandroid",
+    "prefix": "google-android-b-"
+  },
+  {
+    "id": "google-android-c",
+    "file": "google-android-c.json.gz",
+    "domain": "mobile",
+    "source": "googleandroid",
+    "prefix": "google-android-c-"
+  },
+  {
+    "id": "google-android-d",
+    "file": "google-android-d.json.gz",
+    "domain": "mobile",
+    "source": "googleandroid",
+    "prefix": "google-android-d-"
+  },
+  {
+    "id": "google-android-e",
+    "file": "google-android-e.json.gz",
+    "domain": "mobile",
+    "source": "googleandroid",
+    "prefix": "google-android-e-"
+  },
+  {
+    "id": "google-android-f",
+    "file": "google-android-f.json.gz",
+    "domain": "mobile",
+    "source": "googleandroid",
+    "prefix": "google-android-f-"
+  },
+  {
     "id": "google-fonts-0",
     "file": "google-fonts-0.json.gz",
     "domain": "design",
