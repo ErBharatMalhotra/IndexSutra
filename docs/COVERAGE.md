@@ -402,3 +402,12 @@ keyword to be explicitly present in the package metadata. Packages may have
 multiple uses and licenses. Search ranking is not a security assessment.
 
 Previously indexed npm packages found again in the weekly search have their version and license refreshed without changing their listing ID. Packages absent from sampled results retain their last observed metadata.
+
+## Google Fonts
+
+The weekly importer matches open-source families from the official Google Fonts
+metadata feed to family directories and license files in a pinned
+[Google Fonts repository](https://github.com/google/fonts). Ambiguous or unmatched
+names are excluded. Listings link to the specimen and the specific license file.
+Font binaries are not redistributed. Subsets and categories are metadata
+declarations and do not guarantee coverage of every character in a language.

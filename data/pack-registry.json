@@ -8386,6 +8386,118 @@
     "prefix": "gomod-development-f-"
   },
   {
+    "id": "google-fonts-0",
+    "file": "google-fonts-0.json.gz",
+    "domain": "design",
+    "source": "googlefonts",
+    "prefix": "google-fonts-0-"
+  },
+  {
+    "id": "google-fonts-1",
+    "file": "google-fonts-1.json.gz",
+    "domain": "design",
+    "source": "googlefonts",
+    "prefix": "google-fonts-1-"
+  },
+  {
+    "id": "google-fonts-2",
+    "file": "google-fonts-2.json.gz",
+    "domain": "design",
+    "source": "googlefonts",
+    "prefix": "google-fonts-2-"
+  },
+  {
+    "id": "google-fonts-3",
+    "file": "google-fonts-3.json.gz",
+    "domain": "design",
+    "source": "googlefonts",
+    "prefix": "google-fonts-3-"
+  },
+  {
+    "id": "google-fonts-4",
+    "file": "google-fonts-4.json.gz",
+    "domain": "design",
+    "source": "googlefonts",
+    "prefix": "google-fonts-4-"
+  },
+  {
+    "id": "google-fonts-5",
+    "file": "google-fonts-5.json.gz",
+    "domain": "design",
+    "source": "googlefonts",
+    "prefix": "google-fonts-5-"
+  },
+  {
+    "id": "google-fonts-6",
+    "file": "google-fonts-6.json.gz",
+    "domain": "design",
+    "source": "googlefonts",
+    "prefix": "google-fonts-6-"
+  },
+  {
+    "id": "google-fonts-7",
+    "file": "google-fonts-7.json.gz",
+    "domain": "design",
+    "source": "googlefonts",
+    "prefix": "google-fonts-7-"
+  },
+  {
+    "id": "google-fonts-8",
+    "file": "google-fonts-8.json.gz",
+    "domain": "design",
+    "source": "googlefonts",
+    "prefix": "google-fonts-8-"
+  },
+  {
+    "id": "google-fonts-9",
+    "file": "google-fonts-9.json.gz",
+    "domain": "design",
+    "source": "googlefonts",
+    "prefix": "google-fonts-9-"
+  },
+  {
+    "id": "google-fonts-a",
+    "file": "google-fonts-a.json.gz",
+    "domain": "design",
+    "source": "googlefonts",
+    "prefix": "google-fonts-a-"
+  },
+  {
+    "id": "google-fonts-b",
+    "file": "google-fonts-b.json.gz",
+    "domain": "design",
+    "source": "googlefonts",
+    "prefix": "google-fonts-b-"
+  },
+  {
+    "id": "google-fonts-c",
+    "file": "google-fonts-c.json.gz",
+    "domain": "design",
+    "source": "googlefonts",
+    "prefix": "google-fonts-c-"
+  },
+  {
+    "id": "google-fonts-d",
+    "file": "google-fonts-d.json.gz",
+    "domain": "design",
+    "source": "googlefonts",
+    "prefix": "google-fonts-d-"
+  },
+  {
+    "id": "google-fonts-e",
+    "file": "google-fonts-e.json.gz",
+    "domain": "design",
+    "source": "googlefonts",
+    "prefix": "google-fonts-e-"
+  },
+  {
+    "id": "google-fonts-f",
+    "file": "google-fonts-f.json.gz",
+    "domain": "design",
+    "source": "googlefonts",
+    "prefix": "google-fonts-f-"
+  },
+  {
     "id": "ha-integrations-agriculture",
     "file": "ha-integrations-agriculture.json.gz",
     "domain": "agriculture",
