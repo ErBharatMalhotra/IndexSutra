@@ -14868,6 +14868,34 @@
     "prefix": "smithsonian-chndm-03-"
   },
   {
+    "id": "smithsonian-chndm-04",
+    "file": "smithsonian-chndm-04.json.gz",
+    "domain": "design",
+    "source": "smithsonian",
+    "prefix": "smithsonian-chndm-04-"
+  },
+  {
+    "id": "smithsonian-chndm-05",
+    "file": "smithsonian-chndm-05.json.gz",
+    "domain": "design",
+    "source": "smithsonian",
+    "prefix": "smithsonian-chndm-05-"
+  },
+  {
+    "id": "smithsonian-chndm-06",
+    "file": "smithsonian-chndm-06.json.gz",
+    "domain": "design",
+    "source": "smithsonian",
+    "prefix": "smithsonian-chndm-06-"
+  },
+  {
+    "id": "smithsonian-chndm-07",
+    "file": "smithsonian-chndm-07.json.gz",
+    "domain": "design",
+    "source": "smithsonian",
+    "prefix": "smithsonian-chndm-07-"
+  },
+  {
     "id": "smithsonian-nmah-00",
     "file": "smithsonian-nmah-00.json.gz",
     "domain": "history",
@@ -14894,6 +14922,34 @@
     "domain": "history",
     "source": "smithsonian",
     "prefix": "smithsonian-nmah-03-"
+  },
+  {
+    "id": "smithsonian-nmah-04",
+    "file": "smithsonian-nmah-04.json.gz",
+    "domain": "history",
+    "source": "smithsonian",
+    "prefix": "smithsonian-nmah-04-"
+  },
+  {
+    "id": "smithsonian-nmah-05",
+    "file": "smithsonian-nmah-05.json.gz",
+    "domain": "history",
+    "source": "smithsonian",
+    "prefix": "smithsonian-nmah-05-"
+  },
+  {
+    "id": "smithsonian-nmah-06",
+    "file": "smithsonian-nmah-06.json.gz",
+    "domain": "history",
+    "source": "smithsonian",
+    "prefix": "smithsonian-nmah-06-"
+  },
+  {
+    "id": "smithsonian-nmah-07",
+    "file": "smithsonian-nmah-07.json.gz",
+    "domain": "history",
+    "source": "smithsonian",
+    "prefix": "smithsonian-nmah-07-"
   },
   {
     "id": "smithsonian-nmnhbirds-00",
@@ -14924,6 +14980,34 @@
     "prefix": "smithsonian-nmnhbirds-03-"
   },
   {
+    "id": "smithsonian-nmnhbirds-04",
+    "file": "smithsonian-nmnhbirds-04.json.gz",
+    "domain": "biology",
+    "source": "smithsonian",
+    "prefix": "smithsonian-nmnhbirds-04-"
+  },
+  {
+    "id": "smithsonian-nmnhbirds-05",
+    "file": "smithsonian-nmnhbirds-05.json.gz",
+    "domain": "biology",
+    "source": "smithsonian",
+    "prefix": "smithsonian-nmnhbirds-05-"
+  },
+  {
+    "id": "smithsonian-nmnhbirds-06",
+    "file": "smithsonian-nmnhbirds-06.json.gz",
+    "domain": "biology",
+    "source": "smithsonian",
+    "prefix": "smithsonian-nmnhbirds-06-"
+  },
+  {
+    "id": "smithsonian-nmnhbirds-07",
+    "file": "smithsonian-nmnhbirds-07.json.gz",
+    "domain": "biology",
+    "source": "smithsonian",
+    "prefix": "smithsonian-nmnhbirds-07-"
+  },
+  {
     "id": "smithsonian-nmnhbotany-00",
     "file": "smithsonian-nmnhbotany-00.json.gz",
     "domain": "biology",
@@ -14950,6 +15034,34 @@
     "domain": "biology",
     "source": "smithsonian",
     "prefix": "smithsonian-nmnhbotany-03-"
+  },
+  {
+    "id": "smithsonian-nmnhbotany-04",
+    "file": "smithsonian-nmnhbotany-04.json.gz",
+    "domain": "biology",
+    "source": "smithsonian",
+    "prefix": "smithsonian-nmnhbotany-04-"
+  },
+  {
+    "id": "smithsonian-nmnhbotany-05",
+    "file": "smithsonian-nmnhbotany-05.json.gz",
+    "domain": "biology",
+    "source": "smithsonian",
+    "prefix": "smithsonian-nmnhbotany-05-"
+  },
+  {
+    "id": "smithsonian-nmnhbotany-06",
+    "file": "smithsonian-nmnhbotany-06.json.gz",
+    "domain": "biology",
+    "source": "smithsonian",
+    "prefix": "smithsonian-nmnhbotany-06-"
+  },
+  {
+    "id": "smithsonian-nmnhbotany-07",
+    "file": "smithsonian-nmnhbotany-07.json.gz",
+    "domain": "biology",
+    "source": "smithsonian",
+    "prefix": "smithsonian-nmnhbotany-07-"
   },
   {
     "id": "smithsonian-nmnheducation-00",
@@ -14980,6 +15092,34 @@
     "prefix": "smithsonian-nmnheducation-03-"
   },
   {
+    "id": "smithsonian-nmnheducation-04",
+    "file": "smithsonian-nmnheducation-04.json.gz",
+    "domain": "education",
+    "source": "smithsonian",
+    "prefix": "smithsonian-nmnheducation-04-"
+  },
+  {
+    "id": "smithsonian-nmnheducation-05",
+    "file": "smithsonian-nmnheducation-05.json.gz",
+    "domain": "education",
+    "source": "smithsonian",
+    "prefix": "smithsonian-nmnheducation-05-"
+  },
+  {
+    "id": "smithsonian-nmnheducation-06",
+    "file": "smithsonian-nmnheducation-06.json.gz",
+    "domain": "education",
+    "source": "smithsonian",
+    "prefix": "smithsonian-nmnheducation-06-"
+  },
+  {
+    "id": "smithsonian-nmnheducation-07",
+    "file": "smithsonian-nmnheducation-07.json.gz",
+    "domain": "education",
+    "source": "smithsonian",
+    "prefix": "smithsonian-nmnheducation-07-"
+  },
+  {
     "id": "smithsonian-nmnhminsci-00",
     "file": "smithsonian-nmnhminsci-00.json.gz",
     "domain": "geology",
@@ -15006,6 +15146,34 @@
     "domain": "geology",
     "source": "smithsonian",
     "prefix": "smithsonian-nmnhminsci-03-"
+  },
+  {
+    "id": "smithsonian-nmnhminsci-04",
+    "file": "smithsonian-nmnhminsci-04.json.gz",
+    "domain": "geology",
+    "source": "smithsonian",
+    "prefix": "smithsonian-nmnhminsci-04-"
+  },
+  {
+    "id": "smithsonian-nmnhminsci-05",
+    "file": "smithsonian-nmnhminsci-05.json.gz",
+    "domain": "geology",
+    "source": "smithsonian",
+    "prefix": "smithsonian-nmnhminsci-05-"
+  },
+  {
+    "id": "smithsonian-nmnhminsci-06",
+    "file": "smithsonian-nmnhminsci-06.json.gz",
+    "domain": "geology",
+    "source": "smithsonian",
+    "prefix": "smithsonian-nmnhminsci-06-"
+  },
+  {
+    "id": "smithsonian-nmnhminsci-07",
+    "file": "smithsonian-nmnhminsci-07.json.gz",
+    "domain": "geology",
+    "source": "smithsonian",
+    "prefix": "smithsonian-nmnhminsci-07-"
   },
   {
     "id": "smithsonian-nmnhpaleo-00",
@@ -15036,6 +15204,34 @@
     "prefix": "smithsonian-nmnhpaleo-03-"
   },
   {
+    "id": "smithsonian-nmnhpaleo-04",
+    "file": "smithsonian-nmnhpaleo-04.json.gz",
+    "domain": "geology",
+    "source": "smithsonian",
+    "prefix": "smithsonian-nmnhpaleo-04-"
+  },
+  {
+    "id": "smithsonian-nmnhpaleo-05",
+    "file": "smithsonian-nmnhpaleo-05.json.gz",
+    "domain": "geology",
+    "source": "smithsonian",
+    "prefix": "smithsonian-nmnhpaleo-05-"
+  },
+  {
+    "id": "smithsonian-nmnhpaleo-06",
+    "file": "smithsonian-nmnhpaleo-06.json.gz",
+    "domain": "geology",
+    "source": "smithsonian",
+    "prefix": "smithsonian-nmnhpaleo-06-"
+  },
+  {
+    "id": "smithsonian-nmnhpaleo-07",
+    "file": "smithsonian-nmnhpaleo-07.json.gz",
+    "domain": "geology",
+    "source": "smithsonian",
+    "prefix": "smithsonian-nmnhpaleo-07-"
+  },
+  {
     "id": "smithsonian-npg-00",
     "file": "smithsonian-npg-00.json.gz",
     "domain": "arts",
@@ -15062,6 +15258,34 @@
     "domain": "arts",
     "source": "smithsonian",
     "prefix": "smithsonian-npg-03-"
+  },
+  {
+    "id": "smithsonian-npg-04",
+    "file": "smithsonian-npg-04.json.gz",
+    "domain": "arts",
+    "source": "smithsonian",
+    "prefix": "smithsonian-npg-04-"
+  },
+  {
+    "id": "smithsonian-npg-05",
+    "file": "smithsonian-npg-05.json.gz",
+    "domain": "arts",
+    "source": "smithsonian",
+    "prefix": "smithsonian-npg-05-"
+  },
+  {
+    "id": "smithsonian-npg-06",
+    "file": "smithsonian-npg-06.json.gz",
+    "domain": "arts",
+    "source": "smithsonian",
+    "prefix": "smithsonian-npg-06-"
+  },
+  {
+    "id": "smithsonian-npg-07",
+    "file": "smithsonian-npg-07.json.gz",
+    "domain": "arts",
+    "source": "smithsonian",
+    "prefix": "smithsonian-npg-07-"
   },
   {
     "id": "smithsonian-npm-00",
@@ -15092,6 +15316,34 @@
     "prefix": "smithsonian-npm-03-"
   },
   {
+    "id": "smithsonian-npm-04",
+    "file": "smithsonian-npm-04.json.gz",
+    "domain": "transport",
+    "source": "smithsonian",
+    "prefix": "smithsonian-npm-04-"
+  },
+  {
+    "id": "smithsonian-npm-05",
+    "file": "smithsonian-npm-05.json.gz",
+    "domain": "transport",
+    "source": "smithsonian",
+    "prefix": "smithsonian-npm-05-"
+  },
+  {
+    "id": "smithsonian-npm-06",
+    "file": "smithsonian-npm-06.json.gz",
+    "domain": "transport",
+    "source": "smithsonian",
+    "prefix": "smithsonian-npm-06-"
+  },
+  {
+    "id": "smithsonian-npm-07",
+    "file": "smithsonian-npm-07.json.gz",
+    "domain": "transport",
+    "source": "smithsonian",
+    "prefix": "smithsonian-npm-07-"
+  },
+  {
     "id": "smithsonian-saam-00",
     "file": "smithsonian-saam-00.json.gz",
     "domain": "arts",
@@ -15120,6 +15372,34 @@
     "prefix": "smithsonian-saam-03-"
   },
   {
+    "id": "smithsonian-saam-04",
+    "file": "smithsonian-saam-04.json.gz",
+    "domain": "arts",
+    "source": "smithsonian",
+    "prefix": "smithsonian-saam-04-"
+  },
+  {
+    "id": "smithsonian-saam-05",
+    "file": "smithsonian-saam-05.json.gz",
+    "domain": "arts",
+    "source": "smithsonian",
+    "prefix": "smithsonian-saam-05-"
+  },
+  {
+    "id": "smithsonian-saam-06",
+    "file": "smithsonian-saam-06.json.gz",
+    "domain": "arts",
+    "source": "smithsonian",
+    "prefix": "smithsonian-saam-06-"
+  },
+  {
+    "id": "smithsonian-saam-07",
+    "file": "smithsonian-saam-07.json.gz",
+    "domain": "arts",
+    "source": "smithsonian",
+    "prefix": "smithsonian-saam-07-"
+  },
+  {
     "id": "smithsonian-sil-00",
     "file": "smithsonian-sil-00.json.gz",
     "domain": "reading",
@@ -15146,6 +15426,34 @@
     "domain": "reading",
     "source": "smithsonian",
     "prefix": "smithsonian-sil-03-"
+  },
+  {
+    "id": "smithsonian-sil-04",
+    "file": "smithsonian-sil-04.json.gz",
+    "domain": "reading",
+    "source": "smithsonian",
+    "prefix": "smithsonian-sil-04-"
+  },
+  {
+    "id": "smithsonian-sil-05",
+    "file": "smithsonian-sil-05.json.gz",
+    "domain": "reading",
+    "source": "smithsonian",
+    "prefix": "smithsonian-sil-05-"
+  },
+  {
+    "id": "smithsonian-sil-06",
+    "file": "smithsonian-sil-06.json.gz",
+    "domain": "reading",
+    "source": "smithsonian",
+    "prefix": "smithsonian-sil-06-"
+  },
+  {
+    "id": "smithsonian-sil-07",
+    "file": "smithsonian-sil-07.json.gz",
+    "domain": "reading",
+    "source": "smithsonian",
+    "prefix": "smithsonian-sil-07-"
   },
   {
     "id": "socrata-agriculture",

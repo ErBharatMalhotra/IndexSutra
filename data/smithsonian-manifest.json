@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-31T10:30:21.047Z",
-  "indexed": 136915,
-  "rejected": 1484,
+  "checkedAt": "2026-12-31T12:22:00.646Z",
+  "indexed": 274348,
+  "rejected": 3021,
   "duplicates": 0,
   "shards": [
     {
@@ -33,6 +33,34 @@
       "indexed": 207
     },
     {
+      "unit": "chndm",
+      "shard": "04",
+      "sha256": "17c418033084ac0e53acc342f721ee6604c2f652d1349064a73eb124ea733acf",
+      "lines": 210,
+      "indexed": 210
+    },
+    {
+      "unit": "chndm",
+      "shard": "05",
+      "sha256": "456f763b2429ca3ad4fe31c1bcd3b9c05373cb060f7d297eb4a8d9575dd25021",
+      "lines": 203,
+      "indexed": 203
+    },
+    {
+      "unit": "chndm",
+      "shard": "06",
+      "sha256": "f9ad40775f837dc327e334a8ea5bf8e10256005252650825c45252e0b8a84a3a",
+      "lines": 232,
+      "indexed": 232
+    },
+    {
+      "unit": "chndm",
+      "shard": "07",
+      "sha256": "d75013feb475287d2d0a6b2687bd10566bd16432be41aed65a994e2fa95f81ea",
+      "lines": 224,
+      "indexed": 224
+    },
+    {
       "unit": "nmnhbirds",
       "shard": "00",
       "sha256": "fdf317c81bc5d07256abe161777b4289c6db977fa013059cd4e2278fc38ed9ca",
@@ -59,6 +87,34 @@
       "sha256": "227dc68ba346c68051d20d98a293c1faf0b75e5eef5b9d686108ef007a73a581",
       "lines": 2407,
       "indexed": 2407
+    },
+    {
+      "unit": "nmnhbirds",
+      "shard": "04",
+      "sha256": "68780a7f902e781ab9e5099ca67da4e2757873cc025398fd66a41edb0c5fe201",
+      "lines": 2443,
+      "indexed": 2443
+    },
+    {
+      "unit": "nmnhbirds",
+      "shard": "05",
+      "sha256": "69db1c96c32dae4f1cb9ec3423a3447ca0980dd0c841e75844398c6ac9b05e2c",
+      "lines": 2405,
+      "indexed": 2405
+    },
+    {
+      "unit": "nmnhbirds",
+      "shard": "06",
+      "sha256": "816214153c6bda237832f37bd491490d5adac9c871de15906bd01e82d9288317",
+      "lines": 2432,
+      "indexed": 2432
+    },
+    {
+      "unit": "nmnhbirds",
+      "shard": "07",
+      "sha256": "7eaa9bbef594ab3eb31f536266f384a38ec5d164d81584791beaae6d3bde5586",
+      "lines": 2487,
+      "indexed": 2487
     },
     {
       "unit": "nmnhbotany",
@@ -89,6 +145,34 @@
       "indexed": 17886
     },
     {
+      "unit": "nmnhbotany",
+      "shard": "04",
+      "sha256": "99e412d1a42fc37ab07f477378fc9badcee7ae60db96f579420c6beef19366a2",
+      "lines": 17968,
+      "indexed": 17968
+    },
+    {
+      "unit": "nmnhbotany",
+      "shard": "05",
+      "sha256": "848430228d989ca4c8f0a8d5aeabe9c1cad949002379fbd818ce6521596d8a0a",
+      "lines": 18035,
+      "indexed": 18035
+    },
+    {
+      "unit": "nmnhbotany",
+      "shard": "06",
+      "sha256": "c4d0bd465b415bcfb0209e8b04856e79dabf79c3b4ea534289a19ce3f0a895d0",
+      "lines": 17949,
+      "indexed": 17949
+    },
+    {
+      "unit": "nmnhbotany",
+      "shard": "07",
+      "sha256": "ed7c2c3f112d1f6a1f0ea5e53b4f7b04749321c0508644a17b86c49fbbec6bc9",
+      "lines": 17728,
+      "indexed": 17728
+    },
+    {
       "unit": "nmnhminsci",
       "shard": "00",
       "sha256": "a0f3a8727983bb7628d6bc512822a1f86b75bb38458aa2a96336c35da248ae55",
@@ -115,6 +199,34 @@
       "sha256": "aa31cadb9b2053ca0a1b6c31063328a24de838072c3ca9b1102c76ebb8279480",
       "lines": 1840,
       "indexed": 1840
+    },
+    {
+      "unit": "nmnhminsci",
+      "shard": "04",
+      "sha256": "e430496af61229d7a689f2f38a030797d402b24c8c35e4ea3e12af111858a367",
+      "lines": 1820,
+      "indexed": 1820
+    },
+    {
+      "unit": "nmnhminsci",
+      "shard": "05",
+      "sha256": "3fd0a0271c405bbd03deb33e5fb0c03032cc45593b081dc1d7cbf832631adfd9",
+      "lines": 1830,
+      "indexed": 1830
+    },
+    {
+      "unit": "nmnhminsci",
+      "shard": "06",
+      "sha256": "0d2c044b69709b20aed0ba05792efd3046adfc0f9ec7a28826a2b1084434a5a3",
+      "lines": 1780,
+      "indexed": 1780
+    },
+    {
+      "unit": "nmnhminsci",
+      "shard": "07",
+      "sha256": "0baa25c01607339148943bc1c4a2c7a5cf967ab07f84a45de8d47b4590bc2edf",
+      "lines": 1830,
+      "indexed": 1830
     },
     {
       "unit": "nmnhpaleo",
@@ -145,6 +257,34 @@
       "indexed": 2905
     },
     {
+      "unit": "nmnhpaleo",
+      "shard": "04",
+      "sha256": "3321a0fab1d6849150a2c34f9dc8526fec857fd7dfc74e18e7e19732865d1b65",
+      "lines": 2958,
+      "indexed": 2958
+    },
+    {
+      "unit": "nmnhpaleo",
+      "shard": "05",
+      "sha256": "d63b583dc27c73e7cd18320d12f458897ddb1aba149eb998cfebc3556cb9b6f0",
+      "lines": 2909,
+      "indexed": 2909
+    },
+    {
+      "unit": "nmnhpaleo",
+      "shard": "06",
+      "sha256": "67fd5fc085468a1ea527545c8464cdc730868f4f4d2d93ab8bf696596eee78a4",
+      "lines": 2916,
+      "indexed": 2916
+    },
+    {
+      "unit": "nmnhpaleo",
+      "shard": "07",
+      "sha256": "f6ea89737a41d34dcf51110aea44fb02d91058dad264f994dbc1f6bb4f83171e",
+      "lines": 2867,
+      "indexed": 2867
+    },
+    {
       "unit": "nmah",
       "shard": "00",
       "sha256": "14b5e22a9a05adcf7f5b57b80be890b95aa83a10dcd1b153163e09f0be021306",
@@ -171,6 +311,34 @@
       "sha256": "3ee5eb2faf6c34b7146084f8aef2ce8f02a902c8da9b929ef0407b543d3606b5",
       "lines": 5055,
       "indexed": 5055
+    },
+    {
+      "unit": "nmah",
+      "shard": "04",
+      "sha256": "27e3caaddf3aac95fd0050ab000cbb8ded16be9a087f17bf978bd4f85568e1a5",
+      "lines": 5160,
+      "indexed": 5160
+    },
+    {
+      "unit": "nmah",
+      "shard": "05",
+      "sha256": "ff34cafb1fc101eebc610ce99747cf68d5b31efe2b84743b22b8d5b348d9076e",
+      "lines": 5260,
+      "indexed": 5260
+    },
+    {
+      "unit": "nmah",
+      "shard": "06",
+      "sha256": "7c8b91c0e7f9f83cd730923dcdb14a063206d5ea0536ab2defc519d4e8ca8d9b",
+      "lines": 5203,
+      "indexed": 5203
+    },
+    {
+      "unit": "nmah",
+      "shard": "07",
+      "sha256": "faef02cf589273ce30c1eb76ae265061564b02a3a6a8ac632ab774d8d98c1ba6",
+      "lines": 5057,
+      "indexed": 5057
     },
     {
       "unit": "npm",
@@ -201,6 +369,34 @@
       "indexed": 36
     },
     {
+      "unit": "npm",
+      "shard": "04",
+      "sha256": "6ca3a1f24254f1a25fa8bf449e5fd5263d21c68050f88f857f1648b65c504747",
+      "lines": 47,
+      "indexed": 47
+    },
+    {
+      "unit": "npm",
+      "shard": "05",
+      "sha256": "4ad89dc57cce659ece9302343275cf1f41dc75e3a57f093c84246a798d4481c6",
+      "lines": 41,
+      "indexed": 41
+    },
+    {
+      "unit": "npm",
+      "shard": "06",
+      "sha256": "1239990762d079cea81b04e9d42a0b4cf0a3e87ca4b97d250dbcc3311c1f6c66",
+      "lines": 40,
+      "indexed": 40
+    },
+    {
+      "unit": "npm",
+      "shard": "07",
+      "sha256": "c5320937fe82bd4d823a5f175ee118d4015b98d23482d350eb5e2a23d372e4e7",
+      "lines": 47,
+      "indexed": 47
+    },
+    {
       "unit": "npg",
       "shard": "00",
       "sha256": "ed113ecbe21fdf6b0b3fb9e092e6ee213fa501459a620c835e302e253eac4f8d",
@@ -227,6 +423,34 @@
       "sha256": "59acd78e94bef13ef95b473db7e7ba75b850e96d14a28b422e791b6167707e75",
       "lines": 61,
       "indexed": 59
+    },
+    {
+      "unit": "npg",
+      "shard": "04",
+      "sha256": "875a4231f736244b865d5904c78cadce807b6db2451490c3317c469a9be4f057",
+      "lines": 59,
+      "indexed": 57
+    },
+    {
+      "unit": "npg",
+      "shard": "05",
+      "sha256": "cdef12143c764bd7343e379cd7d0446b797534adbf96610e0665847ea6e94c7a",
+      "lines": 55,
+      "indexed": 52
+    },
+    {
+      "unit": "npg",
+      "shard": "06",
+      "sha256": "effc0d62e24d8d63ac622f7bdc1496a37a8fb7f6e13507d9c45c8607be06f65c",
+      "lines": 68,
+      "indexed": 63
+    },
+    {
+      "unit": "npg",
+      "shard": "07",
+      "sha256": "fa529d391829406b09cff45d400dbe1f9bc99158c4e84952d858953965d7e105",
+      "lines": 72,
+      "indexed": 68
     },
     {
       "unit": "saam",
@@ -257,6 +481,34 @@
       "indexed": 57
     },
     {
+      "unit": "saam",
+      "shard": "04",
+      "sha256": "d0a6646a8555f65423c58d456da77d44ce4cae1ac6c1d1418dadaa742ef6c760",
+      "lines": 52,
+      "indexed": 47
+    },
+    {
+      "unit": "saam",
+      "shard": "05",
+      "sha256": "1755ae55760399cb2916254e004b39c91f96a0ccd18e2c05189e5dacaa2600aa",
+      "lines": 63,
+      "indexed": 59
+    },
+    {
+      "unit": "saam",
+      "shard": "06",
+      "sha256": "780e25b3d9a224af5a7a791cafc59dfc83ec4c5e15401053572ff5b9a28b495a",
+      "lines": 44,
+      "indexed": 43
+    },
+    {
+      "unit": "saam",
+      "shard": "07",
+      "sha256": "123daf5c12df9b29d5261b13796bbe3ef0002a985e8f9a6f2a3453cd42af1caf",
+      "lines": 56,
+      "indexed": 53
+    },
+    {
       "unit": "sil",
       "shard": "00",
       "sha256": "ab170e973e824157402b4f3069c562215be3563fabd1f1570835b6b545adc4bf",
@@ -283,6 +535,34 @@
       "sha256": "70aab717738a422a8876717bc41dd57f9c92633c6e8d0a76e40d97b1e55e0ea6",
       "lines": 3586,
       "indexed": 3584
+    },
+    {
+      "unit": "sil",
+      "shard": "04",
+      "sha256": "81c7d70b7910aeca52834bf528a84ed1c53de41037ebde182e28e2730ecbb393",
+      "lines": 3676,
+      "indexed": 3673
+    },
+    {
+      "unit": "sil",
+      "shard": "05",
+      "sha256": "b85814b2ea6d0b5a664fda05df5971a4f3c519d58ba3822fb1f6546722feedf5",
+      "lines": 3721,
+      "indexed": 3720
+    },
+    {
+      "unit": "sil",
+      "shard": "06",
+      "sha256": "0143507cea99cbb9663bf7755e1c4aee4f858676075a2161bcc6a6bd37dee707",
+      "lines": 3678,
+      "indexed": 3677
+    },
+    {
+      "unit": "sil",
+      "shard": "07",
+      "sha256": "545794c34daddeda3a08a9f2db82a6be3b949c3c6eb63d15530fdbcd3b6aa08c",
+      "lines": 3731,
+      "indexed": 3728
     },
     {
       "unit": "nmnheducation",
@@ -313,6 +593,34 @@
       "indexed": 27
     },
     {
+      "unit": "nmnheducation",
+      "shard": "04",
+      "sha256": "353c098f98e18a45e2266ede53d6fbdfc4955811d1335b17a0c62f0fabdc1cdd",
+      "lines": 23,
+      "indexed": 23
+    },
+    {
+      "unit": "nmnheducation",
+      "shard": "05",
+      "sha256": "9c562765f6d339d48867b8dfb5f38eaabe58dbd5cabf19b779a9a8e7eedff779",
+      "lines": 30,
+      "indexed": 30
+    },
+    {
+      "unit": "nmnheducation",
+      "shard": "06",
+      "sha256": "26b2627829dbef27e609f1b9464641180a2e4b0d8626c692cdf2488205b598df",
+      "lines": 24,
+      "indexed": 24
+    },
+    {
+      "unit": "nmnheducation",
+      "shard": "07",
+      "sha256": "d29807fe189bf06be79d0b00e6815c6312ff6f0fc68e66e71e516246471c1b41",
+      "lines": 35,
+      "indexed": 35
+    },
+    {
       "unit": "cfchfolklife",
       "shard": "00",
       "sha256": "0908d7b818c034bb0f46d53bb175b22aaa04a6f6e6ec8863c8dd351a084efd37",
@@ -338,6 +646,34 @@
       "shard": "03",
       "sha256": "ea07a1a61011a4113e729f01f6e0fe39dae123236278d9db95b338112815e7eb",
       "lines": 345,
+      "indexed": 0
+    },
+    {
+      "unit": "cfchfolklife",
+      "shard": "04",
+      "sha256": "15ea5a33bbfe249154d856807c341396a78419fa2c3040213382c171257ae57e",
+      "lines": 378,
+      "indexed": 0
+    },
+    {
+      "unit": "cfchfolklife",
+      "shard": "05",
+      "sha256": "f7f3d13a90d058f755d623b2cb9a6c7bc0655845b0584a1ab6f1ac7e29bf978d",
+      "lines": 352,
+      "indexed": 0
+    },
+    {
+      "unit": "cfchfolklife",
+      "shard": "06",
+      "sha256": "8cfbe1df4421cc3d9012171dee6d0f9d4b782d616c810ec73dd918ab206bcf72",
+      "lines": 367,
+      "indexed": 0
+    },
+    {
+      "unit": "cfchfolklife",
+      "shard": "07",
+      "sha256": "e5ee1c003255cbf7137d86452f17036ad981f1341a9da542e1b7f700bd27d224",
+      "lines": 371,
       "indexed": 0
     },
     {
@@ -367,7 +703,35 @@
       "sha256": "1f9b3db77254bce7e7829fd21bc4cfa719f4522705169a10681fe7c9638d27ba",
       "lines": 4,
       "indexed": 0
+    },
+    {
+      "unit": "fbr",
+      "shard": "04",
+      "sha256": "42c92132296ccd892191ec711b0dfd5cf91cd0a44cde369c317d32fc0fae1991",
+      "lines": 8,
+      "indexed": 0
+    },
+    {
+      "unit": "fbr",
+      "shard": "05",
+      "sha256": "43166a9d83d9b7854ec3bf4590c46c2d5817740dde9dd9a7d56520e1ef0490c8",
+      "lines": 6,
+      "indexed": 0
+    },
+    {
+      "unit": "fbr",
+      "shard": "06",
+      "sha256": "6ac8b7bd71a3bb692cc6b69828ac37e689ee3502729c4e159e7828fd58247c2c",
+      "lines": 7,
+      "indexed": 0
+    },
+    {
+      "unit": "fbr",
+      "shard": "07",
+      "sha256": "308e4801dd6338433c21c6e4d51cdafd26509ce37cc9546c47e867c6e8d2fd2e",
+      "lines": 13,
+      "indexed": 0
     }
   ],
-  "scope": "CC0 metadata only from shards 00 through 03 of selected Smithsonian units. No media is copied. Not a complete collection inventory."
+  "scope": "CC0 metadata only from shards 00 through 07 of selected Smithsonian units. No media is copied. Not a complete collection inventory."
 }

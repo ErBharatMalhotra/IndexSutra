@@ -15,8 +15,8 @@ async function download(url) {
   catch(e){if(attempt===3)throw e;await new Promise(r=>setTimeout(r,2000*2**attempt));}
  }
 }
-// Four consecutive hash shards are a reproducible sample, not the full collection.
-const shards=['00','01','02','03'],groups=new Map(),urls=new Set(),ids=new Set(),checks=[];
+// Eight consecutive hash shards are a reproducible sample, not the full collection.
+const shards=['00','01','02','03','04','05','06','07'],groups=new Map(),urls=new Set(),ids=new Set(),checks=[];
 let rejected=0,duplicates=0;
 for(const [unit,info] of Object.entries(SMITHSONIAN_UNITS)){
  for(const shard of shards){
@@ -49,5 +49,5 @@ await replaceSourcePacks('smithsonian',specs);
 for(const p of previous)if(!groups.has(p.id) && /^smithsonian-[a-z]+-[a-f0-9]{2}\.json\.gz$/.test(p.file))
  await rm(join(root,'data/indexes',p.file),{force:true});
 await writeFile(path,JSON.stringify({checkedAt:new Date().toISOString(),indexed:ids.size,rejected,duplicates,shards:checks,
- scope:'CC0 metadata only from shards 00 through 03 of selected Smithsonian units. No media is copied. Not a complete collection inventory.'},null,2)+'\n');
+ scope:'CC0 metadata only from shards 00 through 07 of selected Smithsonian units. No media is copied. Not a complete collection inventory.'},null,2)+'\n');
 console.log('Indexed '+ids.size+' Smithsonian CC0 metadata records.');
