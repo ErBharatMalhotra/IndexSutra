@@ -1,4 +1,5 @@
 export const SOURCES = {
+  obsidian:'Obsidian community plugin directory',
   wordpressplugins:'WordPress.org plugin directory',
   smithsonian:'Smithsonian Open Access metadata',
   googlefonts:'Google Fonts family metadata',
@@ -57,6 +58,7 @@ export const SOURCES = {
   worldbank:'World Bank', worldbankprojects:'World Bank Projects', census:'U.S. Census Bureau', openlibrary:'Open Library', eudata:'European data portal', federalregister:'Federal Register', met:'Metropolitan Museum of Art', fooddata:'USDA FoodData Central', glottolog:'Glottolog', geonames:'GeoNames', wikidata:'Wikidata', curated:'Curated lists', community:'Other submissions'
 };
 export function sourceKind(entry) {
+  if(entry.obsidianSource)return 'obsidian';
   if(entry.wordpressSource)return 'wordpressplugins';
   if(entry.smithsonianSource)return 'smithsonian';
   if(entry.googleFontsSource)return 'googlefonts';

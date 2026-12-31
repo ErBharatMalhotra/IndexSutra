@@ -430,3 +430,10 @@ deduplicates slugs and checks the observed count against the reported total.
 Domain assignment uses declared tags, with prior assignments retained to keep
 listing IDs stable. Versions, update dates and installation counts are source
 declarations. Directory inclusion does not certify security or compatibility.
+
+## Obsidian community plugins
+
+The weekly importer indexes plugin identifiers and repository references from
+the official [community directory](https://github.com/obsidianmd/obsidian-releases).
+Source links are pinned to a commit. Directory membership does not establish
+pricing or security.

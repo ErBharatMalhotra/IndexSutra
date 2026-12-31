@@ -12194,6 +12194,118 @@
     "prefix": "oawork-travel-"
   },
   {
+    "id": "obsidian-plugins-0",
+    "file": "obsidian-plugins-0.json.gz",
+    "domain": "productivity",
+    "source": "obsidian",
+    "prefix": "obsidian-plugins-0-"
+  },
+  {
+    "id": "obsidian-plugins-1",
+    "file": "obsidian-plugins-1.json.gz",
+    "domain": "productivity",
+    "source": "obsidian",
+    "prefix": "obsidian-plugins-1-"
+  },
+  {
+    "id": "obsidian-plugins-2",
+    "file": "obsidian-plugins-2.json.gz",
+    "domain": "productivity",
+    "source": "obsidian",
+    "prefix": "obsidian-plugins-2-"
+  },
+  {
+    "id": "obsidian-plugins-3",
+    "file": "obsidian-plugins-3.json.gz",
+    "domain": "productivity",
+    "source": "obsidian",
+    "prefix": "obsidian-plugins-3-"
+  },
+  {
+    "id": "obsidian-plugins-4",
+    "file": "obsidian-plugins-4.json.gz",
+    "domain": "productivity",
+    "source": "obsidian",
+    "prefix": "obsidian-plugins-4-"
+  },
+  {
+    "id": "obsidian-plugins-5",
+    "file": "obsidian-plugins-5.json.gz",
+    "domain": "productivity",
+    "source": "obsidian",
+    "prefix": "obsidian-plugins-5-"
+  },
+  {
+    "id": "obsidian-plugins-6",
+    "file": "obsidian-plugins-6.json.gz",
+    "domain": "productivity",
+    "source": "obsidian",
+    "prefix": "obsidian-plugins-6-"
+  },
+  {
+    "id": "obsidian-plugins-7",
+    "file": "obsidian-plugins-7.json.gz",
+    "domain": "productivity",
+    "source": "obsidian",
+    "prefix": "obsidian-plugins-7-"
+  },
+  {
+    "id": "obsidian-plugins-8",
+    "file": "obsidian-plugins-8.json.gz",
+    "domain": "productivity",
+    "source": "obsidian",
+    "prefix": "obsidian-plugins-8-"
+  },
+  {
+    "id": "obsidian-plugins-9",
+    "file": "obsidian-plugins-9.json.gz",
+    "domain": "productivity",
+    "source": "obsidian",
+    "prefix": "obsidian-plugins-9-"
+  },
+  {
+    "id": "obsidian-plugins-a",
+    "file": "obsidian-plugins-a.json.gz",
+    "domain": "productivity",
+    "source": "obsidian",
+    "prefix": "obsidian-plugins-a-"
+  },
+  {
+    "id": "obsidian-plugins-b",
+    "file": "obsidian-plugins-b.json.gz",
+    "domain": "productivity",
+    "source": "obsidian",
+    "prefix": "obsidian-plugins-b-"
+  },
+  {
+    "id": "obsidian-plugins-c",
+    "file": "obsidian-plugins-c.json.gz",
+    "domain": "productivity",
+    "source": "obsidian",
+    "prefix": "obsidian-plugins-c-"
+  },
+  {
+    "id": "obsidian-plugins-d",
+    "file": "obsidian-plugins-d.json.gz",
+    "domain": "productivity",
+    "source": "obsidian",
+    "prefix": "obsidian-plugins-d-"
+  },
+  {
+    "id": "obsidian-plugins-e",
+    "file": "obsidian-plugins-e.json.gz",
+    "domain": "productivity",
+    "source": "obsidian",
+    "prefix": "obsidian-plugins-e-"
+  },
+  {
+    "id": "obsidian-plugins-f",
+    "file": "obsidian-plugins-f.json.gz",
+    "domain": "productivity",
+    "source": "obsidian",
+    "prefix": "obsidian-plugins-f-"
+  },
+  {
     "id": "olwork-agriculture",
     "file": "olwork-agriculture.json.gz",
     "domain": "agriculture",
