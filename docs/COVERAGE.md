@@ -421,3 +421,12 @@ Smithsonian or N2T record link. Each listing points to its collection record
 and the source shard. The manifest records shard hashes and exclusions.
 This is a partial collection index. No images or recordings are redistributed,
 and individual media may have different rights.
+
+## WordPress.org plugins
+
+The [WordPress.org plugin API](https://api.wordpress.org/plugins/info/1.2/)
+provides directory metadata. The monthly refresh pages through the directory,
+deduplicates slugs and checks the observed count against the reported total.
+Domain assignment uses declared tags, with prior assignments retained to keep
+listing IDs stable. Versions, update dates and installation counts are source
+declarations. Directory inclusion does not certify security or compatibility.

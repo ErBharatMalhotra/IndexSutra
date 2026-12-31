@@ -49,6 +49,7 @@ jobs:
           npm run import:indiapost -- --refresh
           npm run import:google-fonts -- --refresh
           npm run import:smithsonian -- --refresh
+          npm run import:wordpress -- --refresh
           npm run import:home-assistant -- --refresh
           npm run import:open-vsx -- --refresh
           npm run import:pypi -- --refresh

@@ -2,6 +2,7 @@
 export function resourceIdentifiers(e) {
   if (Array.isArray(e.identifiers)) return e.identifiers;
   const fields=[
+    e.wordpressSource?.slug,e.wordpressSource?.version,...(e.wordpressSource?.tags || []),
     e.smithsonianSource?.recordId,e.smithsonianSource?.unit,e.smithsonianSource?.collection,
     e.googleFontsSource?.family,e.googleFontsSource?.category,e.googleFontsSource?.license,...(e.googleFontsSource?.subsets || []),
     e.indiaPostSource?.pin,...(e.indiaPostSource?.states || []),...(e.indiaPostSource?.districts || []),
