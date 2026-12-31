@@ -2,6 +2,7 @@
 export function resourceIdentifiers(e) {
   if (Array.isArray(e.identifiers)) return e.identifiers;
   const fields=[
+    e.androidxSource?.group,e.androidxSource?.artifact,e.androidxSource?.latest,
     e.mitOcwSource?.id,...(e.mitOcwSource?.topics || []),...(e.mitOcwSource?.features || []),
     e.openStaxSource?.slug,...(e.openStaxSource?.subjects || []),...(e.openStaxSource?.categories || []),
     e.wordpressThemeSource?.slug,e.wordpressThemeSource?.version,

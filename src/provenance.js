@@ -1,4 +1,5 @@
 export const SOURCES = {
+  androidx:'Google Maven AndroidX artifacts',
   mitocw:'MIT OpenCourseWare via MIT Learn',
   openstax:'OpenStax textbook catalog',
   wordpressthemes:'WordPress.org theme directory',
@@ -61,6 +62,7 @@ export const SOURCES = {
   worldbank:'World Bank', worldbankprojects:'World Bank Projects', census:'U.S. Census Bureau', openlibrary:'Open Library', eudata:'European data portal', federalregister:'Federal Register', met:'Metropolitan Museum of Art', fooddata:'USDA FoodData Central', glottolog:'Glottolog', geonames:'GeoNames', wikidata:'Wikidata', curated:'Curated lists', community:'Other submissions'
 };
 export function sourceKind(entry) {
+  if(entry.androidxSource)return 'androidx';
   if(entry.mitOcwSource)return 'mitocw';
   if(entry.openStaxSource)return 'openstax';
   if(entry.wordpressThemeSource)return 'wordpressthemes';

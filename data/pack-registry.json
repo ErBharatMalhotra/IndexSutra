@@ -518,6 +518,118 @@
     "prefix": "amo-security-"
   },
   {
+    "id": "androidx-0",
+    "file": "androidx-0.json.gz",
+    "domain": "mobile",
+    "source": "androidx",
+    "prefix": "androidx-0-"
+  },
+  {
+    "id": "androidx-1",
+    "file": "androidx-1.json.gz",
+    "domain": "mobile",
+    "source": "androidx",
+    "prefix": "androidx-1-"
+  },
+  {
+    "id": "androidx-2",
+    "file": "androidx-2.json.gz",
+    "domain": "mobile",
+    "source": "androidx",
+    "prefix": "androidx-2-"
+  },
+  {
+    "id": "androidx-3",
+    "file": "androidx-3.json.gz",
+    "domain": "mobile",
+    "source": "androidx",
+    "prefix": "androidx-3-"
+  },
+  {
+    "id": "androidx-4",
+    "file": "androidx-4.json.gz",
+    "domain": "mobile",
+    "source": "androidx",
+    "prefix": "androidx-4-"
+  },
+  {
+    "id": "androidx-5",
+    "file": "androidx-5.json.gz",
+    "domain": "mobile",
+    "source": "androidx",
+    "prefix": "androidx-5-"
+  },
+  {
+    "id": "androidx-6",
+    "file": "androidx-6.json.gz",
+    "domain": "mobile",
+    "source": "androidx",
+    "prefix": "androidx-6-"
+  },
+  {
+    "id": "androidx-7",
+    "file": "androidx-7.json.gz",
+    "domain": "mobile",
+    "source": "androidx",
+    "prefix": "androidx-7-"
+  },
+  {
+    "id": "androidx-8",
+    "file": "androidx-8.json.gz",
+    "domain": "mobile",
+    "source": "androidx",
+    "prefix": "androidx-8-"
+  },
+  {
+    "id": "androidx-9",
+    "file": "androidx-9.json.gz",
+    "domain": "mobile",
+    "source": "androidx",
+    "prefix": "androidx-9-"
+  },
+  {
+    "id": "androidx-a",
+    "file": "androidx-a.json.gz",
+    "domain": "mobile",
+    "source": "androidx",
+    "prefix": "androidx-a-"
+  },
+  {
+    "id": "androidx-b",
+    "file": "androidx-b.json.gz",
+    "domain": "mobile",
+    "source": "androidx",
+    "prefix": "androidx-b-"
+  },
+  {
+    "id": "androidx-c",
+    "file": "androidx-c.json.gz",
+    "domain": "mobile",
+    "source": "androidx",
+    "prefix": "androidx-c-"
+  },
+  {
+    "id": "androidx-d",
+    "file": "androidx-d.json.gz",
+    "domain": "mobile",
+    "source": "androidx",
+    "prefix": "androidx-d-"
+  },
+  {
+    "id": "androidx-e",
+    "file": "androidx-e.json.gz",
+    "domain": "mobile",
+    "source": "androidx",
+    "prefix": "androidx-e-"
+  },
+  {
+    "id": "androidx-f",
+    "file": "androidx-f.json.gz",
+    "domain": "mobile",
+    "source": "androidx",
+    "prefix": "androidx-f-"
+  },
+  {
     "id": "apisguru-ai",
     "file": "apisguru-ai.json.gz",
     "domain": "ai",

@@ -54,6 +54,7 @@ jobs:
           npm run import:obsidian -- --refresh
           npm run import:openstax -- --refresh
           npm run import:mit-ocw -- --refresh
+          npm run import:androidx -- --refresh
           npm run import:home-assistant -- --refresh
           npm run import:open-vsx -- --refresh
           npm run import:pypi -- --refresh
