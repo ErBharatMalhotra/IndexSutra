@@ -52,6 +52,7 @@ jobs:
           npm run import:wordpress -- --refresh
           npm run import:wordpress-themes -- --refresh
           npm run import:obsidian -- --refresh
+          npm run import:openstax -- --refresh
           npm run import:home-assistant -- --refresh
           npm run import:open-vsx -- --refresh
           npm run import:pypi -- --refresh

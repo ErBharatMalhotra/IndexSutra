@@ -1,4 +1,5 @@
 export const SOURCES = {
+  openstax:'OpenStax textbook catalog',
   wordpressthemes:'WordPress.org theme directory',
   obsidian:'Obsidian community plugin directory',
   wordpressplugins:'WordPress.org plugin directory',
@@ -59,6 +60,7 @@ export const SOURCES = {
   worldbank:'World Bank', worldbankprojects:'World Bank Projects', census:'U.S. Census Bureau', openlibrary:'Open Library', eudata:'European data portal', federalregister:'Federal Register', met:'Metropolitan Museum of Art', fooddata:'USDA FoodData Central', glottolog:'Glottolog', geonames:'GeoNames', wikidata:'Wikidata', curated:'Curated lists', community:'Other submissions'
 };
 export function sourceKind(entry) {
+  if(entry.openStaxSource)return 'openstax';
   if(entry.wordpressThemeSource)return 'wordpressthemes';
   if(entry.obsidianSource)return 'obsidian';
   if(entry.wordpressSource)return 'wordpressplugins';

@@ -12901,6 +12901,34 @@
     "prefix": "openfootball-sports-"
   },
   {
+    "id": "openstax-business",
+    "file": "openstax-business.json.gz",
+    "domain": "business",
+    "source": "openstax",
+    "prefix": "openstax-business-"
+  },
+  {
+    "id": "openstax-development",
+    "file": "openstax-development.json.gz",
+    "domain": "development",
+    "source": "openstax",
+    "prefix": "openstax-development-"
+  },
+  {
+    "id": "openstax-education",
+    "file": "openstax-education.json.gz",
+    "domain": "education",
+    "source": "openstax",
+    "prefix": "openstax-education-"
+  },
+  {
+    "id": "openstax-science",
+    "file": "openstax-science.json.gz",
+    "domain": "science",
+    "source": "openstax",
+    "prefix": "openstax-science-"
+  },
+  {
     "id": "ourairports-af",
     "file": "ourairports-af.json.gz",
     "domain": "transport",
