@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-27T14:51:51.936Z",
-  "indexed": 630151,
+  "checkedAt": "2026-12-31T03:57:13.518Z",
+  "indexed": 650980,
   "domains": {
     "gaming": 178640,
-    "development": 723,
+    "development": 3379,
     "sports": 39399,
     "design": 3029,
-    "arts": 34023,
+    "arts": 34025,
     "finance": 4738,
     "business": 1726,
     "travel": 1052,
@@ -14,29 +14,29 @@
     "food": 2628,
     "agriculture": 5,
     "astronomy": 2797,
-    "mobile": 1223,
+    "mobile": 5288,
     "ai": 17,
     "data": 121,
     "infrastructure": 152,
     "science": 111,
     "media": 658,
-    "history": 17101,
+    "history": 17129,
     "government": 19159,
     "law": 16601,
-    "health": 26856,
+    "health": 26857,
     "environment": 4206,
     "engineering": 93,
     "transport": 90784,
     "energy": 954,
     "languages": 393,
     "reading": 50478,
-    "education": 13540,
+    "education": 13541,
     "productivity": 93,
     "general": 56921,
     "security": 139,
-    "geography": 8349,
+    "geography": 8564,
     "biology": 42558,
-    "geology": 9977
+    "geology": 23838
   },
   "counts": {
     "Q7889": 174482,
@@ -68,18 +68,18 @@
     "Q271680": 357,
     "Q176165": 121,
     "Q671224": 152,
-    "Q33506": 33140,
+    "Q33506": 33142,
     "Q3099911": 111,
     "Q201658": 658,
-    "Q166118": 12117,
-    "Q16735822": 1421,
+    "Q166118": 12119,
+    "Q16735822": 1447,
     "Q5774403": 3328,
     "Q327333": 17648,
     "Q192350": 1511,
     "Q1321960": 859,
     "Q41487": 759,
     "Q66737615": 45,
-    "Q16917": 26212,
+    "Q16917": 26213,
     "Q46169": 2076,
     "Q167346": 2040,
     "Q106760956": 93,
@@ -88,7 +88,7 @@
     "Q2093358": 87,
     "Q22806": 211,
     "Q28564": 45879,
-    "Q3918": 13540,
+    "Q3918": 13541,
     "Q4959031": 152,
     "Q190752": 175,
     "Q32766": 46,
@@ -116,7 +116,14 @@
     "Q2996394": 42558,
     "Q7946": 1,
     "Q736917": 9976,
-    "Q1785733": 90
+    "Q1785733": 90,
+    "Q620615": 3883,
+    "Q113990168": 137,
+    "Q113990212": 45,
+    "Q9143": 1562,
+    "Q9135": 1094,
+    "Q35509": 13861,
+    "Q6256": 215
   },
   "snapshots": {
     "Q7889": {
@@ -508,6 +515,41 @@
       "label": "environmental organization",
       "count": 729,
       "checkedAt": "2026-12-27T14:51:02.795Z"
+    },
+    "Q620615": {
+      "label": "mobile app",
+      "count": 4004,
+      "checkedAt": "2026-12-31T03:43:38.991Z"
+    },
+    "Q113990168": {
+      "label": "tablet computer model",
+      "count": 137,
+      "checkedAt": "2026-12-31T03:43:43.101Z"
+    },
+    "Q113990212": {
+      "label": "tablet computer series",
+      "count": 45,
+      "checkedAt": "2026-12-31T03:43:45.033Z"
+    },
+    "Q9143": {
+      "label": "programming language",
+      "count": 1575,
+      "checkedAt": "2026-12-31T03:43:48.143Z"
+    },
+    "Q9135": {
+      "label": "operating system",
+      "count": 1098,
+      "checkedAt": "2026-12-31T03:43:50.888Z"
+    },
+    "Q35509": {
+      "label": "cave",
+      "count": 13880,
+      "checkedAt": "2026-12-31T03:50:42.738Z"
+    },
+    "Q6256": {
+      "label": "country",
+      "count": 216,
+      "checkedAt": "2026-12-31T03:53:36.251Z"
     }
   },
   "scope": "English labels for items directly declaring the selected P31 classes. One listing per item; existing Wikidata website entries are excluded. No subclass inference."

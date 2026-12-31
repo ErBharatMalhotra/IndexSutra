@@ -60,6 +60,13 @@ export const entityClasses=[
  ["Q7946","mineral","geology"],
  ["Q736917","geological formation","geology"],
  ["Q1785733","environmental organization","environment"],
+ ["Q620615","mobile app","mobile"],
+ ["Q113990168","tablet computer model","mobile"],
+ ["Q113990212","tablet computer series","mobile"],
+ ["Q9143","programming language","development"],
+ ["Q9135","operating system","development"],
+ ["Q35509","cave","geology"],
+ ["Q6256","country","geography"],
 ].filter((c,i,a)=>a.findIndex(x=>x[0]===c[0])===i);
 export function wikidataEntity(id,classId,label){
  const c=entityClasses.find(x=>x[0]===classId);
