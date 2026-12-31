@@ -2,7 +2,9 @@
 
 ## India Post historical PIN directory
 
-The [India Post GitHub directory](https://github.com/IndiaPost/pin) supplies PIN codes, office names and location labels from a pinned historical snapshot. The source commit date is displayed. This is not a current delivery or address verification service. The monthly refresh checks the repository revision.
+Department of Posts, Ministry of Communications, Government of India, All India Pincode Directory, [Open Government Data Platform India](https://data.gov.in/catalog/all-india-pincode-directory), published under [Government Open Data License - India](https://data.gov.in/Godl). IndexSutra adapts the [CivicDataLab CSV mirror](https://ndp.ckan.civicdatalab.in/dataset/9cfd12ca-d2c9-43d1-b337-41255071235a/resource/3f78a17a-5f7a-4c6d-8159-adac3346e7d8/download/pincode_30052019.csv). The date 2019-05-30 is derived from the filename. The CSV SHA-256 is recorded in the manifest. PINs absent from the CSV retain a [2015 India Post repository](https://github.com/IndiaPost/pin) snapshot.
+
+Each listing groups office names by PIN. CSV-based listings link to a third-party PostalPINCode.in JSON lookup, whose current contents may differ. Neither snapshot verifies present delivery status. The monthly refresh checks the mirrored CSV for changes.
 
 ## Home Assistant integrations
 

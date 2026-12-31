@@ -12,3 +12,12 @@ test('historical India Post PIN records retain searchable offices and pinned pro
  assert.ok(row.url.includes(sha));assert.ok(matchesFilters(row,{q:'Baroda House'}));
  assert.deepEqual(validateResource(row),[]);assert.equal(indiaPostPin('../bad',[],sha,'2015-04-12'),null);
 });
+test('government CSV records distinguish source evidence from third-party lookup',()=>{
+ const hash='b'.repeat(64),row=indiaPostPin('560001',[
+  {officename:'Bangalore G.P.O',statename:'Karnataka',districtname:'Bangalore'}],hash,'2019-05-30',{governmentCsv:true});
+ assert.equal(row.url,'https://api.postalpincode.in/pincode/560001');
+ assert.equal(row.indiaPostSource.contentSha256,hash);
+ assert.ok(row.source.startsWith('https://data.gov.in/'));
+ assert.ok(row.indiaPostSource.licenseUrl.includes('/Godl'));
+ assert.ok(matchesFilters(row,{q:'Bangalore G.P.O'}));
+});

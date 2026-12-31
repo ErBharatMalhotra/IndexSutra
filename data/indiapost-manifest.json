@@ -1,9 +1,10 @@
 {
-  "checkedAt": "2026-12-31T05:29:56.391Z",
-  "revision": "9903190eb2073826f869f0c384bb83a34a21ebd5",
-  "sourceDate": "2015-04-12",
-  "indexed": 8819,
-  "officeRows": 81189,
-  "source": "https://github.com/IndiaPost/pin",
-  "scope": "Historical India Post repository snapshot. One record per PIN; current delivery status is not verified."
+  "checkedAt": "2026-12-31T06:09:01.384Z",
+  "csvSha256": "e2fc773ebc697bb5aa96b76b6a38a2289d450e896769550259df89a2afe54c90",
+  "indexed": 19330,
+  "officeRows": 155599,
+  "fallbackPins": 78,
+  "fallbackRevision": "9903190eb2073826f869f0c384bb83a34a21ebd5",
+  "source": "https://ndp.ckan.civicdatalab.in/dataset/9cfd12ca-d2c9-43d1-b337-41255071235a/resource/3f78a17a-5f7a-4c6d-8159-adac3346e7d8/download/pincode_30052019.csv",
+  "scope": "Government of India Department of Posts CSV dated by filename 2019-05-30, mirrored by CivicDataLab. Missing PINs retain the 2015 India Post repository snapshot. Lookup links are third-party."
 }
