@@ -41,7 +41,7 @@ const previous=registry.filter(p=>p.source==='homeassistant'),specs=[];
 for(const [id,rows] of groups){
  rows.sort((a,b)=>a.id.localeCompare(b.id));const file=id+'.json.gz',target=join(root,'data/indexes',file);
  await writeFile(target+'.tmp',gzipSync(JSON.stringify(rows)));await rename(target+'.tmp',target);
- specs.push({id,file,domain:rows[0].domain,source:'homeassistant',prefix:'ha-'});
+ specs.push({id,file,domain:rows[0].domain,source:'homeassistant',prefix:id+'-'});
 }
 await replaceSourcePacks('homeassistant',specs);
 for(const p of previous)if(!groups.has(p.id) && /^ha-integrations-[a-z-]+\.json\.gz$/.test(p.file))await rm(join(root,'data/indexes',p.file),{force:true});
