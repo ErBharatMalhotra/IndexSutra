@@ -1,5 +1,6 @@
 import { resourceIdentifiers } from './resource-identifiers.js';
-const normalize = value => String(value || '').normalize('NFKC').toLowerCase().trim().replace(/\s+/g,' ');
+import { normalizeSearch } from './search-normalize.js';
+const normalize = value => normalizeSearch(value).trim().replace(/\s+/g,' ');
 export function rankResults(entries, query) {
   const phrase = normalize(query);
   if (!phrase) return entries;

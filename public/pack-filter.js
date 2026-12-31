@@ -1,4 +1,5 @@
 import { resourceIdentifiers } from './resource-identifiers.js';
+import { normalizeSearch } from './search-normalize.js';
 // A negative result is definitive for the indexed lowercase substring text.
 function hashes(gram, size) {
   let a=2166136261, b=5381;
@@ -15,13 +16,13 @@ function grams(text) {
   return out;
 }
 export function searchableText(e) {
-  return [e.name,e.summary,e.id,e.type,e.domain || 'ai',e.curatedSource?.section,...resourceIdentifiers(e),
-    ...(e.tags || []),...(e.aliases || [])].join(' ').toLowerCase();
+  return normalizeSearch([e.name,e.summary,e.id,e.type,e.domain || 'ai',e.curatedSource?.section,...resourceIdentifiers(e),
+    ...(e.tags || []),...(e.aliases || [])].map(v=>v ?? '').join(' '));
 }
 export function createPackFilter(entries) {
   const unique=new Set();
   // URLs are included for duplicate checks. Search still matches only searchableText.
-  for (const e of entries) for (const gram of grams(searchableText(e)+' '+String(e.url || '').toLowerCase())) unique.add(gram);
+  for (const e of entries) for (const gram of grams(searchableText(e)+' '+normalizeSearch(e.url))) unique.add(gram);
   // Ten bits per trigram keeps the static index compact. Readers derive the
   // bit count from the encoded filter, so older filters remain compatible.
   const size=Math.max(64,Math.ceil(unique.size*10/8)*8), bytes=new Uint8Array(size/8);
@@ -33,7 +34,7 @@ export function createPackFilter(entries) {
 }
 export function packMayMatch(encoded, query) {
   if (!encoded) return true;
-  const words=String(query || '').toLowerCase().trim().split(/\s+/).filter(Boolean);
+  const words=normalizeSearch(query).trim().split(/\s+/).filter(Boolean);
   const required=words.flatMap(grams);
   if (!required.length) return true;
   const binary=atob(encoded), size=binary.length*8;

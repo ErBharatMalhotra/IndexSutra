@@ -6,6 +6,7 @@ import { bookLanguages } from './gutenberg.js';
 import { sourceKind } from './provenance.js';
 import { rankResults } from '../public/search-ranking.js';
 import { searchableText } from '../public/pack-filter.js';
+import { normalizeSearch } from '../public/search-normalize.js';
 import { matchesPricing } from '../public/pricing-filter.js';
 import { enrichKev } from './cisa-kev.js';
 
@@ -188,7 +189,7 @@ export async function findCatalogResource(id) {
   return null;
 }
 export function searchCatalog(entries, params = {}) {
-  const words = String(params.q || '').toLowerCase().trim().split(/\s+/).filter(Boolean);
+  const words = normalizeSearch(params.q).trim().split(/\s+/).filter(Boolean);
   const filtered = entries.filter(e => {
     const haystack = searchableText(e);
     return (!params.type || e.type === params.type) &&
