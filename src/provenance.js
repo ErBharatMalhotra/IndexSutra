@@ -1,4 +1,5 @@
 export const SOURCES = {
+  indiapost:'India Post historical PIN directory',
   homeassistant:'Home Assistant Core integration manifests',
   openvsx:'Open VSX extension registry',
   pypi:'Python Package Index',
@@ -53,6 +54,7 @@ export const SOURCES = {
   worldbank:'World Bank', worldbankprojects:'World Bank Projects', census:'U.S. Census Bureau', openlibrary:'Open Library', eudata:'European data portal', federalregister:'Federal Register', met:'Metropolitan Museum of Art', fooddata:'USDA FoodData Central', glottolog:'Glottolog', geonames:'GeoNames', wikidata:'Wikidata', curated:'Curated lists', community:'Other submissions'
 };
 export function sourceKind(entry) {
+  if(entry.indiaPostSource)return 'indiapost';
   if(entry.homeAssistantSource)return 'homeassistant';
   if(entry.openVsxSource)return 'openvsx';
   if(entry.pypiSource)return 'pypi';

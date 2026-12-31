@@ -1,0 +1,9 @@
+{
+  "checkedAt": "2026-12-31T05:29:56.391Z",
+  "revision": "9903190eb2073826f869f0c384bb83a34a21ebd5",
+  "sourceDate": "2015-04-12",
+  "indexed": 8819,
+  "officeRows": 81189,
+  "source": "https://github.com/IndiaPost/pin",
+  "scope": "Historical India Post repository snapshot. One record per PIN; current delivery status is not verified."
+}

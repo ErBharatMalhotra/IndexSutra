@@ -8722,6 +8722,272 @@
     "prefix": "iana-media-media-"
   },
   {
+    "id": "indiapost-11",
+    "file": "indiapost-11.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-11-"
+  },
+  {
+    "id": "indiapost-12",
+    "file": "indiapost-12.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-12-"
+  },
+  {
+    "id": "indiapost-13",
+    "file": "indiapost-13.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-13-"
+  },
+  {
+    "id": "indiapost-14",
+    "file": "indiapost-14.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-14-"
+  },
+  {
+    "id": "indiapost-15",
+    "file": "indiapost-15.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-15-"
+  },
+  {
+    "id": "indiapost-16",
+    "file": "indiapost-16.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-16-"
+  },
+  {
+    "id": "indiapost-17",
+    "file": "indiapost-17.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-17-"
+  },
+  {
+    "id": "indiapost-18",
+    "file": "indiapost-18.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-18-"
+  },
+  {
+    "id": "indiapost-19",
+    "file": "indiapost-19.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-19-"
+  },
+  {
+    "id": "indiapost-20",
+    "file": "indiapost-20.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-20-"
+  },
+  {
+    "id": "indiapost-21",
+    "file": "indiapost-21.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-21-"
+  },
+  {
+    "id": "indiapost-22",
+    "file": "indiapost-22.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-22-"
+  },
+  {
+    "id": "indiapost-23",
+    "file": "indiapost-23.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-23-"
+  },
+  {
+    "id": "indiapost-24",
+    "file": "indiapost-24.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-24-"
+  },
+  {
+    "id": "indiapost-25",
+    "file": "indiapost-25.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-25-"
+  },
+  {
+    "id": "indiapost-26",
+    "file": "indiapost-26.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-26-"
+  },
+  {
+    "id": "indiapost-27",
+    "file": "indiapost-27.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-27-"
+  },
+  {
+    "id": "indiapost-28",
+    "file": "indiapost-28.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-28-"
+  },
+  {
+    "id": "indiapost-30",
+    "file": "indiapost-30.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-30-"
+  },
+  {
+    "id": "indiapost-31",
+    "file": "indiapost-31.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-31-"
+  },
+  {
+    "id": "indiapost-32",
+    "file": "indiapost-32.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-32-"
+  },
+  {
+    "id": "indiapost-33",
+    "file": "indiapost-33.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-33-"
+  },
+  {
+    "id": "indiapost-34",
+    "file": "indiapost-34.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-34-"
+  },
+  {
+    "id": "indiapost-36",
+    "file": "indiapost-36.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-36-"
+  },
+  {
+    "id": "indiapost-37",
+    "file": "indiapost-37.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-37-"
+  },
+  {
+    "id": "indiapost-38",
+    "file": "indiapost-38.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-38-"
+  },
+  {
+    "id": "indiapost-39",
+    "file": "indiapost-39.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-39-"
+  },
+  {
+    "id": "indiapost-40",
+    "file": "indiapost-40.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-40-"
+  },
+  {
+    "id": "indiapost-41",
+    "file": "indiapost-41.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-41-"
+  },
+  {
+    "id": "indiapost-42",
+    "file": "indiapost-42.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-42-"
+  },
+  {
+    "id": "indiapost-43",
+    "file": "indiapost-43.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-43-"
+  },
+  {
+    "id": "indiapost-44",
+    "file": "indiapost-44.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-44-"
+  },
+  {
+    "id": "indiapost-45",
+    "file": "indiapost-45.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-45-"
+  },
+  {
+    "id": "indiapost-46",
+    "file": "indiapost-46.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-46-"
+  },
+  {
+    "id": "indiapost-47",
+    "file": "indiapost-47.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-47-"
+  },
+  {
+    "id": "indiapost-48",
+    "file": "indiapost-48.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-48-"
+  },
+  {
+    "id": "indiapost-49",
+    "file": "indiapost-49.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-49-"
+  },
+  {
+    "id": "indiapost-50",
+    "file": "indiapost-50.json.gz",
+    "domain": "geography",
+    "source": "indiapost",
+    "prefix": "indiapost-50-"
+  },
+  {
     "id": "izzy-mobile",
     "file": "izzy-mobile.json.gz",
     "domain": "mobile",

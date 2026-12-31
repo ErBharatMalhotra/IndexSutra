@@ -2,6 +2,7 @@
 export function resourceIdentifiers(e) {
   if (Array.isArray(e.identifiers)) return e.identifiers;
   const fields=[
+    e.indiaPostSource?.pin,...(e.indiaPostSource?.states || []),...(e.indiaPostSource?.districts || []),
     e.homeAssistantSource?.slug,e.homeAssistantSource?.iotClass,...(e.homeAssistantSource?.categories || []),
     e.openVsxSource?.namespace,e.openVsxSource?.name,e.openVsxSource?.version,
     e.pypiSource?.name,

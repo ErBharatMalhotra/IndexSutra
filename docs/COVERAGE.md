@@ -1,5 +1,9 @@
 # Coverage and evidence
 
+## India Post historical PIN directory
+
+The [India Post GitHub directory](https://github.com/IndiaPost/pin) supplies PIN codes, office names and location labels from a pinned historical snapshot. The source commit date is displayed. This is not a current delivery or address verification service. The monthly refresh checks the repository revision.
+
 ## Home Assistant integrations
 
 [Home Assistant Core](https://github.com/home-assistant/core) integration manifests are indexed from a pinned commit under the repository’s [Apache 2.0 license](https://github.com/home-assistant/core/blob/dev/LICENSE.md). Names, categories, connection classes and declared quality scales are recorded. The quality scale is Home Assistant’s declaration. Run `npm run import:home-assistant -- --refresh` for the weekly check.
