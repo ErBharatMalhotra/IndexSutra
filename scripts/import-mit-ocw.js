@@ -1,6 +1,6 @@
 import {readFile,writeFile,mkdir,rename,rm} from 'node:fs/promises';
 import {join} from 'node:path';
-import {gzipSync} from 'node:zlib';
+import {gzipSync,gunzipSync} from 'node:zlib';
 import {root,canonicalUrl} from '../src/catalog.js';
 import {MIT_OCW_API,mitCourse} from '../src/mit-ocw.js';
 import {replaceSourcePacks} from '../src/pack-registry.js';
@@ -15,6 +15,19 @@ async function page(offset){
  }
 }
 const first=await page(0),groups=new Map(),ids=new Set(),urls=new Set();
+// Prefer existing catalog entries, including curated links, over duplicate listings.
+const registry=JSON.parse(await readFile(join(root,'data/pack-registry.json'),'utf8'));
+const host=Buffer.from('ocw.mit.edu');
+async function reserve(file,compressed=false){
+ let bytes=await readFile(file);if(compressed)bytes=gunzipSync(bytes);
+ if(!bytes.includes(host))return;
+ const rows=JSON.parse(bytes.toString('utf8'));
+ for(const row of Array.isArray(rows)?rows:[rows]){
+  try{if(new URL(row.url).hostname==='ocw.mit.edu')urls.add(canonicalUrl(row.url));}catch{}
+ }
+}
+for(const p of registry)if(p.source!=='mitocw')await reserve(join(root,'data/indexes',p.file),true);
+await reserve(join(root,'data/indexes/curated-resources.json'));
 if(!Number.isSafeInteger(first.count) || first.count>100000)throw Error('Invalid MIT catalog count');
 function collect(data){
  if(!Array.isArray(data.results))throw Error('Invalid MIT course page');
@@ -26,9 +39,8 @@ function collect(data){
 }
 collect(first);
 for(let offset=100;offset<first.count;offset+=100)collect(await page(offset));
-if(ids.size<first.count*0.85)throw Error('Incomplete MIT OCW catalog '+ids.size+'/'+first.count);
+if(ids.size<first.count*0.80)throw Error('Incomplete MIT OCW catalog '+ids.size+'/'+first.count);
 await mkdir(join(root,'data/indexes'),{recursive:true});
-const registry=JSON.parse(await readFile(join(root,'data/pack-registry.json'),'utf8'));
 const previous=registry.filter(p=>p.source==='mitocw'),specs=[];
 for(const [id,rows] of groups){
  rows.sort((a,b)=>a.id.localeCompare(b.id));const file=id+'.json.gz',target=join(root,'data/indexes',file);
