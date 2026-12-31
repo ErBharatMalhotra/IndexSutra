@@ -11,10 +11,10 @@ if(process.argv.includes('--refresh') && old.checkedAt && Date.now()-Date.parse(
 const cache=join(root,'.cache','wordpress-pages');await mkdir(cache,{recursive:true});
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 async function page(n){
- const file=join(cache,n+'.json');
+ const file=join(cache,'updated-'+n+'.json');
  try{const cached=JSON.parse(await readFile(file,'utf8'));if(Date.now()-cached.fetched<6*3600000)return cached.data;}catch(e){if(e.code!=='ENOENT' && !(e instanceof SyntaxError))throw e;}
  const url=new URL(WORDPRESS_API);
- url.search=new URLSearchParams({action:'query_plugins','request[per_page]':'100','request[page]':String(n),
+ url.search=new URLSearchParams({action:'query_plugins','request[browse]':'updated','request[per_page]':'100','request[page]':String(n),
   'request[fields][sections]':'0','request[fields][description]':'0','request[fields][short_description]':'0',
   'request[fields][tags]':'1','request[fields][versions]':'0'});
  for(let attempt=0;attempt<6;attempt++){
@@ -50,7 +50,7 @@ await Promise.all(Array.from({length:2},async()=>{
  while(next<=pages){const n=next++;collect(await page(n));if(n%100===0)console.log('WordPress page '+n+'/'+pages);}
 }));
 // The live directory changes between cached pages. Track observed coverage explicitly.
-if(seen.size<reported*0.70)throw Error('Incomplete WordPress listing '+seen.size+'/'+reported);
+if(seen.size<reported*0.90)throw Error('Incomplete WordPress listing '+seen.size+'/'+reported);
 await mkdir(join(root,'data/indexes'),{recursive:true});
 const specs=[];
 for(const [id,rows] of groups){

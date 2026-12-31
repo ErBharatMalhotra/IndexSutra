@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-31T08:45:39.178Z",
+  "checkedAt": "2026-12-31T09:32:19.763Z",
   "source": "https://api.wordpress.org/plugins/info/1.2/",
-  "reported": 81102,
-  "pages": 812,
-  "indexed": 60318,
-  "rejected": 3,
-  "duplicates": 20783,
+  "reported": 85192,
+  "pages": 852,
+  "indexed": 85138,
+  "rejected": 6,
+  "duplicates": 49,
   "scope": "WordPress.org paginated observations, deduplicated by slug. Live cached pages may overlap, so this is not a complete directory mirror. Classification uses declared tags; existing domains are retained to preserve IDs. Listing does not certify safety."
 }
