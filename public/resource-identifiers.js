@@ -2,6 +2,7 @@
 export function resourceIdentifiers(e) {
   if (Array.isArray(e.identifiers)) return e.identifiers;
   const fields=[
+    e.wordpressThemeSource?.slug,e.wordpressThemeSource?.version,
     e.obsidianSource?.id,e.obsidianSource?.repo,
     e.wordpressSource?.slug,e.wordpressSource?.version,...(e.wordpressSource?.tags || []),
     e.smithsonianSource?.recordId,e.smithsonianSource?.unit,e.smithsonianSource?.collection,
