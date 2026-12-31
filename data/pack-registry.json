@@ -8386,6 +8386,104 @@
     "prefix": "gomod-development-f-"
   },
   {
+    "id": "ha-integrations-agriculture",
+    "file": "ha-integrations-agriculture.json.gz",
+    "domain": "agriculture",
+    "source": "homeassistant",
+    "prefix": "ha-"
+  },
+  {
+    "id": "ha-integrations-ai",
+    "file": "ha-integrations-ai.json.gz",
+    "domain": "ai",
+    "source": "homeassistant",
+    "prefix": "ha-"
+  },
+  {
+    "id": "ha-integrations-biology",
+    "file": "ha-integrations-biology.json.gz",
+    "domain": "biology",
+    "source": "homeassistant",
+    "prefix": "ha-"
+  },
+  {
+    "id": "ha-integrations-energy",
+    "file": "ha-integrations-energy.json.gz",
+    "domain": "energy",
+    "source": "homeassistant",
+    "prefix": "ha-"
+  },
+  {
+    "id": "ha-integrations-engineering",
+    "file": "ha-integrations-engineering.json.gz",
+    "domain": "engineering",
+    "source": "homeassistant",
+    "prefix": "ha-"
+  },
+  {
+    "id": "ha-integrations-environment",
+    "file": "ha-integrations-environment.json.gz",
+    "domain": "environment",
+    "source": "homeassistant",
+    "prefix": "ha-"
+  },
+  {
+    "id": "ha-integrations-health",
+    "file": "ha-integrations-health.json.gz",
+    "domain": "health",
+    "source": "homeassistant",
+    "prefix": "ha-"
+  },
+  {
+    "id": "ha-integrations-infrastructure",
+    "file": "ha-integrations-infrastructure.json.gz",
+    "domain": "infrastructure",
+    "source": "homeassistant",
+    "prefix": "ha-"
+  },
+  {
+    "id": "ha-integrations-lifestyle",
+    "file": "ha-integrations-lifestyle.json.gz",
+    "domain": "lifestyle",
+    "source": "homeassistant",
+    "prefix": "ha-"
+  },
+  {
+    "id": "ha-integrations-media",
+    "file": "ha-integrations-media.json.gz",
+    "domain": "media",
+    "source": "homeassistant",
+    "prefix": "ha-"
+  },
+  {
+    "id": "ha-integrations-mobile",
+    "file": "ha-integrations-mobile.json.gz",
+    "domain": "mobile",
+    "source": "homeassistant",
+    "prefix": "ha-"
+  },
+  {
+    "id": "ha-integrations-productivity",
+    "file": "ha-integrations-productivity.json.gz",
+    "domain": "productivity",
+    "source": "homeassistant",
+    "prefix": "ha-"
+  },
+  {
+    "id": "ha-integrations-security",
+    "file": "ha-integrations-security.json.gz",
+    "domain": "security",
+    "source": "homeassistant",
+    "prefix": "ha-"
+  },
+  {
+    "id": "ha-integrations-transport",
+    "file": "ha-integrations-transport.json.gz",
+    "domain": "transport",
+    "source": "homeassistant",
+    "prefix": "ha-"
+  },
+  {
     "id": "hf-datasets-0",
     "file": "hf-datasets-0.json.gz",
     "domain": "ai",

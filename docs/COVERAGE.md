@@ -1,5 +1,9 @@
 # Coverage and evidence
 
+## Home Assistant integrations
+
+[Home Assistant Core](https://github.com/home-assistant/core) integration manifests are indexed from a pinned commit under the repository’s [Apache 2.0 license](https://github.com/home-assistant/core/blob/dev/LICENSE.md). Names, categories, connection classes and declared quality scales are recorded. The quality scale is Home Assistant’s declaration. Run `npm run import:home-assistant -- --refresh` for the weekly check.
+
 ## Open VSX
 
 The [Open VSX registry](https://github.com/eclipse-openvsx/openvsx/wiki/Registry-API) supplies extension names, versions and namespace metadata. The importer takes the union of the first 9,000 results sorted by downloads, timestamp and rating because search rejects deeper offsets. Deprecated entries are excluded. Namespace verification does not certify extension safety. Run `npm run import:open-vsx -- --refresh` for the weekly check.
