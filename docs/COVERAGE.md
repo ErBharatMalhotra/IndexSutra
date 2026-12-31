@@ -414,7 +414,7 @@ declarations and do not guarantee coverage of every character in a language.
 
 ## Smithsonian Open Access
 
-The weekly importer samples hash shards 00 and 01 from twelve selected
+The weekly importer samples hash shards 00 through 03 from twelve selected
 [Smithsonian Open Access](https://www.si.edu/openaccess) units. It retains
 only records whose metadata access is explicitly CC0 and which have a
 Smithsonian or N2T record link. Each listing points to its collection record
