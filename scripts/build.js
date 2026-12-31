@@ -8,6 +8,7 @@ import { sourceKind, SOURCES } from '../src/provenance.js';
 import { resourceBucket, isVirtualResource } from '../public/resource-buckets.js';
 import { createBuildStats, recordCopiedFiles } from '../src/build-stats.js';
 import { scanPackedBuild } from '../src/packed-build.js';
+import { assertSourceCounts } from '../src/source-counts.js';
 import { resourceIdentifiers } from '../public/resource-identifiers.js';
 import { qualityPage } from '../src/quality-report.js';
 import { hydratePacks } from './hydrate-packs.js';
@@ -19,6 +20,11 @@ const packRegistry = JSON.parse(await readFile(join(root,'data','pack-registry.j
 const entries = await loadCatalog({excludeIndexes:packRegistry.map(p=>p.file)});
 if (entries.some(e=>e.pack)) throw Error('Unregistered catalog pack');
 const packed = await scanPackedBuild(entries,packRegistry);
+const expectedSources={};
+for(const [source,file] of Object.entries({smithsonian:'smithsonian',wordpressplugins:'wordpress-plugins',obsidian:'obsidian',googlefonts:'google-fonts'})){
+  expectedSources[source]=JSON.parse(await readFile(join(root,'data',file+'-manifest.json'),'utf8'));
+}
+assertSourceCounts(packed.packs,expectedSources);
 const legacyEntries = entries.filter(e => !isVirtualResource(e));
 const virtualEntries = entries.filter(e => isVirtualResource(e) && !e.pack);
 const contributors = JSON.parse(await readFile(join(root,'data','contributors.json'),'utf8'));
