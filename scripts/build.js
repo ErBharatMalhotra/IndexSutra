@@ -21,7 +21,7 @@ const entries = await loadCatalog({excludeIndexes:packRegistry.map(p=>p.file)});
 if (entries.some(e=>e.pack)) throw Error('Unregistered catalog pack');
 const packed = await scanPackedBuild(entries,packRegistry);
 const expectedSources={};
-for(const [source,file] of Object.entries({smithsonian:'smithsonian',wordpressplugins:'wordpress-plugins',wordpressthemes:'wordpress-themes',obsidian:'obsidian',googlefonts:'google-fonts',openstax:'openstax'})){
+for(const [source,file] of Object.entries({smithsonian:'smithsonian',wordpressplugins:'wordpress-plugins',wordpressthemes:'wordpress-themes',obsidian:'obsidian',googlefonts:'google-fonts',openstax:'openstax',mitocw:'mit-ocw'})){
   expectedSources[source]=JSON.parse(await readFile(join(root,'data',file+'-manifest.json'),'utf8'));
 }
 assertSourceCounts(packed.packs,expectedSources);

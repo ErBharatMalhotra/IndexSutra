@@ -11438,6 +11438,104 @@
     "prefix": "mesh-c"
   },
   {
+    "id": "mit-ocw-biology",
+    "file": "mit-ocw-biology.json.gz",
+    "domain": "biology",
+    "source": "mitocw",
+    "prefix": "mit-ocw-biology-"
+  },
+  {
+    "id": "mit-ocw-business",
+    "file": "mit-ocw-business.json.gz",
+    "domain": "business",
+    "source": "mitocw",
+    "prefix": "mit-ocw-business-"
+  },
+  {
+    "id": "mit-ocw-design",
+    "file": "mit-ocw-design.json.gz",
+    "domain": "design",
+    "source": "mitocw",
+    "prefix": "mit-ocw-design-"
+  },
+  {
+    "id": "mit-ocw-development",
+    "file": "mit-ocw-development.json.gz",
+    "domain": "development",
+    "source": "mitocw",
+    "prefix": "mit-ocw-development-"
+  },
+  {
+    "id": "mit-ocw-education",
+    "file": "mit-ocw-education.json.gz",
+    "domain": "education",
+    "source": "mitocw",
+    "prefix": "mit-ocw-education-"
+  },
+  {
+    "id": "mit-ocw-energy",
+    "file": "mit-ocw-energy.json.gz",
+    "domain": "energy",
+    "source": "mitocw",
+    "prefix": "mit-ocw-energy-"
+  },
+  {
+    "id": "mit-ocw-engineering",
+    "file": "mit-ocw-engineering.json.gz",
+    "domain": "engineering",
+    "source": "mitocw",
+    "prefix": "mit-ocw-engineering-"
+  },
+  {
+    "id": "mit-ocw-finance",
+    "file": "mit-ocw-finance.json.gz",
+    "domain": "finance",
+    "source": "mitocw",
+    "prefix": "mit-ocw-finance-"
+  },
+  {
+    "id": "mit-ocw-geology",
+    "file": "mit-ocw-geology.json.gz",
+    "domain": "geology",
+    "source": "mitocw",
+    "prefix": "mit-ocw-geology-"
+  },
+  {
+    "id": "mit-ocw-government",
+    "file": "mit-ocw-government.json.gz",
+    "domain": "government",
+    "source": "mitocw",
+    "prefix": "mit-ocw-government-"
+  },
+  {
+    "id": "mit-ocw-history",
+    "file": "mit-ocw-history.json.gz",
+    "domain": "history",
+    "source": "mitocw",
+    "prefix": "mit-ocw-history-"
+  },
+  {
+    "id": "mit-ocw-languages",
+    "file": "mit-ocw-languages.json.gz",
+    "domain": "languages",
+    "source": "mitocw",
+    "prefix": "mit-ocw-languages-"
+  },
+  {
+    "id": "mit-ocw-reading",
+    "file": "mit-ocw-reading.json.gz",
+    "domain": "reading",
+    "source": "mitocw",
+    "prefix": "mit-ocw-reading-"
+  },
+  {
+    "id": "mit-ocw-science",
+    "file": "mit-ocw-science.json.gz",
+    "domain": "science",
+    "source": "mitocw",
+    "prefix": "mit-ocw-science-"
+  },
+  {
     "id": "npm-ai",
     "file": "npm-ai.json.gz",
     "domain": "ai",

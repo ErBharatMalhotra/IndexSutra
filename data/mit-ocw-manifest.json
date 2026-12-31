@@ -1,0 +1,7 @@
+{
+  "checkedAt": "2026-12-31T15:34:28.302Z",
+  "indexed": 2586,
+  "reported": 2586,
+  "source": "https://api.learn.mit.edu/api/v1/courses/?platform=ocw",
+  "scope": "Published MIT OpenCourseWare courses from MIT Learn. Check course pages for individual rights and materials."
+}
