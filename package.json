@@ -48,6 +48,7 @@
     "import:fooddata": "node scripts/import-fooddata.js",
     "import:indiapost": "node scripts/import-indiapost.js",
     "import:google-fonts": "node scripts/import-google-fonts.js",
+    "import:smithsonian": "node scripts/import-smithsonian.js",
     "import:home-assistant": "node scripts/import-home-assistant.js",
     "import:open-vsx": "node scripts/import-open-vsx.js",
     "import:pypi": "node scripts/import-pypi.js",

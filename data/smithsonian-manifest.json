@@ -1,0 +1,191 @@
+{
+  "checkedAt": "2026-12-31T07:22:09.185Z",
+  "indexed": 68387,
+  "rejected": 728,
+  "duplicates": 0,
+  "shards": [
+    {
+      "unit": "chndm",
+      "shard": "00",
+      "sha256": "979265c647146b55b31514841117a1a757df27f9c19007deeae717ed1c215319",
+      "lines": 237,
+      "indexed": 237
+    },
+    {
+      "unit": "chndm",
+      "shard": "01",
+      "sha256": "ae817191c118a9e3e99d53c9bc0fa399628052d9debe5961ac9b88faa140456b",
+      "lines": 218,
+      "indexed": 218
+    },
+    {
+      "unit": "nmnhbirds",
+      "shard": "00",
+      "sha256": "fdf317c81bc5d07256abe161777b4289c6db977fa013059cd4e2278fc38ed9ca",
+      "lines": 2467,
+      "indexed": 2467
+    },
+    {
+      "unit": "nmnhbirds",
+      "shard": "01",
+      "sha256": "0260ad06fd994e28018335a6eea9be085f691743b70bbc393b46bb0e32cc51ea",
+      "lines": 2346,
+      "indexed": 2346
+    },
+    {
+      "unit": "nmnhbotany",
+      "shard": "00",
+      "sha256": "376d2255aa4266e6f53cd1e871e1d2b6cd726c4b779fa098ae176ca04a2fc742",
+      "lines": 17901,
+      "indexed": 17901
+    },
+    {
+      "unit": "nmnhbotany",
+      "shard": "01",
+      "sha256": "0235abd23debdfdfd637eaf24024a33c99f351af903eea4c4c7a4aa01f9dd216",
+      "lines": 17757,
+      "indexed": 17757
+    },
+    {
+      "unit": "nmnhminsci",
+      "shard": "00",
+      "sha256": "a0f3a8727983bb7628d6bc512822a1f86b75bb38458aa2a96336c35da248ae55",
+      "lines": 1747,
+      "indexed": 1747
+    },
+    {
+      "unit": "nmnhminsci",
+      "shard": "01",
+      "sha256": "4a07e235a077874352bdb9350e4b0cdc4ea604434490c68d8a712a6f68194807",
+      "lines": 1857,
+      "indexed": 1857
+    },
+    {
+      "unit": "nmnhpaleo",
+      "shard": "00",
+      "sha256": "e911b5dc67950fc56a699f15a92eacf4d11da58d2d2180362e0de535941bebd1",
+      "lines": 2931,
+      "indexed": 2931
+    },
+    {
+      "unit": "nmnhpaleo",
+      "shard": "01",
+      "sha256": "bc0305867622e08266eec57239d766c965d10e37ba29a5bfa5f65dacd77adf03",
+      "lines": 2916,
+      "indexed": 2916
+    },
+    {
+      "unit": "nmah",
+      "shard": "00",
+      "sha256": "14b5e22a9a05adcf7f5b57b80be890b95aa83a10dcd1b153163e09f0be021306",
+      "lines": 5170,
+      "indexed": 5170
+    },
+    {
+      "unit": "nmah",
+      "shard": "01",
+      "sha256": "c840821037d5915dd3aa3469111fc89ef8432c468722f01ea0be414694f9316e",
+      "lines": 5128,
+      "indexed": 5128
+    },
+    {
+      "unit": "npm",
+      "shard": "00",
+      "sha256": "e25f5803270f20d19781e6402f203d4bc8fd3fe6ac14e243332310f102fde68b",
+      "lines": 41,
+      "indexed": 41
+    },
+    {
+      "unit": "npm",
+      "shard": "01",
+      "sha256": "6488c6a09778b74c72f2edcd6e9e3764780b18a40d23d3fdbbbea54b4c75c12b",
+      "lines": 54,
+      "indexed": 54
+    },
+    {
+      "unit": "npg",
+      "shard": "00",
+      "sha256": "ed113ecbe21fdf6b0b3fb9e092e6ee213fa501459a620c835e302e253eac4f8d",
+      "lines": 53,
+      "indexed": 51
+    },
+    {
+      "unit": "npg",
+      "shard": "01",
+      "sha256": "63d9aa7bea8293ca2527e8320d6d62d572bab65367f43ee9e032b7c74486068f",
+      "lines": 66,
+      "indexed": 62
+    },
+    {
+      "unit": "saam",
+      "shard": "00",
+      "sha256": "2203a4836c093f301827aa7d24b6dc2e124760298a82fadca98f82a9a08289e0",
+      "lines": 48,
+      "indexed": 46
+    },
+    {
+      "unit": "saam",
+      "shard": "01",
+      "sha256": "934116905f4e0a4c04fb326a59b0f7542a341207e7f1a5a052515794d5adc082",
+      "lines": 54,
+      "indexed": 54
+    },
+    {
+      "unit": "sil",
+      "shard": "00",
+      "sha256": "ab170e973e824157402b4f3069c562215be3563fabd1f1570835b6b545adc4bf",
+      "lines": 3644,
+      "indexed": 3644
+    },
+    {
+      "unit": "sil",
+      "shard": "01",
+      "sha256": "88c4dc2b5140aadaf39a50e132d542f71fc0e938b3cb7f197437d31216b56a24",
+      "lines": 3696,
+      "indexed": 3695
+    },
+    {
+      "unit": "nmnheducation",
+      "shard": "00",
+      "sha256": "c0490c64e108ba7cbd31566b3cf993065122b0e724086277354b7b51fa482445",
+      "lines": 40,
+      "indexed": 40
+    },
+    {
+      "unit": "nmnheducation",
+      "shard": "01",
+      "sha256": "8dcad127794ae2e79c24d1d3e9dc87a5f6d695c5a89837812f0c2189a98bc0d0",
+      "lines": 25,
+      "indexed": 25
+    },
+    {
+      "unit": "cfchfolklife",
+      "shard": "00",
+      "sha256": "0908d7b818c034bb0f46d53bb175b22aaa04a6f6e6ec8863c8dd351a084efd37",
+      "lines": 346,
+      "indexed": 0
+    },
+    {
+      "unit": "cfchfolklife",
+      "shard": "01",
+      "sha256": "f9a67eb468add9c528c156302eacca4960111b48f0bbaa625044250c9ed05909",
+      "lines": 352,
+      "indexed": 0
+    },
+    {
+      "unit": "fbr",
+      "shard": "00",
+      "sha256": "a04a6acfea7ca2f3dc759a5caa76c58fe724b771f3d0bbe746f5dde9a7e26532",
+      "lines": 12,
+      "indexed": 0
+    },
+    {
+      "unit": "fbr",
+      "shard": "01",
+      "sha256": "3da2eca5e8282dc9e8c69a0717b2be2080328d69f47c1a819f79d546458126cd",
+      "lines": 9,
+      "indexed": 0
+    }
+  ],
+  "scope": "CC0 metadata only from shards 00 and 01 of selected Smithsonian units. No media is copied. Not a complete collection inventory."
+}
