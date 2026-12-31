@@ -1,5 +1,9 @@
 # Coverage and evidence
 
+## Open VSX
+
+The [Open VSX registry](https://github.com/eclipse-openvsx/openvsx/wiki/Registry-API) supplies extension names, versions and namespace metadata. The importer takes the union of the first 9,000 results sorted by downloads, timestamp and rating because search rejects deeper offsets. Deprecated entries are excluded. Namespace verification does not certify extension safety. Run `npm run import:open-vsx -- --refresh` for the weekly check.
+
 ## Python Package Index
 
 The [PyPI Simple Index](https://docs.pypi.org/api/index-api/) supplies registered project names. IndexSutra normalizes names and links to project pages. Registration does not establish installability, license, maintenance or safety. No package code is downloaded. Run `npm run import:pypi -- --refresh` for the weekly check.

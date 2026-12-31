@@ -11746,6 +11746,118 @@
     "prefix": "olwork-travel-"
   },
   {
+    "id": "open-vsx-0",
+    "file": "open-vsx-0.json.gz",
+    "domain": "development",
+    "source": "openvsx",
+    "prefix": "open-vsx-0-"
+  },
+  {
+    "id": "open-vsx-1",
+    "file": "open-vsx-1.json.gz",
+    "domain": "development",
+    "source": "openvsx",
+    "prefix": "open-vsx-1-"
+  },
+  {
+    "id": "open-vsx-2",
+    "file": "open-vsx-2.json.gz",
+    "domain": "development",
+    "source": "openvsx",
+    "prefix": "open-vsx-2-"
+  },
+  {
+    "id": "open-vsx-3",
+    "file": "open-vsx-3.json.gz",
+    "domain": "development",
+    "source": "openvsx",
+    "prefix": "open-vsx-3-"
+  },
+  {
+    "id": "open-vsx-4",
+    "file": "open-vsx-4.json.gz",
+    "domain": "development",
+    "source": "openvsx",
+    "prefix": "open-vsx-4-"
+  },
+  {
+    "id": "open-vsx-5",
+    "file": "open-vsx-5.json.gz",
+    "domain": "development",
+    "source": "openvsx",
+    "prefix": "open-vsx-5-"
+  },
+  {
+    "id": "open-vsx-6",
+    "file": "open-vsx-6.json.gz",
+    "domain": "development",
+    "source": "openvsx",
+    "prefix": "open-vsx-6-"
+  },
+  {
+    "id": "open-vsx-7",
+    "file": "open-vsx-7.json.gz",
+    "domain": "development",
+    "source": "openvsx",
+    "prefix": "open-vsx-7-"
+  },
+  {
+    "id": "open-vsx-8",
+    "file": "open-vsx-8.json.gz",
+    "domain": "development",
+    "source": "openvsx",
+    "prefix": "open-vsx-8-"
+  },
+  {
+    "id": "open-vsx-9",
+    "file": "open-vsx-9.json.gz",
+    "domain": "development",
+    "source": "openvsx",
+    "prefix": "open-vsx-9-"
+  },
+  {
+    "id": "open-vsx-a",
+    "file": "open-vsx-a.json.gz",
+    "domain": "development",
+    "source": "openvsx",
+    "prefix": "open-vsx-a-"
+  },
+  {
+    "id": "open-vsx-b",
+    "file": "open-vsx-b.json.gz",
+    "domain": "development",
+    "source": "openvsx",
+    "prefix": "open-vsx-b-"
+  },
+  {
+    "id": "open-vsx-c",
+    "file": "open-vsx-c.json.gz",
+    "domain": "development",
+    "source": "openvsx",
+    "prefix": "open-vsx-c-"
+  },
+  {
+    "id": "open-vsx-d",
+    "file": "open-vsx-d.json.gz",
+    "domain": "development",
+    "source": "openvsx",
+    "prefix": "open-vsx-d-"
+  },
+  {
+    "id": "open-vsx-e",
+    "file": "open-vsx-e.json.gz",
+    "domain": "development",
+    "source": "openvsx",
+    "prefix": "open-vsx-e-"
+  },
+  {
+    "id": "open-vsx-f",
+    "file": "open-vsx-f.json.gz",
+    "domain": "development",
+    "source": "openvsx",
+    "prefix": "open-vsx-f-"
+  },
+  {
     "id": "openalex-agriculture",
     "file": "openalex-agriculture.json.gz",
     "domain": "agriculture",

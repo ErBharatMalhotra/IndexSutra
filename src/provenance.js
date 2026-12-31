@@ -1,4 +1,5 @@
 export const SOURCES = {
+  openvsx:'Open VSX extension registry',
   pypi:'Python Package Index',
   mcpregistry:'Official MCP Registry',
   flathub:'Flathub AppStream catalog',
@@ -51,6 +52,7 @@ export const SOURCES = {
   worldbank:'World Bank', worldbankprojects:'World Bank Projects', census:'U.S. Census Bureau', openlibrary:'Open Library', eudata:'European data portal', federalregister:'Federal Register', met:'Metropolitan Museum of Art', fooddata:'USDA FoodData Central', glottolog:'Glottolog', geonames:'GeoNames', wikidata:'Wikidata', curated:'Curated lists', community:'Other submissions'
 };
 export function sourceKind(entry) {
+  if(entry.openVsxSource)return 'openvsx';
   if(entry.pypiSource)return 'pypi';
   if(entry.mcpRegistrySource)return 'mcpregistry';
   if(entry.flathubSource)return 'flathub';
