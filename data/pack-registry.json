@@ -12901,11 +12901,32 @@
     "prefix": "openfootball-sports-"
   },
   {
+    "id": "openstax-astronomy",
+    "file": "openstax-astronomy.json.gz",
+    "domain": "astronomy",
+    "source": "openstax",
+    "prefix": "openstax-astronomy-"
+  },
+  {
+    "id": "openstax-biology",
+    "file": "openstax-biology.json.gz",
+    "domain": "biology",
+    "source": "openstax",
+    "prefix": "openstax-biology-"
+  },
+  {
     "id": "openstax-business",
     "file": "openstax-business.json.gz",
     "domain": "business",
     "source": "openstax",
     "prefix": "openstax-business-"
+  },
+  {
+    "id": "openstax-data",
+    "file": "openstax-data.json.gz",
+    "domain": "data",
+    "source": "openstax",
+    "prefix": "openstax-data-"
   },
   {
     "id": "openstax-development",
@@ -12920,6 +12941,55 @@
     "domain": "education",
     "source": "openstax",
     "prefix": "openstax-education-"
+  },
+  {
+    "id": "openstax-engineering",
+    "file": "openstax-engineering.json.gz",
+    "domain": "engineering",
+    "source": "openstax",
+    "prefix": "openstax-engineering-"
+  },
+  {
+    "id": "openstax-finance",
+    "file": "openstax-finance.json.gz",
+    "domain": "finance",
+    "source": "openstax",
+    "prefix": "openstax-finance-"
+  },
+  {
+    "id": "openstax-government",
+    "file": "openstax-government.json.gz",
+    "domain": "government",
+    "source": "openstax",
+    "prefix": "openstax-government-"
+  },
+  {
+    "id": "openstax-health",
+    "file": "openstax-health.json.gz",
+    "domain": "health",
+    "source": "openstax",
+    "prefix": "openstax-health-"
+  },
+  {
+    "id": "openstax-history",
+    "file": "openstax-history.json.gz",
+    "domain": "history",
+    "source": "openstax",
+    "prefix": "openstax-history-"
+  },
+  {
+    "id": "openstax-languages",
+    "file": "openstax-languages.json.gz",
+    "domain": "languages",
+    "source": "openstax",
+    "prefix": "openstax-languages-"
+  },
+  {
+    "id": "openstax-law",
+    "file": "openstax-law.json.gz",
+    "domain": "law",
+    "source": "openstax",
+    "prefix": "openstax-law-"
   },
   {
     "id": "openstax-science",

@@ -2,7 +2,7 @@
 export function resourceIdentifiers(e) {
   if (Array.isArray(e.identifiers)) return e.identifiers;
   const fields=[
-    e.openStaxSource?.slug,...(e.openStaxSource?.subjects || []),
+    e.openStaxSource?.slug,...(e.openStaxSource?.subjects || []),...(e.openStaxSource?.categories || []),
     e.wordpressThemeSource?.slug,e.wordpressThemeSource?.version,
     e.obsidianSource?.id,e.obsidianSource?.repo,
     e.wordpressSource?.slug,e.wordpressSource?.version,...(e.wordpressSource?.tags || []),
