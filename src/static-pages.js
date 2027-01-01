@@ -71,6 +71,9 @@ export function resourcePage(entry, related, base = '') {
     (entry.worldBankProjectSource ? '<p>World Bank project '+html(entry.worldBankProjectSource.id)+' · '+html(entry.worldBankProjectSource.country)+' · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Metadata adapted.</p>' : '') +
     (entry.geoNamesSource ? '<p><a href="https://www.geonames.org/">GeoNames</a> · '+html(entry.geoNamesSource.country)+' · '+html(entry.geoNamesSource.latitude)+', '+html(entry.geoNamesSource.longitude)+' · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Metadata adapted.</p>' : '') +
     (entry.federalRegisterSource ? '<p>U.S. Federal Register · '+html(entry.federalRegisterSource.documentType)+' · '+html(entry.federalRegisterSource.publicationDate)+'. Consult the official edition for legal research.</p>' : '') +
+    (entry.nistControlSource ? '<p>NIST SP 800-53 · '+html(entry.nistControlSource.version)+' · '+
+      html(entry.nistControlSource.family)+' · '+html(entry.nistControlSource.status)+
+      ' · <a href="https://github.com/usnistgov/oscal-content/blob/main/LICENSE.md">NIST OSCAL public-domain notice</a>.</p>' : '') +
     (entry.repositoryHealth ? '<p>GitHub repository checked '+html(entry.repositoryHealth.checkedAt)+
       (entry.repositoryHealth.archived ? ' · Archived' : ' · Public, not archived')+'.</p>' : '') +
     (entry.linkHealth ? '<p>Link check '+html(entry.linkHealth.status)+' · '+html(entry.linkHealth.checkedAt)+'.</p>' : '') +

@@ -437,3 +437,12 @@ The weekly importer indexes plugin identifiers and repository references from
 the official [community directory](https://github.com/obsidianmd/obsidian-releases).
 Source links are pinned to a commit. Directory membership does not establish
 pricing or security.
+
+## NIST security and privacy controls
+
+The weekly importer reads the pinned [NIST OSCAL catalog](https://github.com/usnistgov/oscal-content)
+for SP 800-53 revision 5. It indexes control and enhancement identifiers,
+titles, families and status, with links to the NIST explorer and source revision.
+The [NIST license notice](https://github.com/usnistgov/oscal-content/blob/main/LICENSE.md)
+applies to the source. The manifest records the catalog version and SHA-256.
+Listings are references, not compliance assessments or certifications.

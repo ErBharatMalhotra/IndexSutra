@@ -1,0 +1,10 @@
+{
+  "checkedAt": "2027-01-01T18:02:41.965Z",
+  "revision": "f0de6d8d8c059d374f15e0ae07508d82e370fc1d",
+  "version": "5.2.0",
+  "sha256": "64ca6b4161de51ab6af098a7d101d326f14c95e1abf721396cd8a049e8115eeb",
+  "indexed": 1196,
+  "license": "CC0",
+  "source": "https://github.com/usnistgov/oscal-content",
+  "scope": "Control and enhancement identifiers, titles and family metadata only."
+}

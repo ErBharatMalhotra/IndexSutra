@@ -11991,6 +11991,13 @@
     "prefix": "nga-art-"
   },
   {
+    "id": "nist-800-53-controls",
+    "file": "nist-800-53-controls.json.gz",
+    "domain": "security",
+    "source": "nistcontrols",
+    "prefix": "nist-800-53-"
+  },
+  {
     "id": "npm-ai",
     "file": "npm-ai.json.gz",
     "domain": "ai",
