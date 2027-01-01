@@ -30,7 +30,7 @@ if(!input){
 if(!source || !/^https:\/\/www\.nps\.gov\/subjects\/nationalregister\/upload\/national-register-listed_\d{8}\.xlsx$/.test(source))
   throw Error('Official workbook URL required');
 const workbookSha256=createHash('sha256').update(await readFile(input)).digest('hex');
-if(old.workbook===source && old.workbookSha256===workbookSha256){
+if(!process.argv.includes('--force') && old.workbook===source && old.workbookSha256===workbookSha256){
   await writeFile(manifestPath,JSON.stringify({...old,checkedAt:new Date().toISOString()},null,2)+'\n');
   process.exit(0);
 }

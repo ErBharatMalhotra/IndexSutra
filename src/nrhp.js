@@ -1,4 +1,4 @@
-import {createHash} from 'node:crypto';
+import {resourceBucket} from '../public/resource-buckets.js';
 export const NRHP_PAGE='https://www.nps.gov/subjects/nationalregister/data-downloads.htm';
 export function nrhpRecord(r) {
   const ref=String(r?.A || '').trim(), name=String(r?.C || '').trim();
@@ -6,7 +6,7 @@ export function nrhpRecord(r) {
   const significance=String(r?.L || '').trim();
   if (!/^[a-z0-9]{6,16}$/i.test(ref) || !name || !state || r.H!=='Listed' ||
       r.J!=='0' || /archaeolog|archeolog|prehistor/i.test(significance+' '+name)) return null;
-  const key=ref.toLowerCase(), bucket=createHash('sha256').update(key).digest('hex')[0];
+  const key=ref.toLowerCase(), bucket=resourceBucket(key)[0];
   const pack='nrhp-'+bucket;
   const external=String(r.N || '');
   const url=/^https:\/\/catalog\.archives\.gov\/id\/[0-9]+$/.test(external)
