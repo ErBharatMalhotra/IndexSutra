@@ -34,7 +34,7 @@ GET /api/v1/types
 
 Search matches all whitespace-separated words across names, summaries, types and tags. Optional filters include `type`, `domain`, `tag` and `pricing`. Use `GET /api/v1/domains` for topic labels and counts. Limit defaults to 30 and is capped at 100. Responses include `total`, `limit`, `offset` and `resources`.
 
-The `quality` filter accepts `public-repo`, `active-repo` (public and not archived), or `reachable-link` (a successful HTTPS HEAD check). These are source signals and do not certify code or content.
+The `quality` filter accepts `public-repo`, `active-repo` (public and not archived), or `reachable-link` (a successful HTTPS HEAD or limited GET check). These are source signals and do not certify code or content.
 
 The local server is read-only and binds to 127.0.0.1 by default. It is a development server, not a hardened public service.
 

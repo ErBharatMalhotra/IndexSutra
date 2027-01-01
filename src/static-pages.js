@@ -42,7 +42,7 @@ export function resourcePage(entry, related, base = '') {
       '<p>Pricing / access: '+html(entry.pricing || 'unknown')+'</p>'+
       (entry.repositoryHealth?'<p>Repository checked '+html(entry.repositoryHealth.checkedAt)+
         (entry.repositoryHealth.archived?' · Archived':' · Public, not archived')+'</p>':'')+
-      (entry.linkHealth?'<p>Link HEAD check '+html(entry.linkHealth.status)+' · '+html(entry.linkHealth.checkedAt)+'</p>':'')+
+      (entry.linkHealth?'<p>Link check '+html(entry.linkHealth.status)+' · '+html(entry.linkHealth.checkedAt)+'</p>':'')+
       '<p>'+link(entry.url,'Visit resource ↗')+(entry.source!==entry.url?' · '+link(entry.source,'Source ↗'):'')+'</p>'+
       (related.length?'<h2>'+(entry.gutenbergSource?'More by this author':'Related resources')+'</h2><ul>'+
         related.map(e=>'<li>'+link(e.id+'.html',e.name)+'</li>').join('')+'</ul>':'')+'</main></html>';
@@ -73,7 +73,7 @@ export function resourcePage(entry, related, base = '') {
     (entry.federalRegisterSource ? '<p>U.S. Federal Register · '+html(entry.federalRegisterSource.documentType)+' · '+html(entry.federalRegisterSource.publicationDate)+'. Consult the official edition for legal research.</p>' : '') +
     (entry.repositoryHealth ? '<p>GitHub repository checked '+html(entry.repositoryHealth.checkedAt)+
       (entry.repositoryHealth.archived ? ' · Archived' : ' · Public, not archived')+'.</p>' : '') +
-    (entry.linkHealth ? '<p>Link HEAD check '+html(entry.linkHealth.status)+' · '+html(entry.linkHealth.checkedAt)+'.</p>' : '') +
+    (entry.linkHealth ? '<p>Link check '+html(entry.linkHealth.status)+' · '+html(entry.linkHealth.checkedAt)+'.</p>' : '') +
     (entry.curatedSource ? '<p>Source: '+html(entry.curatedSource.repo)+' · '+html(entry.curatedSource.license || '')+
       (entry.selfhostedSource ? ' · <a href="../third-party/selfhosted-AUTHORS.txt">Authors</a> · <a href="../third-party/selfhosted-LICENSE.txt">License</a> · Metadata adapted.' :
         /^[\w.-]+\/[\w.-]+$/.test(entry.curatedSource.repo) ? ' · <a href="../third-party/curated/'+html(entry.curatedSource.repo.replace('/','--'))+'-LICENSE.txt">License notice</a>' : '')+'</p>' : '') +

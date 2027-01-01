@@ -163,7 +163,7 @@ The coverage report also includes `byType` and `bySource` counts for the whole c
 
 GitHub checks establish that the repository was public at the recorded date and whether it was archived. They do not establish that a linked subdirectory exists, that code is safe, or that a hosted service is free. Unavailable repositories are excluded from the published catalog when checked.
 
-HTTPS link checks use a HEAD request, validate public IPv4 addresses, pin the connection address and do not follow redirects. Only a 2xx response is counted as reachable. Redirects, network failures and access restrictions remain visible as their recorded statuses. A 2xx response does not establish content quality. Checks are refreshed after 30 days; the scheduled workflow checks up to 1,000 new or stale links per run. Crossref records are checked against the metadata API at import and do not repeatedly probe the shared DOI resolver.
+HTTPS link checks use HEAD, with a limited GET fallback for 405 or 501 responses. Checks validate public IPv4 addresses, pin the connection address and do not follow redirects. Only a 2xx response is counted as reachable. Redirects, network failures and access restrictions remain visible as their recorded statuses. A 2xx response does not establish content quality. Checks are refreshed after 30 days; the scheduled workflow checks up to 1,000 new or stale links per run. Crossref records are checked against the metadata API at import and do not repeatedly probe the shared DOI resolver.
 
 HEAD 404 and 410 responses are checked again with a limited GET request. Entries with a second 404 or 410 are excluded from the published catalog. Later scheduled checks can restore them if the link changes its response.
 
@@ -188,7 +188,7 @@ counted twice. The release DOI, checksum, exclusions and domain totals are in
 across sources can remain. Run `npm run import:ror -- --refresh` for the monthly refresh.
 
 The [quality dashboard](https://erbharatmalhotra.github.io/IndexSutra/quality/) and `api/v1/quality.json` distinguish
-recorded HEAD results, stale checks, repository evidence and product pricing reviews.
+recorded link results, stale checks, repository evidence and product pricing reviews.
 A recorded source alone does not establish that a website is currently reachable.
 
 Public-link auditing rotates eligible domains and hosts to distribute the request budget.

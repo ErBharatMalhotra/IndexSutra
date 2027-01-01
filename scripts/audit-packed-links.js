@@ -4,7 +4,7 @@ import {gunzipSync} from 'node:zlib';
 import {createHash} from 'node:crypto';
 import {root} from '../src/catalog.js';
 import {orderedAuditPacks} from '../src/packed-audit-order.js';
-import {checkableUrl,probePublicUrl} from '../src/public-links.js';
+import {checkableUrl,checkPublicLink,createHostScheduler} from '../src/public-links.js';
 const read=async p=>JSON.parse(await readFile(join(root,p),'utf8'));
 const registry=await read('data/pack-registry.json');
 const path=join(root,'data/public-link-checks.json');
@@ -34,15 +34,12 @@ for(let [domain,packs] of groups){
   if(sources.size>=3)break;
  }
 }
-const hostTimes=new Map();let cursor=0;
-const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const schedule=createHostScheduler();let cursor=0;
 async function worker(){
  for(;;){
   const item=selected[cursor++];if(!item)return;
-  const host=item.url.hostname,start=Math.max(Date.now(),hostTimes.get(host)||0);
-  hostTimes.set(host,start+1200);await sleep(Math.max(0,start-Date.now()));
-  const status=await probePublicUrl(item.url);
-  checks[item.row.id]={url:item.row.url,status,checkedAt:today};
+  const result=await checkPublicLink(item.url,{schedule});
+  checks[item.row.id]={url:item.row.url,...result,checkedAt:today};
  }
 }
 await Promise.all(Array.from({length:8},worker));

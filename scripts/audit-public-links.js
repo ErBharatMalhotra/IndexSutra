@@ -1,7 +1,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { root, iterateCatalog } from '../src/catalog.js';
-import { checkableUrl, probePublicUrl } from '../src/public-links.js';
+import { checkableUrl, checkPublicLink, createHostScheduler } from '../src/public-links.js';
 import { balancedAuditQueue } from '../src/audit-queue.js';
 const path = join(root,'data/public-link-checks.json');
 let previous = {};
@@ -32,20 +32,15 @@ for (const entry of entries) {
   candidates.push({entry,url,lastChecked:previous[entry.id]?.url === entry.url ? Date.parse(previous[entry.id].checkedAt) || 0 : 0});
 }
 const queue = balancedAuditQueue(candidates,max);
-const next = { ...previous }, nextHostTime = new Map();
-const sleep = ms => new Promise(r => setTimeout(r,ms));
+const next = { ...previous }, schedule=createHostScheduler();
 let cursor=0, done=0;
 async function worker() {
   for (;;) {
     const item = queue[cursor++];
     if (!item) return;
-    const {entry,url} = item, host=url.hostname;
-    const start = Math.max(Date.now(),nextHostTime.get(host) || 0);
-    nextHostTime.set(host,start+1200);
-    await sleep(Math.max(0,start-Date.now()));
-    let status;
-    status = await probePublicUrl(url);
-    next[entry.id] = {url:entry.url,status,checkedAt:new Date().toISOString().slice(0,10)};
+    const {entry,url} = item;
+    const result=await checkPublicLink(url,{schedule});
+    next[entry.id] = {url:entry.url,...result,checkedAt:new Date().toISOString().slice(0,10)};
     if (++done % 100 === 0) console.log('Checked '+done+'/'+queue.length);
   }
 }

@@ -17,6 +17,25 @@ export function checkableUrl(value) {
     return u;
   } catch { return null; }
 }
+// Some public sites reject HEAD even when their pages are available. Retry only
+// explicit method rejection with a bounded GET, never authentication or rate limits.
+export async function checkPublicLink(value, {probe=probePublicUrl, schedule=async()=>{}}={}) {
+  await schedule(value);
+  const status=await probe(value,'HEAD');
+  if (status!==405 && status!==501) return {status,method:'HEAD'};
+  await schedule(value);
+  return {status:await probe(value,'GET'),method:'GET'};
+}
+export function createHostScheduler(interval=1200) {
+  const next=new Map();
+  return async value=>{
+    const url=checkableUrl(value);
+    if (!url) return;
+    const at=Math.max(Date.now(),next.get(url.hostname) || 0);
+    next.set(url.hostname,at+interval);
+    await new Promise(resolve=>setTimeout(resolve,Math.max(0,at-Date.now())));
+  };
+}
 export async function probePublicUrl(value, method = 'HEAD') {
   const url = checkableUrl(value);
   if (!url || !['HEAD','GET'].includes(method)) return 'unsafe-address';

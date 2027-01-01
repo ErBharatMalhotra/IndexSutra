@@ -71,7 +71,7 @@ export function qualityPage(report) {
     '<title>Catalog quality · IndexSutra</title><link rel="stylesheet" href="../style.css"></head><body>'+
     '<main class="shell"><section class="panel"><p><a href="../">← IndexSutra</a></p>'+
     '<h1>Catalog quality</h1><p>Snapshot '+html(report.asOf)+'. '+html(report.scope)+'</p>'+
-    '<p>Link checks are recorded HEAD results. Reachable means a recorded 2xx response. '+
+    '<p>Link checks use HEAD or a limited GET when HEAD is rejected. Reachable means a recorded 2xx response. '+
     'Stale means older than 30 days, undated or future-dated. Fresh reachable counts only recent 2xx checks. '+
     'Source concentration shows the largest source’s share of listings. It is not a quality score. Repository counts are listings with public repository evidence, '+
     'and pricing reviews cover the product itself. Declared terms are source metadata and are not independently verified. Fresh reachable share uses all listings as its denominator. One listing can have several kinds of evidence.</p>'+
