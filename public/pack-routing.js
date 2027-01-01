@@ -1,6 +1,8 @@
 // Resolve shared prefixes using the same partition rules as the importers.
 import {resourceBucket} from './resource-buckets.js';
 export function packForResource(id, packs) {
+  const nga=/^nga-art-(\d{1,9})$/.exec(id);
+  if(nga) return packs.find(p=>p.id==='nga-artworks-'+resourceBucket(nga[1])[0]);
   const nrhp=/^nrhp-property-([a-z0-9]{6,16})$/.exec(id);
   if(nrhp) return packs.find(p=>p.id==='nrhp-'+resourceBucket(nrhp[1])[0]);
   const mesh=/^mesh-c(\d+)$/.exec(id);

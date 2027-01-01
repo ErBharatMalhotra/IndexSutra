@@ -11872,6 +11872,118 @@
     "prefix": "mit-ocw-science-"
   },
   {
+    "id": "nga-artworks-0",
+    "file": "nga-artworks-0.json.gz",
+    "domain": "arts",
+    "source": "nga",
+    "prefix": "nga-art-"
+  },
+  {
+    "id": "nga-artworks-1",
+    "file": "nga-artworks-1.json.gz",
+    "domain": "arts",
+    "source": "nga",
+    "prefix": "nga-art-"
+  },
+  {
+    "id": "nga-artworks-2",
+    "file": "nga-artworks-2.json.gz",
+    "domain": "arts",
+    "source": "nga",
+    "prefix": "nga-art-"
+  },
+  {
+    "id": "nga-artworks-3",
+    "file": "nga-artworks-3.json.gz",
+    "domain": "arts",
+    "source": "nga",
+    "prefix": "nga-art-"
+  },
+  {
+    "id": "nga-artworks-4",
+    "file": "nga-artworks-4.json.gz",
+    "domain": "arts",
+    "source": "nga",
+    "prefix": "nga-art-"
+  },
+  {
+    "id": "nga-artworks-5",
+    "file": "nga-artworks-5.json.gz",
+    "domain": "arts",
+    "source": "nga",
+    "prefix": "nga-art-"
+  },
+  {
+    "id": "nga-artworks-6",
+    "file": "nga-artworks-6.json.gz",
+    "domain": "arts",
+    "source": "nga",
+    "prefix": "nga-art-"
+  },
+  {
+    "id": "nga-artworks-7",
+    "file": "nga-artworks-7.json.gz",
+    "domain": "arts",
+    "source": "nga",
+    "prefix": "nga-art-"
+  },
+  {
+    "id": "nga-artworks-8",
+    "file": "nga-artworks-8.json.gz",
+    "domain": "arts",
+    "source": "nga",
+    "prefix": "nga-art-"
+  },
+  {
+    "id": "nga-artworks-9",
+    "file": "nga-artworks-9.json.gz",
+    "domain": "arts",
+    "source": "nga",
+    "prefix": "nga-art-"
+  },
+  {
+    "id": "nga-artworks-a",
+    "file": "nga-artworks-a.json.gz",
+    "domain": "arts",
+    "source": "nga",
+    "prefix": "nga-art-"
+  },
+  {
+    "id": "nga-artworks-b",
+    "file": "nga-artworks-b.json.gz",
+    "domain": "arts",
+    "source": "nga",
+    "prefix": "nga-art-"
+  },
+  {
+    "id": "nga-artworks-c",
+    "file": "nga-artworks-c.json.gz",
+    "domain": "arts",
+    "source": "nga",
+    "prefix": "nga-art-"
+  },
+  {
+    "id": "nga-artworks-d",
+    "file": "nga-artworks-d.json.gz",
+    "domain": "arts",
+    "source": "nga",
+    "prefix": "nga-art-"
+  },
+  {
+    "id": "nga-artworks-e",
+    "file": "nga-artworks-e.json.gz",
+    "domain": "arts",
+    "source": "nga",
+    "prefix": "nga-art-"
+  },
+  {
+    "id": "nga-artworks-f",
+    "file": "nga-artworks-f.json.gz",
+    "domain": "arts",
+    "source": "nga",
+    "prefix": "nga-art-"
+  },
+  {
     "id": "npm-ai",
     "file": "npm-ai.json.gz",
     "domain": "ai",
