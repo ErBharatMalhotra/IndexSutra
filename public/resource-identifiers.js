@@ -2,6 +2,7 @@
 export function resourceIdentifiers(e) {
   if (Array.isArray(e.identifiers)) return e.identifiers;
   const fields=[
+    e.planetaryNameSource?.id,e.planetaryNameSource?.target,e.planetaryNameSource?.featureType,
     e.ukBillSource?.id,e.ukBillSource?.stage,e.ukBillSource?.house,
     e.firebaseSource?.group,e.firebaseSource?.artifact,e.firebaseSource?.latest,
     e.googleAndroidSource?.group,e.googleAndroidSource?.artifact,e.googleAndroidSource?.latest,

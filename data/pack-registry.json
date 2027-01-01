@@ -13482,6 +13482,13 @@
     "prefix": "ourairports-sa-"
   },
   {
+    "id": "planetary-names",
+    "file": "planetary-names.json.gz",
+    "domain": "astronomy",
+    "source": "planetarynames",
+    "prefix": "planetary-feature-"
+  },
+  {
     "id": "pypi-00",
     "file": "pypi-00.json.gz",
     "domain": "development",
