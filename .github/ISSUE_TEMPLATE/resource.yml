@@ -1,28 +1,34 @@
 name: Suggest a resource
-description: Request a new catalog listing
+description: Request a catalog listing for maintainer review
 title: "Listing: "
 body:
-  - type: input
-    id: name
+  - type: markdown
     attributes:
-      label: Resource name
-    validations:
-      required: true
-  - type: input
-    id: url
-    attributes:
-      label: Official HTTPS URL
-    validations:
-      required: true
-  - type: input
-    id: source
-    attributes:
-      label: Supporting source URL
-    validations:
-      required: true
+      value: |
+        Search IndexSutra first. Submit one resource per issue. A maintainer can label this issue `catalog-review` to prepare a draft pull request. Your GitHub account is credited after acceptance.
   - type: textarea
-    id: summary
+    id: resource
     attributes:
-      label: Description and category
+      label: Resource JSON
+      description: Replace the example with your resource. Use a supported type and domain from docs/DATA.md and official HTTPS URLs.
+      placeholder: |
+        {
+          "id": "example-tool",
+          "type": "tool",
+          "domain": "development",
+          "name": "Example Tool",
+          "summary": "A short original description.",
+          "url": "https://example.org",
+          "source": "https://example.org/docs",
+          "tags": ["development"]
+        }
+      render: json
     validations:
       required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: I checked for duplicates and linked an official source.
+          required: true

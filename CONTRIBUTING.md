@@ -13,6 +13,14 @@ Thank you for improving IndexSutra.
 
 The website can also prepare a downloadable JSON file or a prefilled GitHub issue when the repository is configured.
 
+## Submit through GitHub issues
+
+Use the resource issue form or the website submission dialog. Include one JSON resource per issue. A maintainer can apply the `catalog-review` label to prepare a draft pull request. The issue author is credited when the resource is accepted. The workflow does not publish unreviewed submissions.
+
+## Badges
+
+Open a listed resource to copy its listing badge Markdown. Accepted contributors can open Community, select their profile and copy their contributor badge Markdown. Badges link back to IndexSutra. Listing badges indicate inclusion and contributor badges indicate accepted credit.
+
 ## Review guidelines
 
 - Check relevance, source ownership, duplicate URLs and accurate descriptions.
