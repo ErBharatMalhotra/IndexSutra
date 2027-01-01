@@ -28,3 +28,18 @@ test('biomedical and airport identifiers survive packed search projection', () =
     assert.equal(searchCatalog([packed],{q:identifier})[0].id,'example');
   }
 });
+
+test('recent collection identifiers survive packed search projection', () => {
+  for (const [metadata,identifier] of [
+    [{f1dbSource:{identifier:'1172',kind:'races'}},'1172'],
+    [{ngaSource:{id:'33',uuid:'example-uuid',artist:'Grifo di Tancredi'}},'example-uuid'],
+    [{nrhpSource:{reference:'99000150',state:'ALABAMA'}},'99000150'],
+    [{nycSportSource:{id:'B001-BASKETBALL-1',activities:['Basketball']}},'B001-BASKETBALL-1']
+  ]) {
+    const row={id:'example',name:'Example',summary:'Reference',type:'reference',tags:[],...metadata};
+    const packed=packSearchRow(row,{orderBase:0,source:'test'},0);
+    assert.ok(resourceIdentifiers(packed).includes(identifier));
+    assert.ok(packMayMatch(createPackFilter([row]),identifier));
+    assert.equal(searchCatalog([packed],{q:identifier})[0].id,'example');
+  }
+});
