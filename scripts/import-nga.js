@@ -5,6 +5,7 @@ import {execFileSync} from 'node:child_process';
 import {root} from '../src/catalog.js';
 import {ngaArtwork} from '../src/nga.js';
 import {replaceSourcePacks} from '../src/pack-registry.js';
+import {assertSnapshotCount} from '../src/snapshot-guard.js';
 const manifestPath=join(root,'data/nga-manifest.json');
 let old={};try{old=JSON.parse(await readFile(manifestPath,'utf8'));}catch(e){if(e.code!=='ENOENT')throw e;}
 if(process.argv.includes('--refresh') && old.checkedAt && Date.now()-Date.parse(old.checkedAt)<30*86400000)process.exit(0);
@@ -40,7 +41,7 @@ for(const row of raw){
   if(!groups.has(r.pack))groups.set(r.pack,[]);
   groups.get(r.pack).push(r);
 }
-if(ids.size<100000 || (old.indexed && ids.size<old.indexed*0.95))throw Error('Incomplete NGA snapshot');
+assertSnapshotCount('NGA collection',ids.size,old.indexed,100000);
 await mkdir(join(root,'data/indexes'),{recursive:true});
 const specs=[];
 for(const [pack,rows] of groups){
