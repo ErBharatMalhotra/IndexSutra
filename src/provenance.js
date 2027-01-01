@@ -1,4 +1,5 @@
 export const SOURCES = {
+  nycparks:'NYC Parks Properties',nycsports:'NYC Athletic Facilities',
   nga:'National Gallery of Art Open Data',
   nrhp:'U.S. National Register of Historic Places',
   planetarynames:'USGS Gazetteer of Planetary Nomenclature',
@@ -68,6 +69,8 @@ export const SOURCES = {
   worldbank:'World Bank', worldbankprojects:'World Bank Projects', census:'U.S. Census Bureau', openlibrary:'Open Library', eudata:'European data portal', federalregister:'Federal Register', met:'Metropolitan Museum of Art', fooddata:'USDA FoodData Central', glottolog:'Glottolog', geonames:'GeoNames', wikidata:'Wikidata', curated:'Curated lists', community:'Other submissions'
 };
 export function sourceKind(entry) {
+  if(entry.nycParkSource)return 'nycparks';
+  if(entry.nycSportSource)return 'nycsports';
   if(entry.ngaSource)return 'nga';
   if(entry.nrhpSource)return 'nrhp';
   if(entry.planetaryNameSource)return 'planetarynames';

@@ -12390,6 +12390,20 @@
     "prefix": "nvd-cve-2026-"
   },
   {
+    "id": "nyc-athletics",
+    "file": "nyc-athletics.json.gz",
+    "domain": "sports",
+    "source": "nycsports",
+    "prefix": "nyc-athletic-"
+  },
+  {
+    "id": "nyc-parks",
+    "file": "nyc-parks.json.gz",
+    "domain": "lifestyle",
+    "source": "nycparks",
+    "prefix": "nyc-park-"
+  },
+  {
     "id": "oajournal-agriculture",
     "file": "oajournal-agriculture.json.gz",
     "domain": "agriculture",
