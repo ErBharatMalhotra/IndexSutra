@@ -15,7 +15,8 @@ export function qualityReport(entries, asOf = new Date().toISOString().slice(0,1
       const source=sourceKind(e);
       counts.bySource[source]=(counts.bySource[source] || 0)+1;
       if (e.crateSource?.license || e.fdroidSource?.license || e.izzySource?.license || e.mozillaAddonSource?.license) counts.registryDeclaredLicenses++;
-      if (e.socrataSource?.licenseUrl || e.huggingFaceSource?.license) counts.sourceDeclaredTerms++;
+      if (e.socrataSource?.licenseUrl || e.huggingFaceSource?.license ||
+          e.f1dbSource?.license || e.ngaSource?.metadataLicense) counts.sourceDeclaredTerms++;
       if (e.linkHealth) {
         counts.linkChecked++;
         const status=e.linkHealth.status;
