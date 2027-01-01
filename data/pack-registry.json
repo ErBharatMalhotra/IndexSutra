@@ -8183,6 +8183,118 @@
     "prefix": "fdroid-security-"
   },
   {
+    "id": "firebase-0",
+    "file": "firebase-0.json.gz",
+    "domain": "mobile",
+    "source": "firebase",
+    "prefix": "firebase-0-"
+  },
+  {
+    "id": "firebase-1",
+    "file": "firebase-1.json.gz",
+    "domain": "mobile",
+    "source": "firebase",
+    "prefix": "firebase-1-"
+  },
+  {
+    "id": "firebase-2",
+    "file": "firebase-2.json.gz",
+    "domain": "mobile",
+    "source": "firebase",
+    "prefix": "firebase-2-"
+  },
+  {
+    "id": "firebase-3",
+    "file": "firebase-3.json.gz",
+    "domain": "mobile",
+    "source": "firebase",
+    "prefix": "firebase-3-"
+  },
+  {
+    "id": "firebase-4",
+    "file": "firebase-4.json.gz",
+    "domain": "mobile",
+    "source": "firebase",
+    "prefix": "firebase-4-"
+  },
+  {
+    "id": "firebase-5",
+    "file": "firebase-5.json.gz",
+    "domain": "mobile",
+    "source": "firebase",
+    "prefix": "firebase-5-"
+  },
+  {
+    "id": "firebase-6",
+    "file": "firebase-6.json.gz",
+    "domain": "mobile",
+    "source": "firebase",
+    "prefix": "firebase-6-"
+  },
+  {
+    "id": "firebase-7",
+    "file": "firebase-7.json.gz",
+    "domain": "mobile",
+    "source": "firebase",
+    "prefix": "firebase-7-"
+  },
+  {
+    "id": "firebase-8",
+    "file": "firebase-8.json.gz",
+    "domain": "mobile",
+    "source": "firebase",
+    "prefix": "firebase-8-"
+  },
+  {
+    "id": "firebase-9",
+    "file": "firebase-9.json.gz",
+    "domain": "mobile",
+    "source": "firebase",
+    "prefix": "firebase-9-"
+  },
+  {
+    "id": "firebase-a",
+    "file": "firebase-a.json.gz",
+    "domain": "mobile",
+    "source": "firebase",
+    "prefix": "firebase-a-"
+  },
+  {
+    "id": "firebase-b",
+    "file": "firebase-b.json.gz",
+    "domain": "mobile",
+    "source": "firebase",
+    "prefix": "firebase-b-"
+  },
+  {
+    "id": "firebase-c",
+    "file": "firebase-c.json.gz",
+    "domain": "mobile",
+    "source": "firebase",
+    "prefix": "firebase-c-"
+  },
+  {
+    "id": "firebase-d",
+    "file": "firebase-d.json.gz",
+    "domain": "mobile",
+    "source": "firebase",
+    "prefix": "firebase-d-"
+  },
+  {
+    "id": "firebase-e",
+    "file": "firebase-e.json.gz",
+    "domain": "mobile",
+    "source": "firebase",
+    "prefix": "firebase-e-"
+  },
+  {
+    "id": "firebase-f",
+    "file": "firebase-f.json.gz",
+    "domain": "mobile",
+    "source": "firebase",
+    "prefix": "firebase-f-"
+  },
+  {
     "id": "flathub-design",
     "file": "flathub-design.json.gz",
     "domain": "design",

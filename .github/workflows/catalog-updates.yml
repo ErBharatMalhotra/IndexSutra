@@ -56,6 +56,8 @@ jobs:
           npm run import:mit-ocw -- --refresh
           npm run import:androidx -- --refresh
           npm run import:google-android -- --refresh
+          npm run import:firebase -- --refresh
+          npm run import:firebase -- --refresh
           npm run import:home-assistant -- --refresh
           npm run import:open-vsx -- --refresh
           npm run import:pypi -- --refresh

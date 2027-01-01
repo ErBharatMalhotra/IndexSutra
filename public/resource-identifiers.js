@@ -2,6 +2,7 @@
 export function resourceIdentifiers(e) {
   if (Array.isArray(e.identifiers)) return e.identifiers;
   const fields=[
+    e.firebaseSource?.group,e.firebaseSource?.artifact,e.firebaseSource?.latest,
     e.googleAndroidSource?.group,e.googleAndroidSource?.artifact,e.googleAndroidSource?.latest,
     e.androidxSource?.group,e.androidxSource?.artifact,e.androidxSource?.latest,
     e.mitOcwSource?.id,...(e.mitOcwSource?.topics || []),...(e.mitOcwSource?.features || []),
