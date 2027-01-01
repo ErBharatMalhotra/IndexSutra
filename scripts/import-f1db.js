@@ -6,6 +6,7 @@ import {execFileSync} from 'node:child_process';
 import {root} from '../src/catalog.js';
 import {f1Record} from '../src/f1db.js';
 import {replaceSourcePacks} from '../src/pack-registry.js';
+import {assertSnapshotCount} from '../src/snapshot-guard.js';
 const manifestPath=join(root,'data/f1db-manifest.json'),dir=join(root,'.cache/f1db');
 let old={};try{old=JSON.parse(await readFile(manifestPath,'utf8'));}catch(e){if(e.code!=='ENOENT')throw e;}
 if(process.argv.includes('--refresh') && old.checkedAt && Date.now()-Date.parse(old.checkedAt)<7*86400000)process.exit(0);
@@ -34,8 +35,9 @@ for(const [kind,items] of Object.entries(data)){
   counts[kind]=0;
   for(const item of items){const r=f1Record(kind,item,revision,paths);if(r){rows.push(r);counts[kind]++;}}
 }
-if(counts.races<1000 || counts.circuits<60 || counts.drivers<700 || counts.constructors<100 ||
-   new Set(rows.map(r=>r.id)).size!==rows.length)throw Error('Incomplete F1DB catalog');
+for(const [kind,minimum] of Object.entries({races:1000,circuits:60,drivers:700,constructors:100}))
+  assertSnapshotCount('F1DB '+kind,counts[kind],old.counts?.[kind],minimum);
+if(new Set(rows.map(r=>r.id)).size!==rows.length)throw Error('Duplicate F1DB records');
 rows.sort((a,b)=>a.id.localeCompare(b.id));
 await mkdir(join(root,'data/indexes'),{recursive:true});
 const file='f1db-sports.json.gz';
