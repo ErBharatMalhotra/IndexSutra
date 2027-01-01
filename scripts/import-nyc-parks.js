@@ -4,6 +4,7 @@ import {gzipSync} from 'node:zlib';
 import {root} from '../src/catalog.js';
 import {nycPark,nycSport,PARK_FIELDS,SPORT_FIELDS} from '../src/nyc-parks.js';
 import {replaceSourcePacks} from '../src/pack-registry.js';
+import {assertSnapshotCount} from '../src/snapshot-guard.js';
 const path=join(root,'data/nyc-parks-manifest.json');
 let old={};try{old=JSON.parse(await readFile(path,'utf8'));}catch(e){if(e.code!=='ENOENT')throw e;}
 if(process.argv.includes('--refresh') && old.checkedAt && Date.now()-Date.parse(old.checkedAt)<7*86400000)process.exit(0);
@@ -30,7 +31,9 @@ const facilities=await snapshot('qnem-b8re',SPORT_FIELDS,arg('sports'));
 const parkRows=parks.map(nycPark).filter(Boolean),names=new Map(parkRows.map(p=>[p.nycParkSource.id,p.name]));
 const counts=new Map();for(const row of facilities){const key=String(row.system || '');counts.set(key,(counts.get(key)||0)+1);}
 const sportRows=facilities.filter(r=>counts.get(String(r.system || ''))===1).map(r=>nycSport(r,names)).filter(Boolean);
-if(parkRows.length<1000 || sportRows.length<3000 || new Set(parkRows.map(r=>r.id)).size!==parkRows.length ||
+assertSnapshotCount('NYC parks',parkRows.length,old.indexed,1000);
+assertSnapshotCount('NYC athletics',sportRows.length,old.sportsIndexed,3000);
+if(new Set(parkRows.map(r=>r.id)).size!==parkRows.length ||
    new Set(sportRows.map(r=>r.id)).size!==sportRows.length)throw Error('Incomplete or duplicate NYC records');
 await mkdir(join(root,'data/indexes'),{recursive:true});
 for(const [source,pack,domain,rows,prefix] of [
