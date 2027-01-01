@@ -16191,6 +16191,13 @@
     "prefix": "socrata-travel-"
   },
   {
+    "id": "uk-bills",
+    "file": "uk-bills.json.gz",
+    "domain": "law",
+    "source": "ukbills",
+    "prefix": "uk-bill-"
+  },
+  {
     "id": "ukdata-agriculture",
     "file": "ukdata-agriculture.json.gz",
     "domain": "agriculture",

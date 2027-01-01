@@ -57,6 +57,7 @@ jobs:
           npm run import:androidx -- --refresh
           npm run import:google-android -- --refresh
           npm run import:firebase -- --refresh
+          npm run import:uk-bills -- --refresh
           npm run import:firebase -- --refresh
           npm run import:home-assistant -- --refresh
           npm run import:open-vsx -- --refresh

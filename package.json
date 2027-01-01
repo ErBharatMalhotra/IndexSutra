@@ -57,6 +57,7 @@
     "import:androidx": "node scripts/import-androidx.js",
     "import:google-android": "node scripts/import-androidx.js --google-android",
     "import:firebase": "node scripts/import-androidx.js --firebase",
+    "import:uk-bills": "node scripts/import-uk-bills.js",
     "import:home-assistant": "node scripts/import-home-assistant.js",
     "import:open-vsx": "node scripts/import-open-vsx.js",
     "import:pypi": "node scripts/import-pypi.js",
