@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseIssueResource } from '../src/issue-resource.js';
+import { parseIssueResource, issueContributor } from '../src/issue-resource.js';
 
 test('accepts GitHub form and website submission bodies', () => {
   const resource = { id: 'example', summary: 'Text with {braces}' };
@@ -12,4 +12,9 @@ test('accepts GitHub form and website submission bodies', () => {
 test('rejects missing and malformed resources', () => {
   assert.throws(() => parseIssueResource('No resource'));
   assert.throws(() => parseIssueResource('```json\n{broken}\n```'));
+});
+test('issue credit comes from GitHub author metadata',()=>{
+  assert.equal(issueContributor({user:{login:'actual-user'},body:'{"contributor":"other"}'}),'actual-user');
+  assert.equal(issueContributor({user:{login:'../other'}}),null);
+  assert.equal(issueContributor({}),null);
 });

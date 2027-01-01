@@ -8,3 +8,8 @@ export function parseIssueResource(body) {
   if (!resource || typeof resource !== 'object' || Array.isArray(resource)) throw Error('Expected a resource object');
   return resource;
 }
+export function issueContributor(issue) {
+  const login=issue?.user?.login;
+  return typeof login==='string' && /^[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,37}[a-zA-Z0-9])?$/.test(login)
+    ? login : null;
+}

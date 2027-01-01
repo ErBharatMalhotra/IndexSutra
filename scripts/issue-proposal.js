@@ -2,7 +2,7 @@ import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { root, validateResource, canonicalUrl, iterateCatalog } from '../src/catalog.js';
 import { writeProposal } from '../src/review.js';
-import { parseIssueResource } from '../src/issue-resource.js';
+import { parseIssueResource, issueContributor } from '../src/issue-resource.js';
 const event = JSON.parse(await readFile(process.env.GITHUB_EVENT_PATH,'utf8'));
 const issue = event.issue;
 if (!issue || event.label?.name !== 'catalog-review') throw Error('Expected a labeled issue');
@@ -11,7 +11,8 @@ const resource = Object.fromEntries(['id','type','domain','name','summary','url'
 if (resource.name?.length > 100 || resource.summary?.length > 300 || resource.tags?.length > 12) throw Error('Resource exceeds size limits');
 resource.pricing = 'unknown';
 resource.reviewedAt = null;
-if (/^[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,37}[a-zA-Z0-9])?$/.test(issue.user?.login || '')) resource.contributor = issue.user.login;
+const contributor=issueContributor(issue);
+if (contributor) resource.contributor = contributor;
 const errors = validateResource(resource);
 if (errors.length) throw Error(errors.join(', '));
 for await (const e of iterateCatalog()) {
