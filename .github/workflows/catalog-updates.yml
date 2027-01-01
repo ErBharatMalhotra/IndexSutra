@@ -62,6 +62,7 @@ jobs:
           node scripts/import-nrhp.js --refresh
           node scripts/import-nga.js --refresh
           node scripts/import-nyc-parks.js --refresh
+          node scripts/import-f1db.js --refresh
           npm run import:firebase -- --refresh
           npm run import:home-assistant -- --refresh
           npm run import:open-vsx -- --refresh

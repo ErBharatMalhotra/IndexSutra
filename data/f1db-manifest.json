@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2027-01-01T10:23:08.567Z",
+  "tag": "v2026.23.0",
+  "revision": "a30abd8c89387ed544dcb7cd708b0ff3bd5c3005",
+  "sha256": "07ab1ff7725546e0dccb656f374ba4503ec27d66ed4d257d377866a240d993bc",
+  "indexed": 2358,
+  "counts": {
+    "races": 1172,
+    "circuits": 78,
+    "constructors": 187,
+    "drivers": 921
+  },
+  "license": "CC-BY-4.0",
+  "attribution": "F1DB contributors",
+  "source": "https://github.com/f1db/f1db",
+  "scope": "Selected race, circuit, constructor and driver facts. Reformatted and filtered to records with matching source files."
+}

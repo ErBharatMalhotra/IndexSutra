@@ -1,4 +1,5 @@
 export const SOURCES = {
+  f1db:'F1DB contributors · CC BY 4.0',
   nycparks:'NYC Parks Properties',nycsports:'NYC Athletic Facilities',
   nga:'National Gallery of Art Open Data',
   nrhp:'U.S. National Register of Historic Places',
@@ -69,6 +70,7 @@ export const SOURCES = {
   worldbank:'World Bank', worldbankprojects:'World Bank Projects', census:'U.S. Census Bureau', openlibrary:'Open Library', eudata:'European data portal', federalregister:'Federal Register', met:'Metropolitan Museum of Art', fooddata:'USDA FoodData Central', glottolog:'Glottolog', geonames:'GeoNames', wikidata:'Wikidata', curated:'Curated lists', community:'Other submissions'
 };
 export function sourceKind(entry) {
+  if(entry.f1dbSource)return 'f1db';
   if(entry.nycParkSource)return 'nycparks';
   if(entry.nycSportSource)return 'nycsports';
   if(entry.ngaSource)return 'nga';

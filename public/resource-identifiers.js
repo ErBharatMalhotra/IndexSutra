@@ -2,6 +2,7 @@
 export function resourceIdentifiers(e) {
   if (Array.isArray(e.identifiers)) return e.identifiers;
   const fields=[
+    e.f1dbSource?.identifier,e.f1dbSource?.kind,e.f1dbSource?.country,e.f1dbSource?.year,
     e.nycParkSource?.id,e.nycParkSource?.borough,e.nycParkSource?.category,
     e.nycSportSource?.id,e.nycSportSource?.borough,e.nycSportSource?.activities?.join(' '),
     e.ngaSource?.id,e.ngaSource?.uuid,e.ngaSource?.artist,e.ngaSource?.classification,

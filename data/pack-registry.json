@@ -6342,6 +6342,13 @@
     "prefix": "eia-steo-f-"
   },
   {
+    "id": "f1db-sports",
+    "file": "f1db-sports.json.gz",
+    "domain": "sports",
+    "source": "f1db",
+    "prefix": "f1db-"
+  },
+  {
     "id": "fdc-brand-00",
     "file": "fdc-brand-00.json.gz",
     "domain": "food",

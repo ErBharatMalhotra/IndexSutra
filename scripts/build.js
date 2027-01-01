@@ -21,6 +21,7 @@ const entries = await loadCatalog({excludeIndexes:packRegistry.map(p=>p.file)});
 if (entries.some(e=>e.pack)) throw Error('Unregistered catalog pack');
 const packed = await scanPackedBuild(entries,packRegistry);
 const expectedSources={};
+expectedSources.f1db=JSON.parse(await readFile(join(root,'data/f1db-manifest.json'),'utf8'));
 const nycManifest=JSON.parse(await readFile(join(root,'data/nyc-parks-manifest.json'),'utf8'));
 expectedSources.nycparks={indexed:nycManifest.indexed};
 expectedSources.nycsports={indexed:nycManifest.sportsIndexed};
