@@ -11991,6 +11991,118 @@
     "prefix": "npm-security-"
   },
   {
+    "id": "nrhp-0",
+    "file": "nrhp-0.json.gz",
+    "domain": "history",
+    "source": "nrhp",
+    "prefix": "nrhp-property-"
+  },
+  {
+    "id": "nrhp-1",
+    "file": "nrhp-1.json.gz",
+    "domain": "history",
+    "source": "nrhp",
+    "prefix": "nrhp-property-"
+  },
+  {
+    "id": "nrhp-2",
+    "file": "nrhp-2.json.gz",
+    "domain": "history",
+    "source": "nrhp",
+    "prefix": "nrhp-property-"
+  },
+  {
+    "id": "nrhp-3",
+    "file": "nrhp-3.json.gz",
+    "domain": "history",
+    "source": "nrhp",
+    "prefix": "nrhp-property-"
+  },
+  {
+    "id": "nrhp-4",
+    "file": "nrhp-4.json.gz",
+    "domain": "history",
+    "source": "nrhp",
+    "prefix": "nrhp-property-"
+  },
+  {
+    "id": "nrhp-5",
+    "file": "nrhp-5.json.gz",
+    "domain": "history",
+    "source": "nrhp",
+    "prefix": "nrhp-property-"
+  },
+  {
+    "id": "nrhp-6",
+    "file": "nrhp-6.json.gz",
+    "domain": "history",
+    "source": "nrhp",
+    "prefix": "nrhp-property-"
+  },
+  {
+    "id": "nrhp-7",
+    "file": "nrhp-7.json.gz",
+    "domain": "history",
+    "source": "nrhp",
+    "prefix": "nrhp-property-"
+  },
+  {
+    "id": "nrhp-8",
+    "file": "nrhp-8.json.gz",
+    "domain": "history",
+    "source": "nrhp",
+    "prefix": "nrhp-property-"
+  },
+  {
+    "id": "nrhp-9",
+    "file": "nrhp-9.json.gz",
+    "domain": "history",
+    "source": "nrhp",
+    "prefix": "nrhp-property-"
+  },
+  {
+    "id": "nrhp-a",
+    "file": "nrhp-a.json.gz",
+    "domain": "history",
+    "source": "nrhp",
+    "prefix": "nrhp-property-"
+  },
+  {
+    "id": "nrhp-b",
+    "file": "nrhp-b.json.gz",
+    "domain": "history",
+    "source": "nrhp",
+    "prefix": "nrhp-property-"
+  },
+  {
+    "id": "nrhp-c",
+    "file": "nrhp-c.json.gz",
+    "domain": "history",
+    "source": "nrhp",
+    "prefix": "nrhp-property-"
+  },
+  {
+    "id": "nrhp-d",
+    "file": "nrhp-d.json.gz",
+    "domain": "history",
+    "source": "nrhp",
+    "prefix": "nrhp-property-"
+  },
+  {
+    "id": "nrhp-e",
+    "file": "nrhp-e.json.gz",
+    "domain": "history",
+    "source": "nrhp",
+    "prefix": "nrhp-property-"
+  },
+  {
+    "id": "nrhp-f",
+    "file": "nrhp-f.json.gz",
+    "domain": "history",
+    "source": "nrhp",
+    "prefix": "nrhp-property-"
+  },
+  {
     "id": "nvd-2002",
     "file": "nvd-2002.json.gz",
     "domain": "security",

@@ -1,0 +1,10 @@
+{
+  "checkedAt": "2027-01-01T07:33:41.349Z",
+  "workbook": "https://www.nps.gov/subjects/nationalregister/upload/national-register-listed_20260522.xlsx",
+  "workbookSha256": "ccdce057ac8eb137bc501a2882b1b12a84cd950f306031c8cc8b932ce862d3ca",
+  "indexed": 94589,
+  "reported": 100866,
+  "repeatedReferences": 61,
+  "scope": "Listed public properties only. Restricted addresses and archaeological records excluded. No street addresses or images indexed.",
+  "credit": "U.S. National Park Service, National Register of Historic Places"
+}

@@ -59,6 +59,7 @@ jobs:
           npm run import:firebase -- --refresh
           npm run import:uk-bills -- --refresh
           node scripts/import-planetary-names.js --refresh
+          node scripts/import-nrhp.js --refresh
           npm run import:firebase -- --refresh
           npm run import:home-assistant -- --refresh
           npm run import:open-vsx -- --refresh

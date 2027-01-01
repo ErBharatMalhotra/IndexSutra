@@ -21,6 +21,7 @@ const entries = await loadCatalog({excludeIndexes:packRegistry.map(p=>p.file)});
 if (entries.some(e=>e.pack)) throw Error('Unregistered catalog pack');
 const packed = await scanPackedBuild(entries,packRegistry);
 const expectedSources={};
+expectedSources.nrhp=JSON.parse(await readFile(join(root,'data/nrhp-manifest.json'),'utf8'));
 expectedSources.planetarynames=JSON.parse(await readFile(join(root,'data/planetary-names-manifest.json'),'utf8'));
 for(const [source,file] of Object.entries({smithsonian:'smithsonian',wordpressplugins:'wordpress-plugins',wordpressthemes:'wordpress-themes',obsidian:'obsidian',googlefonts:'google-fonts',openstax:'openstax',mitocw:'mit-ocw',androidx:'androidx',googleandroid:'googleandroid',firebase:'firebase',ukbills:'uk-bills'})){
   expectedSources[source]=JSON.parse(await readFile(join(root,'data',file+'-manifest.json'),'utf8'));
