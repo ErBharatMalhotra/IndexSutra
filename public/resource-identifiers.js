@@ -2,6 +2,11 @@
 export function resourceIdentifiers(e) {
   if (Array.isArray(e.identifiers)) return e.identifiers;
   const fields=[
+    e.ianaLanguageSource?.code,e.ianaLanguageSource?.type,...(e.ianaLanguageSource?.descriptions || []),
+    e.ianaLanguageSource?.preferred,e.ianaServiceSource?.name,e.ianaServiceSource?.port,
+    e.ianaServiceSource?.transport,e.ianaProtocolSource?.name,e.ianaProtocolSource?.kind,
+    e.nistControlSource?.id,e.nistControlSource?.family,e.nistControlSource?.version,
+    e.europePmcSource?.id,e.europePmcSource?.doi,e.europePmcSource?.author,e.europePmcSource?.journal,
     e.f1dbSource?.identifier,e.f1dbSource?.kind,e.f1dbSource?.country,e.f1dbSource?.year,
     e.nycParkSource?.id,e.nycParkSource?.borough,e.nycParkSource?.category,
     e.nycSportSource?.id,e.nycSportSource?.borough,e.nycSportSource?.activities?.join(' '),
