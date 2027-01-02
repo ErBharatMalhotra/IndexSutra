@@ -447,6 +447,13 @@ The [NIST license notice](https://github.com/usnistgov/oscal-content/blob/main/L
 applies to the source. The manifest records the catalog version and SHA-256.
 Listings are references, not compliance assessments or certifications.
 
+## IANA service registry
+
+The weekly importer also indexes named entries from the
+[IANA service registry](https://www.iana.org/assignments/service-names-port-numbers/).
+Each listing identifies a registered port and transport. A registration does
+not establish that a service is running or safe to expose.
+
 ## IANA language registry
 
 The weekly importer indexes registered BCP 47 language, script, region, variant,

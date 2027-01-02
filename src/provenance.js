@@ -1,4 +1,5 @@
 export const SOURCES = {
+  ianaservices:'IANA Service Name and Transport Protocol Port Registry',
   ianalanguage:'IANA Language Subtag Registry',
   europepmc:'Europe PMC · open-access articles',
   nistcontrols:'NIST SP 800-53 OSCAL catalog · CC0',
@@ -73,6 +74,7 @@ export const SOURCES = {
   worldbank:'World Bank', worldbankprojects:'World Bank Projects', census:'U.S. Census Bureau', openlibrary:'Open Library', eudata:'European data portal', federalregister:'Federal Register', met:'Metropolitan Museum of Art', fooddata:'USDA FoodData Central', glottolog:'Glottolog', geonames:'GeoNames', wikidata:'Wikidata', curated:'Curated lists', community:'Other submissions'
 };
 export function sourceKind(entry) {
+  if(entry.ianaServiceSource)return 'ianaservices';
   if(entry.ianaLanguageSource)return 'ianalanguage';
   if(entry.europePmcSource)return 'europepmc';
   if(entry.nistControlSource)return 'nistcontrols';

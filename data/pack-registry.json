@@ -9310,6 +9310,13 @@
     "prefix": "iana-media-media-"
   },
   {
+    "id": "iana-services",
+    "file": "iana-services.json.gz",
+    "domain": "infrastructure",
+    "source": "ianaservices",
+    "prefix": "iana-service-"
+  },
+  {
     "id": "indiapost-11",
     "file": "indiapost-11.json.gz",
     "domain": "geography",
