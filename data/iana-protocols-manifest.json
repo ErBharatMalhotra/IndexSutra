@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2027-01-02T06:59:38.348Z",
+  "counts": {
+    "http-status-codes/http-status-codes-1.csv": 75,
+    "dns-parameters/dns-parameters-4.csv": 102,
+    "uri-schemes/uri-schemes-1.csv": 476,
+    "link-relations/link-relations-1.csv": 134,
+    "character-sets/character-sets-1.csv": 243
+  },
+  "sha256": "862caec0b8870ec8fa071b6f6e20627473e0f6ba3a91ed247456529389a6f094"
+}

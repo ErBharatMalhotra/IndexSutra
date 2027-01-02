@@ -449,6 +449,10 @@ Listings are references, not compliance assessments or certifications.
 
 ## IANA service registry
 
+The weekly protocol importer also indexes HTTP status codes, DNS record types,
+URI schemes, link relations and character sets from the official IANA CSV
+registries. Entries link to their registry and retain source references.
+
 The weekly importer also indexes named entries from the
 [IANA service registry](https://www.iana.org/assignments/service-names-port-numbers/).
 Each listing identifies a registered port and transport. A registration does

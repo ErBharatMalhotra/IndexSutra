@@ -9310,6 +9310,20 @@
     "prefix": "iana-media-media-"
   },
   {
+    "id": "iana-protocol-development",
+    "file": "iana-protocol-development.json.gz",
+    "domain": "development",
+    "source": "ianaprotocols",
+    "prefix": "iana-protocol-development-"
+  },
+  {
+    "id": "iana-protocol-infrastructure",
+    "file": "iana-protocol-infrastructure.json.gz",
+    "domain": "infrastructure",
+    "source": "ianaprotocols",
+    "prefix": "iana-protocol-infrastructure-"
+  },
+  {
     "id": "iana-services",
     "file": "iana-services.json.gz",
     "domain": "infrastructure",
