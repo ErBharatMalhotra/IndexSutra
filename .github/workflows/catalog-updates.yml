@@ -69,6 +69,7 @@ jobs:
           node scripts/import-language-subtags.js --refresh
           node scripts/import-iana-services.js --refresh
           node scripts/import-iana-protocols.js --refresh
+          node scripts/import-onet.js --refresh
           node scripts/import-nist-controls.js --refresh
           node scripts/import-europe-pmc.js --refresh
           npm run import:firebase -- --refresh

@@ -449,6 +449,15 @@ Listings are references, not compliance assessments or certifications.
 
 ## IANA service registry
 
+## O*NET occupations and tasks
+
+The weekly importer reads the current [O*NET Database](https://www.onetcenter.org/database.html)
+occupation and task tables. Listings retain the O*NET-SOC code and task identifier.
+Source attribution and exceptions are described in the [license](https://www.onetcenter.org/license_db.html).
+Descriptions are excerpted and domain assignments follow broad occupational groups.
+
+## IANA service registry
+
 The weekly protocol importer also indexes HTTP status codes, DNS record types,
 URI schemes, link relations and character sets from the official IANA CSV
 registries. Entries link to their registry and retain source references.

@@ -1,0 +1,41 @@
+import {readFile,writeFile} from 'node:fs/promises';
+import {join} from 'node:path';
+import {gzipSync} from 'node:zlib';
+import {createHash} from 'node:crypto';
+import {root} from '../src/catalog.js';
+import {onetRecord} from '../src/onet.js';
+import {replaceSourcePacks} from '../src/pack-registry.js';
+const path=join(root,'data/onet-manifest.json');
+let old={};try{old=JSON.parse(await readFile(path,'utf8'));}catch(e){if(e.code!=='ENOENT')throw e;}
+if(process.argv.includes('--refresh') && old.checkedAt && Date.now()-Date.parse(old.checkedAt)<7*86400000)process.exit(0);
+const page=await fetch('https://www.onetcenter.org/database.html',{signal:AbortSignal.timeout(90000)});
+if(!page.ok)throw Error('O*NET index HTTP '+page.status);
+const version=(await page.text()).match(/db_(\d+_\d+)_json\/occupation_data\.json/)?.[1];
+if(!version)throw Error('Missing O*NET release');
+const groups=new Map(),hash=createHash('sha256'),seen=new Set(),counts={};
+for(const [file,kind] of [['occupation_data','occupation'],['task_statements','task']]){
+ const response=await fetch('https://www.onetcenter.org/dl_files/database/db_'+version+'_json/'+file+'.json',
+  {signal:AbortSignal.timeout(180000)});
+ if(!response.ok)throw Error('O*NET '+file+' HTTP '+response.status);
+ const text=await response.text();hash.update(text);
+ const data=JSON.parse(text);if(data.table_id!==file || !Array.isArray(data.row))throw Error('Invalid O*NET table');
+ counts[kind]=0;
+ for(const row of data.row){
+  const item=onetRecord(kind,row,version.replace('_','.'));
+  if(!item || seen.has(item.id))continue;
+  seen.add(item.id);counts[kind]++;
+  if(!groups.has(item.pack))groups.set(item.pack,[]);
+  groups.get(item.pack).push(item);
+ }
+}
+if(counts.occupation<800 || counts.task<5000 || old.counts && counts.task<old.counts.task*0.9)throw Error('Incomplete O*NET snapshot');
+const specs=[];
+for(const [id,rows] of groups){
+ rows.sort((a,b)=>a.id.localeCompare(b.id));const file=id+'.json.gz';
+ await writeFile(join(root,'data/indexes',file),gzipSync(JSON.stringify(rows)));
+ specs.push({id,file,domain:rows[0].domain,source:'onet',prefix:id+'-'});
+}
+await replaceSourcePacks('onet',specs);
+await writeFile(path,JSON.stringify({checkedAt:new Date().toISOString(),version,counts,sha256:hash.digest('hex'),
+ license:'CC BY 4.0',source:'https://www.onetcenter.org/database.html'},null,2)+'\n');
+console.log(counts);

@@ -2,6 +2,7 @@
 export function resourceIdentifiers(e) {
   if (Array.isArray(e.identifiers)) return e.identifiers;
   const fields=[
+    e.onetSource?.code,e.onetSource?.taskId,e.onetSource?.version,
     e.ianaLanguageSource?.code,e.ianaLanguageSource?.type,...(e.ianaLanguageSource?.descriptions || []),
     e.ianaLanguageSource?.preferred,e.ianaServiceSource?.name,e.ianaServiceSource?.port,
     e.ianaServiceSource?.transport,e.ianaProtocolSource?.name,e.ianaProtocolSource?.kind,

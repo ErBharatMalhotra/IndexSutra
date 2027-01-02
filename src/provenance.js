@@ -1,4 +1,5 @@
 export const SOURCES = {
+  onet:'O*NET Database · CC BY 4.0',
   ianaprotocols:'IANA protocol registries',
   ianaservices:'IANA Service Name and Transport Protocol Port Registry',
   ianalanguage:'IANA Language Subtag Registry',
@@ -75,6 +76,7 @@ export const SOURCES = {
   worldbank:'World Bank', worldbankprojects:'World Bank Projects', census:'U.S. Census Bureau', openlibrary:'Open Library', eudata:'European data portal', federalregister:'Federal Register', met:'Metropolitan Museum of Art', fooddata:'USDA FoodData Central', glottolog:'Glottolog', geonames:'GeoNames', wikidata:'Wikidata', curated:'Curated lists', community:'Other submissions'
 };
 export function sourceKind(entry) {
+  if(entry.onetSource)return 'onet';
   if(entry.ianaProtocolSource)return 'ianaprotocols';
   if(entry.ianaServiceSource)return 'ianaservices';
   if(entry.ianaLanguageSource)return 'ianalanguage';

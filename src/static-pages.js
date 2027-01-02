@@ -74,6 +74,9 @@ export function resourcePage(entry, related, base = '') {
     (entry.nistControlSource ? '<p>NIST SP 800-53 · '+html(entry.nistControlSource.version)+' · '+
       html(entry.nistControlSource.family)+' · '+html(entry.nistControlSource.status)+
       ' · <a href="https://github.com/usnistgov/oscal-content/blob/main/LICENSE.md">NIST OSCAL public-domain notice</a>.</p>' : '') +
+    (entry.onetSource ? '<p>O*NET Database '+html(entry.onetSource.version)+
+      ' · O*NET Resource Center, U.S. Department of Labor/Employment and Training Administration · '+
+      '<a href="https://www.onetcenter.org/license_db.html">CC BY 4.0 terms</a>. Metadata excerpted.</p>' : '') +
     (entry.europePmcSource ? '<p>Europe PMC · '+html(entry.europePmcSource.author)+' · '+
       html(entry.europePmcSource.journal)+' · '+html(entry.europePmcSource.license)+
       '. Citation metadata adapted; check the article for full attribution.</p>' : '') +

@@ -13391,6 +13391,125 @@
     "prefix": "olwork-travel-"
   },
   {
+    "id": "onet-agriculture",
+    "file": "onet-agriculture.json.gz",
+    "domain": "agriculture",
+    "source": "onet",
+    "prefix": "onet-agriculture-"
+  },
+  {
+    "id": "onet-arts",
+    "file": "onet-arts.json.gz",
+    "domain": "arts",
+    "source": "onet",
+    "prefix": "onet-arts-"
+  },
+  {
+    "id": "onet-business",
+    "file": "onet-business.json.gz",
+    "domain": "business",
+    "source": "onet",
+    "prefix": "onet-business-"
+  },
+  {
+    "id": "onet-development",
+    "file": "onet-development.json.gz",
+    "domain": "development",
+    "source": "onet",
+    "prefix": "onet-development-"
+  },
+  {
+    "id": "onet-education",
+    "file": "onet-education.json.gz",
+    "domain": "education",
+    "source": "onet",
+    "prefix": "onet-education-"
+  },
+  {
+    "id": "onet-engineering",
+    "file": "onet-engineering.json.gz",
+    "domain": "engineering",
+    "source": "onet",
+    "prefix": "onet-engineering-"
+  },
+  {
+    "id": "onet-environment",
+    "file": "onet-environment.json.gz",
+    "domain": "environment",
+    "source": "onet",
+    "prefix": "onet-environment-"
+  },
+  {
+    "id": "onet-finance",
+    "file": "onet-finance.json.gz",
+    "domain": "finance",
+    "source": "onet",
+    "prefix": "onet-finance-"
+  },
+  {
+    "id": "onet-food",
+    "file": "onet-food.json.gz",
+    "domain": "food",
+    "source": "onet",
+    "prefix": "onet-food-"
+  },
+  {
+    "id": "onet-government",
+    "file": "onet-government.json.gz",
+    "domain": "government",
+    "source": "onet",
+    "prefix": "onet-government-"
+  },
+  {
+    "id": "onet-health",
+    "file": "onet-health.json.gz",
+    "domain": "health",
+    "source": "onet",
+    "prefix": "onet-health-"
+  },
+  {
+    "id": "onet-infrastructure",
+    "file": "onet-infrastructure.json.gz",
+    "domain": "infrastructure",
+    "source": "onet",
+    "prefix": "onet-infrastructure-"
+  },
+  {
+    "id": "onet-law",
+    "file": "onet-law.json.gz",
+    "domain": "law",
+    "source": "onet",
+    "prefix": "onet-law-"
+  },
+  {
+    "id": "onet-lifestyle",
+    "file": "onet-lifestyle.json.gz",
+    "domain": "lifestyle",
+    "source": "onet",
+    "prefix": "onet-lifestyle-"
+  },
+  {
+    "id": "onet-productivity",
+    "file": "onet-productivity.json.gz",
+    "domain": "productivity",
+    "source": "onet",
+    "prefix": "onet-productivity-"
+  },
+  {
+    "id": "onet-science",
+    "file": "onet-science.json.gz",
+    "domain": "science",
+    "source": "onet",
+    "prefix": "onet-science-"
+  },
+  {
+    "id": "onet-transport",
+    "file": "onet-transport.json.gz",
+    "domain": "transport",
+    "source": "onet",
+    "prefix": "onet-transport-"
+  },
+  {
     "id": "open-vsx-0",
     "file": "open-vsx-0.json.gz",
     "domain": "development",
