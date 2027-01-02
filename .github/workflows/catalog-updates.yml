@@ -1,4 +1,7 @@
 name: Refresh catalog proposals
+concurrency:
+  group: indexsutra-catalog-refresh
+  cancel-in-progress: false
 on:
   schedule:
     - cron: '11 5 * * *'
@@ -174,3 +177,23 @@ jobs:
           COMMIT_NAME: ${{ vars.CATALOG_COMMIT_NAME }}
           COMMIT_EMAIL: ${{ vars.CATALOG_COMMIT_EMAIL }}
         run: node scripts/publish-catalog.js
+      - name: Report refresh disposition
+        if: always()
+        env:
+          PENDING: ${{ steps.pending.outputs.count }}
+          BASE: ${{ steps.base.outputs.current }}
+          READY: ${{ steps.data_proposal.outputs.ready }}
+        run: |
+          if [ -z "$PENDING" ]; then
+            echo "Refresh did not reach the proposal check." >> "$GITHUB_STEP_SUMMARY"
+          elif [ "$PENDING" != "0" ]; then
+            echo "Refresh deferred because catalog proposals are open." >> "$GITHUB_STEP_SUMMARY"
+          elif [ "$BASE" = "false" ]; then
+            echo "Refresh deferred because main changed. The next schedule will retry." >> "$GITHUB_STEP_SUMMARY"
+          elif [ "$READY" = "false" ]; then
+            echo "Data changes are available in the proposal artifact. Publication requires the configured data token." >> "$GITHUB_STEP_SUMMARY"
+          elif [ "$READY" = "true" ]; then
+            echo "Publication prerequisites were met. See the publish step for the outcome." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "Refresh stopped before publication. Check the failed step." >> "$GITHUB_STEP_SUMMARY"
+          fi
