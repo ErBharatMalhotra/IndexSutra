@@ -6342,6 +6342,90 @@
     "prefix": "eia-steo-f-"
   },
   {
+    "id": "epmc-agriculture",
+    "file": "epmc-agriculture.json.gz",
+    "domain": "agriculture",
+    "source": "europepmc",
+    "prefix": "epmc-agriculture-"
+  },
+  {
+    "id": "epmc-ai",
+    "file": "epmc-ai.json.gz",
+    "domain": "ai",
+    "source": "europepmc",
+    "prefix": "epmc-ai-"
+  },
+  {
+    "id": "epmc-biology",
+    "file": "epmc-biology.json.gz",
+    "domain": "biology",
+    "source": "europepmc",
+    "prefix": "epmc-biology-"
+  },
+  {
+    "id": "epmc-data",
+    "file": "epmc-data.json.gz",
+    "domain": "data",
+    "source": "europepmc",
+    "prefix": "epmc-data-"
+  },
+  {
+    "id": "epmc-education",
+    "file": "epmc-education.json.gz",
+    "domain": "education",
+    "source": "europepmc",
+    "prefix": "epmc-education-"
+  },
+  {
+    "id": "epmc-engineering",
+    "file": "epmc-engineering.json.gz",
+    "domain": "engineering",
+    "source": "europepmc",
+    "prefix": "epmc-engineering-"
+  },
+  {
+    "id": "epmc-environment",
+    "file": "epmc-environment.json.gz",
+    "domain": "environment",
+    "source": "europepmc",
+    "prefix": "epmc-environment-"
+  },
+  {
+    "id": "epmc-finance",
+    "file": "epmc-finance.json.gz",
+    "domain": "finance",
+    "source": "europepmc",
+    "prefix": "epmc-finance-"
+  },
+  {
+    "id": "epmc-food",
+    "file": "epmc-food.json.gz",
+    "domain": "food",
+    "source": "europepmc",
+    "prefix": "epmc-food-"
+  },
+  {
+    "id": "epmc-health",
+    "file": "epmc-health.json.gz",
+    "domain": "health",
+    "source": "europepmc",
+    "prefix": "epmc-health-"
+  },
+  {
+    "id": "epmc-languages",
+    "file": "epmc-languages.json.gz",
+    "domain": "languages",
+    "source": "europepmc",
+    "prefix": "epmc-languages-"
+  },
+  {
+    "id": "epmc-science",
+    "file": "epmc-science.json.gz",
+    "domain": "science",
+    "source": "europepmc",
+    "prefix": "epmc-science-"
+  },
+  {
     "id": "f1db-sports",
     "file": "f1db-sports.json.gz",
     "domain": "sports",

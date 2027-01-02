@@ -1,0 +1,56 @@
+{
+  "checkedAt": "2027-01-01T18:57:33.024Z",
+  "indexed": 17776,
+  "domains": {
+    "health": {
+      "indexed": 1500,
+      "scanned": 1600
+    },
+    "biology": {
+      "indexed": 1500,
+      "scanned": 1600
+    },
+    "agriculture": {
+      "indexed": 1500,
+      "scanned": 1600
+    },
+    "environment": {
+      "indexed": 1500,
+      "scanned": 1700
+    },
+    "food": {
+      "indexed": 1500,
+      "scanned": 2000
+    },
+    "engineering": {
+      "indexed": 1500,
+      "scanned": 1600
+    },
+    "data": {
+      "indexed": 1500,
+      "scanned": 1600
+    },
+    "ai": {
+      "indexed": 1500,
+      "scanned": 1700
+    },
+    "science": {
+      "indexed": 1276,
+      "scanned": 1409
+    },
+    "education": {
+      "indexed": 1500,
+      "scanned": 1700
+    },
+    "finance": {
+      "indexed": 1500,
+      "scanned": 1600
+    },
+    "languages": {
+      "indexed": 1500,
+      "scanned": 1600
+    }
+  },
+  "source": "https://europepmc.org/",
+  "scope": "DOI-bearing open-access journal articles and reviews with explicit CC BY or CC0 metadata. Titles and citation metadata only."
+}

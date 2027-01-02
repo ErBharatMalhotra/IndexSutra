@@ -446,3 +446,14 @@ titles, families and status, with links to the NIST explorer and source revision
 The [NIST license notice](https://github.com/usnistgov/oscal-content/blob/main/LICENSE.md)
 applies to the source. The manifest records the catalog version and SHA-256.
 Listings are references, not compliance assessments or certifications.
+
+## Europe PMC open-access research
+
+The weekly importer samples journal articles and reviews across twelve subject
+queries using the [Europe PMC REST API](https://europepmc.org/RestfulWebService).
+It requires an explicit CC BY or CC0 license, open-access status and a DOI,
+excludes retraction and editorial records, and deduplicates DOIs against other
+catalog sources. Citation metadata is retained with author and source links.
+The index does not redistribute abstracts or full text. Check the article for
+the exact license version and complete attribution. Query-based domain labels
+are approximate and the sample is not a comprehensive literature index.

@@ -64,6 +64,7 @@ jobs:
           node scripts/import-nyc-parks.js --refresh
           node scripts/import-f1db.js --refresh
           node scripts/import-nist-controls.js --refresh
+          node scripts/import-europe-pmc.js --refresh
           npm run import:firebase -- --refresh
           npm run import:home-assistant -- --refresh
           npm run import:open-vsx -- --refresh

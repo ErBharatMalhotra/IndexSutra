@@ -74,6 +74,9 @@ export function resourcePage(entry, related, base = '') {
     (entry.nistControlSource ? '<p>NIST SP 800-53 · '+html(entry.nistControlSource.version)+' · '+
       html(entry.nistControlSource.family)+' · '+html(entry.nistControlSource.status)+
       ' · <a href="https://github.com/usnistgov/oscal-content/blob/main/LICENSE.md">NIST OSCAL public-domain notice</a>.</p>' : '') +
+    (entry.europePmcSource ? '<p>Europe PMC · '+html(entry.europePmcSource.author)+' · '+
+      html(entry.europePmcSource.journal)+' · '+html(entry.europePmcSource.license)+
+      '. Citation metadata adapted; check the article for full attribution.</p>' : '') +
     (entry.repositoryHealth ? '<p>GitHub repository checked '+html(entry.repositoryHealth.checkedAt)+
       (entry.repositoryHealth.archived ? ' · Archived' : ' · Public, not archived')+'.</p>' : '') +
     (entry.linkHealth ? '<p>Link check '+html(entry.linkHealth.status)+' · '+html(entry.linkHealth.checkedAt)+'.</p>' : '') +
