@@ -13,6 +13,20 @@ if(!page.ok)throw Error('O*NET index HTTP '+page.status);
 const version=(await page.text()).match(/db_(\d+_\d+)_json\/occupation_data\.json/)?.[1];
 if(!version)throw Error('Missing O*NET release');
 const groups=new Map(),hash=createHash('sha256'),seen=new Set(),counts={};
+const titlesResponse=await fetch('https://www.onetcenter.org/dl_files/database/db_'+version+'_json/job_titles.json',
+ {signal:AbortSignal.timeout(180000)});
+if(!titlesResponse.ok)throw Error('O*NET job titles HTTP '+titlesResponse.status);
+const titlesText=await titlesResponse.text();hash.update(titlesText);
+const titleTable=JSON.parse(titlesText);
+if(titleTable.table_id!=='job_titles' || !Array.isArray(titleTable.row) || titleTable.row.length<10000)
+ throw Error('Incomplete O*NET job titles');
+const aliases=new Map();
+for(const row of titleTable.row){
+ const name=String(row.job_title || '').trim();
+ if(!name || name.length>160 || /\b(weapons?|firearms?|ammunition|explosives?|missiles?|rifles?|guns?)\b/i.test(name))continue;
+ if(!aliases.has(row.onetsoc_code))aliases.set(row.onetsoc_code,new Set());
+ aliases.get(row.onetsoc_code).add(name);
+}
 for(const [file,kind] of [['occupation_data','occupation'],['task_statements','task']]){
  const response=await fetch('https://www.onetcenter.org/dl_files/database/db_'+version+'_json/'+file+'.json',
   {signal:AbortSignal.timeout(180000)});
@@ -23,6 +37,7 @@ for(const [file,kind] of [['occupation_data','occupation'],['task_statements','t
  for(const row of data.row){
   const item=onetRecord(kind,row,version.replace('_','.'));
   if(!item || seen.has(item.id))continue;
+  if(kind==='occupation')item.aliases=[...(aliases.get(row.onetsoc_code) || [])].sort().slice(0,150);
   seen.add(item.id);counts[kind]++;
   if(!groups.has(item.pack))groups.set(item.pack,[]);
   groups.get(item.pack).push(item);
