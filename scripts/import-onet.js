@@ -27,6 +27,22 @@ for(const row of titleTable.row){
  if(!aliases.has(row.onetsoc_code))aliases.set(row.onetsoc_code,new Set());
  aliases.get(row.onetsoc_code).add(name);
 }
+const skills=new Map();
+for(const file of ['essential_skills','transferable_skills']){
+ const response=await fetch('https://www.onetcenter.org/dl_files/database/db_'+version+'_json/'+file+'.json',
+  {signal:AbortSignal.timeout(180000)});
+ if(!response.ok)throw Error('O*NET '+file+' HTTP '+response.status);
+ const text=await response.text();hash.update(text);
+ const table=JSON.parse(text);
+ if(table.table_id!==file || !Array.isArray(table.row) || table.row.length<10000)throw Error('Incomplete '+file);
+ for(const row of table.row){
+  if(row.scale_id!=='IM' || row.recommend_suppress==='Y' || row.not_relevant==='Y' ||
+    !Number.isFinite(row.data_value) || !row.element_name)continue;
+  if(!skills.has(row.onetsoc_code))skills.set(row.onetsoc_code,[]);
+  skills.get(row.onetsoc_code).push({name:row.element_name,importance:row.data_value,element:row.element_id,table:file});
+ }
+}
+for(const list of skills.values())list.sort((a,b)=>b.importance-a.importance || a.element.localeCompare(b.element));
 for(const [file,kind] of [['occupation_data','occupation'],['task_statements','task']]){
  const response=await fetch('https://www.onetcenter.org/dl_files/database/db_'+version+'_json/'+file+'.json',
   {signal:AbortSignal.timeout(180000)});
@@ -37,7 +53,10 @@ for(const [file,kind] of [['occupation_data','occupation'],['task_statements','t
  for(const row of data.row){
   const item=onetRecord(kind,row,version.replace('_','.'));
   if(!item || seen.has(item.id))continue;
-  if(kind==='occupation')item.aliases=[...(aliases.get(row.onetsoc_code) || [])].sort().slice(0,150);
+  if(kind==='occupation'){
+   item.aliases=[...(aliases.get(row.onetsoc_code) || [])].sort().slice(0,150);
+   item.onetSource.skills=(skills.get(row.onetsoc_code) || []).slice(0,10);
+  }
   seen.add(item.id);counts[kind]++;
   if(!groups.has(item.pack))groups.set(item.pack,[]);
   groups.get(item.pack).push(item);

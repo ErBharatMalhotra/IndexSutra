@@ -77,6 +77,8 @@ export function resourcePage(entry, related, base = '') {
     (entry.onetSource ? '<p>O*NET Database '+html(entry.onetSource.version)+
       ' · O*NET Resource Center, U.S. Department of Labor/Employment and Training Administration · '+
       '<a href="https://www.onetcenter.org/license_db.html">CC BY 4.0 terms</a>. Metadata excerpted.</p>' : '') +
+    (entry.onetSource?.skills?.length ? '<h2>Documented skills</h2><ul>'+
+      entry.onetSource.skills.map(s=>'<li>'+html(s.name)+' · Importance '+html(s.importance)+'</li>').join('')+'</ul>' : '') +
     (entry.europePmcSource ? '<p>Europe PMC · '+html(entry.europePmcSource.author)+' · '+
       html(entry.europePmcSource.journal)+' · '+html(entry.europePmcSource.license)+
       '. Citation metadata adapted; check the article for full attribution.</p>' : '') +

@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2027-01-02T09:11:30.649Z",
+  "checkedAt": "2027-01-02T09:57:49.971Z",
   "version": "31_1",
   "counts": {
     "occupation": 987,
     "task": 18760
   },
-  "sha256": "29423e7065269eb7a4d2b71b6cad0e2ed2a83142628238636bec716ee1137e4b",
+  "sha256": "ce1d04fa130f4a8b230fc909f11faddf59a75b379c59637f1f2f29ef3d35a6ad",
   "license": "CC BY 4.0",
   "source": "https://www.onetcenter.org/database.html"
 }
