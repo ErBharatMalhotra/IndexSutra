@@ -1,4 +1,5 @@
 import { DOMAINS, domainOf, LABELS } from './catalog.js';
+import {naicsParent,naicsResourceId} from './naics.js';
 export const html = value => String(value ?? '').replace(/[&<>"']/g,c => ({
   '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
 }[c]));
@@ -24,6 +25,7 @@ function compactLayout(title, description, body, prefix, canonical = '') {
 }
 export function resourcePage(entry, related, base = '') {
   const domain = domainOf(entry), path = 'resources/'+entry.id+'.html', prefix = '../';
+  const naicsAncestor=entry.naicsSource && naicsParent(entry.naicsSource.code);
   // High-volume reference pages keep their public URLs and source attribution
   // while sharing a smaller HTML template.
   if (entry.gutenbergSource || entry.worldBankProjectSource) {
@@ -79,6 +81,8 @@ export function resourcePage(entry, related, base = '') {
       '<a href="https://www.onetcenter.org/license_db.html">CC BY 4.0 terms</a>. Metadata excerpted.</p>' : '') +
     (entry.onetSource?.skills?.length ? '<h2>Documented skills</h2><ul>'+
       entry.onetSource.skills.map(s=>'<li>'+html(s.name)+' · Importance '+html(s.importance)+'</li>').join('')+'</ul>' : '') +
+    (entry.naicsSource ? '<p>NAICS 2022 · '+html(entry.naicsSource.code)+
+      (naicsAncestor ? ' · <a href="'+html(naicsResourceId(naicsAncestor))+'.html">Parent '+html(naicsAncestor)+'</a>' : '')+'</p>' : '') +
     (entry.europePmcSource ? '<p>Europe PMC · '+html(entry.europePmcSource.author)+' · '+
       html(entry.europePmcSource.journal)+' · '+html(entry.europePmcSource.license)+
       '. Citation metadata adapted; check the article for full attribution.</p>' : '') +
