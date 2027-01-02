@@ -449,6 +449,13 @@ Listings are references, not compliance assessments or certifications.
 
 ## IANA service registry
 
+## NAICS industry classification
+
+The monthly importer reads the U.S. Census Bureau's
+[2022 six-digit NAICS codes](https://www.census.gov/naics/2022NAICS/6-digit_2022_Codes.xlsx).
+The index retains industry codes and titles. These classify establishments in
+the U.S. statistical system and do not identify individual companies.
+
 ## O*NET occupations and tasks
 
 The weekly importer reads the current [O*NET Database](https://www.onetcenter.org/database.html)

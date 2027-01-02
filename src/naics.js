@@ -1,0 +1,15 @@
+const sector={'11':'agriculture','21':'geology','22':'infrastructure','23':'engineering',
+ '31':'business','32':'business','33':'business','42':'business','44':'business','45':'business',
+ '48':'transport','49':'transport','51':'media','52':'finance','53':'finance','54':'science',
+ '55':'business','56':'business','61':'education','62':'health','71':'arts','72':'food',
+ '81':'lifestyle','92':'government'};
+export function naicsRecord(code,title){
+ const domain=sector[code?.slice(0,2)];
+ if(!/^\d{6}$/.test(code) || !domain || typeof title!=='string' || !title.trim() ||
+   /\b(weapons?|firearms?|ammunition|explosives?|missiles?|rifles?|guns?)\b/i.test(title))return null;
+ return {id:'naics-'+domain+'-2022-'+code,pack:'naics-'+domain,name:title.trim(),type:'reference',domain,virtual:true,
+  summary:'2022 NAICS industry classification · '+code,
+  url:'https://www.census.gov/naics/?details='+code+'&year=2022',
+  source:'https://www.census.gov/naics/?input=pubs&year=2022',
+  tags:[domain,'naics','industry'],pricing:'unknown',naicsSource:{code,year:2022}};
+}

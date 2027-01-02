@@ -12033,6 +12033,111 @@
     "prefix": "mit-ocw-science-"
   },
   {
+    "id": "naics-agriculture",
+    "file": "naics-agriculture.json.gz",
+    "domain": "agriculture",
+    "source": "naics",
+    "prefix": "naics-agriculture-"
+  },
+  {
+    "id": "naics-arts",
+    "file": "naics-arts.json.gz",
+    "domain": "arts",
+    "source": "naics",
+    "prefix": "naics-arts-"
+  },
+  {
+    "id": "naics-business",
+    "file": "naics-business.json.gz",
+    "domain": "business",
+    "source": "naics",
+    "prefix": "naics-business-"
+  },
+  {
+    "id": "naics-education",
+    "file": "naics-education.json.gz",
+    "domain": "education",
+    "source": "naics",
+    "prefix": "naics-education-"
+  },
+  {
+    "id": "naics-engineering",
+    "file": "naics-engineering.json.gz",
+    "domain": "engineering",
+    "source": "naics",
+    "prefix": "naics-engineering-"
+  },
+  {
+    "id": "naics-finance",
+    "file": "naics-finance.json.gz",
+    "domain": "finance",
+    "source": "naics",
+    "prefix": "naics-finance-"
+  },
+  {
+    "id": "naics-food",
+    "file": "naics-food.json.gz",
+    "domain": "food",
+    "source": "naics",
+    "prefix": "naics-food-"
+  },
+  {
+    "id": "naics-geology",
+    "file": "naics-geology.json.gz",
+    "domain": "geology",
+    "source": "naics",
+    "prefix": "naics-geology-"
+  },
+  {
+    "id": "naics-government",
+    "file": "naics-government.json.gz",
+    "domain": "government",
+    "source": "naics",
+    "prefix": "naics-government-"
+  },
+  {
+    "id": "naics-health",
+    "file": "naics-health.json.gz",
+    "domain": "health",
+    "source": "naics",
+    "prefix": "naics-health-"
+  },
+  {
+    "id": "naics-infrastructure",
+    "file": "naics-infrastructure.json.gz",
+    "domain": "infrastructure",
+    "source": "naics",
+    "prefix": "naics-infrastructure-"
+  },
+  {
+    "id": "naics-lifestyle",
+    "file": "naics-lifestyle.json.gz",
+    "domain": "lifestyle",
+    "source": "naics",
+    "prefix": "naics-lifestyle-"
+  },
+  {
+    "id": "naics-media",
+    "file": "naics-media.json.gz",
+    "domain": "media",
+    "source": "naics",
+    "prefix": "naics-media-"
+  },
+  {
+    "id": "naics-science",
+    "file": "naics-science.json.gz",
+    "domain": "science",
+    "source": "naics",
+    "prefix": "naics-science-"
+  },
+  {
+    "id": "naics-transport",
+    "file": "naics-transport.json.gz",
+    "domain": "transport",
+    "source": "naics",
+    "prefix": "naics-transport-"
+  },
+  {
     "id": "nga-artworks-0",
     "file": "nga-artworks-0.json.gz",
     "domain": "arts",
