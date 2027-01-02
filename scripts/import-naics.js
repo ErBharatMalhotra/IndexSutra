@@ -15,6 +15,15 @@ if(!response.ok)throw Error('NAICS HTTP '+response.status);
 const bytes=Buffer.from(await response.arrayBuffer());
 const rows=JSON.parse(execFileSync(process.platform==='win32'?'python':'python3',['scripts/extract-naics.py'],
  {cwd:root,input:bytes,encoding:'utf8',maxBuffer:10*1024*1024}));
+const structure=await fetch('https://www.census.gov/naics/2022NAICS/2022_NAICS_Structure.xlsx',
+ {signal:AbortSignal.timeout(90000)});
+if(!structure.ok)throw Error('NAICS structure HTTP '+structure.status);
+const structureBytes=Buffer.from(await structure.arrayBuffer());
+const hierarchy=JSON.parse(execFileSync(process.platform==='win32'?'python':'python3',['scripts/extract-naics.py','--structure'],
+ {cwd:root,input:structureBytes,encoding:'utf8',maxBuffer:10*1024*1024}));
+// The structure workbook marks trilateral titles with a trailing T.
+for(const [code,title] of hierarchy)if(/^(?:\d{2,5}|31-33|44-45|48-49)$/.test(code))
+ rows.push([code,title.replace(/T$/, '').trim()]);
 const groups=new Map(),seen=new Set();
 for(const [code,title] of rows){
  const item=naicsRecord(code,title);if(!item || seen.has(item.id))continue;
@@ -30,4 +39,5 @@ for(const [id,items] of groups){
 }
 await replaceSourcePacks('naics',specs);
 await writeFile(path,JSON.stringify({checkedAt:new Date().toISOString(),year:2022,indexed:seen.size,
- sha256:createHash('sha256').update(bytes).digest('hex'),source:url},null,2)+'\n');
+ sha256:createHash('sha256').update(bytes).update(structureBytes).digest('hex'),source:url,
+ scope:'Sector, subsector, industry group, industry and six-digit national industry.'},null,2)+'\n');

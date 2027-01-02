@@ -18,6 +18,10 @@ with zipfile.ZipFile(io.BytesIO(sys.stdin.buffer.read())) as archive:
             elif cell.get('t') == 'inlineStr':
                 value = ''.join(t.text or '' for t in cell.findall('.//m:t', ns))
             cells[column] = value
-        if len(cells.get('A', '')) == 6 and cells['A'].isdigit() and cells.get('B'):
+        if '--structure' in sys.argv:
+            code, title = cells.get('B', ''), cells.get('C', '').strip()
+            if code and title:
+                rows.append([code, title])
+        elif len(cells.get('A', '')) == 6 and cells['A'].isdigit() and cells.get('B'):
             rows.append([cells['A'], cells['B'].strip()])
     print(json.dumps(rows))

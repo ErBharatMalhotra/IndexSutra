@@ -1,7 +1,8 @@
 {
-  "checkedAt": "2027-01-02T10:39:54.003Z",
+  "checkedAt": "2027-01-02T14:35:34.308Z",
   "year": 2022,
-  "indexed": 1006,
-  "sha256": "3e3c90d4d36d874c0fd2da22a222c794654dbfa404320304152f5317781aefb7",
-  "source": "https://www.census.gov/naics/2022NAICS/6-digit_2022_Codes.xlsx"
+  "indexed": 2118,
+  "sha256": "38d99c353494369ef10edc326152bacb409e5a52c45cb5390876cc4ab250a201",
+  "source": "https://www.census.gov/naics/2022NAICS/6-digit_2022_Codes.xlsx",
+  "scope": "Sector, subsector, industry group, industry and six-digit national industry."
 }

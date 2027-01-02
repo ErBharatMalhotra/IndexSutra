@@ -8,4 +8,6 @@ test('NAICS records retain industry code and route to their sector pack',()=>{
  assert.equal(sourceKind(row),'naics');
  assert.equal(packForResource(row.id,[{id:row.pack,prefix:row.pack+'-'}]).id,row.pack);
  assert.equal(naicsRecord('bad','Invalid'),null);
+ assert.equal(naicsRecord('31-33','Manufacturing').naicsSource.level,2);
+ assert.equal(naicsRecord('111','Crop Production').naicsSource.level,3);
 });

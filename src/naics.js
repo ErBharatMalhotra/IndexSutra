@@ -5,11 +5,12 @@ const sector={'11':'agriculture','21':'geology','22':'infrastructure','23':'engi
  '81':'lifestyle','92':'government'};
 export function naicsRecord(code,title){
  const domain=sector[code?.slice(0,2)];
- if(!/^\d{6}$/.test(code) || !domain || typeof title!=='string' || !title.trim() ||
+ if(!/^(?:\d{2,6}|31-33|44-45|48-49)$/.test(code) || !domain || typeof title!=='string' || !title.trim() ||
    /\b(weapons?|firearms?|ammunition|explosives?|missiles?|rifles?|guns?)\b/i.test(title))return null;
  return {id:'naics-'+domain+'-2022-'+code,pack:'naics-'+domain,name:title.trim(),type:'reference',domain,virtual:true,
   summary:'2022 NAICS industry classification · '+code,
   url:'https://www.census.gov/naics/?details='+code+'&year=2022',
-  source:'https://www.census.gov/naics/?input=pubs&year=2022',
-  tags:[domain,'naics','industry'],pricing:'unknown',naicsSource:{code,year:2022}};
+  source:'https://www.census.gov/naics/2022NAICS/2022_NAICS_Structure.xlsx',
+  tags:[domain,'naics','industry'],pricing:'unknown',naicsSource:{code,year:2022,
+   level:code.includes('-')?2:code.length}};
 }
