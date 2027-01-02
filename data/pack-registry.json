@@ -9247,6 +9247,55 @@
     "prefix": "hf-models-f-"
   },
   {
+    "id": "iana-language-extlang",
+    "file": "iana-language-extlang.json.gz",
+    "domain": "languages",
+    "source": "ianalanguage",
+    "prefix": "iana-language-extlang-"
+  },
+  {
+    "id": "iana-language-grandfathered",
+    "file": "iana-language-grandfathered.json.gz",
+    "domain": "languages",
+    "source": "ianalanguage",
+    "prefix": "iana-language-grandfathered-"
+  },
+  {
+    "id": "iana-language-language",
+    "file": "iana-language-language.json.gz",
+    "domain": "languages",
+    "source": "ianalanguage",
+    "prefix": "iana-language-language-"
+  },
+  {
+    "id": "iana-language-redundant",
+    "file": "iana-language-redundant.json.gz",
+    "domain": "languages",
+    "source": "ianalanguage",
+    "prefix": "iana-language-redundant-"
+  },
+  {
+    "id": "iana-language-region",
+    "file": "iana-language-region.json.gz",
+    "domain": "languages",
+    "source": "ianalanguage",
+    "prefix": "iana-language-region-"
+  },
+  {
+    "id": "iana-language-script",
+    "file": "iana-language-script.json.gz",
+    "domain": "languages",
+    "source": "ianalanguage",
+    "prefix": "iana-language-script-"
+  },
+  {
+    "id": "iana-language-variant",
+    "file": "iana-language-variant.json.gz",
+    "domain": "languages",
+    "source": "ianalanguage",
+    "prefix": "iana-language-variant-"
+  },
+  {
     "id": "iana-media-development",
     "file": "iana-media-development.json.gz",
     "domain": "development",

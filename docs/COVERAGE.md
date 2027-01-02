@@ -447,6 +447,13 @@ The [NIST license notice](https://github.com/usnistgov/oscal-content/blob/main/L
 applies to the source. The manifest records the catalog version and SHA-256.
 Listings are references, not compliance assessments or certifications.
 
+## IANA language registry
+
+The weekly importer indexes registered BCP 47 language, script, region, variant,
+extlang and historical tag records from the [IANA registry](https://www.iana.org/assignments/language-subtag-registry).
+Deprecated records remain marked for reference. Registry membership does not
+establish translation support or the number of speakers.
+
 ## Europe PMC open-access research
 
 The weekly importer samples journal articles and reviews across twelve subject
